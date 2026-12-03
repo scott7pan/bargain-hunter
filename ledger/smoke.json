@@ -1,0 +1,218 @@
+{
+  "asof": "2026-12-03",
+  "utc": "2026-12-03T21:29:05.538580+00:00",
+  "sec_tickers": {
+    "ok": true,
+    "seconds": 0.2,
+    "rows": 10348,
+    "exchanges": {
+      "Nasdaq": 4341,
+      "NYSE": 3252,
+      "OTC": 2544,
+      "CBOE": 44,
+      "TXSE": 14
+    }
+  },
+  "sec_frame_annual": {
+    "ok": true,
+    "seconds": 0.1,
+    "rows": 2270,
+    "cols": [
+      "accn",
+      "cik",
+      "entityName",
+      "loc",
+      "start",
+      "end",
+      "val",
+      "tag"
+    ]
+  },
+  "sec_frame_instant": {
+    "ok": true,
+    "seconds": 0.3,
+    "frame": "CY2026Q3I",
+    "rows": 3593
+  },
+  "sec_frame_nav": {
+    "ok": true,
+    "seconds": 0.0,
+    "rows": 280
+  },
+  "sec_frame_trust": {
+    "ok": true,
+    "seconds": 0.5,
+    "rows": 301
+  },
+  "sec_submissions": {
+    "ok": true,
+    "seconds": 0.0,
+    "recent": 1000,
+    "earnings_dates": [
+      "2026-01-29",
+      "2026-04-30",
+      "2026-07-30",
+      "2026-11-02"
+    ]
+  },
+  "sec_companyfacts": {
+    "ok": true,
+    "seconds": 0.2,
+    "annual_rows": 6
+  },
+  "sec_search": {
+    "ok": true,
+    "seconds": 0.3,
+    "hits": 22,
+    "sample": {
+      "adsh": "0001628280-26-065823",
+      "cik": "1613103",
+      "name": "Medtronic plc",
+      "tickers": [
+        "MDT"
+      ],
+      "form": "SC TO-I/A",
+      "file_date": "2026-10-14",
+      "file_type": "SC TO-I/A",
+      "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026065823/mdt-amendedno4scheduleissu.htm",
+      "all_ciks": [
+        "1613103"
+      ]
+    }
+  },
+  "cboe_chain": {
+    "ok": true,
+    "seconds": 3.2,
+    "contracts": 3568,
+    "spot": 346.79,
+    "iv30": 0.224649,
+    "skew": 0.039049,
+    "meta": {
+      "iv30": 22.041
+    }
+  },
+  "cboe_spx": {
+    "ok": true,
+    "seconds": 1.8,
+    "contracts": 30620
+  },
+  "yf_chain": {
+    "ok": true,
+    "seconds": 1.4,
+    "contracts": 280
+  },
+  "yf_history": {
+    "ok": true,
+    "seconds": 1.8,
+    "rows": 10
+  },
+  "risk_free": {
+    "ok": true,
+    "seconds": 0.2,
+    "rate": 0.04213
+  },
+  "massive_grouped": {
+    "ok": false,
+    "error": "HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"417099ac53a066e61eb522ce428a91c8\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}",
+    "trace": " j = http.get_json(url, {\"adjusted\": \"true\", \"apiKey\": key}, ttl=0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 97, in get_json\n    body = self.get(url, params, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 92, in get\n    raise HttpError(f\"{r.status_code} {url}: {r.text[:200]}\")\nbargain_hunter.data.http.HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"417099ac53a066e61eb522ce428a91c8\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}\n"
+  },
+  "cftc_cot": {
+    "ok": true,
+    "seconds": 10.7,
+    "rows": 8,
+    "cols": [
+      "report_date_as_yyyy_mm_dd",
+      "cftc_contract_market_code",
+      "market_and_exchange_names",
+      "open_interest_all",
+      "comm_positions_long_all",
+      "comm_positions_short_all",
+      "noncomm_positions_long_all",
+      "noncomm_positions_short_all",
+      "date",
+      "comm_net",
+      "spec_net",
+      "comm_net_pct_oi"
+    ]
+  },
+  "futures_term": {
+    "ok": true,
+    "seconds": 0.4,
+    "contracts": [
+      {
+        "contract": "CLF27.NYM",
+        "approx_expiry": "2027-01-15",
+        "price": 84.269997
+      },
+      {
+        "contract": "CLG27.NYM",
+        "approx_expiry": "2027-02-15",
+        "price": 83.190002
+      },
+      {
+        "contract": "CLH27.NYM",
+        "approx_expiry": "2027-03-15",
+        "price": 82.07
+      },
+      {
+        "contract": "CLJ27.NYM",
+        "approx_expiry": "2027-04-15",
+        "price": 80.910004
+      },
+      {
+        "contract": "CLK27.NYM",
+        "approx_expiry": "2027-05-15",
+        "price": 79.739998
+      },
+      {
+        "contract": "CLM27.NYM",
+        "approx_expiry": "2027-06-15",
+        "price": 78.57
+      }
+    ]
+  },
+  "kalshi": {
+    "ok": true,
+    "seconds": 0.1,
+    "markets": 30,
+    "sample": [
+      {
+        "ticker": "KXINX-26DEC04H1600-T7524.9999",
+        "event": "KXINX-26DEC04H1600",
+        "title": "Will the S&P 500 be above 7524.9999 on Dec 4, 2026 at 4pm EST?",
+        "strike_type": "greater",
+        "floor": 7524.9999,
+        "cap": null,
+        "yes_bid": 0.02,
+        "yes_ask": 0.04,
+        "close_time": "2026-12-04T21:00:00Z",
+        "volume": 5325.01,
+        "open_interest": 4074.13
+      },
+      {
+        "ticker": "KXINX-26DEC04H1600-T6825",
+        "event": "KXINX-26DEC04H1600",
+        "title": "Will the S&P 500 be below 6825 on Dec 4, 2026 at 4pm EST?",
+        "strike_type": "less",
+        "floor": null,
+        "cap": 6825.0,
+        "yes_bid": 0.01,
+        "yes_ask": 0.02,
+        "close_time": "2026-12-04T21:00:00Z",
+        "volume": 386.6,
+        "open_interest": 309.45
+      }
+    ]
+  },
+  "cefconnect": {
+    "ok": true,
+    "seconds": 0.8,
+    "rows": 0,
+    "cols": []
+  },
+  "insider_overlay": {
+    "ok": true,
+    "seconds": 0.2,
+    "tickers": 225
+  }
+}
