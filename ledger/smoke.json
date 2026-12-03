@@ -1,9 +1,9 @@
 {
   "asof": "2026-12-03",
-  "utc": "2026-12-03T21:29:05.538580+00:00",
+  "utc": "2026-12-03T21:33:24.394565+00:00",
   "sec_tickers": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.4,
     "rows": 10348,
     "exchanges": {
       "Nasdaq": 4341,
@@ -30,18 +30,18 @@
   },
   "sec_frame_instant": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.2,
     "frame": "CY2026Q3I",
     "rows": 3593
   },
   "sec_frame_nav": {
     "ok": true,
-    "seconds": 0.0,
+    "seconds": 0.1,
     "rows": 280
   },
   "sec_frame_trust": {
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 0.2,
     "rows": 301
   },
   "sec_submissions": {
@@ -62,7 +62,7 @@
   },
   "sec_search": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.7,
     "hits": 22,
     "sample": {
       "adsh": "0001628280-26-065823",
@@ -84,41 +84,41 @@
     "ok": true,
     "seconds": 3.2,
     "contracts": 3568,
-    "spot": 346.79,
-    "iv30": 0.224649,
-    "skew": 0.039049,
+    "spot": 346.7,
+    "iv30": 0.224892,
+    "skew": 0.037651,
     "meta": {
       "iv30": 22.041
     }
   },
   "cboe_spx": {
     "ok": true,
-    "seconds": 1.8,
+    "seconds": 1.6,
     "contracts": 30620
   },
   "yf_chain": {
     "ok": true,
-    "seconds": 1.4,
+    "seconds": 0.7,
     "contracts": 280
   },
   "yf_history": {
     "ok": true,
-    "seconds": 1.8,
+    "seconds": 1.7,
     "rows": 10
   },
   "risk_free": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.1,
     "rate": 0.04213
   },
   "massive_grouped": {
     "ok": false,
-    "error": "HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"417099ac53a066e61eb522ce428a91c8\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}",
-    "trace": " j = http.get_json(url, {\"adjusted\": \"true\", \"apiKey\": key}, ttl=0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 97, in get_json\n    body = self.get(url, params, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 92, in get\n    raise HttpError(f\"{r.status_code} {url}: {r.text[:200]}\")\nbargain_hunter.data.http.HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"417099ac53a066e61eb522ce428a91c8\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}\n"
+    "error": "HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"2872f1d62f262b80fd1da9c0295f8441\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}",
+    "trace": " j = http.get_json(url, {\"adjusted\": \"true\", \"apiKey\": key}, ttl=0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 97, in get_json\n    body = self.get(url, params, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 92, in get\n    raise HttpError(f\"{r.status_code} {url}: {r.text[:200]}\")\nbargain_hunter.data.http.HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"2872f1d62f262b80fd1da9c0295f8441\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}\n"
   },
   "cftc_cot": {
     "ok": true,
-    "seconds": 10.7,
+    "seconds": 8.1,
     "rows": 8,
     "cols": [
       "report_date_as_yyyy_mm_dd",
@@ -137,43 +137,43 @@
   },
   "futures_term": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 0.3,
     "contracts": [
       {
         "contract": "CLF27.NYM",
         "approx_expiry": "2027-01-15",
-        "price": 84.269997
+        "price": 84.260002
       },
       {
         "contract": "CLG27.NYM",
         "approx_expiry": "2027-02-15",
-        "price": 83.190002
+        "price": 83.160004
       },
       {
         "contract": "CLH27.NYM",
         "approx_expiry": "2027-03-15",
-        "price": 82.07
+        "price": 82.059998
       },
       {
         "contract": "CLJ27.NYM",
         "approx_expiry": "2027-04-15",
-        "price": 80.910004
+        "price": 80.900002
       },
       {
         "contract": "CLK27.NYM",
         "approx_expiry": "2027-05-15",
-        "price": 79.739998
+        "price": 79.720001
       },
       {
         "contract": "CLM27.NYM",
         "approx_expiry": "2027-06-15",
-        "price": 78.57
+        "price": 78.559998
       }
     ]
   },
   "kalshi": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.0,
     "markets": 30,
     "sample": [
       {
@@ -206,13 +206,13 @@
   },
   "cefconnect": {
     "ok": true,
-    "seconds": 0.8,
+    "seconds": 0.3,
     "rows": 0,
     "cols": []
   },
   "insider_overlay": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.1,
     "tickers": 225
   }
 }
