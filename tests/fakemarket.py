@@ -243,10 +243,10 @@ class FakeHttp:
                     b"<link>https://specialsits.substack.com/p/netnet</link>"
                     b"<pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate><description>Cash exceeds market cap."
                     b"</description></item></channel></rss>")
-        if "muddywatersresearch.com/feed" in url:
+        if "grizzlyreports.com/feed" in url:
             return (b'<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><entry>'
                     b"<title>Growthy Inc (NASDAQ: GROW): the emperor has no revenue</title>"
-                    b'<link href="https://www.muddywatersresearch.com/research/grow/"/>'
+                    b'<link href="https://grizzlyreports.com/grow/"/>'
                     b"<published>2026-12-01T13:00:00Z</published><summary>Short GROW.</summary></entry></feed>")
         if "/feed" in url:
             from bargain_hunter.data.http import HttpError

@@ -74,6 +74,8 @@ def short_reports(ctx: Context, wl: dict, days: int, valid: set[str]) -> list[Ca
     cut = ctx.asof - dt.timedelta(days=days)
     status = {}
     for s in wl.get("short_sellers") or []:
+        if not s.get("feed"):
+            continue
         items = feeds.fetch_feed(ctx.http, s["feed"], s["name"])
         status[s["name"]] = len(items)
         for it in items:

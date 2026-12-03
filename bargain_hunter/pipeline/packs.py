@@ -127,8 +127,12 @@ def build(ctx: Context, c: Candidate, also_flagged: list[dict], qdir: Path) -> P
         md += ["## Source filings"] + [f"- {u}" for u in c.links] + [""]
         if c.module in ("events", "smart_money") and "sec.gov" in c.links[0]:
             try:
-                txt = ctx.sec.filing_text(c.links[0], 200_000)
-                item4 = extract_section(txt, [r"Item\s*4\.?\s*Purpose of (the )?Transaction"], 7000)
+                if c.links[0].lower().endswith(".xml"):      # EDGAR XML Schedule 13D (2025+)
+                    item4 = _xml_purpose(ctx.http.get(c.links[0], ttl=30 * 86400) or b"")
+                    txt = item4
+                else:
+                    txt = ctx.sec.filing_text(c.links[0], 200_000)
+                    item4 = extract_section(txt, [r"Item\s*4\.?\s*Purpose of (the )?Transaction"], 7000)
                 md += ["### Filing excerpt" + (" — Item 4 (purpose)" if item4 else ""), "```",
                        item4 or txt[:9000], "```", ""]
             except Exception as e:
@@ -181,6 +185,21 @@ def _company_section(ctx: Context, cik: int, c: Candidate, d: Path, pack: dict, 
                     md += [f"### MD&A excerpt — latest {periodic.iloc[0]['form']}", "```", mdna, "```", ""]
             except Exception as e:
                 log.debug("MD&A %s: %s", url, e)
+
+
+def _xml_purpose(body: bytes, max_chars: int = 7000) -> str:
+    """Text of the purpose-of-transaction element(s) in an XML Schedule 13D."""
+    import xml.etree.ElementTree as ET
+    try:
+        root = ET.fromstring(body)
+    except ET.ParseError:
+        return ""
+    parts = []
+    for el in root.iter():
+        tag = el.tag.split("}")[-1].lower()
+        if ("purpose" in tag or tag in ("item4", "item_4")) and "".join(el.itertext()).strip():
+            parts.append(" ".join("".join(el.itertext()).split()))
+    return "\n\n".join(dict.fromkeys(parts))[:max_chars]
 
 
 def _kv(d: dict) -> str:

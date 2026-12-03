@@ -180,20 +180,29 @@ def openfigi_tickers(http: Http, cusips: list[str]) -> dict[str, str]:
 
 
 # --- FINRA consolidated short interest (best effort) ----------------------------------
+FINRA_DEBUG: list[str] = []
+
+
 def finra_short_interest(ticker: str, limit: int = 6) -> list[dict]:
     import requests
-    body = {"compareFilters": [{"compareType": "EQUAL", "fieldName": "symbolCode", "fieldValue": ticker}],
-            "limit": limit, "sortFields": ["-settlementDate"]}
-    try:
-        r = requests.post("https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest",
-                          json=body, timeout=30, headers={"Accept": "application/json"})
-        if not r.ok:
-            log.info("FINRA short interest %s: %s %s", ticker, r.status_code, r.text[:120])
-            return []
-        rows = r.json()
-    except Exception as e:
-        log.info("FINRA short interest %s failed: %s", ticker, e)
-        return []
+    rows: list = []
+    for ctype in ("equal", "EQUAL"):
+        body = {"compareFilters": [{"compareType": ctype, "fieldName": "symbolCode", "fieldValue": ticker}],
+                "limit": limit, "sortFields": ["-settlementDate"]}
+        try:
+            r = requests.post("https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest",
+                              json=body, timeout=30, headers={"Accept": "application/json"})
+        except Exception as e:
+            FINRA_DEBUG.append(f"{ctype}: {e}")
+            continue
+        FINRA_DEBUG.append(f"{ctype}: {r.status_code} {r.text[:300]}")
+        if r.ok and r.text.strip():
+            try:
+                rows = r.json()
+            except ValueError:
+                rows = []
+            if rows:
+                break
     keep = ("settlementDate", "currentShortPositionQuantity", "previousShortPositionQuantity",
             "averageDailyVolumeQuantity", "daysToCoverQuantity", "changePercent")
     return [{k: r.get(k) for k in keep if k in r} or r for r in rows] if isinstance(rows, list) else []

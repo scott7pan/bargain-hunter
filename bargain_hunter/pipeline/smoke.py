@@ -73,12 +73,27 @@ def run(cfg: Config) -> dict:
     from ..data import feeds
     from ..screens.smart_money import load_watchlist
     wl = load_watchlist()
-    _probe("substack_profile", lambda: {"publications": feeds.substack_publications(
-        http, (wl.get("substack") or {}).get("handle", ""))}, res)
+    def substack():
+        from ..data.http import BROWSER_UA
+        import requests
+        r = requests.get(f"https://substack.com/api/v1/user/{(wl.get('substack') or {}).get('handle', '')}"
+                         "/public_profile", headers={"User-Agent": BROWSER_UA, "Accept": "application/json"},
+                         timeout=30)
+        info = {"status": r.status_code, "snippet": r.text[:200]}
+        try:
+            info["n_subscriptions"] = len(r.json().get("subscriptions") or [])
+        except ValueError:
+            pass
+        info["extra_feeds"] = {u: len(feeds.fetch_feed(http, u, u))
+                               for u in (wl.get("substack") or {}).get("extra_feeds") or []}
+        return info
+    _probe("substack_profile", substack, res)
 
     def short_feeds():
         st = {}
         for s in wl.get("short_sellers") or []:
+            if not s.get("feed"):
+                continue
             items = feeds.fetch_feed(http, s["feed"], s["name"])
             st[s["name"]] = {"items": len(items), "latest": str(max((i.published for i in items if i.published),
                                                                     default=None))}
@@ -99,6 +114,7 @@ def run(cfg: Config) -> dict:
                 "top": [] if h is None or h.empty else h.nlargest(3, "value")[["issuer", "cusip"]].to_dict("records")}
     _probe("fund_13f", thirteenf, res)
     _probe("openfigi", lambda: {"map": markets.openfigi_tickers(http, ["037833100"])}, res)   # Apple CUSIP
-    _probe("finra_short_interest", lambda: {"rows": markets.finra_short_interest("AAPL", 2)}, res)
+    _probe("finra_short_interest", lambda: {"rows": markets.finra_short_interest("AAPL", 2),
+                                            "debug": markets.FINRA_DEBUG[-2:]}, res)
     dump_json(res, LEDGER / "smoke.json")
     return res

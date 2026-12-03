@@ -33,18 +33,21 @@ activists:
   - {name: Bulldog Investors (closed-end funds), search: "Bulldog Investors"}
 
 short_sellers:
-  - {name: Muddy Waters, feed: "https://www.muddywatersresearch.com/feed/"}
-  - {name: Spruce Point, feed: "https://www.sprucepointcap.com/feed/"}
-  - {name: Kerrisdale, feed: "https://www.kerrisdalecap.com/feed/"}
+  # Feeds verified by the smoke test on 2026-12-03. Firms without a working public feed
+  # are listed for reference (feed: "") - their reports are still caught by the
+  # sharp-drop detector and the research step's crowding check.
   - {name: Grizzly Research, feed: "https://grizzlyreports.com/feed/"}
-  - {name: Wolfpack Research, feed: "https://www.wolfpackresearch.com/feed/"}
   - {name: Fuzzy Panda, feed: "https://fuzzypandaresearch.com/feed/"}
-  - {name: Culper Research, feed: "https://culperresearch.com/feed/"}
   - {name: Blue Orca, feed: "https://www.blueorcacapital.com/feed/"}
-  - {name: Viceroy Research, feed: "https://viceroyresearch.org/feed/"}
-  - {name: Gotham City Research, feed: "https://www.gothamcityresearch.com/feed/"}
   - {name: Morpheus Research, feed: "https://morpheus-research.com/feed/"}
-  - {name: Bleecker Street Research, feed: "https://bleeckerstreetresearch.com/feed/"}
+  - {name: Muddy Waters, feed: ""}
+  - {name: Spruce Point, feed: ""}
+  - {name: Kerrisdale, feed: ""}
+  - {name: Wolfpack Research, feed: ""}
+  - {name: Culper Research, feed: ""}
+  - {name: Viceroy Research, feed: ""}
+  - {name: Gotham City Research, feed: ""}
+  - {name: Bleecker Street Research, feed: ""}
 
 funds_13f:
   - {name: Baupost Group, search: "Baupost Group"}
@@ -61,5 +64,13 @@ funds_13f:
   - {name: Southeastern (Longleaf), search: "Southeastern Asset Management"}
 
 substack:
-  handle: kpanom          # public profile; its subscriptions are read nightly
-  extra_feeds: []         # any other RSS feeds (blogs, fund letters), e.g. "https://example.com/feed"
+  handle: kpanom          # public profile; its subscriptions are read nightly (when Substack allows it)
+  # Your subscriptions as of 2026-12-03, listed explicitly because Substack's profile API
+  # can refuse requests from GitHub's servers. Add new ones here too (or just subscribe;
+  # the profile is checked first and duplicates are ignored).
+  extra_feeds:
+    - "https://www.themeridianreport.com/feed"             # The Meridian Report
+    - "https://www.thequalityjournal.com/feed"             # The Quality Journal
+    - "https://specialsituationinvesting.substack.com/feed"  # Special Situation Investing
+    - "https://triplesinvesting.substack.com/feed"         # Triple S Special Situations Investing
+    - "https://twoandtwenty.substack.com/feed"             # Two and Twenty

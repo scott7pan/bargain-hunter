@@ -22,7 +22,9 @@ def run(ctx: Context) -> list[Candidate]:
     wl = load_watchlist()
     sub = wl.get("substack") or {}
     sources = feeds.substack_publications(ctx.http, sub["handle"]) if sub.get("handle") else []
-    sources += [{"name": u, "feed": u} for u in sub.get("extra_feeds") or []]
+    have = {x["feed"].rstrip("/") for x in sources}
+    sources += [{"name": u.split("//")[-1].split("/")[0], "feed": u} for u in sub.get("extra_feeds") or []
+                if u.rstrip("/") not in have]
     ctx.shared["idea_flow_sources"] = [s["name"] for s in sources]
     valid = set(ctx.tickers["ticker"])
     cut = ctx.asof - dt.timedelta(days=int(p.get("lookback_days", 4)))
