@@ -47,6 +47,10 @@ def nightly_result(monkeypatch_module):
     monkeypatch_module.setattr(markets, "finra_short_interest", lambda t, limit=6: [
         {"settlementDate": "2026-11-14", "currentShortPositionQuantity": 1_000_000, "daysToCoverQuantity": 2.5}])
     monkeypatch_module.setattr(markets, "openfigi_tickers", lambda http, cusips: {})
+    from bargain_hunter.data import estimates
+    monkeypatch_module.setattr(estimates, "yf_estimates", lambda t: {
+        "eps_fy0": 2.0, "eps_fy1": 3.5, "eps_fy2": 5.0, "analysts": 20, "rev90_fy2": 0.25,
+        "rev_fy0": 1.5e9, "rev_fy2": 2.6e9} if t == "AIGRO" else None)
     res = runmod.nightly(cfg, fm.ASOF)
     return res, fake
 
@@ -92,6 +96,14 @@ def test_expected_candidates(nightly_result):
     assert fund and fund[0]["tickers"] == ["CHEAP"] and fund[0]["metrics"]["new"]
     assert any(m == "idea_flow" and k.startswith("CHEAP") for m, k in by)
     assert any(m == "forced_selling" and k.startswith("drop-GROW") for m, k in by)
+    # growth at a fair price
+    g = next(c for c in cands if c["module"] == "growth" and c["key"] == "AIGRO")
+    assert "forward_cheap" in g["subtype"] and "acceleration" in g["subtype"]
+    assert g["metrics"]["fwd_pe2"] == pytest.approx(16.0)
+    assert g["metrics"]["trailing_pe"] == pytest.approx(40.0)
+    assert g["metrics"]["q_yoy0"] == pytest.approx(0.5) and g["metrics"]["accel"] == pytest.approx(0.3)
+    assert g["metrics"]["rpo_growth"] == pytest.approx(1.0)
+    assert ("value", "AIGRO") not in by          # the cigar-butt screen would never have found it
 
 
 def test_packs_written(nightly_result):

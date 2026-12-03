@@ -116,5 +116,11 @@ def run(cfg: Config) -> dict:
     _probe("openfigi", lambda: {"map": markets.openfigi_tickers(http, ["037833100"])}, res)   # Apple CUSIP
     _probe("finra_short_interest", lambda: {"rows": markets.finra_short_interest("AAPL", 2),
                                             "debug": markets.FINRA_DEBUG[-2:]}, res)
+    # --- growth track --------------------------------------------------------------
+    from ..data import estimates
+    _probe("yf_estimates", lambda: {"NVDA": estimates.yf_estimates("NVDA")}, res)
+    _probe("sec_quarterly", lambda: {"rows": len(q := sec.quarterly(asof, 8)),
+                                     "periods": sorted(q["period"].unique().tolist()) if len(q) else []}, res)
+    _probe("sec_rpo", lambda: {"rows": len(sec.rpo(asof))}, res)
     dump_json(res, LEDGER / "smoke.json")
     return res

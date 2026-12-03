@@ -16,6 +16,7 @@ shutil.copy(REPO / "config.yaml", _ROOT / "config.yaml")
 (_ROOT / "research").mkdir()
 shutil.copy(REPO / "research" / "holdco.yaml", _ROOT / "research" / "holdco.yaml")
 shutil.copy(REPO / "research" / "watchlist.yaml", _ROOT / "research" / "watchlist.yaml")
+shutil.copy(REPO / "research" / "themes.yaml", _ROOT / "research" / "themes.yaml")
 sys.path.insert(0, str(REPO))
 
 import pytest  # noqa: E402

@@ -86,6 +86,10 @@ at 3. Low coverage is a plus: neglect is where mispricing lives.
   in filings, check how much the price has moved since the post.
 - `forced_selling/sharp_drop`: find the cause first; then compare the damage to
   intrinsic value with the fall in price.
+- `growth/*`: the growth track above. `forward_cheap` = low FY2 P/E and PEG;
+  `revision_momentum` = estimates rising faster than the price; `acceleration` =
+  revenue growth accelerating in SEC filings (consensus may not have caught up). The
+  pack shows the consensus used and the quarterly growth path.
 
 ## 4. Fair-value distribution → valuation
 Write `dist.json` in the pack folder.
@@ -102,6 +106,22 @@ Write `dist.json` in the pack folder.
   discounted). Use 0 for a wipe-out scenario. Probabilities sum to 1.
 - `market_vol` = IBKR historical or implied vol; `sigma` = uncertainty inside the scenario.
 - Anchor each value in something checkable (multiple × normalised metric, NAV, sum of parts).
+
+**Growth ideas** (`growth` module, or any compounder): use a 24-36 month horizon and
+build each scenario from earnings power x exit multiple, e.g.
+```json
+{"spot": 85, "horizon_months": 30, "market_vol": 0.5,
+ "scenarios": [
+   {"name": "bear: capex digestion, FY3 EPS 3.0 at 15x", "prob": 0.25, "value": 45, "sigma": 0.3},
+   {"name": "base: FY3 EPS 5.5 at 22x",                   "prob": 0.50, "value": 121, "sigma": 0.25},
+   {"name": "bull: share gains, FY3 EPS 7.5 at 28x",      "prob": 0.25, "value": 210, "sigma": 0.3}]}
+```
+Before writing it, run `python -m bargain_hunter rdcf --price P --shares N --fcf F
+--net-cash C` to see the growth already priced in, and state your variant perception
+(what consensus misses) in one sentence. Apply RUBRIC section 4, including the
+peak-cycle trap. Cross-check consensus with IBKR (`get_earnings_insight` /
+`search_earnings_insights` if available) or company guidance; the pack's estimates come
+from Yahoo and can be stale.
 
 **Hard-fair-value ideas** (tender, merger, liquidation, SPAC trust, fund NAV):
 two scenarios: completes (probability from deal terms and conditions, value = deal
@@ -128,8 +148,9 @@ structures in `config.yaml`, and mind liquidity (spreads, open interest).
 
 ## 5. Verdict
 - **BARGAIN**: clear, verified mispricing. Best structure expected return ≥ 25%
-  (or ≥ 15% annualised for a high-probability hard-FV situation), asymmetry ≥ 2.5
-  or hard FV, conviction ≥ 3.
+  for horizons up to 18 months, or ≥ 20% annualised for longer (growth) horizons, or
+  ≥ 15% annualised for a high-probability hard-FV situation; asymmetry ≥ 2.5 or hard
+  FV; conviction ≥ 3.
 - **WATCH**: interesting but not actionable yet (no catalyst, too close to fair
   value, waiting on a filing or a price).
 - **PASS**: value trap, data error, no edge, or untradeable.

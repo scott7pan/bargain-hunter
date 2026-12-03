@@ -47,6 +47,11 @@ INSTANT = {
     "temp_equity_shares": ["TemporaryEquitySharesOutstanding"],
     "redemption_per_share": ["TemporaryEquityRedemptionPricePerShare"],
 }
+QUARTERLY = {
+    "revenue": ANNUAL["revenue"],
+    "gross_profit": ["GrossProfit"],
+    "op_income": ["OperatingIncomeLoss"],
+}
 UNITS = {"shares": "shares", "temp_equity_shares": "shares",
          "nav_per_share": "USD-per-shares", "redemption_per_share": "USD-per-shares"}
 
@@ -159,6 +164,35 @@ class SEC:
         else:
             out["debt"] = float("nan")
         return out
+
+    def quarterly(self, today: dt.date | None = None, n: int = 8) -> pd.DataFrame:
+        """Whole-market quarterly flows (long format: cik, concept, period, end, val) for the
+        last n calendar quarters. Q4 is often missing (only reported inside the 10-K)."""
+        today = today or dt.date.today()
+        periods = [p[:-1] for p in quarter_end_frames(today, n)]    # CY2026Q3I -> CY2026Q3
+        parts = []
+        for name, tags in QUARTERLY.items():
+            for i, p in enumerate(periods):
+                for rank, tag in enumerate(tags):
+                    f = self.frame(tag, p, ttl=20 * 3600 if i < 2 else 7 * DAY)
+                    if not f.empty:
+                        parts.append(f.assign(concept=name, period=p, rank=rank)[
+                            ["cik", "concept", "period", "end", "val", "rank"]])
+        if not parts:
+            return pd.DataFrame(columns=["cik", "concept", "period", "end", "val"])
+        df = pd.concat(parts, ignore_index=True).sort_values(["cik", "concept", "period", "rank"])
+        return df.drop_duplicates(["cik", "concept", "period"]).drop(columns="rank")
+
+    def rpo(self, today: dt.date | None = None) -> pd.DataFrame:
+        """Remaining performance obligations (contracted backlog), latest and a year earlier."""
+        today = today or dt.date.today()
+        qs = quarter_end_frames(today, 7)
+        cur = self._latest_by_cik(["RevenueRemainingPerformanceObligation"], qs[:3], "USD")
+        old = self._latest_by_cik(["RevenueRemainingPerformanceObligation"], qs[4:7], "USD")
+        if cur.empty:
+            return pd.DataFrame(columns=["cik", "rpo", "rpo_prev"])
+        return cur[["cik", "val"]].rename(columns={"val": "rpo"}).merge(
+            old[["cik", "val"]].rename(columns={"val": "rpo_prev"}), on="cik", how="left")
 
     # --- per company -----------------------------------------------------------
     def submissions(self, cik: int) -> dict:

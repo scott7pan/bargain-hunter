@@ -3,6 +3,7 @@
   python -m bargain_hunter run [--only value,vol] [--date YYYY-MM-DD]   nightly screens + packs
   python -m bargain_hunter pack TICKER [--module value]                ad-hoc research pack
   python -m bargain_hunter value --dist d.json [--chain c.csv]         price structures vs a view
+  python -m bargain_hunter rdcf --price P --shares N --fcf F           growth implied by the price
   python -m bargain_hunter alerts [--watchdog] [--dry-run]             send Telegram alerts
   python -m bargain_hunter track [--dry-run]                           weekly scorecard
   python -m bargain_hunter smoke                                       probe all data sources
@@ -23,6 +24,9 @@ def main(argv: list[str] | None = None) -> int:
     if argv and argv[0] == "value":
         from .valuation.cli import main as vmain
         return vmain(argv[1:])
+    if argv and argv[0] == "rdcf":
+        from .valuation.rdcf import main as rmain
+        return rmain(argv[1:])
     ap = argparse.ArgumentParser(prog="bargain_hunter")
     ap.add_argument("--log", default="INFO")
     sub = ap.add_subparsers(dest="cmd", required=True)

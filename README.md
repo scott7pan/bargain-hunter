@@ -6,6 +6,10 @@ Claude research task that estimates fair value and the best instrument, and
 sends Telegram alerts. Running cost: about $0. GitHub Actions free tier, free data, and
 your Claude plan for the research.
 
+Editable lists: `config.yaml` (thresholds, on/off), `research/watchlist.yaml`
+(activists, short sellers, funds, Substack), `research/themes.yaml` (growth themes and
+value chains), `research/requests.yaml` (tickers to research tonight).
+
 ```
 22:35 UTC Mon–Fri   GitHub Actions  nightly-screens   free data → 9 screen modules → shortlist → research packs (committed)
 ~05:20 Amsterdam    Claude task     research          packs → live IBKR check + web research → value distribution
@@ -16,8 +20,13 @@ Saturday            GitHub Actions  weekly-scorecard  every alert tracked vs SPY
 ```
 
 ## Screen modules (`config.yaml` → `modules`)
+Two philosophies run side by side: **cigar butts and special situations** (cheap on
+today's numbers or on a hard fair value) and **growth at a fair price** (cheap on the
+earnings a business is about to produce).
+
 | module | finds | fair value |
 |---|---|---|
+| `growth` | growth at a fair price: low FY2 P/E/PEG despite a high trailing P/E, estimates rising faster than the price, accelerating revenue (SEC quarterly), theme exposure (`research/themes.yaml`) | research (2-3y earnings power, reverse DCF) |
 | `value` | cheap cash generators, net-cash / net-nets, turnaround inflections | research |
 | `vol` | implied vol far from a HAR realised-vol forecast, term inversions, skew extremes | vol forecast |
 | `earnings_move` | options-implied earnings move vs the stock's own history (8-K 2.02 dates) | historical moves |
@@ -27,6 +36,8 @@ Saturday            GitHub Actions  weekly-scorecard  every alert tracked vs SPY
 | `forced_selling` | December tax-loss candidates with healthy FCF, recent spin-offs | research |
 | `futures` | CFTC COT commercial-positioning extremes, roll-yield extremes | research |
 | `kalshi` | Kalshi S&P/Nasdaq range contracts vs index-options-implied probabilities | options |
+| `smart_money` | new 13Ds by watched activists, short-seller reports, new positions in value funds' 13Fs (`research/watchlist.yaml`) | research |
+| `idea_flow` | tickers discussed by your Substack newsletters and extra feeds | research |
 
 All ideas are valued the same way. The research produces one probability-weighted
 value distribution per underlying, and `bargain_hunter/valuation` prices every
@@ -56,6 +67,7 @@ writes the narrative.
   research run picks it up.
 - **Price your own view:** write a `dist.json` and run
   `python -m bargain_hunter value --dist dist.json --chain chain.csv`.
+- **See what growth is priced in:** `python -m bargain_hunter rdcf --price 85 --shares 2.4e9 --fcf 3e9`.
 - **Read the record:**
   - `ledger/alerts.csv`: everything alerted
   - `ledger/performance.csv`: returns vs SPY

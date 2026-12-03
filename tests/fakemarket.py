@@ -39,6 +39,12 @@ COMPANIES = [
           cfo=50e6, cfo_prev=45e6, capex=10e6, capex_prev=10e6, interest=4e6,
           cash=60e6, debt_total=80e6, assets_current=200e6, liabilities=300e6, equity=400e6,
           goodwill=10e6, intangibles=5e6)),
+    # fast grower: expensive on trailing P/E, cheap on FY2 earnings, accelerating revenue
+    ("AIGRO", 1007, "Aigro Photonics", "Nasdaq", 80.0, 100e6,
+     dict(revenue=1500e6, revenue_prev=900e6, op_income=300e6, op_income_prev=100e6, net_income=200e6,
+          cfo=250e6, cfo_prev=120e6, capex=100e6, capex_prev=80e6, interest=5e6,
+          cash=500e6, debt_total=100e6, assets_current=900e6, liabilities=600e6, equity=1500e6,
+          goodwill=0, intangibles=0)),
     # BDC below NAV
     ("BDCX", 1005, "BDC Capital Corp", "Nasdaq", 9.0, 30e6, dict(nav_per_share=13.0)),
     # SPAC below trust
@@ -99,7 +105,24 @@ def synthetic_chain(symbol: str, spot: float, iv: float = 0.4) -> dict:
                                                          "iv30": iv, "options": opts}}
 
 
+AIGRO_Q = {  # quarterly revenue / gross profit (USD m)
+    "CY2025Q1": (200, 80), "CY2025Q2": (220, 88), "CY2025Q3": (240, 96),
+    "CY2026Q1": (240, 108), "CY2026Q2": (300, 141), "CY2026Q3": (360, 180),
+}
+
+
 def frame_json(tag: str, period: str) -> dict | None:
+    if re.fullmatch(r"CY\d{4}Q\d", period):           # quarterly duration frames
+        v = AIGRO_Q.get(period)
+        if v is None or tag not in ("Revenues", "GrossProfit"):
+            return None
+        val = (v[0] if tag == "Revenues" else v[1]) * 1e6
+        return {"data": [{"accn": "x", "cik": 1007, "entityName": "Aigro Photonics", "end": "x",
+                          "start": "x", "val": val}]}
+    if tag == "RevenueRemainingPerformanceObligation":
+        val = {"CY2026Q3I": 2000e6, "CY2025Q3I": 1000e6}.get(period)
+        return {"data": [{"accn": "x", "cik": 1007, "entityName": "Aigro Photonics",
+                          "end": period[2:6] + "-09-30", "val": val}]} if val else None
     if period.startswith("CY") and "Q" not in period:  # annual duration frame
         year = int(period[2:])
         if year not in (2025, 2024):

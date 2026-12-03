@@ -16,8 +16,8 @@ from ..valuation import volmodel
 
 KEY_FORMS = {"10-K", "10-Q", "8-K", "DEF 14A", "DEFM14A", "PRE 14A", "SC TO-I", "SC TO-T", "SC 14D9",
              "SCHEDULE 13D", "SC 13D", "S-1", "S-3", "424B5", "10-12B", "N-CSR", "N-CSRS", "425"}
-EQUITY_MODULES = {"value", "vol", "earnings_move", "events", "funds", "forced_selling", "smart_money",
-                  "idea_flow", "adhoc"}
+EQUITY_MODULES = {"value", "growth", "vol", "earnings_move", "events", "funds", "forced_selling",
+                  "smart_money", "idea_flow", "adhoc"}
 
 
 def _ret(c: pd.Series, days: int) -> float | None:
@@ -175,7 +175,7 @@ def _company_section(ctx: Context, cik: int, c: Candidate, d: Path, pack: dict, 
         md += ["## Recent filings"] + [f"- {r['filingDate']} {r['form']} {r.get('items') or ''} — {r['url']}"
                                        for _, r in f.iterrows()] + [""]
         periodic = f[f["form"].isin(["10-Q", "10-K"])]
-        if not periodic.empty and c.module in ("value", "forced_selling", "funds"):
+        if not periodic.empty and c.module in ("value", "growth", "forced_selling", "funds", "adhoc"):
             url = periodic.iloc[0]["url"]
             try:
                 txt = ctx.sec.filing_text(url, 400_000)

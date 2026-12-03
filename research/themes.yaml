@@ -1,0 +1,35 @@
+# Structural growth themes. The growth screen evaluates every listed member nightly on
+# forward metrics (even if it looks expensive today), and uses the keywords to spot
+# companies whose SEC filings start talking about the theme (new, less obvious
+# exposure). Edit freely: add themes, layers, tickers or keywords. US listings only
+# (ADRs are fine); unknown tickers are ignored.
+#
+# Value-chain thinking: the biggest mispricings in a long cycle are often in the 2nd/3rd
+# order suppliers and chokepoints (capacity-constrained inputs with pricing power), not
+# the obvious headline winner.
+
+themes:
+  - name: AI compute and infrastructure
+    thesis: >-
+      Multi-year capex cycle by hyperscalers, model labs and sovereigns on training and
+      inference capacity. Look for chokepoints with pricing power and capacity
+      constraints; watch for capex digestion phases (cyclical risk).
+    keywords: ["AI infrastructure", "accelerated computing", "hyperscale", "high-bandwidth memory",
+               "liquid cooling", "co-packaged optics", "advanced packaging", "AI data center"]
+    layers:
+      accelerators_and_semis: [NVDA, AMD, AVGO, MRVL, TSM, ALAB, CRDO]
+      memory_and_storage: [MU, SNDK, WDC, STX]
+      semicap_and_packaging: [ASML, AMAT, LRCX, KLAC, ONTO, AMKR, TER]
+      networking_and_optics: [ANET, CIEN, COHR, LITE, FN, POET, VLN]
+      servers_and_systems: [SMCI, DELL, CLS]
+      power_and_cooling: [VRT, ETN, GEV, PWR, NVT]
+      power_generation: [VST, CEG, TLN]
+      data_center_real_estate: [EQIX, DLR]
+
+# Template for another theme:
+#  - name: <theme>
+#    thesis: >-
+#      <why demand grows for years, and where the market under-estimates it>
+#    keywords: ["<phrase used in filings>", ...]
+#    layers:
+#      <layer>: [TICK1, TICK2]

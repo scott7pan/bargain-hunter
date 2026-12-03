@@ -15,6 +15,20 @@ shortlist:
   confluence_boost: 0.07             # per extra module flagging the same ticker (max +0.2)
 
 modules:
+  growth:                            # growth at a fair price: cheap on FORWARD numbers, not trailing ones
+    enabled: true
+    min_growth: 0.15                 # revenue growth (last FY or latest quarter y/y) to be considered
+    min_eps_cagr: 0.20               # consensus EPS CAGR, last FY -> FY2, for "forward cheap"
+    max_peg: 1.0                     # FY2 P/E divided by EPS CAGR in % (e.g. P/E 20 / 40% growth = 0.5)
+    max_fwd_pe2: 30
+    min_revision: 0.10               # FY2 EPS estimate up >= 10% in 90 days ...
+    min_revision_gap: 0.05           # ... and by >= 5pt more than the share price moved
+    min_accel: 0.08                  # y/y revenue growth up >= 8pt across the last quarters
+    max_estimates: 600               # names checked on forward estimates (cached 3 days)
+    estimates_budget: 250            # max estimate refreshes per night (Yahoo rate limits)
+    estimates_ttl_days: 3
+    keyword_days: 30                 # theme keywords (research/themes.yaml) searched in filings
+    top_n: 15
   value:
     enabled: true
     top_n: 30

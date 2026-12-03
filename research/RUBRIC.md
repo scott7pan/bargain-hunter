@@ -32,7 +32,34 @@ Observed across past multi-baggers (SNDK, CVNA, ANF, BTU, DAC, ACIC, APP, CELH a
 moat*; peak-and-fade runs (e.g. LUMN, UUUU) had a narrative or catalyst without earnings
 follow-through. Treat a catalyst without earnings support as a trade, not an investment.
 
-## 4. Hard-fair-value situations
+## 4. Growth at a fair price (the "futuristic eye")
+The question is not "is it cheap on today's numbers?" but "is it cheap on what it will
+earn in 2-3 years, and how sure can we be?" A business can look expensive on trailing
+P/E and still be a bargain if earnings are about to multiply, as many AI value-chain
+suppliers did from late 2022.
+- **Expectations first:** run a reverse DCF (`python -m bargain_hunter rdcf`). What growth
+  is priced in? Your edge is the gap between that and a growth path you can defend.
+- **Variant perception must be specific:** capacity coming online, signed contracts and
+  backlog (RPO), pricing, new products, customers' capex guidance. "AI is big" is not one.
+- **Signals consensus is behind:** estimates rising faster than the price, backlog growing
+  faster than revenue, lengthening lead times, repeated beat-and-raise, accelerating
+  revenue with stable or rising gross margin.
+- **Position in the value chain:** chokepoints (scarce capacity, long qualification
+  cycles, IP, switching costs) keep pricing power; interchangeable suppliers do not.
+  Second- and third-order suppliers are often where the market is slowest.
+- **Peak-cycle trap:** cyclicals (memory, semicap, commodity hardware, shipping) show
+  their lowest P/E at the top. Compare margins with a full cycle, check inventories and
+  where customers are in their capex cycle; the bear case uses normalised earnings.
+- **Quality of earnings:** stock-based compensation and dilution, cash conversion,
+  customer concentration (e.g. a few hyperscalers).
+- **Valuation:** horizon 24-36 months; value per scenario = earnings power at the horizon
+  x an exit multiple that fits the growth *then* (multiples usually compress as growth
+  slows) + net cash. Bear = estimate cuts plus de-rating; bull = beats plus a
+  sustained multiple.
+- **Exit discipline:** the thesis breaks if revisions turn down, backlog shrinks, gross
+  margin falls, or key customers cut capex. Write these as kill criteria.
+
+## 5. Hard-fair-value situations
 - **Tender offers**: price, conditions, proration, odd-lot priority (holders of < 100 shares are
   usually exempt from proration), expiry, financing. Return = (price − cost)/cost over days to
   payment.
@@ -47,17 +74,20 @@ follow-through. Treat a catalyst without earnings support as a trade, not an inv
 - **Fund discounts (CEF/BDC)**: NAV quality and trend, distribution coverage, leverage,
   activist holders, tender offers or conversion votes that would close the discount.
 
-## 5. Choosing the instrument
+## 6. Choosing the instrument
 - Strong conviction on direction **and** cheap IV → long calls / LEAPS / call spreads
   (check the valuation output's P(loss)).
 - Want to own it lower and IV is rich → cash-secured puts.
 - Already own it / fair value capped near-term → covered calls or collars.
 - Hard-FV with a known payoff → usually the stock itself (options rarely add value).
+- Growth with a 2-3 year thesis → compare stock, LEAPS and call spreads in the valuation
+  output; IV on growth names is often high, which can make the stock or a spread better
+  than outright calls. Cash-secured puts to enter on pullbacks.
 - Vol ideas → defined-risk structures (straddles / iron flies), sized small.
 - Undefined-risk positions (naked shorts, futures) need an explicit stop and size ≤ 2% of capital
   at risk; say so in the sizing note.
 
-## 6. Calibration
+## 7. Calibration
 - Probabilities are beliefs: write the reason for each scenario's probability.
 - If the expected value depends on one heroic assumption, conviction ≤ 2.
 - Prefer being roughly right on the downside over precise on the upside.
