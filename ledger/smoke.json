@@ -1,9 +1,9 @@
 {
   "asof": "2026-12-03",
-  "utc": "2026-12-03T22:13:19.006011+00:00",
+  "utc": "2026-12-03T22:15:14.991856+00:00",
   "sec_tickers": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.1,
     "rows": 10348,
     "exchanges": {
       "Nasdaq": 4341,
@@ -15,7 +15,7 @@
   },
   "sec_frame_annual": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 0.2,
     "rows": 2270,
     "cols": [
       "accn",
@@ -30,13 +30,13 @@
   },
   "sec_frame_instant": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.2,
     "frame": "CY2026Q3I",
     "rows": 3595
   },
   "sec_frame_nav": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.1,
     "rows": 280
   },
   "sec_frame_trust": {
@@ -46,7 +46,7 @@
   },
   "sec_submissions": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.0,
     "recent": 1000,
     "earnings_dates": [
       "2026-01-29",
@@ -62,7 +62,7 @@
   },
   "sec_search": {
     "ok": true,
-    "seconds": 0.7,
+    "seconds": 0.6,
     "hits": 22,
     "sample": {
       "adsh": "0001628280-26-065823",
@@ -82,23 +82,23 @@
   },
   "cboe_chain": {
     "ok": true,
-    "seconds": 2.5,
+    "seconds": 3.1,
     "contracts": 3568,
-    "spot": 346.6,
-    "iv30": 0.225166,
-    "skew": 0.036099,
+    "spot": 346.5978,
+    "iv30": 0.225172,
+    "skew": 0.036065,
     "meta": {
       "iv30": 22.041
     }
   },
   "cboe_spx": {
     "ok": true,
-    "seconds": 1.7,
+    "seconds": 1.6,
     "contracts": 30620
   },
   "yf_chain": {
     "ok": true,
-    "seconds": 0.8,
+    "seconds": 1.0,
     "contracts": 280
   },
   "yf_history": {
@@ -108,17 +108,17 @@
   },
   "risk_free": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.2,
     "rate": 0.04213
   },
   "massive_grouped": {
     "ok": false,
-    "error": "HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"868b8c4e7f5db06b9275e521d72cbb92\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}",
-    "trace": " j = http.get_json(url, {\"adjusted\": \"true\", \"apiKey\": key}, ttl=0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 98, in get_json\n    body = self.get(url, params, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 93, in get\n    raise HttpError(f\"{r.status_code} {url}: {r.text[:200]}\")\nbargain_hunter.data.http.HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"868b8c4e7f5db06b9275e521d72cbb92\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}\n"
+    "error": "HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"c6841ca429d12d7c3b906e4829ab3b76\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}",
+    "trace": " j = http.get_json(url, {\"adjusted\": \"true\", \"apiKey\": key}, ttl=0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 98, in get_json\n    body = self.get(url, params, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 93, in get\n    raise HttpError(f\"{r.status_code} {url}: {r.text[:200]}\")\nbargain_hunter.data.http.HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"c6841ca429d12d7c3b906e4829ab3b76\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}\n"
   },
   "cftc_cot": {
     "ok": true,
-    "seconds": 5.8,
+    "seconds": 6.0,
     "rows": 8,
     "cols": [
       "report_date_as_yyyy_mm_dd",
@@ -137,12 +137,12 @@
   },
   "futures_term": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.3,
     "contracts": [
       {
         "contract": "CLF27.NYM",
         "approx_expiry": "2027-01-15",
-        "price": 84.360001
+        "price": 84.370003
       },
       {
         "contract": "CLG27.NYM",
@@ -206,18 +206,18 @@
   },
   "cefconnect": {
     "ok": true,
-    "seconds": 0.7,
+    "seconds": 0.2,
     "rows": 0,
     "cols": []
   },
   "insider_overlay": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 0.1,
     "tickers": 225
   },
   "substack_profile": {
     "ok": true,
-    "seconds": 0.6,
+    "seconds": 0.3,
     "status": 403,
     "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
     "extra_feeds": {
@@ -230,7 +230,7 @@
   },
   "short_seller_feeds": {
     "ok": true,
-    "seconds": 1.3,
+    "seconds": 0.9,
     "feeds": {
       "Grizzly Research": {
         "items": 10,
@@ -252,7 +252,7 @@
   },
   "activist_13d_search": {
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 0.7,
     "hits": 3,
     "sample": {
       "adsh": "0000921895-26-002741",
@@ -305,7 +305,7 @@
   },
   "openfigi": {
     "ok": true,
-    "seconds": 3.1,
+    "seconds": 2.7,
     "map": {
       "037833100": "AAPL"
     }
@@ -313,10 +313,26 @@
   "finra_short_interest": {
     "ok": true,
     "seconds": 0.5,
-    "rows": [],
+    "rows": [
+      {
+        "settlementDate": "2026-11-13",
+        "currentShortPositionQuantity": 143471087,
+        "previousShortPositionQuantity": 144791472,
+        "averageDailyVolumeQuantity": 51185713,
+        "daysToCoverQuantity": 2.8,
+        "changePercent": -0.91
+      },
+      {
+        "settlementDate": "2026-10-30",
+        "currentShortPositionQuantity": 144791472,
+        "previousShortPositionQuantity": 131591865,
+        "averageDailyVolumeQuantity": 43085075,
+        "daysToCoverQuantity": 3.36,
+        "changePercent": 10.03
+      }
+    ],
     "debug": [
-      "equal: 400 {\"statusCode\":400,\"statusDescription\":\"Bad Request\",\"requestId\":\"1910fa40-ad0a-419c-8a48-d420a1e98d02\",\"message\":\"Sorting is allowed only if all partitions keys are specified in EQUAL CompareFilter.Partition keys missing or not using EQUAL CompareFilter: settlementDate\",\"dataRequest\":{\"async\":false,",
-      "EQUAL: 400 {\"statusCode\":400,\"statusDescription\":\"Bad Request\",\"requestId\":\"34d0a0c5-821c-4360-9ad3-fe699f89c3b2\",\"message\":\"Sorting is allowed only if all partitions keys are specified in EQUAL CompareFilter.Partition keys missing or not using EQUAL CompareFilter: settlementDate\",\"dataRequest\":{\"async\":false,"
+      "200 [{\"stockSplitFlag\":null,\"previousShortPositionQuantity\":141606163,\"averageDailyVolumeQuantity\":46065396,\"issueName\":\"Apple Inc. Common Stock\",\"currentShortPositionQuantity\":116327753,\"changePreviousNumber\":-25278410,\"accountingYearMonthNumber\":20260814,\"settlementDate\":\"2026-08-14\",\"marketClassCode\""
     ]
   }
 }
