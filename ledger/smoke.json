@@ -1,9 +1,9 @@
 {
   "asof": "2026-12-03",
-  "utc": "2026-12-03T22:15:14.991856+00:00",
+  "utc": "2026-12-03T22:36:44.775978+00:00",
   "sec_tickers": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.2,
     "rows": 10348,
     "exchanges": {
       "Nasdaq": 4341,
@@ -15,7 +15,7 @@
   },
   "sec_frame_annual": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.3,
     "rows": 2270,
     "cols": [
       "accn",
@@ -30,9 +30,9 @@
   },
   "sec_frame_instant": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.1,
     "frame": "CY2026Q3I",
-    "rows": 3595
+    "rows": 3596
   },
   "sec_frame_nav": {
     "ok": true,
@@ -41,12 +41,12 @@
   },
   "sec_frame_trust": {
     "ok": true,
-    "seconds": 0.2,
-    "rows": 301
+    "seconds": 0.1,
+    "rows": 302
   },
   "sec_submissions": {
     "ok": true,
-    "seconds": 0.0,
+    "seconds": 0.1,
     "recent": 1000,
     "earnings_dates": [
       "2026-01-29",
@@ -62,7 +62,7 @@
   },
   "sec_search": {
     "ok": true,
-    "seconds": 0.6,
+    "seconds": 1.3,
     "hits": 22,
     "sample": {
       "adsh": "0001628280-26-065823",
@@ -82,43 +82,43 @@
   },
   "cboe_chain": {
     "ok": true,
-    "seconds": 3.1,
+    "seconds": 1.9,
     "contracts": 3568,
-    "spot": 346.5978,
-    "iv30": 0.225172,
-    "skew": 0.036065,
+    "spot": 346.71,
+    "iv30": 0.224865,
+    "skew": 0.037807,
     "meta": {
       "iv30": 22.041
     }
   },
   "cboe_spx": {
     "ok": true,
-    "seconds": 1.6,
+    "seconds": 2.8,
     "contracts": 30620
   },
   "yf_chain": {
     "ok": true,
-    "seconds": 1.0,
+    "seconds": 1.4,
     "contracts": 280
   },
   "yf_history": {
     "ok": true,
-    "seconds": 1.7,
+    "seconds": 1.9,
     "rows": 10
   },
   "risk_free": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.4,
     "rate": 0.04213
   },
   "massive_grouped": {
     "ok": false,
-    "error": "HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"c6841ca429d12d7c3b906e4829ab3b76\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}",
-    "trace": " j = http.get_json(url, {\"adjusted\": \"true\", \"apiKey\": key}, ttl=0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 98, in get_json\n    body = self.get(url, params, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 93, in get\n    raise HttpError(f\"{r.status_code} {url}: {r.text[:200]}\")\nbargain_hunter.data.http.HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"c6841ca429d12d7c3b906e4829ab3b76\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}\n"
+    "error": "HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"4de593e77e2b5cc75defdac6b2298bc6\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}",
+    "trace": " j = http.get_json(url, {\"adjusted\": \"true\", \"apiKey\": key}, ttl=0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 98, in get_json\n    body = self.get(url, params, **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/bargain-hunter/bargain-hunter/bargain_hunter/data/http.py\", line 93, in get\n    raise HttpError(f\"{r.status_code} {url}: {r.text[:200]}\")\nbargain_hunter.data.http.HttpError: 403 https://api.massive.com/v2/aggs/grouped/locale/us/market/stocks/2026-12-03: {\"status\":\"NOT_AUTHORIZED\",\"request_id\":\"4de593e77e2b5cc75defdac6b2298bc6\",\"message\":\"Attempted to request today's data before end of day. Please upgrade your plan at https://polygon.io/pricing\"}\n"
   },
   "cftc_cot": {
     "ok": true,
-    "seconds": 6.0,
+    "seconds": 0.6,
     "rows": 8,
     "cols": [
       "report_date_as_yyyy_mm_dd",
@@ -137,12 +137,12 @@
   },
   "futures_term": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.6,
     "contracts": [
       {
         "contract": "CLF27.NYM",
         "approx_expiry": "2027-01-15",
-        "price": 84.370003
+        "price": 84.360001
       },
       {
         "contract": "CLG27.NYM",
@@ -206,18 +206,18 @@
   },
   "cefconnect": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.7,
     "rows": 0,
     "cols": []
   },
   "insider_overlay": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.3,
     "tickers": 225
   },
   "substack_profile": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.9,
     "status": 403,
     "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
     "extra_feeds": {
@@ -230,7 +230,7 @@
   },
   "short_seller_feeds": {
     "ok": true,
-    "seconds": 0.9,
+    "seconds": 1.4,
     "feeds": {
       "Grizzly Research": {
         "items": 10,
@@ -252,7 +252,7 @@
   },
   "activist_13d_search": {
     "ok": true,
-    "seconds": 0.7,
+    "seconds": 0.5,
     "hits": 3,
     "sample": {
       "adsh": "0000921895-26-002741",
@@ -273,7 +273,7 @@
   },
   "fund_13f": {
     "ok": true,
-    "seconds": 0.8,
+    "seconds": 0.9,
     "cik": 1061768,
     "filings": [
       {
@@ -305,7 +305,7 @@
   },
   "openfigi": {
     "ok": true,
-    "seconds": 2.7,
+    "seconds": 3.0,
     "map": {
       "037833100": "AAPL"
     }
@@ -334,5 +334,42 @@
     "debug": [
       "200 [{\"stockSplitFlag\":null,\"previousShortPositionQuantity\":141606163,\"averageDailyVolumeQuantity\":46065396,\"issueName\":\"Apple Inc. Common Stock\",\"currentShortPositionQuantity\":116327753,\"changePreviousNumber\":-25278410,\"accountingYearMonthNumber\":20260814,\"settlementDate\":\"2026-08-14\",\"marketClassCode\""
     ]
+  },
+  "yf_estimates": {
+    "ok": true,
+    "seconds": 0.4,
+    "NVDA": {
+      "eps_fy0": 4.77,
+      "eps_fy1": 9.65616,
+      "eps_fy2": 16.60528,
+      "analysts": 55.0,
+      "rev_fy0": 215938000000.0,
+      "rev_fy1": 423796013670.0,
+      "rev_fy2": 724980056070.0,
+      "eps_fy1_90d_ago": 9.29436,
+      "rev90_fy1": 0.038927,
+      "eps_fy2_90d_ago": 12.99922,
+      "rev90_fy2": 0.277406
+    }
+  },
+  "sec_quarterly": {
+    "ok": true,
+    "seconds": 7.0,
+    "rows": 63264,
+    "periods": [
+      "CY2024Q4",
+      "CY2025Q1",
+      "CY2025Q2",
+      "CY2025Q3",
+      "CY2025Q4",
+      "CY2026Q1",
+      "CY2026Q2",
+      "CY2026Q3"
+    ]
+  },
+  "sec_rpo": {
+    "ok": true,
+    "seconds": 0.8,
+    "rows": 763
   }
 }
