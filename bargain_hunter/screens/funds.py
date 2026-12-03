@@ -34,24 +34,30 @@ def run(ctx: Context) -> list[Candidate]:
     p = ctx.cfg.module("funds")
     out: list[Candidate] = []
 
-    # --- BDCs (and any listed filer reporting NAV per share) -----------------------
+    # --- Listed funds reporting NAV per share in XBRL (BDCs, many closed-end funds) ----
     nav = _frame_latest(ctx, "NetAssetValuePerShare", "USD-per-shares")
+    max_age = int(p.get("nav_max_age_days", 200))
     for _, r in nav.iterrows():
         t = ctx.ticker_for(r["cik"])
         px = ctx.close(t) if t else None
         if not px or not r["val"] or r["val"] <= 0:
             continue
+        age = (ctx.asof - pd.Timestamp(r["end"]).date()).days
+        if age > max_age:
+            continue
         disc = px / r["val"] - 1
         dv = ctx.stats.at[t, "dollar_vol_20d"] if t in ctx.stats.index else 0
-        if disc <= -float(p.get("bdc_min_discount", 0.2)) and dv >= 2e5:
+        if disc <= -float(p.get("nav_min_discount", 0.15)) and dv >= 2e5:
             out.append(Candidate(
                 module="funds", key=f"nav-{t}", tickers=[t], name=r.get("entityName", ""), cik=int(r["cik"]),
-                subtype="bdc_nav_discount", score=clip01(-disc * 2), hard_fv=True, quick_fv=float(r["val"]),
-                headline=f"price ${px:.2f} vs NAV ${r['val']:.2f} at {r['end']} ({pct(disc, 1)})",
-                metrics={"nav": float(r["val"]), "nav_date": r["end"], "close": px, "discount": disc},
-                questions=BDC_Q, instruments=["stock", "cash_secured_put"]))
+                subtype="nav_discount", score=clip01(-disc * 2 - age / 1000), hard_fv=True, quick_fv=float(r["val"]),
+                headline=f"price ${px:.2f} vs reported NAV ${r['val']:.2f} at {r['end']} ({pct(disc, 1)}; "
+                         f"NAV {age}d old - verify current NAV)",
+                metrics={"nav": float(r["val"]), "nav_date": r["end"], "nav_age_days": age, "close": px,
+                         "discount": disc},
+                questions=["Current NAV (daily for CEFs: fund website / CEFConnect) vs the reported one."] + BDC_Q, instruments=["stock", "cash_secured_put"]))
 
-    # --- Closed-end funds --------------------------------------------------------------
+    # --- Closed-end funds with daily NAV + z-scores (CEFConnect; often bot-blocked) ----
     cef = markets.cef_discounts(ctx.http)
     if not cef.empty and "ticker" in cef:
         dcol = "discount_calc" if "discount_calc" in cef else "discount"
@@ -62,6 +68,8 @@ def run(ctx: Context) -> list[Candidate]:
                 continue
             d = d / 100 if abs(d) > 1.5 else d   # some feeds use percent
             zz = z.get(i)
+            if f"nav-{r['ticker']}" in {c.key for c in out}:
+                continue
             if d <= -float(p.get("cef_min_discount", 0.12)) and (pd.isna(zz) or zz <= float(p.get("cef_min_zscore", -2))):
                 score = clip01(-d * 2 + (0 if pd.isna(zz) else -zz / 10))
                 out.append(Candidate(

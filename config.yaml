@@ -4,7 +4,7 @@
 universe:
   min_market_cap: 100_000_000        # USD
   min_dollar_volume: 500_000         # 20-day median of close * volume, USD
-  exchanges: [NYSE, Nasdaq, CBOE]    # values used by SEC company_tickers_exchange.json ("OTC" excluded)
+  exchanges: [NYSE, Nasdaq, CBOE, TXSE]   # SEC company_tickers_exchange.json values ("OTC" excluded)
 
 shortlist:
   max_packs: 12                      # research packs handed to the Claude task per night
@@ -41,8 +41,9 @@ modules:
     top_n: 15
   funds:
     enabled: true
-    bdc_min_discount: 0.20           # price at least 20% below NAV/share
-    cef_min_discount: 0.12
+    nav_min_discount: 0.15           # price at least 15% below reported NAV/share (BDCs, CEFs via SEC XBRL)
+    nav_max_age_days: 200            # ignore NAVs older than this (CEFs report semi-annually)
+    cef_min_discount: 0.12           # CEFConnect path (used only when its feed is reachable)
     cef_min_zscore: -2.0             # discount unusually wide vs its own 1y history
     spac_min_yield: 0.08             # annualised gap between trust value/share and price
   dual_class:

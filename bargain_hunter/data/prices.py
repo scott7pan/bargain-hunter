@@ -101,20 +101,24 @@ def update_prices(store: Store, http: Http, tickers: list[str], massive_key: str
     missing = [d for d in missing if is_trading_day(d)]
     if not missing:
         return status
+    remaining = list(missing)
     if massive_key:
-        try:
-            for d in missing[-10:]:
+        # The free plan serves a day only after it has fully ended, so tonight's bars
+        # usually come from yfinance and Massive fills any older gaps.
+        for d in missing[-10:]:
+            try:
                 store.upsert_prices(massive_grouped(http, massive_key, d))
-                status["days_added"] += 1
+            except HttpError as e:
+                log.info("Massive has no data for %s yet (%s)", d, str(e)[:120])
+                break
+            remaining.remove(d)
+            status["days_added"] += 1
             status["source"] = "massive"
-        except HttpError as e:
-            log.warning("Massive failed (%s); falling back to yfinance", e)
-            massive_key = None
-    if not massive_key:
-        rows = yf_history(tickers, period="1mo" if len(missing) > 4 else "5d")
+    if remaining:
+        rows = yf_history(tickers, period="1mo" if len(remaining) > 4 else "5d")
         store.upsert_prices(rows)
-        status["days_added"] = len(missing)
-        status["source"] = "yfinance"
+        status["days_added"] += len(remaining)
+        status["source"] = "yfinance" if not status["source"] else "massive+yfinance"
     status["split_repairs"] = repair_splits(store, target)
     return status
 
