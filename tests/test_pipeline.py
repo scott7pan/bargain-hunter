@@ -125,6 +125,16 @@ def test_valuation_cli_on_pack(nightly_result, tmp_path):
     assert v["top"] and v["top"][0]["expected_return"] > 0
 
 
+def test_requests_file_feeds_idea_flow(nightly_result):
+    from bargain_hunter.screens import idea_flow
+    (ROOT / "research" / "requests.yaml").write_text(
+        "- {ticker: NETNET, date: 2026-12-02, source: Triple S, title: Net-net, link: 'https://x'}\n")
+    ctx = runmod.build_context(load_config(), fm.ASOF, update=False)
+    cands = idea_flow.run(ctx)
+    assert any(c.tickers == ["NETNET"] and c.metrics["mentions"][0]["source"] == "Triple S" for c in cands)
+    (ROOT / "research" / "requests.yaml").unlink()
+
+
 def _verdict(day, slug, verdict, conv, er, asym, memo=True):
     v = {"id": f"value:{slug}", "slug": slug, "date": day, "tickers": [slug.split("-")[-1]], "name": "X Corp",
          "module": "value", "subtype": "cheap_cash_generator", "verdict": verdict, "conviction": conv,

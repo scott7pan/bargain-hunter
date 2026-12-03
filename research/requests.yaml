@@ -1,0 +1,7 @@
+# Ideas queued for the next nightly screen (each becomes an idea_flow candidate with
+# a research pack). Written by the morning research task's newsletter sweep, or by
+# you: add a line, commit, and it is picked up that night. Entries older than ~6
+# days are ignored, so this file can simply grow; prune it whenever you like.
+#
+# - {ticker: ABC, date: 2026-12-03, source: "Special Situation Investing", title: "...", link: "https://...", note: "optional"}
+[]

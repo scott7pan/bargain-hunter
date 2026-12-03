@@ -28,6 +28,21 @@ Read `config.yaml` (sections `valuation`, `alerts`), `research/RUBRIC.md` and
 - Skip an item if `research/verdicts/<date>/<slug>.json` already exists (a previous
   run did it).
 
+## 1b. Newsletter sweep (every run, ~5 minutes)
+Substack blocks GitHub's servers, so you collect newsletter ideas for tonight's screen:
+1. Web-fetch `https://substack.com/api/v1/user/<handle>/public_profile` (handle in
+   `research/watchlist.yaml` → `substack.handle`). For each entry in `subscriptions`
+   whose `publication.custom_domain` is empty, web-fetch
+   `https://<publication.subdomain>.substack.com/feed`. (Custom-domain newsletters
+   are already read by the nightly job.)
+2. For posts from the last 3 days, note the US-listed tickers that are the subject of
+   the post (in the title, or the main company discussed; ignore passing mentions
+   and roundups of many names).
+3. Append them to `research/requests.yaml` as
+   `- {ticker: ABC, date: <post date>, source: "<newsletter>", title: "<post title>", link: "<url>"}`,
+   skipping tickers already listed with the same link. Commit and push. Tonight's
+   screen builds packs for them; do not research them now.
+
 ## 2. Read and verify
 1. Read `pack.md` (and `pack.json` for raw numbers). Pack data is **delayed, from the
    last close**. Treat screen metrics as leads, not facts: XBRL tags can be wrong.

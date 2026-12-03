@@ -185,24 +185,24 @@ FINRA_DEBUG: list[str] = []
 
 def finra_short_interest(ticker: str, limit: int = 6) -> list[dict]:
     import requests
+    end = dt.date.today()
+    body = {"compareFilters": [{"compareType": "EQUAL", "fieldName": "symbolCode", "fieldValue": ticker}],
+            "dateRangeFilters": [{"fieldName": "settlementDate",
+                                  "startDate": (end - dt.timedelta(days=120)).isoformat(),
+                                  "endDate": end.isoformat()}],
+            "limit": 50}
     rows: list = []
-    for ctype in ("equal", "EQUAL"):
-        body = {"compareFilters": [{"compareType": ctype, "fieldName": "symbolCode", "fieldValue": ticker}],
-                "limit": limit, "sortFields": ["-settlementDate"]}
-        try:
-            r = requests.post("https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest",
-                              json=body, timeout=30, headers={"Accept": "application/json"})
-        except Exception as e:
-            FINRA_DEBUG.append(f"{ctype}: {e}")
-            continue
-        FINRA_DEBUG.append(f"{ctype}: {r.status_code} {r.text[:300]}")
+    try:
+        r = requests.post("https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest",
+                          json=body, timeout=30, headers={"Accept": "application/json"})
+        FINRA_DEBUG.append(f"{r.status_code} {r.text[:300]}")
         if r.ok and r.text.strip():
-            try:
-                rows = r.json()
-            except ValueError:
-                rows = []
-            if rows:
-                break
+            rows = r.json()
+    except Exception as e:
+        FINRA_DEBUG.append(str(e))
+        return []
+    if isinstance(rows, list):
+        rows = sorted(rows, key=lambda x: x.get("settlementDate", ""), reverse=True)[:limit]
     keep = ("settlementDate", "currentShortPositionQuantity", "previousShortPositionQuantity",
             "averageDailyVolumeQuantity", "daysToCoverQuantity", "changePercent")
     return [{k: r.get(k) for k in keep if k in r} or r for r in rows] if isinstance(rows, list) else []

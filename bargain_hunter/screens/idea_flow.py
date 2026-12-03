@@ -7,7 +7,12 @@ from __future__ import annotations
 import datetime as dt
 from collections import defaultdict
 
+from pathlib import Path
+
+import yaml
+
 from ..data import feeds
+from ..util import ROOT
 from .base import Candidate, Context, clip01, screen
 from .smart_money import load_watchlist
 
@@ -40,6 +45,19 @@ def run(ctx: Context) -> list[Candidate]:
             for t in subject[:2]:
                 mentions[t].append({"source": s["name"], "title": it.title, "link": it.link,
                                     "published": str(it.published)})
+    # Newsletters on substack.com block GitHub's servers; the morning research task
+    # sweeps them and queues tickers in research/requests.yaml for tonight's packs.
+    req = Path(ROOT / "research" / "requests.yaml")
+    if req.exists():
+        for r in yaml.safe_load(req.read_text()) or []:
+            try:
+                d = dt.date.fromisoformat(str(r.get("date")))
+            except ValueError:
+                continue
+            t = str(r.get("ticker", "")).upper().replace(".", "-")
+            if t in valid and d >= cut - dt.timedelta(days=2):
+                mentions[t].append({"source": r.get("source", "request"), "title": r.get("title", ""),
+                                    "link": r.get("link", ""), "published": str(d), "note": r.get("note", "")})
     out = []
     for t, ms in mentions.items():
         n_src = len({m["source"] for m in ms})
