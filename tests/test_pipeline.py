@@ -30,6 +30,7 @@ def nightly_result(monkeypatch_module):
     rows += fm.make_prices("GOOGL", 180.0, vol=0.3)
     rows += [("GOOG",) + r[1:] for r in fm.make_prices("GOOG", 180.0, vol=0.3, noise_of="GOOGL", last_bump=0.03)]
     rows += fm.make_prices("SPY", 600.0, vol=0.15)
+    rows = [r for r in rows if r[0] != "GROW"] + fm.make_prices("GROW", 300.0, last_bump=-0.2)
 
     def fake_update(store, http, tickers, key, today=None):
         store.upsert_prices(rows)
@@ -43,6 +44,9 @@ def nightly_result(monkeypatch_module):
         [{"contract": f"{root}F27", "approx_expiry": dt.date(2027, 1, 15), "price": 70.0},
          {"contract": f"{root}G27", "approx_expiry": dt.date(2027, 2, 15), "price": 69.5}]))
     monkeypatch_module.setattr(base.opt, "yf_chain", lambda *a, **k: None)
+    monkeypatch_module.setattr(markets, "finra_short_interest", lambda t, limit=6: [
+        {"settlementDate": "2026-11-14", "currentShortPositionQuantity": 1_000_000, "daysToCoverQuantity": 2.5}])
+    monkeypatch_module.setattr(markets, "openfigi_tickers", lambda http, cusips: {})
     res = runmod.nightly(cfg, fm.ASOF)
     return res, fake
 
@@ -81,6 +85,13 @@ def test_expected_candidates(nightly_result):
     assert em and em[0]["subtype"] == "cheap_event_move"   # history has ~9% earnings jumps
     cheap = next(c for c in cands if c["key"] == "CHEAP")
     assert cheap["metrics"]["insider"] == 78     # insider-monitor overlay applied
+    # smart money / idea flow / sharp drops
+    assert ("smart_money", "13d-CHEAP") in by
+    assert any(m == "smart_money" and k.startswith("short-GROW") for m, k in by)
+    fund = [c for c in cands if c["subtype"] == "fund_new_position"]
+    assert fund and fund[0]["tickers"] == ["CHEAP"] and fund[0]["metrics"]["new"]
+    assert any(m == "idea_flow" and k.startswith("CHEAP") for m, k in by)
+    assert any(m == "forced_selling" and k.startswith("drop-GROW") for m, k in by)
 
 
 def test_packs_written(nightly_result):
@@ -91,6 +102,8 @@ def test_packs_written(nightly_result):
     assert "value-CHEAP" in slugs
     pack = (QUEUE / day / "value-CHEAP" / "pack.md").read_text()
     assert "Annual financials" in pack and "chain.csv" in pack and "Revenue grew on pricing" in pack
+    assert "smart_money/activist_13d" in pack            # confluence shown in the pack
+    assert "Short interest (FINRA" in pack
     chain = pd.read_csv(QUEUE / day / "value-CHEAP" / "chain.csv")
     assert {"expiry", "cp", "strike", "bid", "ask"} <= set(chain.columns)
     # modules are capped for diversity

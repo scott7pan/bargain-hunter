@@ -12,6 +12,7 @@ shortlist:
   min_score: 0.35                    # 0..1 module score needed to enter the shortlist
   cooldown_days: 20                  # don't re-research the same idea within N days unless score jumps
   rescore_jump: 0.2
+  confluence_boost: 0.07             # per extra module flagging the same ticker (max +0.2)
 
 modules:
   value:
@@ -54,6 +55,19 @@ modules:
     taxloss_months: [11, 12, 1]
     taxloss_min_ytd_drop: 0.40
     spinoff_window_days: 120
+    sharp_drop_pct: 0.15             # one-day fall that triggers a "what happened?" look
+    sharp_drop_days: 3               # within the last N sessions
+    sharp_drop_top: 8
+  smart_money:                       # who to watch: research/watchlist.yaml
+    enabled: true
+    activist_lookback_days: 7        # new 13D / 13D-A filings by watched activists
+    short_lookback_days: 10          # short-seller reports on US-listed stocks
+    funds_13f: true                  # new positions in watched funds' latest 13F (live 30 days after filing)
+    top_n: 15
+  idea_flow:                         # your Substack subscriptions (+ extra feeds) from research/watchlist.yaml
+    enabled: true
+    lookback_days: 4
+    top_n: 10
   futures:
     enabled: true
     cot_lookback_weeks: 156

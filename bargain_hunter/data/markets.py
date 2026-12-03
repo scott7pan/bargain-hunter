@@ -149,3 +149,51 @@ def cef_discounts(http: Http) -> pd.DataFrame:
     if {"price", "nav"} <= set(df.columns):
         df["discount_calc"] = df["price"] / df["nav"] - 1
     return df
+
+
+# --- CUSIP -> ticker (OpenFIGI, free without key: small batches) ------------------------
+def openfigi_tickers(http: Http, cusips: list[str]) -> dict[str, str]:
+    import json as _json
+    import time
+
+    import requests
+    out: dict[str, str] = {}
+    for i in range(0, len(cusips), 10):
+        batch = cusips[i:i + 10]
+        jobs = [{"idType": "ID_CUSIP", "idValue": c, "exchCode": "US"} for c in batch]
+        try:
+            r = requests.post("https://api.openfigi.com/v3/mapping", json=jobs, timeout=30,
+                              headers={"Content-Type": "application/json"})
+            if r.status_code == 429:
+                time.sleep(60)
+                continue
+            res = r.json() if r.ok else []
+        except (requests.RequestException, _json.JSONDecodeError) as e:
+            log.info("OpenFIGI unavailable: %s", e)
+            break
+        for c, item in zip(batch, res):
+            data = (item or {}).get("data") or []
+            if data and data[0].get("ticker"):
+                out[c] = data[0]["ticker"].replace("/", "-").replace(".", "-")
+        time.sleep(2.6)   # stay under 25 requests/minute
+    return out
+
+
+# --- FINRA consolidated short interest (best effort) ----------------------------------
+def finra_short_interest(ticker: str, limit: int = 6) -> list[dict]:
+    import requests
+    body = {"compareFilters": [{"compareType": "EQUAL", "fieldName": "symbolCode", "fieldValue": ticker}],
+            "limit": limit, "sortFields": ["-settlementDate"]}
+    try:
+        r = requests.post("https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest",
+                          json=body, timeout=30, headers={"Accept": "application/json"})
+        if not r.ok:
+            log.info("FINRA short interest %s: %s %s", ticker, r.status_code, r.text[:120])
+            return []
+        rows = r.json()
+    except Exception as e:
+        log.info("FINRA short interest %s failed: %s", ticker, e)
+        return []
+    keep = ("settlementDate", "currentShortPositionQuantity", "previousShortPositionQuantity",
+            "averageDailyVolumeQuantity", "daysToCoverQuantity", "changePercent")
+    return [{k: r.get(k) for k in keep if k in r} or r for r in rows] if isinstance(rows, list) else []

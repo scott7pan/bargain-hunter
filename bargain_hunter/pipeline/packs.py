@@ -16,7 +16,8 @@ from ..valuation import volmodel
 
 KEY_FORMS = {"10-K", "10-Q", "8-K", "DEF 14A", "DEFM14A", "PRE 14A", "SC TO-I", "SC TO-T", "SC 14D9",
              "SCHEDULE 13D", "SC 13D", "S-1", "S-3", "424B5", "10-12B", "N-CSR", "N-CSRS", "425"}
-EQUITY_MODULES = {"value", "vol", "earnings_move", "events", "funds", "forced_selling"}
+EQUITY_MODULES = {"value", "vol", "earnings_move", "events", "funds", "forced_selling", "smart_money",
+                  "idea_flow", "adhoc"}
 
 
 def _ret(c: pd.Series, days: int) -> float | None:
@@ -96,6 +97,15 @@ def build(ctx: Context, c: Candidate, also_flagged: list[dict], qdir: Path) -> P
         cik = c.cik or ctx.cik_for(t)
         if cik:
             _company_section(ctx, cik, c, d, pack, md)
+        try:
+            from ..data.markets import finra_short_interest
+            si = finra_short_interest(t)
+        except Exception:
+            si = []
+        if si:
+            pack["short_interest"] = si
+            md += ["## Short interest (FINRA, settlement dates)", "```",
+                   "\n".join(_kv(r).replace("\n", " | ") for r in si), "```", ""]
         ch = ctx.chain(t)
         if ch is not None and not ch.df.empty:
             s = ctx.chain_summary(t)
@@ -115,10 +125,12 @@ def build(ctx: Context, c: Candidate, also_flagged: list[dict], qdir: Path) -> P
 
     if c.links:
         md += ["## Source filings"] + [f"- {u}" for u in c.links] + [""]
-        if c.module == "events":
+        if c.module in ("events", "smart_money") and "sec.gov" in c.links[0]:
             try:
-                txt = ctx.sec.filing_text(c.links[0], 9000)
-                md += ["### Event filing excerpt", "```", txt, "```", ""]
+                txt = ctx.sec.filing_text(c.links[0], 200_000)
+                item4 = extract_section(txt, [r"Item\s*4\.?\s*Purpose of (the )?Transaction"], 7000)
+                md += ["### Filing excerpt" + (" — Item 4 (purpose)" if item4 else ""), "```",
+                       item4 or txt[:9000], "```", ""]
             except Exception as e:
                 log.debug("excerpt %s: %s", c.links[0], e)
 

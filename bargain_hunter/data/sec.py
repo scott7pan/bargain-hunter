@@ -210,6 +210,34 @@ class SEC:
         df.index.name = "fiscal_year_end"
         return df
 
+    # --- 13F holdings ------------------------------------------------------------------
+    def latest_13f(self, cik: int, n: int = 2) -> list[dict]:
+        """Most recent n original 13F-HR filings (one per report period), newest first."""
+        df = self.recent_filings(cik)
+        if df.empty:
+            return []
+        df = df[df["form"] == "13F-HR"].sort_values(["reportDate", "filingDate"], ascending=False)
+        df = df.drop_duplicates("reportDate").head(n)
+        return df[["accessionNumber", "filingDate", "reportDate"]].to_dict("records")
+
+    def thirteenf_holdings(self, cik: int, accession: str) -> pd.DataFrame:
+        base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accession.replace('-', '')}"
+        idx = self.http.get_json(f"{base}/index.json", ttl=30 * DAY) or {}
+        names = [i.get("name", "") for i in (idx.get("directory") or {}).get("item", [])]
+        xmls = [n for n in names if n.lower().endswith(".xml") and "primary_doc" not in n.lower()]
+        rows = []
+        for name in xmls:
+            body = self.http.get(f"{base}/{name}", ttl=30 * DAY)
+            rows += parse_13f_xml(body or b"")
+            if rows:
+                break
+        df = pd.DataFrame(rows)
+        if df.empty:
+            return df
+        df = df[df["put_call"].isna()]   # stock positions only
+        return df.groupby(["cusip"], as_index=False).agg(
+            issuer=("issuer", "first"), title=("title", "first"), value=("value", "sum"), shares=("shares", "sum"))
+
     # --- full-text search --------------------------------------------------------
     def search(self, query: str, forms: list[str] | None, start: dt.date, end: dt.date,
                max_pages: int = 3) -> list[Hit]:
@@ -250,6 +278,45 @@ class SEC:
     def filing_text(self, url: str, max_chars: int = 60_000) -> str:
         body = self.http.get(url, ttl=30 * DAY)
         return html_to_text(body.decode("utf-8", "ignore") if body else "")[:max_chars]
+
+
+def parse_13f_xml(body: bytes) -> list[dict]:
+    import xml.etree.ElementTree as ET
+    try:
+        root = ET.fromstring(body)
+    except ET.ParseError:
+        return []
+
+    def child(el, name):
+        for c in el.iter():
+            if c.tag.split("}")[-1] == name:
+                return c.text
+        return None
+
+    rows = []
+    for el in root.iter():
+        if el.tag.split("}")[-1] != "infoTable":
+            continue
+        try:
+            rows.append({"issuer": (child(el, "nameOfIssuer") or "").strip(),
+                         "title": (child(el, "titleOfClass") or "").strip(),
+                         "cusip": (child(el, "cusip") or "").strip().upper(),
+                         "value": float(child(el, "value") or 0),
+                         "shares": float(child(el, "sshPrnamt") or 0),
+                         "put_call": child(el, "putCall")})
+        except ValueError:
+            continue
+    return rows
+
+
+NAME_STOP = {"INC", "CORP", "CORPORATION", "CO", "COMPANY", "LTD", "LIMITED", "PLC", "HOLDINGS", "HLDGS", "HOLDING",
+             "GROUP", "GRP", "THE", "CLASS", "CL", "NV", "SA", "AG", "LP", "LLC", "COM", "NEW", "DEL", "TR", "TRUST",
+             "INTL", "INTERNATIONAL", "ORD", "SHS", "ADR", "SPONSORED", "A", "B", "C", "DE", "MD", "NY", "NV"}
+
+
+def norm_company(name: str) -> str:
+    toks = re.sub(r"[^A-Z0-9 ]", " ", (name or "").upper().replace("&", " AND ")).split()
+    return " ".join(t for t in toks if t not in NAME_STOP)
 
 
 def quarter_end_frames(today: dt.date, n: int = 3) -> list[str]:

@@ -120,7 +120,7 @@ def screen(name: str) -> Callable[[ScreenFn], ScreenFn]:
 def run_all(ctx: Context, only: list[str] | None = None) -> tuple[list[Candidate], dict]:
     """Run every enabled screen; one failing module never stops the others."""
     from . import (dual_class, earnings_move, events, forced_selling, funds, futures,  # noqa: F401
-                   kalshi_xmarket, value, vol)
+                   idea_flow, kalshi_xmarket, smart_money, value, vol)
     out: list[Candidate] = []
     report: dict[str, dict] = {}
     for name, fn in REGISTRY.items():

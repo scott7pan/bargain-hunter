@@ -28,6 +28,7 @@ HOST_INTERVAL = {
     "publicreporting.cftc.gov": 0.3,
     "api.elections.kalshi.com": 0.25,
     "www.cefconnect.com": 1.0,
+    "substack.com": 1.0,
 }
 
 

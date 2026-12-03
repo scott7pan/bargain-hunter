@@ -69,5 +69,36 @@ def run(cfg: Config) -> dict:
     _probe("cefconnect", lambda: {"rows": len(c := markets.cef_discounts(http)), "cols": list(c.columns)[:12]}, res)
     _probe("insider_overlay", lambda: {"tickers": len(__import__("bargain_hunter.pipeline.run", fromlist=["x"])
                                                       .insider_scores(http, asof))}, res)
+    # --- smart money / idea flow ---------------------------------------------------
+    from ..data import feeds
+    from ..screens.smart_money import load_watchlist
+    wl = load_watchlist()
+    _probe("substack_profile", lambda: {"publications": feeds.substack_publications(
+        http, (wl.get("substack") or {}).get("handle", ""))}, res)
+
+    def short_feeds():
+        st = {}
+        for s in wl.get("short_sellers") or []:
+            items = feeds.fetch_feed(http, s["feed"], s["name"])
+            st[s["name"]] = {"items": len(items), "latest": str(max((i.published for i in items if i.published),
+                                                                    default=None))}
+        return {"feeds": st}
+    _probe("short_seller_feeds", short_feeds, res)
+    _probe("activist_13d_search", lambda: {"hits": len(h := sec.search('"Starboard Value"', [
+        "SCHEDULE 13D", "SCHEDULE 13D/A", "SC 13D", "SC 13D/A"], asof - dt.timedelta(days=60), asof)),
+        "sample": h[0].__dict__ if h else None}, res)
+
+    def thirteenf():
+        hits = sec.search('"Baupost Group"', ["13F-HR"], asof - dt.timedelta(days=150), asof)
+        if not hits:
+            raise RuntimeError("no 13F hits")
+        cik = int(hits[0].cik)
+        fl = sec.latest_13f(cik, 2)
+        h = sec.thirteenf_holdings(cik, fl[0]["accessionNumber"]) if fl else None
+        return {"cik": cik, "filings": fl, "positions": 0 if h is None else len(h),
+                "top": [] if h is None or h.empty else h.nlargest(3, "value")[["issuer", "cusip"]].to_dict("records")}
+    _probe("fund_13f", thirteenf, res)
+    _probe("openfigi", lambda: {"map": markets.openfigi_tickers(http, ["037833100"])}, res)   # Apple CUSIP
+    _probe("finra_short_interest", lambda: {"rows": markets.finra_short_interest("AAPL", 2)}, res)
     dump_json(res, LEDGER / "smoke.json")
     return res

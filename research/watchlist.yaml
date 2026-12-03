@@ -1,0 +1,65 @@
+# Smart-money and idea-flow watchlist. Edit freely (GitHub web or mobile app):
+# the next nightly run uses whatever is here. Remove a line to stop tracking it.
+#
+#   activists:     every new 13D / 13D amendment that names the filer -> candidate
+#   short_sellers: research feeds checked nightly; a report on a US-listed stock
+#                  -> risk flag + possible overreaction candidate
+#   funds_13f:     quarterly 13F: new positions and big increases -> candidate
+#   substack:      newsletters you subscribe to on Substack (read from your public
+#                  profile) + any extra RSS feeds; tickers they discuss -> candidate
+#
+# `search` is the exact phrase looked up in SEC full-text search (filer name as it
+# appears in filings). `feed` is an RSS/Atom URL; ledger/smoke.json shows which work.
+
+activists:
+  - {name: Oasis Management, search: "Oasis Management"}
+  - {name: Elliott, search: "Elliott Investment Management"}
+  - {name: Starboard Value, search: "Starboard Value"}
+  - {name: Trian, search: "Trian Fund Management"}
+  - {name: ValueAct, search: "ValueAct Capital"}
+  - {name: JANA Partners, search: "JANA Partners"}
+  - {name: Engine Capital, search: "Engine Capital"}
+  - {name: Ancora, search: "Ancora Advisors"}
+  - {name: Land & Buildings, search: "Land & Buildings Investment Management"}
+  - {name: Icahn, search: "Icahn Capital"}
+  - {name: Irenic Capital, search: "Irenic Capital"}
+  - {name: Mantle Ridge, search: "Mantle Ridge"}
+  - {name: Politan Capital, search: "Politan Capital"}
+  - {name: Legion Partners, search: "Legion Partners"}
+  - {name: Barington Capital, search: "Barington Capital"}
+  - {name: Third Point, search: "Third Point LLC"}
+  - {name: Pershing Square, search: "Pershing Square Capital Management"}
+  - {name: Saba Capital (closed-end funds), search: "Saba Capital Management"}
+  - {name: Bulldog Investors (closed-end funds), search: "Bulldog Investors"}
+
+short_sellers:
+  - {name: Muddy Waters, feed: "https://www.muddywatersresearch.com/feed/"}
+  - {name: Spruce Point, feed: "https://www.sprucepointcap.com/feed/"}
+  - {name: Kerrisdale, feed: "https://www.kerrisdalecap.com/feed/"}
+  - {name: Grizzly Research, feed: "https://grizzlyreports.com/feed/"}
+  - {name: Wolfpack Research, feed: "https://www.wolfpackresearch.com/feed/"}
+  - {name: Fuzzy Panda, feed: "https://fuzzypandaresearch.com/feed/"}
+  - {name: Culper Research, feed: "https://culperresearch.com/feed/"}
+  - {name: Blue Orca, feed: "https://www.blueorcacapital.com/feed/"}
+  - {name: Viceroy Research, feed: "https://viceroyresearch.org/feed/"}
+  - {name: Gotham City Research, feed: "https://www.gothamcityresearch.com/feed/"}
+  - {name: Morpheus Research, feed: "https://morpheus-research.com/feed/"}
+  - {name: Bleecker Street Research, feed: "https://bleeckerstreetresearch.com/feed/"}
+
+funds_13f:
+  - {name: Baupost Group, search: "Baupost Group"}
+  - {name: Greenlight Capital, search: "Greenlight Capital"}
+  - {name: Pershing Square, search: "Pershing Square Capital Management"}
+  - {name: Third Point, search: "Third Point LLC"}
+  - {name: Appaloosa, search: "Appaloosa"}
+  - {name: Himalaya Capital (Li Lu), search: "Himalaya Capital"}
+  - {name: Dalal Street (Pabrai), search: "Dalal Street, LLC"}
+  - {name: Abrams Capital, search: "Abrams Capital Management"}
+  - {name: Fairholme, search: "Fairholme Capital Management"}
+  - {name: Berkshire Hathaway, search: "Berkshire Hathaway"}
+  - {name: Tweedy Browne, search: "Tweedy, Browne"}
+  - {name: Southeastern (Longleaf), search: "Southeastern Asset Management"}
+
+substack:
+  handle: kpanom          # public profile; its subscriptions are read nightly
+  extra_feeds: []         # any other RSS feeds (blogs, fund letters), e.g. "https://example.com/feed"

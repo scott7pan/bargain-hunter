@@ -151,6 +151,17 @@ class FakeHttp:
         if m:
             return frame_json(m.group(1), m.group(2))
         m = re.search(r"submissions/CIK(\d+)\.json", url)
+        if m and int(m.group(1)) == 999002:
+            return {"filings": {"recent": {
+                "accessionNumber": ["0000999002-26-000002", "0000999002-26-000001"],
+                "filingDate": ["2026-11-14", "2026-08-14"], "reportDate": ["2026-09-30", "2026-06-30"],
+                "form": ["13F-HR", "13F-HR"], "primaryDocument": ["primary_doc.xml", "primary_doc.xml"],
+                "items": ["", ""]}}}
+        if "/Archives/edgar/data/999002/" in url and url.endswith("index.json"):
+            return {"directory": {"item": [{"name": "primary_doc.xml"}, {"name": "infotable.xml"}]}}
+        if "substack.com/api/v1/user/kpanom" in url:
+            return {"subscriptions": [{"publication": {"name": "Special Sits Weekly", "subdomain": "specialsits",
+                                                       "custom_domain": None}}]}
         if m:
             cik = int(m.group(1))
             # quarterly earnings for CHEAP, next one projected inside the window
@@ -169,6 +180,17 @@ class FakeHttp:
                  "fp": "FY"} for y in range(2020, 2026)]}}}}}
         if "efts.sec.gov" in url:
             q = (params or {}).get("q", "")
+            if "Starboard Value" in q:
+                return {"hits": {"hits": [{"_id": "0000999001-26-000001:sc13d.htm", "_source": {
+                    "ciks": ["0000999001", "0000001001"],
+                    "display_names": ["Starboard Value LP  (CIK 0000999001)", "Cheapco Industries  (CHEAP)  (CIK 0000001001)"],
+                    "form": "SCHEDULE 13D", "file_date": "2026-12-01", "adsh": "0000999001-26-000001",
+                    "file_type": "SCHEDULE 13D"}}]}}
+            if "Baupost Group" in q:
+                return {"hits": {"hits": [{"_id": "0000999002-26-000002:primary_doc.xml", "_source": {
+                    "ciks": ["0000999002"], "display_names": ["BAUPOST GROUP LLC/MA  (CIK 0000999002)"],
+                    "form": "13F-HR", "file_date": "2026-11-14", "adsh": "0000999002-26-000002",
+                    "file_type": "13F-HR"}}]}}
             if "Plan of Merger" in q:
                 return {"hits": {"hits": [{"_id": "0000000000-26-123456:merger.htm", "_source": {
                     "ciks": ["0000001004"], "display_names": ["Target Corp Plc  (TARGT)  (CIK 0000001004)"],
@@ -202,6 +224,33 @@ class FakeHttp:
 
     def get(self, url, params=None, **kw):
         self.calls.append(url)
+        if url.endswith("infotable.xml"):
+            latest = url.endswith("26000002/infotable.xml")
+            rows = [("GROWTHY INC", "11111A101", 5_000_000, 10000)]
+            if latest:
+                rows.append(("CHEAPCO INDUSTRIES INC", "22222B202", 400_000, 20000))
+            body = "".join(f"<infoTable><nameOfIssuer>{n}</nameOfIssuer><titleOfClass>COM</titleOfClass>"
+                           f"<cusip>{c}</cusip><value>{v}</value><shrsOrPrnAmt><sshPrnamt>{sh}</sshPrnamt>"
+                           f"<sshPrnamtType>SH</sshPrnamtType></shrsOrPrnAmt></infoTable>" for n, c, v, sh in rows)
+            return (f'<informationTable xmlns="http://www.sec.gov/edgar/document/thirteenf/informationtable">'
+                    f"{body}</informationTable>").encode()
+        if url.endswith("sc13d.htm"):
+            return (b"<p>Item 4. Purpose of Transaction</p><p>Table</p><p>Item 4. Purpose of Transaction</p>"
+                    b"<p>The Reporting Persons believe the shares are undervalued and intend to seek board seats.</p>")
+        if "specialsits.substack.com/feed" in url:
+            return (b'<?xml version="1.0"?><rss version="2.0"><channel><item>'
+                    b"<title>Cheapco Industries (CHEAP): cheap and getting cheaper</title>"
+                    b"<link>https://specialsits.substack.com/p/netnet</link>"
+                    b"<pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate><description>Cash exceeds market cap."
+                    b"</description></item></channel></rss>")
+        if "muddywatersresearch.com/feed" in url:
+            return (b'<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><entry>'
+                    b"<title>Growthy Inc (NASDAQ: GROW): the emperor has no revenue</title>"
+                    b'<link href="https://www.muddywatersresearch.com/research/grow/"/>'
+                    b"<published>2026-12-01T13:00:00Z</published><summary>Short GROW.</summary></entry></feed>")
+        if "/feed" in url:
+            from bargain_hunter.data.http import HttpError
+            raise HttpError(f"404 {url}")
         if url.endswith("merger.htm"):
             return (b"<html><body><p>Each share will be converted into the right to receive $52.00 in cash"
                     b" per share, without interest.</p><p>$52.00 per share</p></body></html>")

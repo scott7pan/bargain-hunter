@@ -67,9 +67,20 @@ def shortlist(cands: list[base.Candidate], cfg: Config, asof: dt.date) -> list[b
     picked: list[base.Candidate] = []
     per_mod: dict[str, int] = {}
     seen_tickers: set[str] = set()
+    # confluence: a ticker flagged by several independent modules gets a boost
+    mods_by_ticker: dict[str, set[str]] = {}
+    for c in cands:
+        if c.tickers:
+            mods_by_ticker.setdefault(c.tickers[0], set()).add(c.module)
+    boost = float(sl.get("confluence_boost", 0.07))
+
+    def eff(c: base.Candidate) -> float:
+        n = len(mods_by_ticker.get(c.tickers[0], ())) if c.tickers else 1
+        return c.score + min(boost * (n - 1), 0.2) + (0.05 if c.hard_fv else 0)
+
     # hard-fair-value ideas first at equal score: they are the most reliable bargains
-    for c in sorted(cands, key=lambda c: (c.score + (0.05 if c.hard_fv else 0)), reverse=True):
-        if c.score < min_score:
+    for c in sorted(cands, key=eff, reverse=True):
+        if eff(c) < min_score:
             continue
         prev = hist.get(c.id)
         if prev:

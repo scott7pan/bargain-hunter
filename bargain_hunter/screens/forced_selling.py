@@ -16,6 +16,39 @@ SPIN_Q = ["Spin-co vs parent size: who must sell (index exclusion, mandate misma
           "Valuation vs peers once forced selling is done (typically 3-9 months after the spin)."]
 
 
+DROP_Q = ["What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+          "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+          "Who is selling (forced/mechanical vs informed) and is the selling done?"]
+
+
+def sharp_drops(ctx: Context, p: dict, u: pd.DataFrame) -> list[Candidate]:
+    from .earnings_move import _earnings_dates
+    thr = float(p.get("sharp_drop_pct", 0.15))
+    days = int(p.get("sharp_drop_days", 3))
+    closes = ctx.store.closes(list(u["ticker"]), start=(ctx.asof - dt.timedelta(days=20)).isoformat())
+    if closes.empty or len(closes) < days + 1:
+        return []
+    rets = closes.pct_change(fill_method=None).iloc[-days:]
+    worst, when = rets.min(), rets.idxmin()
+    hit = worst[worst <= -thr].sort_values().head(int(p.get("sharp_drop_top", 8)))
+    out = []
+    for t, r in hit.items():
+        row = u[u["ticker"] == t].iloc[0]
+        d = when[t].date()
+        earn = any(abs((e - d).days) <= 1 for e in _earnings_dates(ctx, int(row["cik"])))
+        out.append(Candidate(
+            module="forced_selling", key=f"drop-{t}-{d}", tickers=[t], name=str(row["name"]), cik=int(row["cik"]),
+            subtype="post_earnings_drop" if earn else "sharp_drop",
+            score=clip01((0.35 if earn else 0.5) + (-r - thr) * 1.5),
+            headline=f"fell {pct(-r)} on {d}" + (" around earnings" if earn else " with no earnings release that day")
+                     + (f"; FCF yield {pct(row['fcf_yield'])}" if pd.notna(row.get("fcf_yield")) else ""),
+            metrics={"drop": float(r), "date": d.isoformat(), "earnings_day": earn,
+                     "fcf_yield": None if pd.isna(row.get("fcf_yield")) else float(row["fcf_yield"]),
+                     "market_cap": float(row["market_cap"])},
+            questions=DROP_Q, instruments=["stock", "cash_secured_put", "leaps"]))
+    return out
+
+
 @screen("forced_selling")
 def run(ctx: Context) -> list[Candidate]:
     p = ctx.cfg.module("forced_selling")
@@ -42,6 +75,9 @@ def run(ctx: Context) -> list[Candidate]:
                     metrics={"ytd": float(r["ytd"]), "fcf_yield": float(r["fcf_yield"]),
                              "market_cap": float(r["market_cap"])},
                     questions=TAX_Q, instruments=["stock", "call_vertical", "long_call"]))
+
+    # --- sharp drops (possible overreaction; research finds the cause) ------------------
+    out += sharp_drops(ctx, p, u)
 
     # --- recent spin-offs: new listings whose filer submitted a Form 10 -----------------
     window = int(p.get("spinoff_window_days", 120))

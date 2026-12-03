@@ -51,6 +51,27 @@ it. Fetch the filings linked in the pack when a number matters. Apply
 `RUBRIC.md`. **Never invent a number.** If something cannot be verified, say so and
 lower conviction.
 
+**Consensus & crowding check (every deep dive).** Search the last 90 days of
+Seeking Alpha, Substack, Value Investors Club (public pages), X and news for existing
+write-ups on the name. Record in the memo: the strongest bull and bear argument you
+found, a crowding level (low: little or nothing written; medium: a few write-ups;
+high: widely pitched or heavily discussed), and whether a short report exists. A
+widely pitched idea needs a clearly differentiated angle, otherwise cap conviction
+at 3. Low coverage is a plus: neglect is where mispricing lives.
+
+**Module notes**
+- `smart_money/activist_13d`: read Item 4 (purpose) in the pack excerpt; the
+  activist's record at similar campaigns; value if the activist wins vs. walks.
+- `smart_money/short_report`: classify the allegations. Fraud/accounting claims →
+  PASS unless clearly refuted by independent evidence. Valuation/competition claims →
+  the sell-off may overshoot; value it like any other idea.
+- `smart_money/fund_new_position`: 13F data is 45+ days old and long-only; estimate
+  the fund's cost basis and why it bought; never treat it as a thesis by itself.
+- `idea_flow/newsletter_mention`: summarise the writer's thesis, verify its key facts
+  in filings, check how much the price has moved since the post.
+- `forced_selling/sharp_drop`: find the cause first; then compare the damage to
+  intrinsic value with the fall in price.
+
 ## 4. Fair-value distribution → valuation
 Write `dist.json` in the pack folder.
 

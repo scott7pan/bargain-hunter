@@ -15,6 +15,7 @@ os.environ["BH_ROOT"] = str(_ROOT)
 shutil.copy(REPO / "config.yaml", _ROOT / "config.yaml")
 (_ROOT / "research").mkdir()
 shutil.copy(REPO / "research" / "holdco.yaml", _ROOT / "research" / "holdco.yaml")
+shutil.copy(REPO / "research" / "watchlist.yaml", _ROOT / "research" / "watchlist.yaml")
 sys.path.insert(0, str(REPO))
 
 import pytest  # noqa: E402
