@@ -1,0 +1,31 @@
+name: weekly-scorecard
+
+on:
+  schedule:
+    - cron: "20 9 * * 6"        # Saturday 09:20 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m bargain_hunter track
+      - name: Commit performance
+        run: |
+          git config user.name "bargain-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add ledger
+          git diff --cached --quiet && exit 0
+          git commit -qm "scorecard: $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

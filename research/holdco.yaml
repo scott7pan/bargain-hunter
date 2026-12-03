@@ -1,0 +1,14 @@
+# Holding-company look-through registry, maintained by the research agent.
+# The dual_class screen flags a parent whose market cap is far below the value of
+# its listed stakes plus other net assets. Only add entries verified from filings.
+#
+# - name: Example Holdings
+#   parent: EXH                 # parent ticker
+#   parent_shares: 120000000    # diluted shares outstanding (source: latest 10-Q cover)
+#   stakes:
+#     - {ticker: SUBA, shares: 45000000}
+#   other_net_assets: -350000000  # cash minus debt and other liabilities at the parent
+#   alert_discount: 0.30
+#   updated: 2026-12-01
+#   source: https://www.sec.gov/...
+[]

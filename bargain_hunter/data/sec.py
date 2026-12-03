@@ -1,0 +1,303 @@
+"""SEC EDGAR access: tickers, XBRL frames (whole-market fundamentals in a few calls),
+per-company submissions/companyfacts, full-text search, and filing text."""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import re
+from dataclasses import dataclass
+from typing import Any
+
+import pandas as pd
+
+from ..util import log
+from .http import Http, HttpError
+
+DAY = 86400
+
+# Concept fallbacks: first tag present for a company wins.
+ANNUAL = {
+    "revenue": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
+                "RevenuesNetOfInterestExpense"],
+    "op_income": ["OperatingIncomeLoss"],
+    "net_income": ["NetIncomeLoss", "ProfitLoss"],
+    "cfo": ["NetCashProvidedByUsedInOperatingActivities",
+            "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"],
+    "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
+    "interest": ["InterestExpense", "InterestExpenseNonoperating", "InterestExpenseDebt"],
+    "buybacks": ["PaymentsForRepurchaseOfCommonStock"],
+}
+INSTANT = {
+    "cash": ["CashAndCashEquivalentsAtCarryingValue",
+             "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents", "Cash"],
+    "st_investments": ["ShortTermInvestments", "MarketableSecuritiesCurrent"],
+    "debt_total": ["LongTermDebt", "DebtAndCapitalLeaseObligations"],
+    "debt_noncurrent": ["LongTermDebtNoncurrent"],
+    "debt_current": ["LongTermDebtCurrent", "DebtCurrent"],
+    "assets_current": ["AssetsCurrent"],
+    "liabilities": ["Liabilities"],
+    "liab_and_equity": ["LiabilitiesAndStockholdersEquity"],
+    "equity": ["StockholdersEquity",
+               "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"],
+    "goodwill": ["Goodwill"],
+    "intangibles": ["IntangibleAssetsNetExcludingGoodwill"],
+    "shares": ["CommonStockSharesOutstanding"],
+    "nav_per_share": ["NetAssetValuePerShare"],
+    "trust_assets": ["AssetsHeldInTrustNoncurrent", "AssetsHeldInTrust"],
+    "temp_equity_shares": ["TemporaryEquitySharesOutstanding"],
+    "redemption_per_share": ["TemporaryEquityRedemptionPricePerShare"],
+}
+UNITS = {"shares": "shares", "temp_equity_shares": "shares",
+         "nav_per_share": "USD-per-shares", "redemption_per_share": "USD-per-shares"}
+
+
+@dataclass
+class Hit:
+    adsh: str
+    cik: str
+    name: str
+    tickers: list[str]
+    form: str
+    file_date: str
+    file_type: str
+    url: str
+    all_ciks: list[str] | None = None
+
+
+class SEC:
+    def __init__(self, http: Http):
+        self.http = http
+
+    # --- reference data -------------------------------------------------------
+    def tickers(self) -> pd.DataFrame:
+        j = self.http.get_json("https://www.sec.gov/files/company_tickers_exchange.json", ttl=DAY)
+        df = pd.DataFrame(j["data"], columns=j["fields"])
+        df["cik"] = df["cik"].astype(int)
+        df["ticker"] = df["ticker"].str.upper().str.replace(".", "-", regex=False)
+        return df
+
+    # --- XBRL frames -----------------------------------------------------------
+    def frame(self, tag: str, period: str, unit: str = "USD", taxonomy: str = "us-gaap",
+              ttl: float = 20 * 3600) -> pd.DataFrame:
+        url = f"https://data.sec.gov/api/xbrl/frames/{taxonomy}/{tag}/{unit}/{period}.json"
+        try:
+            j = self.http.get_json(url, ttl=ttl, allow_404=True)
+        except HttpError as e:
+            log.warning("frame %s %s failed: %s", tag, period, e)
+            return pd.DataFrame()
+        if not j or not j.get("data"):
+            return pd.DataFrame()
+        df = pd.DataFrame(j["data"])
+        df["tag"] = tag
+        return df
+
+    def _latest_by_cik(self, tags: list[str], periods: list[str], unit: str) -> pd.DataFrame:
+        """For each CIK, the most recent value across fallback tags and periods.
+        Earlier tags in the list take priority at equal end dates."""
+        parts = []
+        for rank, tag in enumerate(tags):
+            for p in periods:
+                f = self.frame(tag, p, unit)
+                if not f.empty:
+                    f["rank"] = rank
+                    parts.append(f)
+        if not parts:
+            return pd.DataFrame(columns=["cik", "val", "end"])
+        df = pd.concat(parts, ignore_index=True)
+        df = df.sort_values(["cik", "end", "rank"], ascending=[True, False, True])
+        return df.drop_duplicates("cik")[["cik", "val", "end"] + (["start"] if "start" in df else [])]
+
+    def fundamentals(self, today: dt.date | None = None) -> pd.DataFrame:
+        """Whole-market fundamentals snapshot, one row per CIK.
+        Annual flows use the latest fiscal year available; balance sheet uses the
+        latest quarter-end. *_prev holds the prior fiscal year (for growth)."""
+        today = today or dt.date.today()
+        y = today.year
+        annual_periods = [f"CY{y}", f"CY{y - 1}", f"CY{y - 2}"]
+        qs = quarter_end_frames(today, 3)
+        out: pd.DataFrame | None = None
+        for name, tags in ANNUAL.items():
+            parts = []
+            for rank, tag in enumerate(tags):
+                for p in annual_periods:
+                    f = self.frame(tag, p, ttl=20 * 3600 if p == annual_periods[0] else 7 * DAY)
+                    if not f.empty:
+                        f["rank"] = rank
+                        parts.append(f)
+            if not parts:
+                continue
+            df = pd.concat(parts, ignore_index=True).sort_values(
+                ["cik", "end", "rank"], ascending=[True, False, True])
+            df = df.drop_duplicates(["cik", "end"])
+            latest = df.drop_duplicates("cik")[["cik", "val", "end"]].rename(
+                columns={"val": name, "end": f"{name}_end"})
+            prev = df[~df.index.isin(df.drop_duplicates("cik").index)].drop_duplicates("cik")[
+                ["cik", "val"]].rename(columns={"val": f"{name}_prev"})
+            block = latest.merge(prev, on="cik", how="left")
+            out = block if out is None else out.merge(block, on="cik", how="outer")
+        for name, tags in INSTANT.items():
+            df = self._latest_by_cik(tags, qs, UNITS.get(name, "USD"))
+            if df.empty:
+                continue
+            block = df[["cik", "val", "end"]].rename(columns={"val": name, "end": f"{name}_end"})
+            out = block if out is None else out.merge(block, on="cik", how="outer")
+        if out is None:
+            return pd.DataFrame()
+        # Derived balance-sheet items.
+        if "liabilities" in out and "liab_and_equity" in out and "equity" in out:
+            out["liabilities"] = out["liabilities"].fillna(out["liab_and_equity"] - out["equity"])
+        parts = None
+        for col in ("debt_noncurrent", "debt_current"):
+            if col in out:
+                parts = out[col].fillna(0) if parts is None else parts + out[col].fillna(0)
+        if "debt_total" in out:
+            out["debt"] = out["debt_total"]
+            if parts is not None:
+                out["debt"] = pd.concat([out["debt"], parts], axis=1).max(axis=1)
+        elif parts is not None:
+            out["debt"] = parts
+        else:
+            out["debt"] = float("nan")
+        return out
+
+    # --- per company -----------------------------------------------------------
+    def submissions(self, cik: int) -> dict:
+        return self.http.get_json(
+            f"https://data.sec.gov/submissions/CIK{int(cik):010d}.json", ttl=6 * DAY) or {}
+
+    def recent_filings(self, cik: int) -> pd.DataFrame:
+        sub = self.submissions(cik)
+        rec = (sub.get("filings") or {}).get("recent") or {}
+        if not rec:
+            return pd.DataFrame()
+        df = pd.DataFrame(rec)
+        df["url"] = [self.filing_url(cik, a, p) for a, p in zip(df["accessionNumber"], df["primaryDocument"])]
+        return df
+
+    def earnings_dates(self, cik: int) -> list[dt.date]:
+        """Dates of 8-K Item 2.02 (results of operations) filings = earnings releases."""
+        df = self.recent_filings(cik)
+        if df.empty or "items" not in df:
+            return []
+        m = (df["form"] == "8-K") & df["items"].fillna("").str.contains("2.02", regex=False)
+        return sorted({dt.date.fromisoformat(d) for d in df.loc[m, "filingDate"]})
+
+    def companyfacts(self, cik: int) -> dict:
+        return self.http.get_json(
+            f"https://data.sec.gov/api/xbrl/companyfacts/CIK{int(cik):010d}.json", ttl=2 * DAY) or {}
+
+    def annual_table(self, cik: int, years: int = 6) -> pd.DataFrame:
+        """Fiscal-year table (10-K values) of the key concepts for a research pack."""
+        facts = (self.companyfacts(cik).get("facts") or {}).get("us-gaap") or {}
+        rows: dict[str, dict[str, float]] = {}
+        for name, tags in {**ANNUAL, **{k: v for k, v in INSTANT.items()
+                                        if k in ("cash", "debt_total", "equity", "shares")}}.items():
+            for tag in tags:
+                units = (facts.get(tag) or {}).get("units") or {}
+                series = units.get(UNITS.get(name, "USD")) or []
+                pts = [s for s in series if s.get("form") == "10-K" and s.get("fp") == "FY"]
+                if name in ANNUAL:  # keep ~12-month durations only
+                    pts = [s for s in pts if s.get("start") and
+                           300 <= (dt.date.fromisoformat(s["end"]) - dt.date.fromisoformat(s["start"])).days <= 380]
+                if not pts:
+                    continue
+                for s in pts:
+                    rows.setdefault(s["end"], {})[name] = s["val"]
+                break
+        if not rows:
+            return pd.DataFrame()
+        df = pd.DataFrame.from_dict(rows, orient="index").sort_index().tail(years)
+        df.index.name = "fiscal_year_end"
+        return df
+
+    # --- full-text search --------------------------------------------------------
+    def search(self, query: str, forms: list[str] | None, start: dt.date, end: dt.date,
+               max_pages: int = 3) -> list[Hit]:
+        hits: list[Hit] = []
+        for page in range(max_pages):
+            params = {"q": query, "dateRange": "custom", "startdt": start.isoformat(),
+                      "enddt": end.isoformat(), "from": page * 100}
+            if forms:
+                params["forms"] = ",".join(forms)
+            try:
+                j = self.http.get_json("https://efts.sec.gov/LATEST/search-index", params, ttl=6 * 3600)
+            except HttpError as e:
+                log.warning("EDGAR search failed (%s): %s", query, e)
+                break
+            batch = (j or {}).get("hits", {}).get("hits", [])
+            for h in batch:
+                src = h.get("_source", {})
+                adsh, _, fname = h.get("_id", "").partition(":")
+                ciks = src.get("ciks") or [""]
+                names = src.get("display_names") or [""]
+                cik = ciks[0].lstrip("0")
+                hits.append(Hit(
+                    adsh=src.get("adsh", adsh), cik=cik, name=_clean_name(names[0]),
+                    tickers=_tickers_from_display(names[0]), form=src.get("form", ""),
+                    file_date=src.get("file_date", ""), file_type=src.get("file_type", ""),
+                    url=self.filing_url(cik, src.get("adsh", adsh), fname) if cik else "",
+                    all_ciks=[c.lstrip("0") for c in ciks if c]))
+            if len(batch) < 100:
+                break
+        return hits
+
+    # --- filings -------------------------------------------------------------------
+    @staticmethod
+    def filing_url(cik: int | str, accession: str, doc: str) -> str:
+        return (f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/"
+                f"{accession.replace('-', '')}/{doc}")
+
+    def filing_text(self, url: str, max_chars: int = 60_000) -> str:
+        body = self.http.get(url, ttl=30 * DAY)
+        return html_to_text(body.decode("utf-8", "ignore") if body else "")[:max_chars]
+
+
+def quarter_end_frames(today: dt.date, n: int = 3) -> list[str]:
+    """Frame ids of the last n completed quarter-ends, newest first (e.g. CY2026Q3I)."""
+    y, q, out = today.year, (today.month - 1) // 3, []
+    for _ in range(n):
+        if q == 0:
+            y, q = y - 1, 4
+        out.append(f"CY{y}Q{q}I")
+        q -= 1
+    return out
+
+
+def _clean_name(display: str) -> str:
+    return re.sub(r"\s*\((CIK|[A-Z0-9.,\- ]+)[^)]*\)", "", display).strip()
+
+
+def _tickers_from_display(display: str) -> list[str]:
+    m = re.search(r"\(([A-Z0-9.\-, ]+)\)\s*\(CIK", display)
+    if not m:
+        return []
+    return [t.strip().replace(".", "-") for t in m.group(1).split(",") if t.strip()]
+
+
+_TAG = re.compile(r"<[^>]+>")
+_WS = re.compile(r"[ \t\r\f\v]+")
+
+
+def html_to_text(raw: str) -> str:
+    raw = re.sub(r"(?is)<(script|style|ix:header)[^>]*>.*?</\1>", " ", raw)
+    raw = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</tr>|</h\d>", "\n", raw)
+    txt = html.unescape(_TAG.sub(" ", raw))
+    txt = _WS.sub(" ", txt)
+    return re.sub(r"\n\s*\n+", "\n\n", txt).strip()
+
+
+def extract_section(text: str, start_patterns: list[str], max_chars: int = 15_000) -> str:
+    """Return text after the LAST match of any start pattern (skips the table of contents)."""
+    best = -1
+    for pat in start_patterns:
+        for m in re.finditer(pat, text, flags=re.I):
+            best = max(best, m.start())
+    return text[best:best + max_chars] if best >= 0 else ""
+
+
+def safe(d: dict, *keys: str, default: Any = None) -> Any:
+    for k in keys:
+        if not isinstance(d, dict):
+            return default
+        d = d.get(k)  # type: ignore[assignment]
+    return default if d is None else d

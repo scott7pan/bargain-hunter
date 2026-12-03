@@ -1,0 +1,67 @@
+name: nightly-screens
+
+on:
+  schedule:
+    - cron: "35 22 * * 1-5"     # 22:35 UTC Mon-Fri: after the US close (delayed data settled)
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma list of modules to run (blank = all)"
+        default: ""
+      date:
+        description: "As-of date YYYY-MM-DD (blank = last trading day)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: { group: nightly, cancel-in-progress: false }
+
+jobs:
+  screens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+
+      # Price history, IV history and HTTP cache live in the Actions cache (free).
+      # If evicted, the next run re-seeds 5 years of prices (slower, still free).
+      - name: Restore state
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            state
+            !state/http_cache
+          key: bh-state-${{ github.run_id }}
+          restore-keys: bh-state-
+
+      - name: Screens and research packs
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="$ARGS --only ${{ github.event.inputs.only }}"; fi
+          if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
+          python -m bargain_hunter run $ARGS
+
+      - name: Save state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            state
+            !state/http_cache
+          key: bh-state-${{ github.run_id }}
+
+      - name: Commit packs
+        run: |
+          git config user.name "bargain-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add research/queue ledger
+          git diff --cached --quiet && exit 0
+          git commit -qm "screens: $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

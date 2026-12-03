@@ -1,0 +1,98 @@
+# Bargain Hunter configuration. Every threshold the screens use lives here.
+# Edit, commit, and the next nightly run picks it up.
+
+universe:
+  min_market_cap: 100_000_000        # USD
+  min_dollar_volume: 500_000         # 20-day median of close * volume, USD
+  exchanges: [NYSE, Nasdaq, CBOE]    # values used by SEC company_tickers_exchange.json ("OTC" excluded)
+
+shortlist:
+  max_packs: 12                      # research packs handed to the Claude task per night
+  per_module_cap: 4                  # diversity: at most N packs from one module
+  min_score: 0.35                    # 0..1 module score needed to enter the shortlist
+  cooldown_days: 20                  # don't re-research the same idea within N days unless score jumps
+  rescore_jump: 0.2
+
+modules:
+  value:
+    enabled: true
+    top_n: 30
+    min_fcf_yield: 0.06
+    max_ev_ebit: 10
+    min_drawdown_5y: 0.30            # at least 30% below 5y high (neglect / pain)
+    min_interest_cover: 2.0
+  vol:
+    enabled: true
+    slice_days: 5                    # scan 1/5 of the optionable universe each night (rotation)
+    min_option_volume: 200           # contracts/day summed over chain
+    rich_ratio: 1.45                 # IV30 / forecast RV above this = rich premium
+    cheap_ratio: 0.75                # IV30 / forecast RV below this = cheap optionality
+    top_n: 10
+  earnings_move:
+    enabled: true
+    days_ahead: 10                   # calendar days to look ahead for earnings
+    min_history: 6                   # past earnings reactions required
+    cheap_ratio: 0.70                # implied move / median historical move
+    rich_ratio: 1.60
+    top_n: 8
+  events:
+    enabled: true
+    lookback_days: 4                 # EDGAR full-text search window (covers weekends)
+    top_n: 15
+  funds:
+    enabled: true
+    bdc_min_discount: 0.20           # price at least 20% below NAV/share
+    cef_min_discount: 0.12
+    cef_min_zscore: -2.0             # discount unusually wide vs its own 1y history
+    spac_min_yield: 0.08             # annualised gap between trust value/share and price
+  dual_class:
+    enabled: true
+    min_abs_z: 2.5                   # ratio z-score vs 1y history
+  forced_selling:
+    enabled: true
+    taxloss_months: [11, 12, 1]
+    taxloss_min_ytd_drop: 0.40
+    spinoff_window_days: 120
+  futures:
+    enabled: true
+    cot_lookback_weeks: 156
+    cot_extreme_pct: 0.05            # commercial net position in top/bottom 5% of 3y range
+    roots:                           # Yahoo symbol root, exchange suffix, CFTC market code
+      - {root: CL, suffix: NYM, cftc: "067651", name: "WTI crude oil"}
+      - {root: NG, suffix: NYM, cftc: "023651", name: "Natural gas (Henry Hub)"}
+      - {root: GC, suffix: CMX, cftc: "088691", name: "Gold"}
+      - {root: SI, suffix: CMX, cftc: "084691", name: "Silver"}
+      - {root: HG, suffix: CMX, cftc: "085692", name: "Copper"}
+      - {root: ZC, suffix: CBT, cftc: "002602", name: "Corn"}
+      - {root: ZS, suffix: CBT, cftc: "005602", name: "Soybeans"}
+      - {root: ZW, suffix: CBT, cftc: "001602", name: "Wheat (SRW)"}
+      - {root: KC, suffix: NYB, cftc: "083731", name: "Coffee"}
+      - {root: SB, suffix: NYB, cftc: "080732", name: "Sugar #11"}
+      - {root: CC, suffix: NYB, cftc: "073732", name: "Cocoa"}
+      - {root: LE, suffix: CME, cftc: "057642", name: "Live cattle"}
+      - {root: HE, suffix: CME, cftc: "054642", name: "Lean hogs"}
+  kalshi:
+    enabled: true
+    series: [KXINX, KXNASDAQ100]     # Kalshi S&P 500 / Nasdaq-100 range markets
+    option_root: {KXINX: _SPX, KXNASDAQ100: _NDX}
+    min_gap: 0.08                    # |Kalshi mid - options-implied probability|
+    max_kalshi_spread: 0.06
+
+valuation:
+  risk_free: 0.04                    # fallback annual rate; overwritten by 13-week T-bill when available
+  slippage_fraction: 0.25            # fill = mid +/- 25% of half-spread
+  allowed_structures: [long_stock, long_call, leaps, cash_secured_put, covered_call,
+                       call_vertical, put_vertical, collar, risk_reversal, long_straddle,
+                       iron_fly, future]
+
+alerts:
+  digest_size: 5
+  instant:
+    min_conviction: 4                # 1..5 from the research verdict
+    min_asymmetry: 3.0               # upside / downside
+    min_edge: 0.25                   # expected P&L / capital at risk of the best structure
+  watchdog_hour_utc: 7               # if no verdicts by then, send the quant-only digest
+
+tracking:
+  horizons_days: [21, 63, 126, 252]
+  benchmark: SPY

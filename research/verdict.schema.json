@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "bargain-hunter research verdict",
+  "type": "object",
+  "required": ["id", "slug", "date", "tickers", "name", "module", "verdict", "conviction", "one_liner", "spot"],
+  "properties": {
+    "id": {"type": "string", "description": "candidate id from index.json, e.g. value:ABC"},
+    "slug": {"type": "string"},
+    "date": {"type": "string", "description": "queue date YYYY-MM-DD"},
+    "tickers": {"type": "array", "items": {"type": "string"}},
+    "name": {"type": "string"},
+    "module": {"type": "string"},
+    "subtype": {"type": "string"},
+    "hard_fv": {"type": "boolean"},
+    "verdict": {"enum": ["BARGAIN", "WATCH", "PASS"]},
+    "conviction": {"type": "integer", "minimum": 1, "maximum": 5},
+    "one_liner": {"type": "string", "maxLength": 220},
+    "spot": {"type": "number", "description": "live price used"},
+    "fair_value": {
+      "type": "object",
+      "properties": {
+        "method": {"type": "string"},
+        "horizon_months": {"type": "number"},
+        "scenarios": {"type": "array", "items": {"type": "object",
+          "properties": {"name": {"type": "string"}, "prob": {"type": "number"}, "value": {"type": "number"},
+                         "sigma": {"type": "number"}, "rationale": {"type": "string"}}}},
+        "expected_value": {"type": "number"},
+        "upside_pct": {"type": "number"},
+        "asymmetry": {"type": ["number", "null"]},
+        "prob_below_spot": {"type": "number"}
+      }
+    },
+    "best_structure": {
+      "type": "object",
+      "properties": {
+        "structure": {"type": "string"}, "note": {"type": "string"},
+        "expected_return": {"type": "number"}, "annualized_return": {"type": "number"},
+        "prob_loss": {"type": "number"}, "capital_at_risk": {"type": "number"},
+        "max_loss_return": {"type": ["number", "null"]}, "undefined_risk": {"type": "boolean"},
+        "legs": {"type": "array"}
+      }
+    },
+    "alternatives": {"type": "array"},
+    "catalysts": {"type": "array", "items": {"type": "string"}},
+    "key_risks": {"type": "array", "items": {"type": "string"}},
+    "kill_criteria": {"type": "array", "items": {"type": "string"}},
+    "sizing_note": {"type": "string"},
+    "data_checked": {"type": "string"},
+    "memo": {"type": "string", "description": "repo-relative path to the memo markdown"},
+    "sources": {"type": "array", "items": {"type": "string"}}
+  }
+}
