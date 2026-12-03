@@ -132,6 +132,9 @@ limited downside; 3 = plausible with one key unknown; 1 = speculative.
   as one line each in `research/LEARNINGS.md`.
 
 ## Hard rules
+- If a connector call fails or is waiting for an approval nobody will give (this
+  run is unattended), continue with the pack data, mark the item "not verified
+  live" in `data_checked`, and cap conviction at 3.
 - **Never place, stage or modify orders.** Do not use any IBKR order, alert or
   watchlist-changing tool. Read-only market data only.
 - Never invent numbers or sources. Say what you could not verify.
