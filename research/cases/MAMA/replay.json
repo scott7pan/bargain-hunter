@@ -78,6 +78,30 @@
         },
         "note": ""
       },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2023-12-19",
+        "days_on": 2,
+        "episodes": [
+          [
+            "2023-12-19",
+            "2023-12-19"
+          ],
+          [
+            "2025-09-02",
+            "2025-09-02"
+          ]
+        ],
+        "close_at_first": 4.23,
+        "next_open": 4.35,
+        "return_to_window_end": 2.94023,
+        "forward": {
+          "3m": 0.126437,
+          "6m": 0.434483,
+          "12m": 0.724138
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223045440/ex1-1.htm"
+      },
       "value:turnaround_inflection": {
         "kind": "live",
         "first": "2025-02-24",
@@ -1094,6 +1118,19 @@
       "notes": {
         "2023-06-28": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm"
       }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"final judgment\"",
+      "days": [
+        "2023-12-19",
+        "2025-09-02"
+      ],
+      "notes": {
+        "2023-12-19": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223045440/ex1-1.htm",
+        "2025-09-02": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex10-5.htm"
+      }
     }
   },
   "monthly": [
@@ -1560,6 +1597,30 @@
       "form": "SC 13D/A",
       "query": "",
       "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2023-12-19",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315223045440/ex1-1.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-09-02",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex10-5.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-09-02",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex2-1.htm"
     }
   ],
   "not_replayable": {
