@@ -278,3 +278,23 @@ def test_shortlist_reserves_hard_fv_and_shares_low_edge_slot(monkeypatch):
     assert len(low_edge) == 1                                 # one shared slot
     growth = [c.key for c in pk if c.module == "growth"]
     assert len(growth) == 4 and growth[0] == "G9"             # cap 4; saturated ties go to the most neglected
+
+
+def test_events_acquirer_price_guard_is_per_filing():
+    """An acquirer's 8-K quoting the target's price is flagged, and the next merger still gets its spread."""
+    import types
+    from bargain_hunter.data.sec import Hit
+    from bargain_hunter.screens import events
+
+    hits = [Hit("a1", "1", "Buyer Inc", ["BUYR"], "8-K", "2026-12-01", "8-K", "u1"),
+            Hit("a2", "2", "Target Inc", ["TGT"], "8-K", "2026-12-01", "8-K", "u2")]
+    texts = {"u1": "will pay $6.00 per share in cash", "u2": "receive $16.25 in cash per share"}
+    sec = types.SimpleNamespace(
+        search=lambda q, forms, s, e, max_pages=2: hits if "Plan of Merger" in q else [],
+        filing_text=lambda url, n: texts[url])
+    ctx = types.SimpleNamespace(cfg=types.SimpleNamespace(module=lambda m: {}), asof=dt.date(2026, 12, 3), sec=sec,
+                                ticker_for=lambda cik: None, close=lambda t: {"BUYR": 120.0, "TGT": 15.27}[t])
+    out = {c.tickers[0]: c for c in events.run.__wrapped__(ctx)} if hasattr(events.run, "__wrapped__") \
+        else {c.tickers[0]: c for c in events.run(ctx)}
+    assert out["BUYR"].metrics.get("spread_suspect") and not out["BUYR"].hard_fv
+    assert out["TGT"].hard_fv and abs(out["TGT"].metrics["spread"] - (16.25 / 15.27 - 1)) < 1e-9

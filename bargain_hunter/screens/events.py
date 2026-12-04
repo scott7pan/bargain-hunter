@@ -64,9 +64,10 @@ def run(ctx: Context) -> list[Candidate]:
     start = ctx.asof - dt.timedelta(days=int(p.get("lookback_days", 4)))
     seen: set[tuple[str, str]] = set()
     out: list[Candidate] = []
-    for sub, query, forms, prior, hard in SEARCHES:
+    for sub, query, forms, prior, hard_search in SEARCHES:
         hits = ctx.sec.search(query, forms, start, end, max_pages=2)
         for h in hits:
+            hard = hard_search  # per filing: the price guard below can turn it off for this hit only
             if (sub, h.adsh) in seen or (sub, h.cik) in seen:
                 continue
             seen.update({(sub, h.adsh), (sub, h.cik)})

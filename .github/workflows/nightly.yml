@@ -71,6 +71,7 @@ jobs:
             echo "::group::last_run.json"; cat ledger/last_run.json; echo "::endgroup::"
             echo "::group::universe.json"; cat ledger/universe.json || true; echo "::endgroup::"
             D=$(python -c "import json;print(json.load(open('ledger/last_run.json'))['date'])")
+            echo "::group::event candidates"; python -c "import json;[print(c['subtype'],c['tickers'],round(c['score'],2),c['headline'][:110]) for c in json.load(open('research/queue/$D/candidates.json'))['candidates'] if c['module']=='events']"; echo "::endgroup::"
             echo "::group::shortlist"; python -c "import json;[print(i['module'],i.get('subtype',''),round(i['score'],2),i['tickers'],i['headline'][:110]) for i in json.load(open('research/queue/$D/index.json'))['items']]"; echo "::endgroup::"
           fi
 
