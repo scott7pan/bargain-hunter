@@ -184,3 +184,10 @@ def test_form4_amendments_not_double_counted(monkeypatch):
     sec = SimpleNamespace(filing_url=lambda c, a, d: f"u/{a}/{d}", http=SimpleNamespace(get=lambda u, ttl=0: FORM4))
     out = ins.form4_purchases(sec, 1, filings, dt.date(2022, 12, 1), dt.date(2022, 12, 31))
     assert len(out) == 1 and out.iloc[0]["filed"] == "2022-12-19"
+
+
+def test_multiclass_shares_fall_back_to_eps_count():
+    f = Facts({"facts": {"us-gaap": {"WeightedAverageNumberOfDilutedSharesOutstanding": {"units": {"shares": [
+        q("2022-10-01", "2022-12-31", 106e6, "2023-02-23", "10-K")]}}}}})
+    assert f.shares(dt.date(2023, 1, 3)) == {}
+    assert f.shares(dt.date(2023, 3, 1))["val"] == 106e6

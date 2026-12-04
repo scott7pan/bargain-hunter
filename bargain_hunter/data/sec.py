@@ -159,6 +159,17 @@ class SEC:
             missing = out["shares"].isna()
             out.loc[missing, "shares"] = fill[missing]
             log.info("shares: %d filled from cover-page counts", int((missing & fill.notna()).sum()))
+        # Multi-class filers tag share counts per class (dimensional facts, absent from frames):
+        # fall back to the diluted weighted-average count behind EPS, reported by nearly everyone.
+        if "shares" in out and out["shares"].isna().any():
+            wa = self._latest_by_cik(["WeightedAverageNumberOfDilutedSharesOutstanding",
+                                      "WeightedAverageNumberOfSharesOutstandingBasic"],
+                                     [p[:-1] for p in qs], "shares")
+            if not wa.empty:
+                fill = out["cik"].map(wa.set_index("cik")["val"])
+                missing = out["shares"].isna()
+                out.loc[missing, "shares"] = fill[missing]
+                log.info("shares: %d filled from weighted-average EPS counts", int((missing & fill.notna()).sum()))
         # Derived balance-sheet items.
         if "liabilities" in out and "liab_and_equity" in out and "equity" in out:
             out["liabilities"] = out["liabilities"].fillna(out["liab_and_equity"] - out["equity"])

@@ -71,6 +71,9 @@ class CaseData:
         self.insider_buys = form4_purchases(self.sec, self.cik, self.filings,
                                             start - dt.timedelta(days=200), end)
         self.event_hits = self._event_hits()
+        self.spin_first = None
+        if not self.filings.empty and self.filings["form"].isin(["10-12B", "10-12B/A"]).any() and not self.px.empty:
+            self.spin_first = self.px.index[0].date()
 
     def _earnings_dates(self) -> list[dt.date]:
         f = self.filings
@@ -189,6 +192,12 @@ def run_case(ticker: str, start: dt.date, end: dt.date, out: str | Path | None =
                 near = any(abs((e - rets.idxmin().date()).days) <= 1 for e in cd.earnings)
                 S("forced_selling:" + ("post_earnings_drop" if near else "sharp_drop"), LIVE,
                   "Live sharp-drop screen").fire(dd, f"{pct(rets.min())} on {rets.idxmin().date()}")
+
+        # --- live: spin-off aftermath (Form 10 filer whose shares started trading recently) ----
+        spin = getattr(cd, "spin_first", None)
+        if spin is not None and 0 <= (dd - spin).days <= int(fs.get("spinoff_window_days", 120)):
+            S("forced_selling:spinoff_aftermath", LIVE, "Live spin-off screen (Form 10 + new listing)").fire(
+                dd, f"trading since {spin}")
 
         # --- live: growth acceleration flag (forward-estimate flags are not replayable) -------
         rq = cd.facts.quarters(REVENUE_Q, dd)

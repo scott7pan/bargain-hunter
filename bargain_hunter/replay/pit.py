@@ -20,6 +20,7 @@ NET_TAGS = {"NetIncomeLoss", "ProfitLoss"}
 REVENUE_Q = ANNUAL["revenue"]
 GROSS_Q = ["GrossProfit"]
 SHARES = [("dei", "EntityCommonStockSharesOutstanding"), ("us-gaap", "CommonStockSharesOutstanding")]
+WEIGHTED_SHARES = ["WeightedAverageNumberOfDilutedSharesOutstanding", "WeightedAverageNumberOfSharesOutstandingBasic"]
 
 
 def _d(s: str) -> dt.date:
@@ -122,7 +123,16 @@ class Facts:
                     best = (key, p)
             if best:
                 break
-        return {"val": best[1]["val"], "end": best[1]["end"], "filed": best[1]["filed"]} if best else {}
+        if best:
+            return {"val": best[1]["val"], "end": best[1]["end"], "filed": best[1]["filed"]}
+        # multi-class filers: per-class counts are dimensional and missing here; use the EPS count
+        for tag in WEIGHTED_SHARES:
+            pts = [p for p in self._known(self.points(tag, "shares"), d)
+                   if (_days(p) or 0) in range(80, 101) and (d - _d(p["end"])).days <= 280]
+            if pts:
+                p = max(pts, key=lambda x: (x["end"], x["filed"]))
+                return {"val": p["val"], "end": p["end"], "filed": p["filed"], "source": tag}
+        return {}
 
     # --- quarterly flows --------------------------------------------------------------------
     def quarters(self, tags: list[str], d: dt.date) -> dict[str, dict]:
