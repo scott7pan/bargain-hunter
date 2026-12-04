@@ -1,7 +1,7 @@
 name: dev-data
 
-# Developer helper: run a read-only bargain_hunter command and upload its output file as an
-# artifact (nothing is committed). Example: deal-samples --start 2026-10-01 --end 2026-12-04
+# Developer helper: run a read-only bargain_hunter command and push its output file to the
+# throwaway orphan branch `dev-data` (force-pushed each time; main is never touched). Example: deal-samples --start 2026-10-01 --end 2026-12-04
 on:
   workflow_dispatch:
     inputs:
@@ -13,7 +13,7 @@ on:
         default: "deal_samples.jsonl.gz"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   run:
@@ -38,10 +38,13 @@ jobs:
       - run: python -m bargain_hunter $ARGS
         env:
           ARGS: ${{ github.event.inputs.args }}
-      - uses: actions/upload-artifact@v4
+      - name: Push output to dev-data
         if: always()
-        with:
-          name: dev-output
-          path: ${{ github.event.inputs.out }}
-          if-no-files-found: warn
-          retention-days: 7
+        env:
+          OUT: ${{ github.event.inputs.out }}
+        run: |
+          [ -f "$OUT" ] || exit 0
+          mkdir /tmp/dd && cp "$OUT" /tmp/dd/
+          cd /tmp/dd && git init -q -b dev-data && git add -A
+          git -c user.name=bargain-hunter-bot -c user.email=actions@users.noreply.github.com commit -qm "dev output: $OUT"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" dev-data

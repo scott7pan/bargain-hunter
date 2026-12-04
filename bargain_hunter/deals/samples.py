@@ -22,7 +22,7 @@ DEAL_SEARCHES = [
 ]
 
 
-def filing_bundle(sec: SEC, cik: str, adsh: str, form: str, max_chars: int = 200_000) -> dict:
+def filing_bundle(sec: SEC, cik: str, adsh: str, form: str, max_chars: int = 60_000) -> dict:
     """Main document plus press-release and offer-document exhibits of one filing, as text."""
     docs = sec.filing_documents(cik, adsh)
     texts = {}
@@ -30,7 +30,7 @@ def filing_bundle(sec: SEC, cik: str, adsh: str, form: str, max_chars: int = 200
         t = d["type"].upper()
         if t == form.upper() or t.startswith("EX-99") or t.startswith("EX-(A)(1)") or t.startswith("EX-2"):
             if d["document"].lower().endswith((".htm", ".html", ".txt")):
-                cap = 400_000 if t.startswith("EX-2") or t.startswith("EX-(A)(1)(A)") else max_chars
+                cap = 150_000 if t.startswith("EX-2") or t.startswith("EX-(A)(1)(A)") else max_chars
                 try:
                     texts[f"{t}|{d['document']}"] = sec.filing_text(d["url"], cap)
                 except Exception as e:  # best effort
