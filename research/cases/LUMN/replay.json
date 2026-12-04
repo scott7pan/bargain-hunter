@@ -1,0 +1,1626 @@
+{
+  "summary": {
+    "ticker": "LUMN",
+    "cik": 18926,
+    "name": "LUMEN TECHNOLOGIES, INC.",
+    "window": [
+      "2024-06-03",
+      "2025-10-31"
+    ],
+    "price_source": "yahoo",
+    "window_return": 6.968992,
+    "window_low": [
+      "2024-06-25",
+      0.99
+    ],
+    "window_peak": [
+      "2025-10-29",
+      11.0
+    ],
+    "signals": {
+      "universe:in_universe": {
+        "kind": "live",
+        "first": "2024-06-03",
+        "days_on": 356,
+        "episodes": [
+          [
+            "2024-06-03",
+            "2025-10-31"
+          ]
+        ],
+        "close_at_first": 1.29,
+        "next_open": 1.29,
+        "return_to_window_end": 6.968992,
+        "forward": {
+          "3m": 2.651163,
+          "6m": 4.418605,
+          "12m": 2.069768
+        },
+        "note": ""
+      },
+      "proposed:insider_buying": {
+        "kind": "proposed",
+        "first": "2024-06-03",
+        "days_on": 85,
+        "episodes": [
+          [
+            "2024-06-03",
+            "2024-07-31"
+          ],
+          [
+            "2025-08-07",
+            "2025-10-13"
+          ]
+        ],
+        "close_at_first": 1.29,
+        "next_open": 1.29,
+        "return_to_window_end": 6.968992,
+        "forward": {
+          "3m": 2.651163,
+          "6m": 4.418605,
+          "12m": 2.069768
+        },
+        "note": "Johnson Kathleen E: $959.9k"
+      },
+      "forced_selling:post_earnings_drop": {
+        "kind": "live",
+        "first": "2024-08-05",
+        "days_on": 6,
+        "episodes": [
+          [
+            "2024-08-05",
+            "2024-08-07"
+          ],
+          [
+            "2025-08-01",
+            "2025-08-05"
+          ]
+        ],
+        "close_at_first": 2.59,
+        "next_open": 3.98,
+        "return_to_window_end": 2.969112,
+        "forward": {
+          "3m": 1.702703,
+          "6m": 0.918919,
+          "12m": 0.428571
+        },
+        "note": "-16% on 2024-08-05"
+      },
+      "proposed:simplification_event": {
+        "kind": "proposed",
+        "first": "2024-08-06",
+        "days_on": 9,
+        "episodes": [
+          [
+            "2024-08-06",
+            "2024-08-06"
+          ],
+          [
+            "2024-09-24",
+            "2024-09-24"
+          ],
+          [
+            "2024-11-05",
+            "2024-11-05"
+          ],
+          [
+            "2025-02-20",
+            "2025-02-20"
+          ],
+          [
+            "2025-04-02",
+            "2025-04-02"
+          ],
+          [
+            "2025-05-01",
+            "2025-05-01"
+          ],
+          [
+            "2025-06-30",
+            "2025-06-30"
+          ],
+          [
+            "2025-08-18",
+            "2025-08-18"
+          ],
+          [
+            "2025-09-29",
+            "2025-09-29"
+          ]
+        ],
+        "close_at_first": 5.0,
+        "next_open": 7.22,
+        "return_to_window_end": 1.056,
+        "forward": {
+          "3m": 0.496,
+          "6m": 0.002,
+          "12m": -0.248
+        },
+        "note": "10-Q https://www.sec.gov/Archives/edgar/data/18926/000001892624000094/lumn-20240630.htm"
+      },
+      "proposed:earnings_reversal": {
+        "kind": "proposed",
+        "first": "2024-08-07",
+        "days_on": 1,
+        "episodes": [
+          [
+            "2024-08-07",
+            "2024-08-07"
+          ]
+        ],
+        "close_at_first": 6.63,
+        "next_open": 6.37,
+        "return_to_window_end": 0.550528,
+        "forward": {
+          "3m": 0.147813,
+          "6m": -0.247361,
+          "12m": -0.435897
+        },
+        "note": "156% around the 2024-08-06 release, from 81% below the high"
+      },
+      "forced_selling:sharp_drop": {
+        "kind": "live",
+        "first": "2024-08-08",
+        "days_on": 8,
+        "episodes": [
+          [
+            "2024-08-08",
+            "2024-08-14"
+          ],
+          [
+            "2025-01-27",
+            "2025-01-29"
+          ]
+        ],
+        "close_at_first": 5.38,
+        "next_open": 5.25,
+        "return_to_window_end": 0.910781,
+        "forward": {
+          "3m": 0.67658,
+          "6m": -0.074349,
+          "12m": -0.265799
+        },
+        "note": "-19% on 2024-08-08"
+      },
+      "events:liquidation": {
+        "kind": "live",
+        "first": "2024-09-24",
+        "days_on": 5,
+        "episodes": [
+          [
+            "2024-09-24",
+            "2024-09-24"
+          ],
+          [
+            "2025-04-02",
+            "2025-04-02"
+          ],
+          [
+            "2025-06-30",
+            "2025-06-30"
+          ],
+          [
+            "2025-08-18",
+            "2025-08-18"
+          ],
+          [
+            "2025-09-29",
+            "2025-09-29"
+          ]
+        ],
+        "close_at_first": 7.19,
+        "next_open": 7.09,
+        "return_to_window_end": 0.429764,
+        "forward": {
+          "3m": -0.187761,
+          "6m": -0.429764,
+          "12m": -0.176634
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312524224881/d898101dex42.htm"
+      }
+    }
+  },
+  "signals": {
+    "universe:in_universe": {
+      "key": "universe:in_universe",
+      "kind": "live",
+      "description": "Passes the size/liquidity floor (market cap and 20-day $ volume)",
+      "days": [
+        "2024-06-03",
+        "2024-06-04",
+        "2024-06-05",
+        "2024-06-06",
+        "2024-06-07",
+        "2024-06-10",
+        "2024-06-11",
+        "2024-06-12",
+        "2024-06-13",
+        "2024-06-14",
+        "2024-06-17",
+        "2024-06-18",
+        "2024-06-20",
+        "2024-06-21",
+        "2024-06-24",
+        "2024-06-25",
+        "2024-06-26",
+        "2024-06-27",
+        "2024-06-28",
+        "2024-07-01",
+        "2024-07-02",
+        "2024-07-03",
+        "2024-07-05",
+        "2024-07-08",
+        "2024-07-09",
+        "2024-07-10",
+        "2024-07-11",
+        "2024-07-12",
+        "2024-07-15",
+        "2024-07-16",
+        "2024-07-17",
+        "2024-07-18",
+        "2024-07-19",
+        "2024-07-22",
+        "2024-07-23",
+        "2024-07-24",
+        "2024-07-25",
+        "2024-07-26",
+        "2024-07-29",
+        "2024-07-30",
+        "2024-07-31",
+        "2024-08-01",
+        "2024-08-02",
+        "2024-08-05",
+        "2024-08-06",
+        "2024-08-07",
+        "2024-08-08",
+        "2024-08-09",
+        "2024-08-12",
+        "2024-08-13",
+        "2024-08-14",
+        "2024-08-15",
+        "2024-08-16",
+        "2024-08-19",
+        "2024-08-20",
+        "2024-08-21",
+        "2024-08-22",
+        "2024-08-23",
+        "2024-08-26",
+        "2024-08-27",
+        "2024-08-28",
+        "2024-08-29",
+        "2024-08-30",
+        "2024-09-03",
+        "2024-09-04",
+        "2024-09-05",
+        "2024-09-06",
+        "2024-09-09",
+        "2024-09-10",
+        "2024-09-11",
+        "2024-09-12",
+        "2024-09-13",
+        "2024-09-16",
+        "2024-09-17",
+        "2024-09-18",
+        "2024-09-19",
+        "2024-09-20",
+        "2024-09-23",
+        "2024-09-24",
+        "2024-09-25",
+        "2024-09-26",
+        "2024-09-27",
+        "2024-09-30",
+        "2024-10-01",
+        "2024-10-02",
+        "2024-10-03",
+        "2024-10-04",
+        "2024-10-07",
+        "2024-10-08",
+        "2024-10-09",
+        "2024-10-10",
+        "2024-10-11",
+        "2024-10-14",
+        "2024-10-15",
+        "2024-10-16",
+        "2024-10-17",
+        "2024-10-18",
+        "2024-10-21",
+        "2024-10-22",
+        "2024-10-23",
+        "2024-10-24",
+        "2024-10-25",
+        "2024-10-28",
+        "2024-10-29",
+        "2024-10-30",
+        "2024-10-31",
+        "2024-11-01",
+        "2024-11-04",
+        "2024-11-05",
+        "2024-11-06",
+        "2024-11-07",
+        "2024-11-08",
+        "2024-11-11",
+        "2024-11-12",
+        "2024-11-13",
+        "2024-11-14",
+        "2024-11-15",
+        "2024-11-18",
+        "2024-11-19",
+        "2024-11-20",
+        "2024-11-21",
+        "2024-11-22",
+        "2024-11-25",
+        "2024-11-26",
+        "2024-11-27",
+        "2024-11-29",
+        "2024-12-02",
+        "2024-12-03",
+        "2024-12-04",
+        "2024-12-05",
+        "2024-12-06",
+        "2024-12-09",
+        "2024-12-10",
+        "2024-12-11",
+        "2024-12-12",
+        "2024-12-13",
+        "2024-12-16",
+        "2024-12-17",
+        "2024-12-18",
+        "2024-12-19",
+        "2024-12-20",
+        "2024-12-23",
+        "2024-12-24",
+        "2024-12-26",
+        "2024-12-27",
+        "2024-12-30",
+        "2024-12-31",
+        "2025-01-02",
+        "2025-01-03",
+        "2025-01-06",
+        "2025-01-07",
+        "2025-01-08",
+        "2025-01-10",
+        "2025-01-13",
+        "2025-01-14",
+        "2025-01-15",
+        "2025-01-16",
+        "2025-01-17",
+        "2025-01-21",
+        "2025-01-22",
+        "2025-01-23",
+        "2025-01-24",
+        "2025-01-27",
+        "2025-01-28",
+        "2025-01-29",
+        "2025-01-30",
+        "2025-01-31",
+        "2025-02-03",
+        "2025-02-04",
+        "2025-02-05",
+        "2025-02-06",
+        "2025-02-07",
+        "2025-02-10",
+        "2025-02-11",
+        "2025-02-12",
+        "2025-02-13",
+        "2025-02-14",
+        "2025-02-18",
+        "2025-02-19",
+        "2025-02-20",
+        "2025-02-21",
+        "2025-02-24",
+        "2025-02-25",
+        "2025-02-26",
+        "2025-02-27",
+        "2025-02-28",
+        "2025-03-03",
+        "2025-03-04",
+        "2025-03-05",
+        "2025-03-06",
+        "2025-03-07",
+        "2025-03-10",
+        "2025-03-11",
+        "2025-03-12",
+        "2025-03-13",
+        "2025-03-14",
+        "2025-03-17",
+        "2025-03-18",
+        "2025-03-19",
+        "2025-03-20",
+        "2025-03-21",
+        "2025-03-24",
+        "2025-03-25",
+        "2025-03-26",
+        "2025-03-27",
+        "2025-03-28",
+        "2025-03-31",
+        "2025-04-01",
+        "2025-04-02",
+        "2025-04-03",
+        "2025-04-04",
+        "2025-04-07",
+        "2025-04-08",
+        "2025-04-09",
+        "2025-04-10",
+        "2025-04-11",
+        "2025-04-14",
+        "2025-04-15",
+        "2025-04-16",
+        "2025-04-17",
+        "2025-04-21",
+        "2025-04-22",
+        "2025-04-23",
+        "2025-04-24",
+        "2025-04-25",
+        "2025-04-28",
+        "2025-04-29",
+        "2025-04-30",
+        "2025-05-01",
+        "2025-05-02",
+        "2025-05-05",
+        "2025-05-06",
+        "2025-05-07",
+        "2025-05-08",
+        "2025-05-09",
+        "2025-05-12",
+        "2025-05-13",
+        "2025-05-14",
+        "2025-05-15",
+        "2025-05-16",
+        "2025-05-19",
+        "2025-05-20",
+        "2025-05-21",
+        "2025-05-22",
+        "2025-05-23",
+        "2025-05-27",
+        "2025-05-28",
+        "2025-05-29",
+        "2025-05-30",
+        "2025-06-02",
+        "2025-06-03",
+        "2025-06-04",
+        "2025-06-05",
+        "2025-06-06",
+        "2025-06-09",
+        "2025-06-10",
+        "2025-06-11",
+        "2025-06-12",
+        "2025-06-13",
+        "2025-06-16",
+        "2025-06-17",
+        "2025-06-18",
+        "2025-06-20",
+        "2025-06-23",
+        "2025-06-24",
+        "2025-06-25",
+        "2025-06-26",
+        "2025-06-27",
+        "2025-06-30",
+        "2025-07-01",
+        "2025-07-02",
+        "2025-07-03",
+        "2025-07-07",
+        "2025-07-08",
+        "2025-07-09",
+        "2025-07-10",
+        "2025-07-11",
+        "2025-07-14",
+        "2025-07-15",
+        "2025-07-16",
+        "2025-07-17",
+        "2025-07-18",
+        "2025-07-21",
+        "2025-07-22",
+        "2025-07-23",
+        "2025-07-24",
+        "2025-07-25",
+        "2025-07-28",
+        "2025-07-29",
+        "2025-07-30",
+        "2025-07-31",
+        "2025-08-01",
+        "2025-08-04",
+        "2025-08-05",
+        "2025-08-06",
+        "2025-08-07",
+        "2025-08-08",
+        "2025-08-11",
+        "2025-08-12",
+        "2025-08-13",
+        "2025-08-14",
+        "2025-08-15",
+        "2025-08-18",
+        "2025-08-19",
+        "2025-08-20",
+        "2025-08-21",
+        "2025-08-22",
+        "2025-08-25",
+        "2025-08-26",
+        "2025-08-27",
+        "2025-08-28",
+        "2025-08-29",
+        "2025-09-02",
+        "2025-09-03",
+        "2025-09-04",
+        "2025-09-05",
+        "2025-09-08",
+        "2025-09-09",
+        "2025-09-10",
+        "2025-09-11",
+        "2025-09-12",
+        "2025-09-15",
+        "2025-09-16",
+        "2025-09-17",
+        "2025-09-18",
+        "2025-09-19",
+        "2025-09-22",
+        "2025-09-23",
+        "2025-09-24",
+        "2025-09-25",
+        "2025-09-26",
+        "2025-09-29",
+        "2025-09-30",
+        "2025-10-01",
+        "2025-10-02",
+        "2025-10-03",
+        "2025-10-06",
+        "2025-10-07",
+        "2025-10-08",
+        "2025-10-09",
+        "2025-10-10",
+        "2025-10-13",
+        "2025-10-14",
+        "2025-10-15",
+        "2025-10-16",
+        "2025-10-17",
+        "2025-10-20",
+        "2025-10-21",
+        "2025-10-22",
+        "2025-10-23",
+        "2025-10-24",
+        "2025-10-27",
+        "2025-10-28",
+        "2025-10-29",
+        "2025-10-30",
+        "2025-10-31"
+      ],
+      "notes": {}
+    },
+    "proposed:insider_buying": {
+      "key": "proposed:insider_buying",
+      "kind": "proposed",
+      "description": "Open-market insider buys (>= 2 people or >= $100.0k by one) in 90 days while >= 50% below the 1260-day high",
+      "days": [
+        "2024-06-03",
+        "2024-06-04",
+        "2024-06-05",
+        "2024-06-06",
+        "2024-06-07",
+        "2024-06-10",
+        "2024-06-11",
+        "2024-06-12",
+        "2024-06-13",
+        "2024-06-14",
+        "2024-06-17",
+        "2024-06-18",
+        "2024-06-20",
+        "2024-06-21",
+        "2024-06-24",
+        "2024-06-25",
+        "2024-06-26",
+        "2024-06-27",
+        "2024-06-28",
+        "2024-07-01",
+        "2024-07-02",
+        "2024-07-03",
+        "2024-07-05",
+        "2024-07-08",
+        "2024-07-09",
+        "2024-07-10",
+        "2024-07-11",
+        "2024-07-12",
+        "2024-07-15",
+        "2024-07-16",
+        "2024-07-17",
+        "2024-07-18",
+        "2024-07-19",
+        "2024-07-22",
+        "2024-07-23",
+        "2024-07-24",
+        "2024-07-25",
+        "2024-07-26",
+        "2024-07-29",
+        "2024-07-30",
+        "2024-07-31",
+        "2025-08-07",
+        "2025-08-08",
+        "2025-08-11",
+        "2025-08-12",
+        "2025-08-13",
+        "2025-08-14",
+        "2025-08-15",
+        "2025-08-18",
+        "2025-08-19",
+        "2025-08-20",
+        "2025-08-21",
+        "2025-08-22",
+        "2025-08-25",
+        "2025-08-26",
+        "2025-08-27",
+        "2025-08-28",
+        "2025-08-29",
+        "2025-09-02",
+        "2025-09-03",
+        "2025-09-04",
+        "2025-09-05",
+        "2025-09-08",
+        "2025-09-09",
+        "2025-09-10",
+        "2025-09-11",
+        "2025-09-12",
+        "2025-09-15",
+        "2025-09-16",
+        "2025-09-17",
+        "2025-09-18",
+        "2025-09-19",
+        "2025-09-22",
+        "2025-09-23",
+        "2025-09-24",
+        "2025-09-25",
+        "2025-09-26",
+        "2025-09-29",
+        "2025-09-30",
+        "2025-10-01",
+        "2025-10-02",
+        "2025-10-03",
+        "2025-10-09",
+        "2025-10-10",
+        "2025-10-13"
+      ],
+      "notes": {
+        "2024-06-03": "Johnson Kathleen E: $959.9k",
+        "2024-06-04": "Johnson Kathleen E: $959.9k",
+        "2024-06-05": "Johnson Kathleen E: $959.9k",
+        "2024-06-06": "Johnson Kathleen E: $959.9k",
+        "2024-06-07": "Johnson Kathleen E: $959.9k",
+        "2024-06-10": "Johnson Kathleen E: $959.9k",
+        "2024-06-11": "Johnson Kathleen E: $959.9k",
+        "2024-06-12": "Johnson Kathleen E: $959.9k",
+        "2024-06-13": "Johnson Kathleen E: $959.9k",
+        "2024-06-14": "Johnson Kathleen E: $959.9k",
+        "2024-06-17": "Johnson Kathleen E: $959.9k",
+        "2024-06-18": "Johnson Kathleen E: $959.9k",
+        "2024-06-20": "Johnson Kathleen E: $959.9k",
+        "2024-06-21": "Johnson Kathleen E: $959.9k",
+        "2024-06-24": "Johnson Kathleen E: $959.9k",
+        "2024-06-25": "Johnson Kathleen E: $959.9k",
+        "2024-06-26": "Johnson Kathleen E: $959.9k",
+        "2024-06-27": "Johnson Kathleen E: $959.9k",
+        "2024-06-28": "Johnson Kathleen E: $959.9k",
+        "2024-07-01": "Johnson Kathleen E: $959.9k",
+        "2024-07-02": "Johnson Kathleen E: $959.9k",
+        "2024-07-03": "Johnson Kathleen E: $959.9k",
+        "2024-07-05": "Johnson Kathleen E: $959.9k",
+        "2024-07-08": "Johnson Kathleen E: $959.9k",
+        "2024-07-09": "Johnson Kathleen E: $959.9k",
+        "2024-07-10": "Johnson Kathleen E: $959.9k",
+        "2024-07-11": "Johnson Kathleen E: $959.9k",
+        "2024-07-12": "Johnson Kathleen E: $959.9k",
+        "2024-07-15": "Johnson Kathleen E: $959.9k",
+        "2024-07-16": "Johnson Kathleen E: $959.9k",
+        "2024-07-17": "Johnson Kathleen E: $959.9k",
+        "2024-07-18": "Johnson Kathleen E: $959.9k",
+        "2024-07-19": "Johnson Kathleen E: $959.9k",
+        "2024-07-22": "Johnson Kathleen E: $959.9k",
+        "2024-07-23": "Johnson Kathleen E: $959.9k",
+        "2024-07-24": "Johnson Kathleen E: $959.9k",
+        "2024-07-25": "Johnson Kathleen E: $959.9k",
+        "2024-07-26": "Johnson Kathleen E: $959.9k",
+        "2024-07-29": "Johnson Kathleen E: $959.9k",
+        "2024-07-30": "Johnson Kathleen E: $959.9k",
+        "2024-07-31": "Johnson Kathleen E: $959.9k",
+        "2025-08-07": "Johnson Kathleen E: $501.8k",
+        "2025-08-08": "Johnson Kathleen E: $501.8k",
+        "2025-08-11": "Johnson Kathleen E: $501.8k",
+        "2025-08-12": "Johnson Kathleen E: $501.8k",
+        "2025-08-13": "Johnson Kathleen E: $501.8k",
+        "2025-08-14": "Johnson Kathleen E: $501.8k",
+        "2025-08-15": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-18": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-19": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-20": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-21": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-22": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-25": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-26": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-27": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-28": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-08-29": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-02": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-03": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-04": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-05": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-08": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-09": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-10": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-11": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-12": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-15": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-16": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-17": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-18": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-19": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-22": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-23": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-24": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-25": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-26": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-29": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-09-30": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-10-01": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-10-02": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-10-03": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-10-09": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-10-10": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k",
+        "2025-10-13": "Johnson Kathleen E: $501.8k; Stansbury Christopher: $255.2k"
+      }
+    },
+    "forced_selling:post_earnings_drop": {
+      "key": "forced_selling:post_earnings_drop",
+      "kind": "live",
+      "description": "Live sharp-drop screen",
+      "days": [
+        "2024-08-05",
+        "2024-08-06",
+        "2024-08-07",
+        "2025-08-01",
+        "2025-08-04",
+        "2025-08-05"
+      ],
+      "notes": {
+        "2024-08-05": "-16% on 2024-08-05",
+        "2024-08-06": "-16% on 2024-08-05",
+        "2024-08-07": "-16% on 2024-08-05",
+        "2025-08-01": "-17% on 2025-08-01",
+        "2025-08-04": "-17% on 2025-08-01",
+        "2025-08-05": "-17% on 2025-08-01"
+      }
+    },
+    "proposed:earnings_reversal": {
+      "key": "proposed:earnings_reversal",
+      "kind": "proposed",
+      "description": "Two-session move >= 15% around an earnings release while >= 50% below the 1260-day high",
+      "days": [
+        "2024-08-07"
+      ],
+      "notes": {
+        "2024-08-07": "156% around the 2024-08-06 release, from 81% below the high"
+      }
+    },
+    "forced_selling:sharp_drop": {
+      "key": "forced_selling:sharp_drop",
+      "kind": "live",
+      "description": "Live sharp-drop screen",
+      "days": [
+        "2024-08-08",
+        "2024-08-09",
+        "2024-08-12",
+        "2024-08-13",
+        "2024-08-14",
+        "2025-01-27",
+        "2025-01-28",
+        "2025-01-29"
+      ],
+      "notes": {
+        "2024-08-08": "-19% on 2024-08-08",
+        "2024-08-09": "-19% on 2024-08-08",
+        "2024-08-12": "-19% on 2024-08-08",
+        "2024-08-13": "-17% on 2024-08-12",
+        "2024-08-14": "-17% on 2024-08-12",
+        "2025-01-27": "-16% on 2025-01-27",
+        "2025-01-28": "-16% on 2025-01-27",
+        "2025-01-29": "-16% on 2025-01-27"
+      }
+    },
+    "proposed:simplification_event": {
+      "key": "proposed:simplification_event",
+      "kind": "proposed",
+      "description": "EDGAR filing matched \"discontinued operations\"",
+      "days": [
+        "2024-08-06",
+        "2024-09-24",
+        "2024-11-05",
+        "2025-02-20",
+        "2025-04-02",
+        "2025-05-01",
+        "2025-06-30",
+        "2025-08-18",
+        "2025-09-29"
+      ],
+      "notes": {
+        "2024-08-06": "10-Q https://www.sec.gov/Archives/edgar/data/18926/000001892624000094/lumn-20240630.htm",
+        "2024-09-24": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312524224881/d898101dex42.htm",
+        "2024-11-05": "10-Q https://www.sec.gov/Archives/edgar/data/18926/000001892624000111/lumn-20240930.htm",
+        "2025-02-20": "10-K https://www.sec.gov/Archives/edgar/data/18926/000001892625000010/lumn-20241231.htm",
+        "2025-04-02": "8-K https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm",
+        "2025-05-01": "10-Q https://www.sec.gov/Archives/edgar/data/18926/000001892625000049/exhibit101level3-firstam.htm",
+        "2025-06-30": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525152683/d92068dex41.htm",
+        "2025-08-18": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525182730/d905181dex41.htm",
+        "2025-09-29": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525223206/d47306dex101.htm"
+      }
+    },
+    "events:liquidation": {
+      "key": "events:liquidation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"plan of liquidation\"",
+      "days": [
+        "2024-09-24",
+        "2025-04-02",
+        "2025-06-30",
+        "2025-08-18",
+        "2025-09-29"
+      ],
+      "notes": {
+        "2024-09-24": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312524224881/d898101dex42.htm",
+        "2025-04-02": "8-K https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm",
+        "2025-06-30": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525152683/d92068dex41.htm",
+        "2025-08-18": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525182730/d905181dex41.htm",
+        "2025-09-29": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525223206/d47306dex101.htm"
+      }
+    }
+  },
+  "monthly": [
+    {
+      "date": "2024-06-03",
+      "close": 1.29,
+      "market_cap": 1309396105.869458,
+      "dollar_vol_20d": 9620593.319786,
+      "in_universe": true,
+      "drawdown_1y": 0.429204,
+      "on": [
+        "proposed:insider_buying",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2024-07-01",
+      "close": 1.11,
+      "market_cap": 1126689720.330203,
+      "dollar_vol_20d": 9586652.044296,
+      "in_universe": true,
+      "drawdown_1y": 0.50885,
+      "on": [
+        "proposed:insider_buying",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2024-08-01",
+      "close": 3.32,
+      "market_cap": 3369918691.959052,
+      "dollar_vol_20d": 16789537.451315,
+      "in_universe": true,
+      "drawdown_1y": 0.0,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2024-09-03",
+      "close": 4.71,
+      "market_cap": 4789175393.128225,
+      "dollar_vol_20d": 198104116.66925,
+      "in_universe": true,
+      "drawdown_1y": 0.289593,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2024-10-01",
+      "close": 6.71,
+      "market_cap": 6822795501.128225,
+      "dollar_vol_20d": 111874077.532601,
+      "in_universe": true,
+      "drawdown_1y": 0.078297,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2024-11-01",
+      "close": 7.0,
+      "market_cap": 7117670378.0,
+      "dollar_vol_20d": 72574313.50832,
+      "in_universe": true,
+      "drawdown_1y": 0.038462,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2024-12-02",
+      "close": 6.99,
+      "market_cap": 7093537367.26791,
+      "dollar_vol_20d": 116294415.110493,
+      "in_universe": true,
+      "drawdown_1y": 0.309289,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-01-02",
+      "close": 5.61,
+      "market_cap": 5693096835.552052,
+      "dollar_vol_20d": 67968348.441696,
+      "in_universe": true,
+      "drawdown_1y": 0.445652,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-02-03",
+      "close": 4.87,
+      "market_cap": 4942135521.883955,
+      "dollar_vol_20d": 54161635.883164,
+      "in_universe": true,
+      "drawdown_1y": 0.518775,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-03-03",
+      "close": 4.79,
+      "market_cap": 4856098843.036624,
+      "dollar_vol_20d": 54041678.886008,
+      "in_universe": true,
+      "drawdown_1y": 0.52668,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-04-01",
+      "close": 3.84,
+      "market_cap": 3892989413.144904,
+      "dollar_vol_20d": 61882953.581071,
+      "in_universe": true,
+      "drawdown_1y": 0.620553,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-05-01",
+      "close": 3.52,
+      "market_cap": 3611195323.792362,
+      "dollar_vol_20d": 33357121.831906,
+      "in_universe": true,
+      "drawdown_1y": 0.652174,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-06-02",
+      "close": 3.85,
+      "market_cap": 3949744808.961811,
+      "dollar_vol_20d": 41355148.628926,
+      "in_universe": true,
+      "drawdown_1y": 0.619565,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-07-01",
+      "close": 4.51,
+      "market_cap": 4626844268.491653,
+      "dollar_vol_20d": 45467123.778725,
+      "in_universe": true,
+      "drawdown_1y": 0.554348,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-08-01",
+      "close": 3.71,
+      "market_cap": 3806982811.534169,
+      "dollar_vol_20d": 39123278.51696,
+      "in_universe": true,
+      "drawdown_1y": 0.633399,
+      "on": [
+        "forced_selling:post_earnings_drop",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-09-02",
+      "close": 4.79,
+      "market_cap": 4915214914.965831,
+      "dollar_vol_20d": 50016470.835996,
+      "in_universe": true,
+      "drawdown_1y": 0.52668,
+      "on": [
+        "proposed:insider_buying",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2025-10-01",
+      "close": 6.07,
+      "market_cap": 6228675493.778761,
+      "dollar_vol_20d": 95014354.049635,
+      "in_universe": true,
+      "drawdown_1y": 0.400198,
+      "on": [
+        "proposed:insider_buying",
+        "universe:in_universe"
+      ]
+    }
+  ],
+  "earnings_dates": [
+    "2023-05-02",
+    "2023-08-01",
+    "2023-10-31",
+    "2024-02-06",
+    "2024-04-30",
+    "2024-08-06",
+    "2024-11-05",
+    "2025-02-04",
+    "2025-05-01",
+    "2025-07-31",
+    "2025-10-30",
+    "2026-02-03",
+    "2026-05-05",
+    "2026-08-04",
+    "2026-11-04"
+  ],
+  "insider_buys": [
+    {
+      "date": "2024-02-09",
+      "code": "P",
+      "shares": 30000.0,
+      "price": 1.5,
+      "value": 45000.0,
+      "owned_after": 183038.0,
+      "insider": "Fowler James",
+      "role": "director",
+      "filed": "2024-02-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000010/wk-form4_1707777582.xml"
+    },
+    {
+      "date": "2024-02-13",
+      "code": "P",
+      "shares": 2500.0,
+      "price": 1.615,
+      "value": 4037.5,
+      "owned_after": 185538.0,
+      "insider": "Fowler James",
+      "role": "director",
+      "filed": "2024-02-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000012/wk-form4_1707947135.xml"
+    },
+    {
+      "date": "2024-02-13",
+      "code": "P",
+      "shares": 31000.0,
+      "price": 1.69,
+      "value": 52390.0,
+      "owned_after": 216538.0,
+      "insider": "Fowler James",
+      "role": "director",
+      "filed": "2024-02-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000012/wk-form4_1707947135.xml"
+    },
+    {
+      "date": "2024-02-26",
+      "code": "P",
+      "shares": 50000.0,
+      "price": 1.466,
+      "value": 73300.0,
+      "owned_after": 272019.0,
+      "insider": "GLENN T MICHAEL",
+      "role": "director",
+      "filed": "2024-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000022/wk-form4_1709070742.xml"
+    },
+    {
+      "date": "2024-03-01",
+      "code": "P",
+      "shares": 30000.0,
+      "price": 1.5999,
+      "value": 47997.0,
+      "owned_after": 30000.0,
+      "insider": "SIEGEL LAURIE",
+      "role": "director",
+      "filed": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000024/wk-form4_1709676790.xml"
+    },
+    {
+      "date": "2024-05-02",
+      "code": "P",
+      "shares": 750000.0,
+      "price": 1.2798,
+      "value": 959850.0,
+      "owned_after": 7756290.0,
+      "insider": "Johnson Kathleen E",
+      "role": "director, President & CEO",
+      "filed": "2024-05-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000056/wk-form4_1714738669.xml"
+    },
+    {
+      "date": "2024-09-03",
+      "code": "P",
+      "shares": 10000.0,
+      "price": 4.699,
+      "value": 46990.0,
+      "owned_after": 384056.0,
+      "insider": "Fowler James",
+      "role": "director",
+      "filed": "2024-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000096/wk-form4_1725401782.xml"
+    },
+    {
+      "date": "2025-08-05",
+      "code": "P",
+      "shares": 135870.0,
+      "price": 3.6931,
+      "value": 501781.497,
+      "owned_after": 9616947.0,
+      "insider": "Johnson Kathleen E",
+      "role": "director, President & CEO",
+      "filed": "2025-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000095/wk-form4_1754598242.xml"
+    },
+    {
+      "date": "2025-08-14",
+      "code": "P",
+      "shares": 18000.0,
+      "price": 4.2906,
+      "value": 77230.8,
+      "owned_after": 518000.0,
+      "insider": "Stansbury Christopher",
+      "role": "EVP and CFO",
+      "filed": "2025-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000099/wk-form4_1755296056.xml"
+    },
+    {
+      "date": "2025-08-14",
+      "code": "P",
+      "shares": 12000.0,
+      "price": 4.2906,
+      "value": 51487.2,
+      "owned_after": 12000.0,
+      "insider": "Stansbury Christopher",
+      "role": "EVP and CFO",
+      "filed": "2025-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000099/wk-form4_1755296056.xml"
+    },
+    {
+      "date": "2025-08-15",
+      "code": "P",
+      "shares": 17000.0,
+      "price": 4.4387,
+      "value": 75457.9,
+      "owned_after": 535000.0,
+      "insider": "Stansbury Christopher",
+      "role": "EVP and CFO",
+      "filed": "2025-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000099/wk-form4_1755296056.xml"
+    },
+    {
+      "date": "2025-08-15",
+      "code": "P",
+      "shares": 11500.0,
+      "price": 4.4387,
+      "value": 51045.05,
+      "owned_after": 23500.0,
+      "insider": "Stansbury Christopher",
+      "role": "EVP and CFO",
+      "filed": "2025-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000099/wk-form4_1755296056.xml"
+    }
+  ],
+  "event_hits": [
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-01-25",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524014926/d717359dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-01-25",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524014926/d717359dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-02-22",
+      "form": "10-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000016/lumn-20231231.htm"
+    },
+    {
+      "signal": "events:merger_agreement",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"Agreement and Plan of Merger\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex104.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex102.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex422.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex424.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex426.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex420.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex48.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex418.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex416.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex414.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex105.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex104.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex104.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex102.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex105.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex103.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex422.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex424.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex426.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex420.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex45.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex48.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex43.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex418.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex416.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex414.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-04-30",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000054/lumn-20240331.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-08-06",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000094/lumn-20240630.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2024-09-24",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524224881/d898101dex42.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-09-24",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524224881/d898101dex42.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-09-24",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524224881/d898101dex41.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-11-05",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892624000111/lumn-20240930.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-02-20",
+      "form": "10-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000010/lumn-20241231.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-02-20",
+      "form": "10-K",
+      "query": "\"sale of substantially all\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000010/lumn202410-kexhibit1012.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2025-04-02",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-04-02",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-05-01",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000049/exhibit101level3-firstam.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2025-06-30",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525152683/d92068dex41.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-06-30",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525152683/d92068dex41.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2025-08-18",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525182730/d905181dex41.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-08-18",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525182730/d905181dex41.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2025-09-29",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525223206/d47306dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-09-29",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525223206/d47306dex101.htm"
+    }
+  ],
+  "not_replayable": {
+    "growth:forward_cheap": "needs consensus estimates as they stood on each day (no free history)",
+    "growth:revision_momentum": "needs the consensus revision history (no free history)",
+    "value:insider overlay": "the live insider feed (CEO/CFO buys) has no history; the replay's proposed insider rule uses EDGAR Form 4s instead",
+    "vol, earnings_move, futures, kalshi": "need historical option chains or markets not stored",
+    "funds, dual_class": "need NAV or pair data not relevant to single-company cases"
+  },
+  "params": {
+    "inflection_min_ey": 0.15,
+    "inflection_multiple": 2.0,
+    "inflection_fresh_days": 120,
+    "reversal_jump": 0.15,
+    "reversal_dd": 0.5,
+    "reversal_dd_days": 1260,
+    "insider_window": 90,
+    "insider_min_people": 2,
+    "insider_min_usd": 100000.0,
+    "insider_dd": 0.5,
+    "insider_dd_days": 1260
+  }
+}
