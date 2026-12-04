@@ -8,7 +8,7 @@
       "2022-03-31"
     ],
     "price_source": "yahoo",
-    "window_return": 17.725196,
+    "window_return": 17.725191,
     "window_low": [
       "2020-11-10",
       0.831
@@ -30,11 +30,11 @@
         ],
         "close_at_first": 1.31,
         "next_open": 1.34,
-        "return_to_window_end": 17.305974,
+        "return_to_window_end": 17.305969,
         "forward": {
           "3m": 2.246268,
           "6m": 2.537313,
-          "12m": 7.589554
+          "12m": 7.589551
         },
         "note": ""
       },
@@ -98,10 +98,10 @@
         ],
         "close_at_first": 1.08,
         "next_open": 1.08,
-        "return_to_window_end": 21.712965,
+        "return_to_window_end": 21.712964,
         "forward": {
           "3m": 2.361111,
-          "6m": 5.185185,
+          "6m": 5.185186,
           "12m": 9.935186
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm"
@@ -130,11 +130,11 @@
         ],
         "close_at_first": 1.35,
         "next_open": 1.46,
-        "return_to_window_end": 15.801374,
+        "return_to_window_end": 15.801371,
         "forward": {
           "3m": 1.856165,
-          "6m": 4.143837,
-          "12m": 5.821917
+          "6m": 4.143835,
+          "12m": 5.821919
         },
         "note": "-17% on 2020-11-30"
       },
@@ -154,7 +154,7 @@
         ],
         "close_at_first": 12.35,
         "next_open": 11.95,
-        "return_to_window_end": 1.05272,
+        "return_to_window_end": 1.052719,
         "forward": {
           "3m": -0.05523,
           "6m": 0.091213,
@@ -182,7 +182,7 @@
         ],
         "close_at_first": 14.72,
         "next_open": 13.66,
-        "return_to_window_end": 0.795755,
+        "return_to_window_end": 0.795754,
         "forward": {
           "3m": -0.285505,
           "6m": 0.601757,
@@ -202,9 +202,9 @@
         ],
         "close_at_first": 15.9,
         "next_open": 15.73,
-        "return_to_window_end": 0.559441,
+        "return_to_window_end": 0.55944,
         "forward": {
-          "3m": -0.206611,
+          "3m": -0.206612,
           "6m": 0.983471,
           "12m": 0.545455
         },
@@ -245,7 +245,7 @@
         "return_to_window_end": 0.422029,
         "forward": {
           "3m": 0.24058,
-          "6m": 0.57913,
+          "6m": 0.579131,
           "12m": 0.518261
         },
         "note": "turnaround inflection: op margin -60% -> 13%, 61% below 5y high"
@@ -265,7 +265,7 @@
         "return_to_window_end": 0.422029,
         "forward": {
           "3m": 0.24058,
-          "6m": 0.57913,
+          "6m": 0.579131,
           "12m": 0.518261
         },
         "note": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1"
@@ -1776,7 +1776,7 @@
         "6m": {
           "n": 35,
           "median": -0.054532,
-          "mean": -0.060941,
+          "mean": -0.060942,
           "hit_rate": 0.342857,
           "beat_spy": 0.457143
         },
@@ -1806,7 +1806,7 @@
         },
         "12m": {
           "n": 30,
-          "median": 0.042716,
+          "median": 0.042717,
           "mean": 0.030807,
           "hit_rate": 0.533333,
           "beat_spy": 0.633333
@@ -2096,9 +2096,9 @@
           "earnings_yield": 0.278757,
           "dollar_vol_20d": 1120217.023516,
           "in_universe": true,
-          "3m": -0.015227,
-          "6m": -0.002939,
-          "12m": 0.245587
+          "3m": -0.015228,
+          "6m": -0.00294,
+          "12m": 0.245586
         },
         {
           "ticker": "PANL",
@@ -2110,8 +2110,8 @@
           "earnings_yield": 0.277092,
           "dollar_vol_20d": 533774.987912,
           "in_universe": true,
-          "3m": 0.254521,
-          "6m": 0.07976,
+          "3m": 0.25452,
+          "6m": 0.079759,
           "12m": 0.389011
         },
         {
@@ -2138,7 +2138,7 @@
           "earnings_yield": 0.235775,
           "dollar_vol_20d": 126453118.523026,
           "in_universe": true,
-          "3m": -0.23351,
+          "3m": -0.233509,
           "6m": -0.300583,
           "12m": -0.514005
         },
@@ -2152,7 +2152,7 @@
           "earnings_yield": 0.217908,
           "dollar_vol_20d": 5210936.544132,
           "in_universe": true,
-          "3m": -0.118984,
+          "3m": -0.118983,
           "6m": -0.169316,
           "12m": -0.107722
         },
@@ -2182,7 +2182,7 @@
           "in_universe": true,
           "3m": -0.163651,
           "6m": -0.148392,
-          "12m": 0.062447
+          "12m": 0.062446
         },
         {
           "ticker": "NCPL",
@@ -2251,7 +2251,7 @@
           "dollar_vol_20d": 6513827.051544,
           "in_universe": true,
           "3m": -0.102622,
-          "6m": -0.002282,
+          "6m": -0.002283,
           "12m": 0.1512
         },
         {
@@ -2292,9 +2292,9 @@
           "earnings_yield": 0.181607,
           "dollar_vol_20d": 650974.99094,
           "in_universe": true,
-          "3m": -0.126277,
+          "3m": -0.126276,
           "6m": -0.025608,
-          "12m": -0.108215
+          "12m": -0.108214
         },
         {
           "ticker": "REPX",
@@ -2348,9 +2348,9 @@
           "earnings_yield": 0.16546,
           "dollar_vol_20d": 1591891.450691,
           "in_universe": true,
-          "3m": 0.264956,
-          "6m": 0.056031,
-          "12m": -0.151484
+          "3m": 0.264955,
+          "6m": 0.05603,
+          "12m": -0.151485
         },
         {
           "ticker": "GLDM",
@@ -2391,7 +2391,7 @@
           "dollar_vol_20d": 69938987.949181,
           "in_universe": true,
           "3m": 0.041368,
-          "6m": 0.092352,
+          "6m": 0.092353,
           "12m": 0.159151
         },
         {
@@ -2404,7 +2404,7 @@
           "earnings_yield": 0.15806,
           "dollar_vol_20d": 5719041.438675,
           "in_universe": true,
-          "3m": -0.094632,
+          "3m": -0.094631,
           "6m": -0.042806,
           "12m": -0.064347
         },
@@ -2462,7 +2462,7 @@
           "in_universe": true,
           "3m": -0.238124,
           "6m": -0.054532,
-          "12m": 0.068903
+          "12m": 0.068902
         }
       ],
       "text": "**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.\n\nOn 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 35 with a current price also met the earnings-yield bar (30 inside the size/liquidity universe). Not assessable: 82 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 24 trade off the main exchanges (excluded, as in the live scan) and 2 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 35 | -5% | 34% | 46% | -4% | 46% | 54% |\n| In universe | 30 | -4% | 37% | 50% | 4% | 53% | 63% |\n| SPY | | -4% | | | -6% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| GTX | Garrett Motion Inc. | $452.3M | 113% | 9% | 14% | yes |\n| AOSL | Alpha and Omega Semiconductor Limited | $1.4B | 109% | -24% | -49% | yes |\n| JOB | GEE GROUP INC. | $67.3M | 99% | 12% | -26% | no |\n| MOD | MODINE MANUFACTURING CO | $589.7M | 50% | 54% | 140% | yes |\n| BLIN | Bridgeline Digital, Inc. | $18.7M | 40% | -26% | -48% | no |\n| BATL | Battalion Oil Corp | $292.6M | 35% | -32% | -46% | no |\n| PDLB | Ponce Financial Group, Inc. | $185.4M | 32% | -10% | -13% | yes |\n| ZD | ZIFF DAVIS, INC. | $5.1B | 30% | -22% | -22% | yes |\n| FF | FUTUREFUEL CORP. | $320.6M | 28% | -0% | 25% | yes |\n| PANL | PANGAEA LOGISTICS SOLUTIONS, LTD. | $219.4M | 28% | 8% | 39% | yes |\n| LXU | LSB INDUSTRIES, INC. | $657.7M | 26% | 17% | 5% | yes |\n| LNC | LINCOLN NATIONAL CORPORATION | $12.0B | 24% | -30% | -51% | yes |\n| MATV | SCHWEITZER-MAUDUIT INTERNATIONAL, INC. | $978.4M | 22% | -17% | -11% | yes |\n| TG | TREDEGAR CORPORATION | $397.1M | 22% | -6% | 5% | yes |\n| PIPR | PIPER SANDLER COMPANIES | $2.1B | 21% | -15% | 6% | yes |\n| NCPL | NETCAPITAL INC. | $34.4M | 21% | -71% | -89% | no |\n| THO | THOR Industries, Inc. | $5.1B | 21% | -3% | 5% | yes |\n| CMC | COMMERCIAL METALS COMPANY | $4.5B | 21% | 14% | 53% | yes |\n| UTI | UNIVERSAL TECHNICAL INSTITUTE, INC | $284.5M | 21% | -17% | -12% | yes |\n| ANDE | THE ANDERSONS, INC. | $1.3B | 20% | -0% | 15% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- KANSAS CITY SOUTHERN (CIK 54480): deregistered 2023-04-24\n- TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)\n- GRAYBAR ELECTRIC COMPANY, INC. (CIK 205402): still reporting (last 10-K/10-Q 2026-10-26); ticker changed, new holding company or never listed\n- PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)\n- NEXTGEN HEALTHCARE, INC. (CIK 708818): delisted 2023-11-09 after a completed deal (8-K 2.01)\n- BIOSYNERGY INC (CIK 715812): deregistered 2022-04-20\n- INVACARE CORPORATION (CIK 742112): bankruptcy filing (8-K 1.03) 2023-02-01\n- ALLEGHANY CORP /DE (CIK 775368): delisted 2022-10-19 after a completed deal (8-K 2.01)\n- Sanderson Farms, Inc (CIK 812128): delisted 2022-07-22 after a completed deal (8-K 2.01)\n- ZYNEX, INC. (CIK 846475): bankruptcy filing (8-K 1.03) 2025-12-16\n- ENCORE WIRE CORPORATION (CIK 850460): delisted 2024-07-02 after a completed deal (8-K 2.01)\n- HAYNES INTERNATIONAL, INC. (CIK 858655): delisted 2024-11-21 after a completed deal (8-K 2.01)\n- Avid Technology, Inc. (CIK 896841): delisted 2023-11-07 after a completed deal (8-K 2.01)\n- Chico’s FAS, Inc. (CIK 897429): delisted 2024-01-05 after a completed deal (8-K 2.01)\n- SCHNITZER STEEL INDUSTRIES, INC. (CIK 912603): delisted 2025-07-10 after a completed deal (8-K 2.01)\n- BEAZER HOMES USA, INC. (CIK 915840): delisted 2026-10-20 after a completed deal (8-K 2.01)\n- SCHMITT INDUSTRIES, INC. (CIK 922612): delisted 2023-01-25 after a completed deal (8-K 2.01)\n- TESSCO Technologies Incorporated (CIK 927355): delisted 2023-07-17 after a completed deal (8-K 2.01)\n- GLOBAL TECHNOLOGIES, LTD (CIK 932021): still reporting (last 10-K/10-Q 2026-06-03); ticker changed, new holding company or never listed\n- TRIUMPH GROUP, INC. (CIK 1021162): delisted 2025-07-25 after a completed deal (8-K 2.01)\n- Guaranty Federal Bancshares Inc (CIK 1046203): delisted 2022-03-31 after a completed deal (8-K 2.01)\n- STEELCASE INC (CIK 1050825): delisted 2025-12-10 after a completed deal (8-K 2.01)\n- MASTERMIND, INC. (CIK 1088638): still reporting (last 10-K/10-Q 2024-11-08); ticker changed, new holding company or never listed\n- VERADIGM INC. (CIK 1124804): still reporting (last 10-K/10-Q 2026-05-26); ticker changed, new holding company or never listed\n- LZG INTERNATIONAL, INC. (CIK 1126115): still reporting (last 10-K/10-Q 2023-04-14); ticker changed, new holding company or never listed\n- Cross Country Healthcare, Inc (CIK 1141103): delisted 2026-07-21 after a completed deal (8-K 2.01)\n- LAKE AREA CORN PROCESSORS, LLC (CIK 1156174): deregistered 2024-10-23\n- Duck Creek Technologies, Inc. (CIK 1160951): delisted 2023-03-30 after a completed deal (8-K 2.01)"
