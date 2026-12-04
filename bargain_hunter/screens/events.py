@@ -284,10 +284,16 @@ def run(ctx: Context) -> list[Candidate]:
                     tm, px, ctx.asof, d.get("unaffected"), ctx.close(d["acq_ticker"]) if d.get("acq_ticker") else None,
                     ctx.r).items() if v is not None}
         deals = list(fresh.values())
+    in_universe = None
+    if p.get("deal_universe", True) and getattr(ctx, "universe", None) is not None and "in_universe" in ctx.universe:
+        u = ctx.universe
+        in_universe = set(u.loc[u["in_universe"].fillna(False).astype(bool), "ticker"])
     for d in deals:
         tm, econ = book.terms_of(d), d.get("econ", {})
         if not tm.live or not d.get("last_close"):
             continue
+        if in_universe is not None and d["ticker"] not in in_universe:
+            continue                                # kept in the book for the statistics, not researched
         sub = d["sub"]
         launched = d["filings"][0].get("file_date", d["first_seen"]) if d.get("filings") else d["first_seen"]
         if tm.kind == "tender" and not tm.expires and launched < (ctx.asof - dt.timedelta(days=TENDER_DEFAULT_DAYS)).isoformat():

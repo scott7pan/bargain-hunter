@@ -78,6 +78,7 @@ modules:
     lookback_days: 4                 # EDGAR full-text search window (covers weekends)
     seed_lookback_days: 90           # first run only: fill the deal book with deals still live
     deal_book: true                  # ledger/deals.json: live deals re-priced nightly until they resolve
+    deal_universe: true              # research only deals in the scan universe (>= $100M, liquid); the book keeps all
     top_n: 15
   funds:
     enabled: false                   # out of scope (Keji, 4 Dec 2026): mostly ETF/SPAC-rights noise

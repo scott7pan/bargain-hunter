@@ -325,11 +325,12 @@ TAX_RE = re.compile(r"Section 33[12]|for (?:U\.S\. )?federal income tax purposes
 OWN_LIQ_RE = re.compile(
     r"(?:approve|adopt|approved|adopted|approval of|adoption of)\s+(?:the\s+)?(?:Company's\s+)?(?:proposed\s+)?"
     r"Plan of (?:Complete\s+)?(?:Liquidation|Dissolution)|Dissolution Proposal|Liquidation Proposal|"
-    r"plan of (?:complete )?(?:liquidation and dissolution|dissolution and liquidation|liquidation|dissolution) of the Company|"
-    r"(?:to|will|would) (?:dissolve|wind up|liquidate) the Company|(?:voluntary|orderly) (?:dissolution|liquidation|wind[- ]down) of the Company|"
-    r"liquidating distributions? to (?:our |the Company's )?(?:stockholders|shareholders)", re.I)
+    r"(?:board of directors|Board) (?:has |unanimously )*(?:approved|adopted) (?:a|the) plan of (?:complete )?"
+    r"(?:liquidation and dissolution|dissolution and liquidation|liquidation|dissolution)|"
+    r"(?:initial|first|second|final) liquidating distribution", re.I)
 BOILER_RE = re.compile(r"[Cc]hange (?:in|of) [Cc]ontrol|SpinCo|Spinco|[Ss]ubsidiar|Section 33[12]|federal income tax|"
-                       r"Section 368|reorganization within|Trust Account|trust account|Business Combination", re.I)
+                       r"Section 368|reorganization within|Trust Account|trust account|Business Combination|"
+                       r"Agreement and Plan of Merger|Merger Agreement|Event of Default|bankruptcy", re.I)
 
 
 def parse_liquidation(texts: list[str], name: str = "") -> Terms:
@@ -338,7 +339,8 @@ def parse_liquidation(texts: list[str], name: str = "") -> Terms:
     if SPAC_NAME_RE.search(name or "") or (re.search(r"Trust Account", allt) and re.search(r"Business Combination", allt)):
         tm.status = "spac"
         return tm
-    own = len(OWN_LIQ_RE.findall(allt))
+    own = sum(1 for m in OWN_LIQ_RE.finditer(allt)
+              if not BOILER_RE.search(allt[max(0, m.start() - 300): m.end() + 300]))
     boiler = clean = 0
     for m in re.finditer(r"plan of (?:complete )?(?:liquidation|dissolution)", allt, re.I):
         around = allt[max(0, m.start() - 300): m.end() + 200]
