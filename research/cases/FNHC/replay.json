@@ -8,10 +8,10 @@
       "2022-12-30"
     ],
     "price_source": "tiingo (FNHCQ)",
-    "window_return": -0.99894,
+    "window_return": -0.993377,
     "window_low": [
-      "2022-12-14",
-      0.0002
+      "2022-12-02",
+      0.01
     ],
     "window_peak": [
       "2022-01-04",
@@ -50,11 +50,11 @@
         ],
         "close_at_first": 1.06,
         "next_open": 1.18,
-        "return_to_window_end": -0.998491,
+        "return_to_window_end": -0.991525,
         "forward": {
-          "3m": -0.603774,
-          "6m": -0.717925,
-          "12m": -0.998585
+          "3m": -0.644068,
+          "6m": -0.74661,
+          "12m": -0.998729
         },
         "note": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm"
       },
@@ -74,7 +74,7 @@
         ],
         "close_at_first": 1.21,
         "next_open": 1.21,
-        "return_to_window_end": -0.998678,
+        "return_to_window_end": -0.991736,
         "forward": {
           "3m": -0.698347,
           "6m": -0.833719,
@@ -523,7 +523,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1028xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -531,7 +531,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1028xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",

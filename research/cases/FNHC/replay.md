@@ -1,14 +1,14 @@
 # Replay: FEDNAT HOLDING COMPANY (FNHC), 2022-01-03 to 2022-12-30
 
 
-Prices: tiingo (FNHCQ). Window return -100%; low $0.00 on 2022-12-14; peak $1.52 on 2022-01-04.
+Prices: tiingo (FNHCQ). Window return -99%; low $0.01 on 2022-12-02; peak $1.52 on 2022-01-04.
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| proposed:simplification_event | proposed | 2022-03-03 | $1.06 | $1.18 | -100% | -72% | -100% | 8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm |
-| info:13D_filed | info | 2022-04-06 | $1.21 | $1.21 | -100% | -83% | -100% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm |
+| proposed:simplification_event | proposed | 2022-03-03 | $1.06 | $1.18 | -99% | -75% | -100% | 8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm |
+| info:13D_filed | info | 2022-04-06 | $1.21 | $1.21 | -99% | -83% | -100% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm |
 
 ## Episodes
 
