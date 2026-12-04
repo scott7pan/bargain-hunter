@@ -8,7 +8,7 @@
       "2022-03-31"
     ],
     "price_source": "yahoo",
-    "window_return": 17.725193,
+    "window_return": 17.725189,
     "window_low": [
       "2020-11-10",
       0.831
@@ -30,11 +30,11 @@
         ],
         "close_at_first": 1.31,
         "next_open": 1.34,
-        "return_to_window_end": 17.725193,
+        "return_to_window_end": 17.305967,
         "forward": {
-          "3m": 2.320612,
-          "6m": 2.61832,
-          "12m": 7.78626
+          "3m": 2.246269,
+          "6m": 2.537313,
+          "12m": 7.589551
         },
         "note": ""
       },
@@ -98,11 +98,11 @@
         ],
         "close_at_first": 1.08,
         "next_open": 1.08,
-        "return_to_window_end": 21.712966,
+        "return_to_window_end": 21.712961,
         "forward": {
-          "3m": 2.361112,
-          "6m": 5.185185,
-          "12m": 9.935187
+          "3m": 2.361111,
+          "6m": 5.185184,
+          "12m": 9.935184
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm"
       },
@@ -130,33 +130,13 @@
         ],
         "close_at_first": 1.35,
         "next_open": 1.46,
-        "return_to_window_end": 17.170368,
+        "return_to_window_end": 15.801369,
         "forward": {
-          "3m": 2.088888,
-          "6m": 4.562962,
-          "12m": 6.377777
+          "3m": 1.856165,
+          "6m": 4.143836,
+          "12m": 5.821918
         },
         "note": "-17% on 2020-11-30"
-      },
-      "events:liquidation": {
-        "kind": "live",
-        "first": "2021-03-05",
-        "days_on": 1,
-        "episodes": [
-          [
-            "2021-03-05",
-            "2021-03-05"
-          ]
-        ],
-        "close_at_first": 4.02,
-        "next_open": 4.1,
-        "return_to_window_end": 5.10199,
-        "forward": {
-          "3m": 1.064677,
-          "6m": 3.25622,
-          "12m": 5.554726
-        },
-        "note": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521071620/d151624dex101.htm"
       },
       "growth:acceleration": {
         "kind": "live",
@@ -174,11 +154,11 @@
         ],
         "close_at_first": 12.35,
         "next_open": 11.95,
-        "return_to_window_end": 0.986235,
+        "return_to_window_end": 1.05272,
         "forward": {
-          "3m": -0.08583,
-          "6m": 0.055871,
-          "12m": 0.556276
+          "3m": -0.05523,
+          "6m": 0.091214,
+          "12m": 0.608368
         },
         "note": "revenue y/y 15% (accel +49%)"
       },
@@ -202,11 +182,11 @@
         ],
         "close_at_first": 14.72,
         "next_open": 13.66,
-        "return_to_window_end": 0.66644,
+        "return_to_window_end": 0.795754,
         "forward": {
-          "3m": -0.336957,
-          "6m": 0.486413,
-          "12m": 0.442255
+          "3m": -0.285505,
+          "6m": 0.601757,
+          "12m": 0.554173
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004262/p21-2166sc13da.htm"
       },
@@ -222,11 +202,11 @@
         ],
         "close_at_first": 15.9,
         "next_open": 15.73,
-        "return_to_window_end": 0.542767,
+        "return_to_window_end": 0.559441,
         "forward": {
-          "3m": -0.215094,
-          "6m": 0.962264,
-          "12m": 0.528931
+          "3m": -0.206612,
+          "6m": 0.983471,
+          "12m": 0.545454
         },
         "note": "-19% on 2021-10-19"
       },
@@ -242,11 +222,11 @@
         ],
         "close_at_first": 17.02,
         "next_open": 16.9,
-        "return_to_window_end": 0.441246,
+        "return_to_window_end": 0.451479,
         "forward": {
-          "3m": 0.257344,
-          "6m": 0.360752,
-          "12m": 0.753819
+          "3m": 0.266272,
+          "6m": 0.370414,
+          "12m": 0.766272
         },
         "note": "25% around the 2022-02-10 release, from 69% below the high"
       },
@@ -262,11 +242,11 @@
         ],
         "close_at_first": 16.780001,
         "next_open": 17.25,
-        "return_to_window_end": 0.461859,
+        "return_to_window_end": 0.422029,
         "forward": {
-          "3m": 0.275328,
-          "6m": 0.623361,
-          "12m": 0.560786
+          "3m": 0.24058,
+          "6m": 0.57913,
+          "12m": 0.518261
         },
         "note": "turnaround inflection: op margin -60% -> 13%, 61% below 5y high"
       },
@@ -282,11 +262,11 @@
         ],
         "close_at_first": 16.780001,
         "next_open": 17.25,
-        "return_to_window_end": 0.461859,
+        "return_to_window_end": 0.422029,
         "forward": {
-          "3m": 0.275328,
-          "6m": 0.623361,
-          "12m": 0.560786
+          "3m": 0.24058,
+          "6m": 0.57913,
+          "12m": 0.518261
         },
         "note": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1"
       }
@@ -1089,17 +1069,6 @@
         "2022-03-07": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312522067145/d324900dex101.htm"
       }
     },
-    "events:liquidation": {
-      "key": "events:liquidation",
-      "kind": "live",
-      "description": "EDGAR filing matched \"plan of liquidation\"",
-      "days": [
-        "2021-03-05"
-      ],
-      "notes": {
-        "2021-03-05": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521071620/d151624dex101.htm"
-      }
-    },
     "info:13D_filed": {
       "key": "info:13D_filed",
       "kind": "info",
@@ -1541,14 +1510,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000008/btu-20201231.htm"
     },
     {
-      "signal": "events:liquidation",
-      "kind": "live",
-      "date": "2021-03-05",
-      "form": "8-K",
-      "query": "\"plan of liquidation\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521071620/d151624dex101.htm"
-    },
-    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2021-04-29",
@@ -1804,57 +1765,57 @@
       },
       "turned_or_doubled": 254,
       "flagged_priced": {
-        "n": 38,
+        "n": 35,
         "3m": {
-          "n": 38,
-          "median": -0.065428,
-          "mean": -0.072625,
-          "hit_rate": 0.210526,
-          "beat_spy": 0.526316
+          "n": 35,
+          "median": -0.072119,
+          "mean": -0.070065,
+          "hit_rate": 0.2,
+          "beat_spy": 0.542857
         },
         "6m": {
-          "n": 38,
-          "median": -0.064167,
-          "mean": -0.055881,
-          "hit_rate": 0.342105,
-          "beat_spy": 0.421053
+          "n": 35,
+          "median": -0.054532,
+          "mean": -0.060942,
+          "hit_rate": 0.342857,
+          "beat_spy": 0.457143
         },
         "12m": {
-          "n": 38,
-          "median": -0.039177,
-          "mean": -0.034551,
-          "hit_rate": 0.473684,
-          "beat_spy": 0.552632
+          "n": 35,
+          "median": -0.043674,
+          "mean": -0.047824,
+          "hit_rate": 0.457143,
+          "beat_spy": 0.542857
         }
       },
       "flagged_in_universe": {
-        "n": 33,
+        "n": 30,
         "3m": {
-          "n": 33,
-          "median": -0.048206,
-          "mean": -0.049758,
-          "hit_rate": 0.242424,
-          "beat_spy": 0.575758
+          "n": 30,
+          "median": -0.05402,
+          "mean": -0.049472,
+          "hit_rate": 0.233333,
+          "beat_spy": 0.566667
         },
         "6m": {
-          "n": 33,
-          "median": -0.043626,
-          "mean": -0.012147,
-          "hit_rate": 0.393939,
-          "beat_spy": 0.484848
+          "n": 30,
+          "median": -0.035193,
+          "mean": -0.019161,
+          "hit_rate": 0.366667,
+          "beat_spy": 0.5
         },
         "12m": {
-          "n": 33,
-          "median": 0.032855,
-          "mean": 0.035805,
-          "hit_rate": 0.545455,
-          "beat_spy": 0.636364
+          "n": 30,
+          "median": 0.042717,
+          "mean": 0.030807,
+          "hit_rate": 0.533333,
+          "beat_spy": 0.633333
         }
       },
       "spy": {
-        "3m": -0.099923,
-        "6m": -0.041003,
-        "12m": -0.067302
+        "3m": -0.095046,
+        "6m": -0.035807,
+        "12m": -0.062248
       },
       "no_current_ticker": 82,
       "off_main_exchanges": 24,
@@ -2023,9 +1984,9 @@
           "earnings_yield": 1.131994,
           "dollar_vol_20d": 1161113.506198,
           "in_universe": true,
-          "3m": -0.17689,
-          "6m": 0.087018,
-          "12m": 0.134094
+          "3m": -0.175714,
+          "6m": 0.088571,
+          "12m": 0.135714
         },
         {
           "ticker": "AOSL",
@@ -2037,51 +1998,23 @@
           "earnings_yield": 1.089618,
           "dollar_vol_20d": 29330468.5709,
           "in_universe": true,
-          "3m": -0.24263,
-          "6m": -0.248488,
-          "12m": -0.494898
+          "3m": -0.229231,
+          "6m": -0.235192,
+          "12m": -0.485962
         },
         {
-          "ticker": "PIPR",
-          "name": "PIPER SANDLER COMPANIES",
-          "cik": 1230245,
-          "quarter_income": 113513000.0,
-          "year_ago": 42160000.0,
-          "market_cap": 532612214.393013,
-          "earnings_yield": 0.8525,
-          "dollar_vol_20d": 15522251.49231,
-          "in_universe": true,
-          "3m": -0.169143,
-          "6m": -0.153984,
-          "12m": 0.05547
-        },
-        {
-          "ticker": "MLI",
-          "name": "MUELLER INDUSTRIES, INC.",
-          "cik": 89439,
-          "quarter_income": 125601000.0,
-          "year_ago": 36420000.0,
-          "market_cap": 837953429.625,
-          "earnings_yield": 0.599561,
-          "dollar_vol_20d": 17378895.877457,
-          "in_universe": true,
-          "3m": -0.065882,
-          "6m": 0.161061,
-          "12m": 0.264294
-        },
-        {
-          "ticker": "SNEX",
-          "name": "StoneX Group Inc.",
-          "cik": 913760,
-          "quarter_income": 41700000.0,
-          "year_ago": 19500000.0,
-          "market_cap": 305415822.506739,
-          "earnings_yield": 0.546141,
-          "dollar_vol_20d": 4889257.488734,
-          "in_universe": true,
-          "3m": -0.064974,
-          "6m": 0.227083,
-          "12m": 0.310286
+          "ticker": "JOB",
+          "name": "GEE GROUP INC.",
+          "cik": 40570,
+          "quarter_income": 16668000.0,
+          "year_ago": -315000.0,
+          "market_cap": 67319271.351725,
+          "earnings_yield": 0.990385,
+          "dollar_vol_20d": 285827.25,
+          "in_universe": false,
+          "3m": -0.017544,
+          "6m": 0.122807,
+          "12m": -0.263158
         },
         {
           "ticker": "MOD",
@@ -2089,13 +2022,13 @@
           "cik": 67347,
           "quarter_income": 74100000.0,
           "year_ago": -195700000.0,
-          "market_cap": 543019354.140358,
-          "earnings_yield": 0.545837,
+          "market_cap": 589719018.596429,
+          "earnings_yield": 0.502612,
           "dollar_vol_20d": 2367189.048958,
           "in_universe": true,
-          "3m": -0.206501,
-          "6m": 0.535373,
-          "12m": 1.390057
+          "3m": -0.20269,
+          "6m": 0.542747,
+          "12m": 1.401537
         },
         {
           "ticker": "BLIN",
@@ -2107,9 +2040,9 @@
           "earnings_yield": 0.399481,
           "dollar_vol_20d": 131260.499507,
           "in_universe": false,
-          "3m": -0.353261,
-          "6m": -0.233696,
-          "12m": -0.461957
+          "3m": -0.373684,
+          "6m": -0.257895,
+          "12m": -0.478947
         },
         {
           "ticker": "BATL",
@@ -2121,23 +2054,9 @@
           "earnings_yield": 0.354539,
           "dollar_vol_20d": 412533.49824,
           "in_universe": false,
-          "3m": -0.005006,
-          "6m": -0.319244,
-          "12m": -0.467186
-        },
-        {
-          "ticker": "REX",
-          "name": "REX AMERICAN RESOURCES CORPORATION",
-          "cik": 744187,
-          "quarter_income": 21267000.0,
-          "year_ago": 3543000.0,
-          "market_cap": 252532570.324096,
-          "earnings_yield": 0.33686,
-          "dollar_vol_20d": 2256127.021408,
-          "in_universe": true,
-          "3m": 0.016645,
-          "6m": 0.119681,
-          "12m": 0.136561
+          "3m": -0.000559,
+          "6m": -0.316201,
+          "12m": -0.464804
         },
         {
           "ticker": "PDLB",
@@ -2149,9 +2068,9 @@
           "earnings_yield": 0.32315,
           "dollar_vol_20d": 1079354.974747,
           "in_universe": true,
-          "3m": -0.138158,
-          "6m": -0.097744,
-          "12m": -0.132519
+          "3m": -0.135721,
+          "6m": -0.095193,
+          "12m": -0.130066
         },
         {
           "ticker": "ZD",
@@ -2163,9 +2082,9 @@
           "earnings_yield": 0.303281,
           "dollar_vol_20d": 43952539.155197,
           "in_universe": true,
-          "3m": -0.261885,
-          "6m": -0.231317,
-          "12m": -0.229723
+          "3m": -0.254545,
+          "6m": -0.223674,
+          "12m": -0.222064
         },
         {
           "ticker": "FF",
@@ -2177,9 +2096,9 @@
           "earnings_yield": 0.278757,
           "dollar_vol_20d": 1120217.023516,
           "in_universe": true,
-          "3m": -0.017915,
-          "6m": -0.00566,
-          "12m": 0.242188
+          "3m": -0.015228,
+          "6m": -0.00294,
+          "12m": 0.245586
         },
         {
           "ticker": "PANL",
@@ -2191,23 +2110,9 @@
           "earnings_yield": 0.277092,
           "dollar_vol_20d": 533774.987912,
           "in_universe": true,
-          "3m": 0.251912,
-          "6m": 0.077514,
-          "12m": 0.386124
-        },
-        {
-          "ticker": "TRT",
-          "name": "TRIO-TECH INTERNATIONAL",
-          "cik": 732026,
-          "quarter_income": 856000.0,
-          "year_ago": 246000.0,
-          "market_cap": 13328482.5,
-          "earnings_yield": 0.256893,
-          "dollar_vol_20d": 697165.49263,
-          "in_universe": false,
-          "3m": -0.317037,
-          "6m": -0.278519,
-          "12m": -0.342222
+          "3m": 0.25452,
+          "6m": 0.079759,
+          "12m": 0.389011
         },
         {
           "ticker": "LXU",
@@ -2219,23 +2124,9 @@
           "earnings_yield": 0.255936,
           "dollar_vol_20d": 3304243.448067,
           "in_universe": true,
-          "3m": 0.573201,
-          "6m": 0.174524,
-          "12m": 0.055418
-        },
-        {
-          "ticker": "WOR",
-          "name": "WORTHINGTON INDUSTRIES, INC",
-          "cik": 108516,
-          "quarter_income": 110301000.0,
-          "year_ago": -74044000.0,
-          "market_cap": 1792753229.610649,
-          "earnings_yield": 0.246104,
-          "dollar_vol_20d": 11111200.061893,
-          "in_universe": true,
-          "3m": -0.242127,
-          "6m": -0.0595,
-          "12m": 0.063286
+          "3m": 0.570603,
+          "6m": 0.172585,
+          "12m": 0.053675
         },
         {
           "ticker": "LNC",
@@ -2247,9 +2138,9 @@
           "earnings_yield": 0.235775,
           "dollar_vol_20d": 126453118.523026,
           "in_universe": true,
-          "3m": -0.238242,
-          "6m": -0.304901,
-          "12m": -0.517005
+          "3m": -0.23351,
+          "6m": -0.300583,
+          "12m": -0.514005
         },
         {
           "ticker": "MATV",
@@ -2261,9 +2152,9 @@
           "earnings_yield": 0.217908,
           "dollar_vol_20d": 5210936.544132,
           "in_universe": true,
-          "3m": -0.127762,
-          "6m": -0.177593,
-          "12m": -0.116613
+          "3m": -0.118983,
+          "6m": -0.169316,
+          "12m": -0.107721
         },
         {
           "ticker": "TG",
@@ -2275,23 +2166,37 @@
           "earnings_yield": 0.215151,
           "dollar_vol_20d": 1308900.989342,
           "in_universe": true,
-          "3m": 0.027605,
-          "6m": -0.068834,
-          "12m": 0.043921
+          "3m": 0.034638,
+          "6m": -0.062462,
+          "12m": 0.051065
         },
         {
-          "ticker": "ITP",
-          "name": "IT Tech Packaging, Inc.",
-          "cik": 1358190,
-          "quarter_income": 4155063.0,
-          "year_ago": -1616710.0,
-          "market_cap": 79327360.0,
-          "earnings_yield": 0.209515,
-          "dollar_vol_20d": 91140.0,
+          "ticker": "PIPR",
+          "name": "PIPER SANDLER COMPANIES",
+          "cik": 1230245,
+          "quarter_income": 113513000.0,
+          "year_ago": 42160000.0,
+          "market_cap": 2130448857.572052,
+          "earnings_yield": 0.213125,
+          "dollar_vol_20d": 15522251.49231,
+          "in_universe": true,
+          "3m": -0.163651,
+          "6m": -0.148392,
+          "12m": 0.062446
+        },
+        {
+          "ticker": "NCPL",
+          "name": "NETCAPITAL INC.",
+          "cik": 1414767,
+          "quarter_income": 1821006.0,
+          "year_ago": 42642.0,
+          "market_cap": 34387320.0,
+          "earnings_yield": 0.211823,
+          "dollar_vol_20d": 0.0,
           "in_universe": false,
-          "3m": -0.25,
-          "6m": -0.5,
-          "12m": -0.72
+          "3m": -0.381348,
+          "6m": -0.713758,
+          "12m": -0.886427
         },
         {
           "ticker": "THO",
@@ -2303,9 +2208,9 @@
           "earnings_yield": 0.209498,
           "dollar_vol_20d": 61067718.493652,
           "in_universe": true,
-          "3m": -0.237325,
-          "6m": -0.043626,
-          "12m": 0.032855
+          "3m": -0.22453,
+          "6m": -0.02758,
+          "12m": 0.050184
         },
         {
           "ticker": "CMC",
@@ -2317,9 +2222,9 @@
           "earnings_yield": 0.208662,
           "dollar_vol_20d": 32651815.452385,
           "in_universe": true,
-          "3m": -8e-06,
-          "6m": 0.141194,
-          "12m": 0.533425
+          "3m": -0.004073,
+          "6m": 0.136554,
+          "12m": 0.527191
         },
         {
           "ticker": "UTI",
@@ -2345,9 +2250,9 @@
           "earnings_yield": 0.198638,
           "dollar_vol_20d": 6513827.051544,
           "in_universe": true,
-          "3m": -0.102163,
-          "6m": -0.001772,
-          "12m": 0.151789
+          "3m": -0.102622,
+          "6m": -0.002283,
+          "12m": 0.1512
         },
         {
           "ticker": "IONS",
@@ -2359,9 +2264,9 @@
           "earnings_yield": 0.197165,
           "dollar_vol_20d": 33284075.294495,
           "in_universe": true,
-          "3m": 0.223737,
-          "6m": 0.364115,
-          "12m": 0.140378
+          "3m": 0.240654,
+          "6m": 0.382972,
+          "12m": 0.156142
         },
         {
           "ticker": "ARQ",
@@ -2373,9 +2278,9 @@
           "earnings_yield": 0.194913,
           "dollar_vol_20d": 446094.996285,
           "in_universe": false,
-          "3m": -0.192429,
-          "6m": -0.391167,
-          "12m": -0.503155
+          "3m": -0.194969,
+          "6m": -0.393082,
+          "12m": -0.504717
         },
         {
           "ticker": "OPBK",
@@ -2387,9 +2292,9 @@
           "earnings_yield": 0.181607,
           "dollar_vol_20d": 650974.99094,
           "in_universe": true,
-          "3m": -0.125619,
-          "6m": -0.024875,
-          "12m": -0.107543
+          "3m": -0.126276,
+          "6m": -0.025608,
+          "12m": -0.108215
         },
         {
           "ticker": "REPX",
@@ -2401,23 +2306,9 @@
           "earnings_yield": 0.181057,
           "dollar_vol_20d": 1192558.020115,
           "in_universe": true,
-          "3m": -0.027789,
-          "6m": 0.193735,
-          "12m": 0.263707
-        },
-        {
-          "ticker": "WDC",
-          "name": "WESTERN DIGITAL CORPORATION",
-          "cik": 106040,
-          "quarter_income": 564000000.0,
-          "year_ago": 62000000.0,
-          "market_cap": 13134028290.014668,
-          "earnings_yield": 0.171768,
-          "dollar_vol_20d": 231002427.337208,
-          "in_universe": true,
-          "3m": 0.023051,
-          "6m": -0.170538,
-          "12m": -0.287412
+          "3m": -0.072119,
+          "6m": 0.139304,
+          "12m": 0.206085
         },
         {
           "ticker": "BAR",
@@ -2429,9 +2320,23 @@
           "earnings_yield": 0.171697,
           "dollar_vol_20d": 4969062.553978,
           "in_universe": true,
-          "3m": -0.027645,
-          "6m": -0.085859,
-          "12m": -0.039607
+          "3m": -0.031763,
+          "6m": -0.08973,
+          "12m": -0.043674
+        },
+        {
+          "ticker": "REX",
+          "name": "REX AMERICAN RESOURCES CORPORATION",
+          "cik": 744187,
+          "quarter_income": 21267000.0,
+          "year_ago": 3543000.0,
+          "market_cap": 505065140.648191,
+          "earnings_yield": 0.16843,
+          "dollar_vol_20d": 2256127.021408,
+          "in_universe": true,
+          "3m": 0.016764,
+          "6m": 0.119812,
+          "12m": 0.136694
         },
         {
           "ticker": "ALCO",
@@ -2443,9 +2348,9 @@
           "earnings_yield": 0.16546,
           "dollar_vol_20d": 1591891.450691,
           "in_universe": true,
-          "3m": 0.268847,
-          "6m": 0.05928,
-          "12m": -0.148874
+          "3m": 0.264955,
+          "6m": 0.05603,
+          "12m": -0.151484
         },
         {
           "ticker": "GLDM",
@@ -2457,9 +2362,9 @@
           "earnings_yield": 0.164668,
           "dollar_vol_20d": 90173452.711964,
           "in_universe": true,
-          "3m": -0.027866,
-          "6m": -0.085457,
-          "12m": -0.038747
+          "3m": -0.030952,
+          "6m": -0.08836,
+          "12m": -0.041799
         },
         {
           "ticker": "KLIC",
@@ -2471,9 +2376,9 @@
           "earnings_yield": 0.163581,
           "dollar_vol_20d": 46799869.939995,
           "in_universe": true,
-          "3m": -0.048206,
-          "6m": -0.140943,
-          "12m": 0.020442
+          "3m": -0.034396,
+          "6m": -0.128478,
+          "12m": 0.035249
         },
         {
           "ticker": "MUR",
@@ -2485,9 +2390,9 @@
           "earnings_yield": 0.161731,
           "dollar_vol_20d": 69938987.949181,
           "in_universe": true,
-          "3m": 0.080456,
-          "6m": 0.133353,
-          "12m": 0.20266
+          "3m": 0.041368,
+          "6m": 0.092352,
+          "12m": 0.159151
         },
         {
           "ticker": "GOLD",
@@ -2499,9 +2404,9 @@
           "earnings_yield": 0.15806,
           "dollar_vol_20d": 5719041.438675,
           "in_universe": true,
-          "3m": -0.103233,
-          "6m": -0.0519,
-          "12m": -0.073236
+          "3m": -0.094631,
+          "6m": -0.042806,
+          "12m": -0.064347
         },
         {
           "ticker": "GLD",
@@ -2513,9 +2418,9 @@
           "earnings_yield": 0.155458,
           "dollar_vol_20d": 2002657222.485352,
           "in_universe": true,
-          "3m": -0.028738,
-          "6m": -0.087398,
-          "12m": -0.042118
+          "3m": -0.031744,
+          "6m": -0.090223,
+          "12m": -0.045084
         },
         {
           "ticker": "CLSK",
@@ -2527,9 +2432,9 @@
           "earnings_yield": 0.153147,
           "dollar_vol_20d": 22084011.811066,
           "in_universe": true,
-          "3m": -0.367301,
-          "6m": -0.517357,
-          "12m": -0.667413
+          "3m": -0.346821,
+          "6m": -0.501734,
+          "12m": -0.656647
         },
         {
           "ticker": "DLHC",
@@ -2541,12 +2446,26 @@
           "earnings_yield": 0.152119,
           "dollar_vol_20d": 1059346.527863,
           "in_universe": true,
-          "3m": -0.023544,
-          "6m": 0.053284,
-          "12m": -0.228005
+          "3m": -0.004422,
+          "6m": 0.07391,
+          "12m": -0.212887
+        },
+        {
+          "ticker": "WOR",
+          "name": "WORTHINGTON INDUSTRIES, INC",
+          "cik": 108516,
+          "quarter_income": 110301000.0,
+          "year_ago": -74044000.0,
+          "market_cap": 2907845738.428473,
+          "earnings_yield": 0.151729,
+          "dollar_vol_20d": 11111200.061893,
+          "in_universe": true,
+          "3m": -0.238124,
+          "6m": -0.054532,
+          "12m": 0.068903
         }
       ],
-      "text": "On 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 38 with a current price also met the earnings-yield bar (33 inside the size/liquidity universe). Not assessable: 82 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 24 trade off the main exchanges (excluded, as in the live scan) and 2 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 38 | -6% | 34% | 42% | -4% | 47% | 55% |\n| In universe | 33 | -4% | 39% | 48% | 3% | 55% | 64% |\n| SPY | | -4% | | | -7% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| GTX | Garrett Motion Inc. | $452.3M | 113% | 9% | 13% | yes |\n| AOSL | Alpha and Omega Semiconductor Limited | $1.4B | 109% | -25% | -49% | yes |\n| PIPR | PIPER SANDLER COMPANIES | $532.6M | 85% | -15% | 6% | yes |\n| MLI | MUELLER INDUSTRIES, INC. | $838.0M | 60% | 16% | 26% | yes |\n| SNEX | StoneX Group Inc. | $305.4M | 55% | 23% | 31% | yes |\n| MOD | MODINE MANUFACTURING CO | $543.0M | 55% | 54% | 139% | yes |\n| BLIN | Bridgeline Digital, Inc. | $18.7M | 40% | -23% | -46% | no |\n| BATL | Battalion Oil Corp | $292.6M | 35% | -32% | -47% | no |\n| REX | REX AMERICAN RESOURCES CORPORATION | $252.5M | 34% | 12% | 14% | yes |\n| PDLB | Ponce Financial Group, Inc. | $185.4M | 32% | -10% | -13% | yes |\n| ZD | ZIFF DAVIS, INC. | $5.1B | 30% | -23% | -23% | yes |\n| FF | FUTUREFUEL CORP. | $320.6M | 28% | -1% | 24% | yes |\n| PANL | PANGAEA LOGISTICS SOLUTIONS, LTD. | $219.4M | 28% | 8% | 39% | yes |\n| TRT | TRIO-TECH INTERNATIONAL | $13.3M | 26% | -28% | -34% | no |\n| LXU | LSB INDUSTRIES, INC. | $657.7M | 26% | 17% | 6% | yes |\n| WOR | WORTHINGTON INDUSTRIES, INC | $1.8B | 25% | -6% | 6% | yes |\n| LNC | LINCOLN NATIONAL CORPORATION | $12.0B | 24% | -30% | -52% | yes |\n| MATV | SCHWEITZER-MAUDUIT INTERNATIONAL, INC. | $978.4M | 22% | -18% | -12% | yes |\n| TG | TREDEGAR CORPORATION | $397.1M | 22% | -7% | 4% | yes |\n| ITP | IT Tech Packaging, Inc. | $79.3M | 21% | -50% | -72% | no |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- KANSAS CITY SOUTHERN (CIK 54480): deregistered 2023-04-24\n- TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)\n- GRAYBAR ELECTRIC COMPANY, INC. (CIK 205402): still reporting (last 10-K/10-Q 2026-10-26); ticker changed, new holding company or never listed\n- PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)\n- NEXTGEN HEALTHCARE, INC. (CIK 708818): delisted 2023-11-09 after a completed deal (8-K 2.01)\n- BIOSYNERGY INC (CIK 715812): deregistered 2022-04-20\n- INVACARE CORPORATION (CIK 742112): bankruptcy filing (8-K 1.03) 2023-02-01\n- ALLEGHANY CORP /DE (CIK 775368): delisted 2022-10-19 after a completed deal (8-K 2.01)\n- Sanderson Farms, Inc (CIK 812128): delisted 2022-07-22 after a completed deal (8-K 2.01)\n- ZYNEX, INC. (CIK 846475): bankruptcy filing (8-K 1.03) 2025-12-16\n- ENCORE WIRE CORPORATION (CIK 850460): delisted 2024-07-02 after a completed deal (8-K 2.01)\n- HAYNES INTERNATIONAL, INC. (CIK 858655): delisted 2024-11-21 after a completed deal (8-K 2.01)\n- Avid Technology, Inc. (CIK 896841): delisted 2023-11-07 after a completed deal (8-K 2.01)\n- Chico’s FAS, Inc. (CIK 897429): delisted 2024-01-05 after a completed deal (8-K 2.01)\n- SCHNITZER STEEL INDUSTRIES, INC. (CIK 912603): delisted 2025-07-10 after a completed deal (8-K 2.01)\n- BEAZER HOMES USA, INC. (CIK 915840): delisted 2026-10-20 after a completed deal (8-K 2.01)\n- SCHMITT INDUSTRIES, INC. (CIK 922612): delisted 2023-01-25 after a completed deal (8-K 2.01)\n- TESSCO Technologies Incorporated (CIK 927355): delisted 2023-07-17 after a completed deal (8-K 2.01)\n- GLOBAL TECHNOLOGIES, LTD (CIK 932021): still reporting (last 10-K/10-Q 2026-06-03); ticker changed, new holding company or never listed\n- TRIUMPH GROUP, INC. (CIK 1021162): delisted 2025-07-25 after a completed deal (8-K 2.01)\n- Guaranty Federal Bancshares Inc (CIK 1046203): delisted 2022-03-31 after a completed deal (8-K 2.01)\n- STEELCASE INC (CIK 1050825): delisted 2025-12-10 after a completed deal (8-K 2.01)\n- MASTERMIND, INC. (CIK 1088638): still reporting (last 10-K/10-Q 2024-11-08); ticker changed, new holding company or never listed\n- VERADIGM INC. (CIK 1124804): still reporting (last 10-K/10-Q 2026-05-26); ticker changed, new holding company or never listed\n- LZG INTERNATIONAL, INC. (CIK 1126115): still reporting (last 10-K/10-Q 2023-04-14); ticker changed, new holding company or never listed\n- Cross Country Healthcare, Inc (CIK 1141103): delisted 2026-07-21 after a completed deal (8-K 2.01)\n- LAKE AREA CORN PROCESSORS, LLC (CIK 1156174): deregistered 2024-10-23\n- Duck Creek Technologies, Inc. (CIK 1160951): delisted 2023-03-30 after a completed deal (8-K 2.01)"
+      "text": "**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.\n\nOn 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 35 with a current price also met the earnings-yield bar (30 inside the size/liquidity universe). Not assessable: 82 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 24 trade off the main exchanges (excluded, as in the live scan) and 2 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 35 | -5% | 34% | 46% | -4% | 46% | 54% |\n| In universe | 30 | -4% | 37% | 50% | 4% | 53% | 63% |\n| SPY | | -4% | | | -6% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| GTX | Garrett Motion Inc. | $452.3M | 113% | 9% | 14% | yes |\n| AOSL | Alpha and Omega Semiconductor Limited | $1.4B | 109% | -24% | -49% | yes |\n| JOB | GEE GROUP INC. | $67.3M | 99% | 12% | -26% | no |\n| MOD | MODINE MANUFACTURING CO | $589.7M | 50% | 54% | 140% | yes |\n| BLIN | Bridgeline Digital, Inc. | $18.7M | 40% | -26% | -48% | no |\n| BATL | Battalion Oil Corp | $292.6M | 35% | -32% | -46% | no |\n| PDLB | Ponce Financial Group, Inc. | $185.4M | 32% | -10% | -13% | yes |\n| ZD | ZIFF DAVIS, INC. | $5.1B | 30% | -22% | -22% | yes |\n| FF | FUTUREFUEL CORP. | $320.6M | 28% | -0% | 25% | yes |\n| PANL | PANGAEA LOGISTICS SOLUTIONS, LTD. | $219.4M | 28% | 8% | 39% | yes |\n| LXU | LSB INDUSTRIES, INC. | $657.7M | 26% | 17% | 5% | yes |\n| LNC | LINCOLN NATIONAL CORPORATION | $12.0B | 24% | -30% | -51% | yes |\n| MATV | SCHWEITZER-MAUDUIT INTERNATIONAL, INC. | $978.4M | 22% | -17% | -11% | yes |\n| TG | TREDEGAR CORPORATION | $397.1M | 22% | -6% | 5% | yes |\n| PIPR | PIPER SANDLER COMPANIES | $2.1B | 21% | -15% | 6% | yes |\n| NCPL | NETCAPITAL INC. | $34.4M | 21% | -71% | -89% | no |\n| THO | THOR Industries, Inc. | $5.1B | 21% | -3% | 5% | yes |\n| CMC | COMMERCIAL METALS COMPANY | $4.5B | 21% | 14% | 53% | yes |\n| UTI | UNIVERSAL TECHNICAL INSTITUTE, INC | $284.5M | 21% | -17% | -12% | yes |\n| ANDE | THE ANDERSONS, INC. | $1.3B | 20% | -0% | 15% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- KANSAS CITY SOUTHERN (CIK 54480): deregistered 2023-04-24\n- TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)\n- GRAYBAR ELECTRIC COMPANY, INC. (CIK 205402): still reporting (last 10-K/10-Q 2026-10-26); ticker changed, new holding company or never listed\n- PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)\n- NEXTGEN HEALTHCARE, INC. (CIK 708818): delisted 2023-11-09 after a completed deal (8-K 2.01)\n- BIOSYNERGY INC (CIK 715812): deregistered 2022-04-20\n- INVACARE CORPORATION (CIK 742112): bankruptcy filing (8-K 1.03) 2023-02-01\n- ALLEGHANY CORP /DE (CIK 775368): delisted 2022-10-19 after a completed deal (8-K 2.01)\n- Sanderson Farms, Inc (CIK 812128): delisted 2022-07-22 after a completed deal (8-K 2.01)\n- ZYNEX, INC. (CIK 846475): bankruptcy filing (8-K 1.03) 2025-12-16\n- ENCORE WIRE CORPORATION (CIK 850460): delisted 2024-07-02 after a completed deal (8-K 2.01)\n- HAYNES INTERNATIONAL, INC. (CIK 858655): delisted 2024-11-21 after a completed deal (8-K 2.01)\n- Avid Technology, Inc. (CIK 896841): delisted 2023-11-07 after a completed deal (8-K 2.01)\n- Chico’s FAS, Inc. (CIK 897429): delisted 2024-01-05 after a completed deal (8-K 2.01)\n- SCHNITZER STEEL INDUSTRIES, INC. (CIK 912603): delisted 2025-07-10 after a completed deal (8-K 2.01)\n- BEAZER HOMES USA, INC. (CIK 915840): delisted 2026-10-20 after a completed deal (8-K 2.01)\n- SCHMITT INDUSTRIES, INC. (CIK 922612): delisted 2023-01-25 after a completed deal (8-K 2.01)\n- TESSCO Technologies Incorporated (CIK 927355): delisted 2023-07-17 after a completed deal (8-K 2.01)\n- GLOBAL TECHNOLOGIES, LTD (CIK 932021): still reporting (last 10-K/10-Q 2026-06-03); ticker changed, new holding company or never listed\n- TRIUMPH GROUP, INC. (CIK 1021162): delisted 2025-07-25 after a completed deal (8-K 2.01)\n- Guaranty Federal Bancshares Inc (CIK 1046203): delisted 2022-03-31 after a completed deal (8-K 2.01)\n- STEELCASE INC (CIK 1050825): delisted 2025-12-10 after a completed deal (8-K 2.01)\n- MASTERMIND, INC. (CIK 1088638): still reporting (last 10-K/10-Q 2024-11-08); ticker changed, new holding company or never listed\n- VERADIGM INC. (CIK 1124804): still reporting (last 10-K/10-Q 2026-05-26); ticker changed, new holding company or never listed\n- LZG INTERNATIONAL, INC. (CIK 1126115): still reporting (last 10-K/10-Q 2023-04-14); ticker changed, new holding company or never listed\n- Cross Country Healthcare, Inc (CIK 1141103): delisted 2026-07-21 after a completed deal (8-K 2.01)\n- LAKE AREA CORN PROCESSORS, LLC (CIK 1156174): deregistered 2024-10-23\n- Duck Creek Technologies, Inc. (CIK 1160951): delisted 2023-03-30 after a completed deal (8-K 2.01)"
     }
   }
 }

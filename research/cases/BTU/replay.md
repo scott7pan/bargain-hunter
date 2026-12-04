@@ -5,25 +5,23 @@ Prices: yahoo. Window return 1773%; low $0.83 on 2020-11-10; peak $26.35 on 2022
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| universe:in_universe | live | 2020-11-02 | $1.31 | $1.34 | 1773% | 262% | 779% |  |
+| universe:in_universe | live | 2020-11-02 | $1.31 | $1.34 | 1731% | 254% | 759% |  |
 | proposed:simplification_event | proposed | 2020-11-09 | $1.08 | $1.08 | 2171% | 519% | 994% | 10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm |
-| forced_selling:sharp_drop | live | 2020-11-30 | $1.35 | $1.46 | 1717% | 456% | 638% | -17% on 2020-11-30 |
-| events:liquidation | live | 2021-03-05 | $4.02 | $4.10 | 510% | 326% | 555% | 8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521071620/d151624dex101.htm |
-| growth:acceleration | live | 2021-08-06 | $12.35 | $11.95 | 99% | 6% | 56% | revenue y/y 15% (accel +49%) |
-| info:13D_filed | info | 2021-09-17 | $14.72 | $13.66 | 67% | 49% | 44% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004262/p21-2166sc13da.htm |
-| forced_selling:post_earnings_drop | live | 2021-10-19 | $15.90 | $15.73 | 54% | 96% | 53% | -19% on 2021-10-19 |
-| proposed:earnings_reversal | proposed | 2022-02-11 | $17.02 | $16.90 | 44% | 36% | 75% | 25% around the 2022-02-10 release, from 69% below the high |
-| value:turnaround_inflection | live | 2022-02-18 | $16.78 | $17.25 | 46% | 62% | 56% | turnaround inflection: op margin -60% -> 13%, 61% below 5y high |
-| proposed:quarterly_inflection | proposed | 2022-02-18 | $16.78 | $17.25 | 46% | 62% | 56% | Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1 |
+| forced_selling:sharp_drop | live | 2020-11-30 | $1.35 | $1.46 | 1580% | 414% | 582% | -17% on 2020-11-30 |
+| growth:acceleration | live | 2021-08-06 | $12.35 | $11.95 | 105% | 9% | 61% | revenue y/y 15% (accel +49%) |
+| info:13D_filed | info | 2021-09-17 | $14.72 | $13.66 | 80% | 60% | 55% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004262/p21-2166sc13da.htm |
+| forced_selling:post_earnings_drop | live | 2021-10-19 | $15.90 | $15.73 | 56% | 98% | 55% | -19% on 2021-10-19 |
+| proposed:earnings_reversal | proposed | 2022-02-11 | $17.02 | $16.90 | 45% | 37% | 77% | 25% around the 2022-02-10 release, from 69% below the high |
+| value:turnaround_inflection | live | 2022-02-18 | $16.78 | $17.25 | 42% | 58% | 52% | turnaround inflection: op margin -60% -> 13%, 61% below 5y high |
+| proposed:quarterly_inflection | proposed | 2022-02-18 | $16.78 | $17.25 | 42% | 58% | 52% | Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1 |
 
 ## Episodes
 
 - **universe:in_universe** (353 days): 2020-11-02 to 2022-03-31
 - **proposed:simplification_event** (17 days): 2020-11-09, 2020-12-28 to 2021-01-04, 2021-02-01 to 2021-02-05, 2021-02-23, 2021-04-29 to 2021-05-05, 2021-06-04, 2021-07-29, 2021-08-06
 - **forced_selling:sharp_drop** (15 days): 2020-11-30 to 2020-12-02, 2021-05-18 to 2021-05-20, 2021-07-16 to 2021-07-20, 2022-02-24 to 2022-03-09
-- **events:liquidation** (1 days): 2021-03-05
 - **growth:acceleration** (93 days): 2021-08-06 to 2021-11-04, 2022-02-18 to 2022-03-31
 - **info:13D_filed** (3 days): 2021-09-17, 2021-10-18, 2021-11-10
 - **forced_selling:post_earnings_drop** (3 days): 2021-10-19 to 2021-10-21
@@ -55,38 +53,40 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 ## Lookalikes: everything the inflection rule flagged on the same day
 
-On 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 38 with a current price also met the earnings-yield bar (33 inside the size/liquidity universe). Not assessable: 82 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 24 trade off the main exchanges (excluded, as in the live scan) and 2 listed names had no Yahoo prices.
+**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.
+
+On 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 35 with a current price also met the earnings-yield bar (30 inside the size/liquidity universe). Not assessable: 82 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 24 trade off the main exchanges (excluded, as in the live scan) and 2 listed names had no Yahoo prices.
 
 | Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
 |---|---|---|---|---|---|---|---|
-| All flagged | 38 | -6% | 34% | 42% | -4% | 47% | 55% |
-| In universe | 33 | -4% | 39% | 48% | 3% | 55% | 64% |
-| SPY | | -4% | | | -7% | | |
+| All flagged | 35 | -5% | 34% | 46% | -4% | 46% | 54% |
+| In universe | 30 | -4% | 37% | 50% | 4% | 53% | 63% |
+| SPY | | -4% | | | -6% | | |
 
 Top flagged by earnings yield:
 
 | Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |
 |---|---|---|---|---|---|---|
-| GTX | Garrett Motion Inc. | $452.3M | 113% | 9% | 13% | yes |
-| AOSL | Alpha and Omega Semiconductor Limited | $1.4B | 109% | -25% | -49% | yes |
-| PIPR | PIPER SANDLER COMPANIES | $532.6M | 85% | -15% | 6% | yes |
-| MLI | MUELLER INDUSTRIES, INC. | $838.0M | 60% | 16% | 26% | yes |
-| SNEX | StoneX Group Inc. | $305.4M | 55% | 23% | 31% | yes |
-| MOD | MODINE MANUFACTURING CO | $543.0M | 55% | 54% | 139% | yes |
-| BLIN | Bridgeline Digital, Inc. | $18.7M | 40% | -23% | -46% | no |
-| BATL | Battalion Oil Corp | $292.6M | 35% | -32% | -47% | no |
-| REX | REX AMERICAN RESOURCES CORPORATION | $252.5M | 34% | 12% | 14% | yes |
+| GTX | Garrett Motion Inc. | $452.3M | 113% | 9% | 14% | yes |
+| AOSL | Alpha and Omega Semiconductor Limited | $1.4B | 109% | -24% | -49% | yes |
+| JOB | GEE GROUP INC. | $67.3M | 99% | 12% | -26% | no |
+| MOD | MODINE MANUFACTURING CO | $589.7M | 50% | 54% | 140% | yes |
+| BLIN | Bridgeline Digital, Inc. | $18.7M | 40% | -26% | -48% | no |
+| BATL | Battalion Oil Corp | $292.6M | 35% | -32% | -46% | no |
 | PDLB | Ponce Financial Group, Inc. | $185.4M | 32% | -10% | -13% | yes |
-| ZD | ZIFF DAVIS, INC. | $5.1B | 30% | -23% | -23% | yes |
-| FF | FUTUREFUEL CORP. | $320.6M | 28% | -1% | 24% | yes |
+| ZD | ZIFF DAVIS, INC. | $5.1B | 30% | -22% | -22% | yes |
+| FF | FUTUREFUEL CORP. | $320.6M | 28% | -0% | 25% | yes |
 | PANL | PANGAEA LOGISTICS SOLUTIONS, LTD. | $219.4M | 28% | 8% | 39% | yes |
-| TRT | TRIO-TECH INTERNATIONAL | $13.3M | 26% | -28% | -34% | no |
-| LXU | LSB INDUSTRIES, INC. | $657.7M | 26% | 17% | 6% | yes |
-| WOR | WORTHINGTON INDUSTRIES, INC | $1.8B | 25% | -6% | 6% | yes |
-| LNC | LINCOLN NATIONAL CORPORATION | $12.0B | 24% | -30% | -52% | yes |
-| MATV | SCHWEITZER-MAUDUIT INTERNATIONAL, INC. | $978.4M | 22% | -18% | -12% | yes |
-| TG | TREDEGAR CORPORATION | $397.1M | 22% | -7% | 4% | yes |
-| ITP | IT Tech Packaging, Inc. | $79.3M | 21% | -50% | -72% | no |
+| LXU | LSB INDUSTRIES, INC. | $657.7M | 26% | 17% | 5% | yes |
+| LNC | LINCOLN NATIONAL CORPORATION | $12.0B | 24% | -30% | -51% | yes |
+| MATV | SCHWEITZER-MAUDUIT INTERNATIONAL, INC. | $978.4M | 22% | -17% | -11% | yes |
+| TG | TREDEGAR CORPORATION | $397.1M | 22% | -6% | 5% | yes |
+| PIPR | PIPER SANDLER COMPANIES | $2.1B | 21% | -15% | 6% | yes |
+| NCPL | NETCAPITAL INC. | $34.4M | 21% | -71% | -89% | no |
+| THO | THOR Industries, Inc. | $5.1B | 21% | -3% | 5% | yes |
+| CMC | COMMERCIAL METALS COMPANY | $4.5B | 21% | 14% | 53% | yes |
+| UTI | UNIVERSAL TECHNICAL INSTITUTE, INC | $284.5M | 21% | -17% | -12% | yes |
+| ANDE | THE ANDERSONS, INC. | $1.3B | 20% | -0% | 15% | yes |
 
 Filers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):
 
