@@ -419,3 +419,80 @@ def economics(tm: Terms, price: float, asof: dt.date, unaffected: float | None =
         if v > unaffected:
             out["implied_p_complete"] = min(1.0, max(0.0, (price - unaffected) / (v - unaffected)))
     return out
+
+
+# --- litigation outcomes ---------------------------------------------------------------------
+LIT_EVENT_RE = re.compile(
+    r"jury (?:returned|rendered|reached|found|awarded|entered)[^.]{0,40}verdict|jury verdict|returned a verdict|"
+    r"(?:final )?arbitra(?:l|tion) award|(?:tribunal|panel) (?:issued|rendered) (?:its |a |the )?(?:final )?award|"
+    r"entered (?:a )?final judgment|final judgment in favor|Final Written Decision|"
+    r"Court of Appeals for the Federal Circuit (?:affirmed|reversed|vacated|issued)|(?:affirmed|reversed|vacated) the "
+    r"(?:jury|district court|judgment|verdict)", re.I)
+FAVOR_RE = r"in (?:the )?(?:Company's|{al}'s)? ?favor|in favor of (?:the Company|{al})|awarded (?:the Company|{al})|" \
+           r"awards (?:the Company|{al})|(?:the Company|{al}) (?:was|has been) awarded|(?:the Company|{al}) prevailed|" \
+           r"(?:the Company|{al}) won|(?:brought|filed|commenced) by (?:the Company|{al})|win for (?:the Company|{al})"
+AGAINST_RE = r"against (?:the Company|{al})\b|(?:the Company|{al}) (?:was|is) (?:ordered|required|liable) to pay|" \
+             r"payable by (?:the Company|{al})|adverse (?:jury )?verdict|unfavorable (?:jury )?verdict|" \
+             r"found (?:that )?(?:the Company|{al}) (?:had )?(?:infringed|breached|liable)"
+DEFENSE_WIN_RE = r"no liability|did not infringe|none of (?:the Company's|{al}'s) products (?:commercially launched[^.]{0,40})?" \
+                 r"infringe|revers(?:ed|ing) and dismiss|invalidated|in (?:the Company's|{al}'s) favor in reversing"
+DEFENSE_WIN_RE = DEFENSE_WIN_RE.replace("{0,40}", "{{0,40}}")
+FUNDER_RE = re.compile(r"litigation (?:funding|finance|funder)|third[- ]party (?:litigation )?funding|Burford|Omni Bridgeway|"
+                       r"Parabellum|LCM|Longford Capital|Fortress Investment|Bench Walk|Harbour Litigation", re.I)
+EARNINGS_RE = re.compile(r"(?:first|second|third|fourth) quarter (?:20\d\d )?(?:financial )?results|reports? (?:fiscal )?"
+                         r"(?:Q[1-4]|quarterly|full[- ]year)|Adjusted EBITDA|earnings per share", re.I)
+
+
+@dataclass
+class Litigation:
+    fresh: bool = False                 # the filing announces the ruling (not a recap in an earnings release)
+    direction: str = "unknown"          # favorable | adverse | defense_win | unknown
+    event: str = ""                     # the phrase that matched
+    amount_usd: float | None = None     # largest dollar figure next to the ruling
+    funder: bool = False                # litigation funding mentioned: the company's net share is lower
+    appeal: bool = False
+    snippet: str = ""
+
+    def to_dict(self) -> dict:
+        return {k: v for k, v in asdict(self).items() if v not in (None, "", False)}
+
+
+def _amounts(seg: str) -> list[float]:
+    out = []
+    for m in re.finditer(rf"\$\s?({NUM})\s*(million|billion)", seg):
+        out.append(_num(m.group(1)) * (1e9 if m.group(2) == "billion" else 1e6))
+    for m in re.finditer(r"\$\s?(\d{1,3}(?:,\d{3}){2,})(?:\.\d+)?", seg):
+        out.append(_num(m.group(1)))
+    return out
+
+
+def parse_litigation(texts: list[str], name: str = "", main_count: int = 2) -> Litigation:
+    ours = _flat(" \n ".join(texts[:main_count]))
+    lit = Litigation()
+    body = ours[ours.find("Item "):] if "Item " in ours else ours
+    m = LIT_EVENT_RE.search(body)
+    if not m:
+        return lit
+    al = "|".join(re.escape(a) for a in _aliases(ours, name) if a != "the Company") or "the Company"
+    head = body[:4000]
+    lit.fresh = bool(LIT_EVENT_RE.search(head)) and not EARNINGS_RE.search(head[:2500])
+    lit.event = m.group(0)[:80]
+    seg = body[max(0, m.start() - 700): m.end() + 900]
+    lit.snippet = seg[600:1400]
+    zone = seg + " " + head
+    fav = len(re.findall(FAVOR_RE.format(al=al), zone))
+    adv = len(re.findall(AGAINST_RE.format(al=al), zone))
+    # "verdict in favor of <someone else>" when the company is not named as the winner
+    adv += len(re.findall(rf"(?:verdict|judgment|award) in favor of (?!the Company|{al})[A-Z]", zone))
+    dwin = len(re.findall(DEFENSE_WIN_RE.format(al=al), zone))
+    if dwin and dwin >= adv:
+        lit.direction = "defense_win"
+    elif fav > adv:
+        lit.direction = "favorable"
+    elif adv > fav:
+        lit.direction = "adverse"
+    amts = _amounts(seg)
+    lit.amount_usd = max(amts) if amts else None
+    lit.funder = bool(FUNDER_RE.search(ours))
+    lit.appeal = bool(re.search(r"appeal|post-trial motion|JMOL|new trial", seg, re.I))
+    return lit

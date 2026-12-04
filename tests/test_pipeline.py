@@ -392,3 +392,15 @@ def test_events_orients_stock_deals_by_price():
     ctx = _fake_events_ctx(hits, {"u": txt}, {"PEBO": 35.89, "CBNK": 39.2})
     out = {c.tickers[0]: c for c in events.run(ctx)}
     assert "PEBO" not in out and out["CBNK"].metrics["offer_price"] == pytest.approx(1.11 * 35.89)
+
+
+def test_litigation_parser_and_candidate():
+    from bargain_hunter.deals.terms import parse_litigation
+    txt = ("Item 8.01 Other Events. On September 24, 2026, the jury returned a verdict in favor of Nektar Therapeutics "
+           "(\"Nektar\" or the \"Company\") finding that Lilly breached the License Agreement, and awarded the Company "
+           "$90 million in damages. Lilly may file post-trial motions or appeal.")
+    lit = parse_litigation([txt], "NEKTAR THERAPEUTICS")
+    assert lit.fresh and lit.direction == "favorable" and lit.amount_usd == 90e6 and lit.appeal
+    recap = ("Item 2.02 Results. Nektar reports third quarter 2026 financial results. Adjusted EBITDA ... a jury verdict "
+             "in favor of the Company of $90 million earlier this year.")
+    assert not parse_litigation([recap], "NEKTAR THERAPEUTICS").fresh

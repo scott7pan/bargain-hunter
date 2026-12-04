@@ -27,6 +27,14 @@ SEARCHES = [
     ("spinoff", '"spin-off"', ["10-12B", "10-12B/A"], 0.60, False),
     ("reorg_emergence", '"emerged from chapter 11"', ["8-K"], 0.60, False),
     ("activist_13d", '"strategic alternatives"', ["SCHEDULE 13D", "SC 13D"], 0.50, False),
+    # litigation outcomes large relative to the company (jury verdicts, awards, judgments, PTAB, appeals)
+    ("litigation", '"jury verdict"', ["8-K"], 0.55, False),
+    ("litigation", '"returned a verdict"', ["8-K"], 0.55, False),
+    ("litigation", '"arbitration award"', ["8-K"], 0.55, False),
+    ("litigation", '"arbitral award"', ["8-K"], 0.55, False),
+    ("litigation", '"final judgment"', ["8-K"], 0.55, False),
+    ("litigation", '"final written decision"', ["8-K"], 0.55, False),
+    ("litigation", '"Court of Appeals for the Federal Circuit"', ["8-K"], 0.55, False),
 ]
 
 QUESTIONS = {
@@ -44,6 +52,11 @@ QUESTIONS = {
     "reorg_emergence": ["New capital structure, share count, post-reorg equity value vs EV of peers; "
                         "who received the shares (creditors likely to sell)?"],
     "activist_13d": ["Who is the activist, track record, stake size, demands; likelihood of a sale or breakup."],
+    "litigation": ["Who won what: the ruling, the amount (compensatory, enhanced, interest), and what is still open "
+                   "(post-trial motions, appeal, remand, collection).",
+                   "Decision tree: probability each stage holds, time to cash, the counterparty's ability to pay, the "
+                   "share going to a funder or contingency lawyers, tax; compare the expected value per share with "
+                   "the price move since the ruling."],
 }
 
 DEAL_SUBS = {"odd_lot_tender", "dutch_tender", "third_party_tender", "merger_agreement", "liquidation"}
@@ -196,6 +209,49 @@ def _deal_headline(d: dict, tm: dt_terms.Terms, econ: dict) -> str:
     return "; ".join(bits)
 
 
+def _market_cap(ctx: Context, ticker: str) -> float | None:
+    u = getattr(ctx, "universe", None)
+    if u is None or "market_cap" not in u:
+        return None
+    m = u.loc[u["ticker"] == ticker, "market_cap"]
+    return float(m.iloc[0]) if len(m) and m.iloc[0] == m.iloc[0] else None
+
+
+def _litigation_candidate(ctx: Context, h, p: dict, prior: float) -> Candidate | None:
+    ticker = h.tickers[0] if h.tickers else ctx.ticker_for(h.cik)
+    close = ctx.close(ticker) if ticker else None
+    if not ticker or close is None:
+        return None
+    try:
+        texts, n = deal_texts(ctx.sec, h)
+    except Exception as e:
+        log.debug("litigation texts %s: %s", h.url, e)
+        return None
+    lit = dt_terms.parse_litigation(texts, h.name, n)
+    if not lit.fresh:
+        return None
+    mcap = _market_cap(ctx, ticker)
+    ratio = lit.amount_usd / mcap if lit.amount_usd and mcap else None
+    if ratio is None or ratio < float(p.get("litigation_min_ratio", 0.10)):
+        return None
+    pre = _unaffected(ctx, ticker, h.file_date, sessions_before=1)
+    move = close / pre - 1 if pre else None
+    bits = [f"{lit.event} ({lit.direction.replace('_', ' ')})", f"${lit.amount_usd / 1e6:,.0f}M = {pct(ratio, 0)} of market cap"]
+    if move is not None:
+        bits.append(f"stock {pct(move, 0)} since the day before the filing")
+    if lit.funder:
+        bits.append("litigation funding mentioned")
+    if lit.appeal:
+        bits.append("appeal or post-trial motions pending")
+    return Candidate(
+        module="events", key=f"litigation-{ticker}", tickers=[ticker], name=h.name, cik=int(h.cik) if h.cik else None,
+        subtype="litigation", headline=f"litigation: {h.form} {h.file_date}; " + "; ".join(bits),
+        score=min(1.0, prior + min(0.35, ratio)), metrics={"close": close, "market_cap": mcap, "amount_to_mcap": ratio,
+                                                           "move_since_ruling": move, "filing": h.url, **lit.to_dict()},
+        hard_fv=False, links=[h.url] if h.url else [], questions=QUESTIONS["litigation"],
+        instruments=["stock", "leaps", "cash_secured_put"])
+
+
 @screen("events")
 def run(ctx: Context) -> list[Candidate]:
     p = ctx.cfg.module("events")
@@ -248,6 +304,14 @@ def run(ctx: Context) -> list[Candidate]:
                             filing=filing, asof=ctx.asof, acq_ticker=acq,
                             unaffected=_unaffected(ctx, ticker, h.file_date), r=ctx.r)
             fresh[book.key(sub, ticker)] = d
+            continue
+        if sub == "litigation":
+            if (sub, h.adsh) in seen or (sub, h.cik) in seen:
+                continue
+            seen.update({(sub, h.adsh), (sub, h.cik)})
+            c = _litigation_candidate(ctx, h, p, prior)
+            if c:
+                out.append(c)
             continue
         # soft events: spin-offs, emergences, activist 13Ds
         if (sub, h.adsh) in seen or (sub, h.cik) in seen:

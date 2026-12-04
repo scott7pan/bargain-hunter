@@ -39,6 +39,15 @@ Read `config.yaml` (sections `valuation`, `alerts`), `research/RUBRIC.md` and
   stock, and how far the price would fall on a break. A deal is a BARGAIN only if your
   completion probability clearly beats the market-implied one, or the annualised spread
   is well above T-bills for a risk you can name and size.
+- **Litigation outcomes** (subtype `litigation`): a jury verdict, arbitral award, final
+  judgment, PTAB decision or Federal Circuit ruling worth at least 10% of market cap. The
+  parser's direction (favorable / adverse / defense win) and amount are hints; read the
+  filing. Value it like a litigation-finance case: a decision tree over the stages still
+  open (post-trial motions, appeal, remand, collection), the time to cash, the
+  counterparty's ability to pay, interest, and the share owed to a funder or contingency
+  lawyers. Compare the expected value per share with what the stock has already moved. If
+  a litigation funder is involved, say which one in the memo: Keji works in litigation
+  finance and decides himself whether that is a conflict.
 - Before anything else on an item, ask: **is the pack's headline a screen artifact**
   (a data or logic error: wrong units, stale NAV, a negative-base growth rate, a
   one-off gain, a ticker mismatch)? If so, verdict PASS with `"screen_artifact": true`
