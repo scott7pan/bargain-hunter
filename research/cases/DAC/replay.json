@@ -8,7 +8,7 @@
       "2021-08-31"
     ],
     "price_source": "yahoo",
-    "window_return": 22.229638,
+    "window_return": 22.229639,
     "window_low": [
       "2020-07-20",
       3.38
@@ -30,9 +30,9 @@
         ],
         "close_at_first": 5.51,
         "next_open": 5.6,
-        "return_to_window_end": 14.140753,
+        "return_to_window_end": 14.140748,
         "forward": {
-          "3m": 0.917858,
+          "3m": 0.917857,
           "6m": 6.041073,
           "12m": 12.393184
         },
@@ -58,11 +58,11 @@
         ],
         "close_at_first": 8.7,
         "next_open": 8.91,
-        "return_to_window_end": 8.516072,
+        "return_to_window_end": 8.516071,
         "forward": {
-          "3m": 2.364758,
+          "3m": 2.364759,
           "6m": 4.82716,
-          "12m": 7.176164
+          "12m": 7.176166
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm"
       },
@@ -82,10 +82,10 @@
         ],
         "close_at_first": 15.0,
         "next_open": 15.5,
-        "return_to_window_end": 4.470206,
+        "return_to_window_end": 4.470205,
         "forward": {
           "3m": 1.523226,
-          "6m": 2.996129,
+          "6m": 2.996128,
           "12m": 3.729449
         },
         "note": "cheap cash generator: FCF yield 59%, EV/EBIT 8.2"
@@ -104,9 +104,9 @@
         "next_open": 12.19,
         "return_to_window_end": 5.955554,
         "forward": {
-          "3m": 2.407712,
+          "3m": 2.407711,
           "6m": 4.22123,
-          "12m": 5.046362
+          "12m": 5.046361
         },
         "note": "-17% on 2020-11-24"
       },
@@ -130,11 +130,11 @@
         ],
         "close_at_first": 30.280001,
         "next_open": 31.1,
-        "return_to_window_end": 1.726309,
+        "return_to_window_end": 1.726308,
         "forward": {
-          "3m": 0.663022,
+          "3m": 0.663023,
           "6m": 1.250103,
-          "12m": 1.314062
+          "12m": 1.314061
         },
         "note": "turnaround inflection: op margin -3% -> 45%, 61% below 5y high"
       },
@@ -1029,7 +1029,7 @@
         "n": 138,
         "3m": {
           "n": 138,
-          "median": 0.085186,
+          "median": 0.085187,
           "mean": 0.121407,
           "hit_rate": 0.710145,
           "beat_spy": 0.543478
@@ -1054,7 +1054,7 @@
         "3m": {
           "n": 102,
           "median": 0.086407,
-          "mean": 0.140778,
+          "mean": 0.140779,
           "hit_rate": 0.72549,
           "beat_spy": 0.568627
         },
@@ -1075,7 +1075,7 @@
       },
       "spy": {
         "3m": 0.04942,
-        "6m": 0.036876,
+        "6m": 0.036877,
         "12m": -0.044198
       },
       "no_current_ticker": 466,
@@ -1372,7 +1372,7 @@
           "dollar_vol_20d": 25417857.308197,
           "in_universe": true,
           "3m": 0.108964,
-          "6m": 0.408878,
+          "6m": 0.408877,
           "12m": 0.11985
         },
         {
@@ -1624,7 +1624,7 @@
           "dollar_vol_20d": 46339509.43203,
           "in_universe": true,
           "3m": 0.133896,
-          "6m": 0.18661,
+          "6m": 0.186611,
           "12m": 0.329995
         },
         {
@@ -1653,7 +1653,7 @@
           "in_universe": false,
           "3m": 0.109478,
           "6m": -0.219685,
-          "12m": -0.223026
+          "12m": -0.223025
         },
         {
           "ticker": "XTIA",
@@ -1750,7 +1750,7 @@
           "dollar_vol_20d": 1068929.99649,
           "in_universe": true,
           "3m": -0.019863,
-          "6m": 0.001666,
+          "6m": 0.001665,
           "12m": 0.020991
         },
         {
@@ -1792,11 +1792,11 @@
           "dollar_vol_20d": 117356129.219055,
           "in_universe": true,
           "3m": 0.09142,
-          "6m": 0.247349,
+          "6m": 0.24735,
           "12m": 0.131855
         }
       ],
-      "text": "**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.\n\nOn 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 138 with a current price also met the earnings-yield bar (102 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 109 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 138 | 6% | 62% | 53% | 1% | 51% | 56% |\n| In universe | 102 | 7% | 65% | 54% | 2% | 55% | 58% |\n| SPY | | 4% | | | -4% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| SNDA | Sonida Senior Living, Inc. | $54.3M | 362% | 21% | -30% | no |\n| GTX | Garrett Motion Inc. | $469.1M | 349% | 2% | -4% | yes |\n| SMHI | SEACOR Marine Holdings Inc. | $95.1M | 205% | 10% | 70% | no |\n| PWCM | LM FUNDING AMERICA, INC. | $23.7M | 190% | -17% | -73% | no |\n| SRXH | Better Choice Company Inc. | $63.3M | 157% | -45% | -45% | no |\n| GPUS | BITNILE HOLDINGS, INC. | $107.0M | 154% | -58% | -87% | yes |\n| GTBP | GT BIOPHARMA, INC | $12.1M | 145% | -71% | -74% | no |\n| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 7% | no |\n| BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 53% | 65% | yes |\n| DAC | DANAOS CORPORATION | $1.4B | 105% | 41% | 12% | yes |\n| UNG | United States Natural Gas Fund, LP | $291.9M | 104% | 19% | 98% | yes |\n| GTIM | Good Times Restaurants Inc. | $53.9M | 101% | 7% | -16% | no |\n| HHS | HARTE HANKS INC | $42.3M | 100% | 9% | 93% | no |\n| USO | United States Oil Fund, LP | $3.0B | 87% | 32% | 55% | yes |\n| YHGJ | YUNHONG CTI LTD. | $13.0M | 87% | -55% | -62% | no |\n| PRHI | Conifer Holdings, Inc. | $26.0M | 86% | -13% | -44% | no |\n| NIXX | RECRUITER.COM GROUP, INC. | $17.1M | 82% | -52% | -68% | no |\n| UNL | United States 12 Month Natural Gas Fund, | $11.2M | 78% | 33% | 113% | no |\n| RNAZ | TRANSCODE THERAPEUTICS, INC. | $14.7M | 75% | -21% | -59% | no |\n| RYZ | RYERSON HOLDING CORPORATION | $605.6M | 75% | 39% | 76% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- WORLDS INC. (CIK 1961): still reporting (last 10-K/10-Q 2026-06-05); ticker changed, new holding company or never listed\n- ADAMS RESOURCES & ENERGY, INC. (CIK 2178): delisted 2025-02-05 after a completed deal (8-K 2.01)\n- APACHE CORPORATION (CIK 6769): still reporting (last 10-K/10-Q 2024-11-07); ticker changed, new holding company or never listed\n- Trecora Resources (CIK 7039): delisted 2022-06-27 after a completed deal (8-K 2.01)\n- AstroNova, Inc. (CIK 8146): delisted 2026-08-27 after a completed deal (8-K 2.01)\n- BARNES GROUP INC (CIK 9984): delisted 2025-01-27 after a completed deal (8-K 2.01)\n- HEXION INC. (CIK 13239): still reporting (last 10-K/10-Q 2021-11-12); ticker changed, new holding company or never listed\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- Comerica Incorporated (CIK 28412): delisted 2026-02-02 after a completed deal (8-K 2.01)\n- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)\n- FERRO CORP (CIK 35214): delisted 2022-04-22 after a completed deal (8-K 2.01)\n- Ford Motor Credit Co LLC (CIK 38009): delisted 2026-08-20\n- 1st FRANKLIN FINANCIAL CORP (CIK 38723): still reporting (last 10-K/10-Q 2026-11-12); ticker changed, new holding company or never listed\n- TEGNA INC. (CIK 39899): delisted 2026-03-20 after a completed deal (8-K 2.01)\n- HARSCO CORP (CIK 45876): delisted 2026-06-01 after a completed deal (8-K 2.01)\n- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)\n- HOLLYFRONTIER CORP (CIK 48039): delisted 2022-03-15 after a completed deal (8-K 2.01)\n- INTERPUBLIC GROUP OF COMPANIES, INC. (CIK 51644): delisted 2025-11-28 after a completed deal (8-K 2.01)\n- KAMAN CORPORATION (CIK 54381): delisted 2024-04-19 after a completed deal (8-K 2.01)\n- VECTOR GROUP LTD (CIK 59440): delisted 2024-10-07 after a completed deal (8-K 2.01)\n- LYDALL, INC. (CIK 60977): delisted 2021-10-01\n- MICROPAC INDUSTRIES, INC. (CIK 65759): deregistered 2024-12-30 after a completed deal (8-K 2.01)\n- GP STRATEGIES CORP (CIK 70415): delisted 2021-10-15 after a completed deal (8-K 2.01)\n- Nordstrom, Inc. (CIK 72333): delisted 2025-05-21 after a completed deal (8-K 2.01)\n- P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)\n- RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)\n- HSBC USA Inc. (CIK 83246): still reporting (last 10-K/10-Q 2026-10-27); ticker changed, new holding company or never listed\n- SB PARTNERS (CIK 87047): deregistered 2022-12-20 after a completed deal (8-K 2.01)\n- STARRETT L S CO (CIK 93676): delisted 2024-05-23 after a completed deal (8-K 2.01)\n- SUPERIOR INDUSTRIES INTERNATIONAL, INC. (CIK 95552): deregistered 2025-12-19 after a completed deal (8-K 2.01)"
+      "text": "**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.\n\nOn 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 138 with a current price also met the earnings-yield bar (102 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 109 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 138 | 6% | 62% | 53% | 1% | 51% | 56% |\n| In universe | 102 | 7% | 65% | 54% | 2% | 55% | 58% |\n| SPY | | 4% | | | -4% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| SNDA | Sonida Senior Living, Inc. | $54.3M | 362% | 21% | -30% | no |\n| GTX | Garrett Motion Inc. | $469.1M | 349% | 2% | -4% | yes |\n| SMHI | SEACOR Marine Holdings Inc. | $95.1M | 205% | 10% | 70% | no |\n| PWCM | LM FUNDING AMERICA, INC. | $23.7M | 190% | -17% | -73% | no |\n| SRXH | Better Choice Company Inc. | $63.3M | 157% | -45% | -45% | no |\n| GPUS | BITNILE HOLDINGS, INC. | $107.0M | 154% | -58% | -87% | yes |\n| GTBP | GT BIOPHARMA, INC | $12.1M | 145% | -71% | -74% | no |\n| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 6% | no |\n| BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 53% | 65% | yes |\n| DAC | DANAOS CORPORATION | $1.4B | 105% | 41% | 12% | yes |\n| UNG | United States Natural Gas Fund, LP | $291.9M | 104% | 19% | 98% | yes |\n| GTIM | Good Times Restaurants Inc. | $53.9M | 101% | 7% | -16% | no |\n| HHS | HARTE HANKS INC | $42.3M | 100% | 9% | 93% | no |\n| USO | United States Oil Fund, LP | $3.0B | 87% | 32% | 55% | yes |\n| YHGJ | YUNHONG CTI LTD. | $13.0M | 87% | -55% | -62% | no |\n| PRHI | Conifer Holdings, Inc. | $26.0M | 86% | -13% | -44% | no |\n| NIXX | RECRUITER.COM GROUP, INC. | $17.1M | 82% | -52% | -68% | no |\n| UNL | United States 12 Month Natural Gas Fund, | $11.2M | 78% | 33% | 113% | no |\n| RNAZ | TRANSCODE THERAPEUTICS, INC. | $14.7M | 75% | -21% | -59% | no |\n| RYZ | RYERSON HOLDING CORPORATION | $605.6M | 75% | 39% | 76% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- WORLDS INC. (CIK 1961): still reporting (last 10-K/10-Q 2026-06-05); ticker changed, new holding company or never listed\n- ADAMS RESOURCES & ENERGY, INC. (CIK 2178): delisted 2025-02-05 after a completed deal (8-K 2.01)\n- APACHE CORPORATION (CIK 6769): still reporting (last 10-K/10-Q 2024-11-07); ticker changed, new holding company or never listed\n- Trecora Resources (CIK 7039): delisted 2022-06-27 after a completed deal (8-K 2.01)\n- AstroNova, Inc. (CIK 8146): delisted 2026-08-27 after a completed deal (8-K 2.01)\n- BARNES GROUP INC (CIK 9984): delisted 2025-01-27 after a completed deal (8-K 2.01)\n- HEXION INC. (CIK 13239): still reporting (last 10-K/10-Q 2021-11-12); ticker changed, new holding company or never listed\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- Comerica Incorporated (CIK 28412): delisted 2026-02-02 after a completed deal (8-K 2.01)\n- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)\n- FERRO CORP (CIK 35214): delisted 2022-04-22 after a completed deal (8-K 2.01)\n- Ford Motor Credit Co LLC (CIK 38009): delisted 2026-08-20\n- 1st FRANKLIN FINANCIAL CORP (CIK 38723): still reporting (last 10-K/10-Q 2026-11-12); ticker changed, new holding company or never listed\n- TEGNA INC. (CIK 39899): delisted 2026-03-20 after a completed deal (8-K 2.01)\n- HARSCO CORP (CIK 45876): delisted 2026-06-01 after a completed deal (8-K 2.01)\n- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)\n- HOLLYFRONTIER CORP (CIK 48039): delisted 2022-03-15 after a completed deal (8-K 2.01)\n- INTERPUBLIC GROUP OF COMPANIES, INC. (CIK 51644): delisted 2025-11-28 after a completed deal (8-K 2.01)\n- KAMAN CORPORATION (CIK 54381): delisted 2024-04-19 after a completed deal (8-K 2.01)\n- VECTOR GROUP LTD (CIK 59440): delisted 2024-10-07 after a completed deal (8-K 2.01)\n- LYDALL, INC. (CIK 60977): delisted 2021-10-01\n- MICROPAC INDUSTRIES, INC. (CIK 65759): deregistered 2024-12-30 after a completed deal (8-K 2.01)\n- GP STRATEGIES CORP (CIK 70415): delisted 2021-10-15 after a completed deal (8-K 2.01)\n- Nordstrom, Inc. (CIK 72333): delisted 2025-05-21 after a completed deal (8-K 2.01)\n- P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)\n- RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)\n- HSBC USA Inc. (CIK 83246): still reporting (last 10-K/10-Q 2026-10-27); ticker changed, new holding company or never listed\n- SB PARTNERS (CIK 87047): deregistered 2022-12-20 after a completed deal (8-K 2.01)\n- STARRETT L S CO (CIK 93676): delisted 2024-05-23 after a completed deal (8-K 2.01)\n- SUPERIOR INDUSTRIES INTERNATIONAL, INC. (CIK 95552): deregistered 2025-12-19 after a completed deal (8-K 2.01)"
     }
   }
 }
