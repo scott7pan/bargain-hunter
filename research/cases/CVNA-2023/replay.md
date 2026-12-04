@@ -5,17 +5,16 @@ Prices: yahoo. Window return 9015%; low $4.41 on 2023-01-06; peak $472.73 on 202
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| universe:in_universe | live | 2023-01-03 | $4.63 | $4.66 | 9015% | 425% | 906% |  |
-| proposed:insider_buying | proposed | 2023-01-03 | $4.63 | $4.66 | 9015% | 425% | 906% | GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k |
-| proposed:simplification_event | proposed | 2023-02-23 | $10.08 | $8.89 | 4087% | 275% | 593% | 10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm |
-| forced_selling:post_earnings_drop | live | 2023-02-24 | $8.01 | $8.13 | 5169% | 414% | 904% | -21% on 2023-02-24 |
-| proposed:earnings_reversal | proposed | 2023-05-05 | $8.96 | $9.11 | 4610% | 260% | 1202% | 27% around the 2023-05-04 release, from 98% below the high |
-| forced_selling:sharp_drop | live | 2023-06-09 | $19.07 | $18.50 | 2113% | 111% | 446% | -21% on 2023-06-09 |
-| events:liquidation | live | 2023-07-19 | $55.80 | $53.37 | 656% | -23% | 133% | 8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm |
-| info:13D_filed | info | 2023-08-25 | $41.20 | $41.79 | 924% | 95% | 285% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm |
-| proposed:quarterly_inflection | proposed | 2023-11-02 | $29.92 | $28.70 | 1310% | 311% | 656% | Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continu |
+| universe:in_universe | live | 2023-01-03 | $4.63 | $4.66 | 8956% | 422% | 900% |  |
+| proposed:insider_buying | proposed | 2023-01-03 | $4.63 | $4.66 | 8956% | 422% | 900% | GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k |
+| proposed:simplification_event | proposed | 2023-02-23 | $10.08 | $8.89 | 4647% | 325% | 686% | 10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm |
+| forced_selling:post_earnings_drop | live | 2023-02-24 | $8.01 | $8.13 | 5091% | 407% | 889% | -21% on 2023-02-24 |
+| proposed:earnings_reversal | proposed | 2023-05-05 | $8.96 | $9.11 | 4532% | 254% | 1181% | 27% around the 2023-05-04 release, from 98% below the high |
+| forced_selling:sharp_drop | live | 2023-06-09 | $19.07 | $18.50 | 2181% | 118% | 463% | -21% on 2023-06-09 |
+| info:13D_filed | info | 2023-08-25 | $41.20 | $41.79 | 910% | 92% | 280% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm |
+| proposed:quarterly_inflection | proposed | 2023-11-02 | $29.92 | $28.70 | 1370% | 328% | 688% | Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continu |
 
 ## Episodes
 
@@ -25,7 +24,6 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **forced_selling:post_earnings_drop** (6 days): 2023-02-24 to 2023-02-28, 2023-07-20 to 2023-07-24
 - **proposed:earnings_reversal** (6 days): 2023-05-05, 2023-07-20, 2023-11-03, 2024-02-23, 2024-05-02, 2024-08-01
 - **forced_selling:sharp_drop** (6 days): 2023-06-09 to 2023-06-13, 2023-06-23 to 2023-06-27
-- **events:liquidation** (1 days): 2023-07-19
 - **info:13D_filed** (11 days): 2023-08-25, 2023-11-13, 2024-05-14, 2024-07-01, 2024-08-01, 2024-09-09, 2024-10-25, 2024-12-16
 - **proposed:quarterly_inflection** (75 days): 2023-11-02 to 2024-02-21
 
@@ -85,38 +83,40 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 ## Lookalikes: everything the inflection rule flagged on the same day
 
-On 2023-11-02 (CY2023Q3 results), 763 filers had quarterly profit that turned positive or doubled; 87 with a current price also met the earnings-yield bar (46 inside the size/liquidity universe). Not assessable: 223 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 65 trade off the main exchanges (excluded, as in the live scan) and 8 listed names had no Yahoo prices.
+**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.
+
+On 2023-11-02 (CY2023Q3 results), 763 filers had quarterly profit that turned positive or doubled; 92 with a current price also met the earnings-yield bar (45 inside the size/liquidity universe). Not assessable: 223 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 65 trade off the main exchanges (excluded, as in the live scan) and 8 listed names had no Yahoo prices.
 
 | Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
 |---|---|---|---|---|---|---|---|
-| All flagged | 87 | 11% | 69% | 37% | 13% | 64% | 31% |
-| In universe | 46 | 16% | 78% | 39% | 15% | 72% | 28% |
-| SPY | | 21% | | | 34% | | |
+| All flagged | 92 | 8% | 66% | 34% | 9% | 60% | 30% |
+| In universe | 45 | 13% | 80% | 33% | 11% | 69% | 27% |
+| SPY | | 20% | | | 33% | | |
 
 Top flagged by earnings yield:
 
 | Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |
 |---|---|---|---|---|---|---|
-| LITS | MEI Pharma, Inc. | $46.0M | 490% | -40% | -43% | no |
-| BRTX | BIORESTORATIVE THERAPIES, INC. | $8.4M | 227% | -18% | -17% | no |
-| NCMI | NATIONAL CINEMEDIA, INC. | $391.0M | 186% | 20% | 76% | yes |
-| EQS | EQUUS TOTAL RETURN, INC. | $20.3M | 140% | -3% | -12% | no |
-| PPLT | abrdn Platinum ETF Trust | $91.1M | 116% | 3% | 6% | no |
-| NSLR | SuRo Capital Corp. | $101.1M | 100% | -5% | 15% | no |
-| GPOR | Gulfport Energy Corp | $2.5B | 98% | 17% | 4% | yes |
-| BNO | United States Brent Oil Fund, LP | $158.1M | 97% | 1% | -2% | yes |
-| DBO | INVESCO DB OIL FUND | $254.5M | 91% | -5% | -8% | yes |
+| LITS | MEI Pharma, Inc. | $46.0M | 490% | -41% | -43% | no |
+| NCMI | NATIONAL CINEMEDIA, INC. | $391.0M | 186% | 17% | 73% | yes |
+| EQS | EQUUS TOTAL RETURN, INC. | $20.3M | 140% | 3% | -7% | no |
+| NSLR | SuRo Capital Corp. | $101.1M | 100% | -6% | 15% | no |
+| ATXG | ADDENTAX GROUP CORP. | $5.5M | 99% | -22% | -52% | no |
+| GPOR | Gulfport Energy Corp | $2.5B | 98% | 16% | 3% | yes |
+| BNO | United States Brent Oil Fund, LP | $158.1M | 97% | 2% | -1% | yes |
+| LODE | Comstock Inc. | $51.5M | 96% | -44% | -16% | no |
+| DBO | INVESCO DB OIL FUND | $254.5M | 91% | -4% | -7% | yes |
 | MSN | EMERSON RADIO CORP | $11.6M | 91% | 0% | -9% | no |
-| LNC | LINCOLN NATIONAL CORPORATION | $3.9B | 87% | 29% | 51% | yes |
-| TYGO | Tigo Energy, Inc. | $141.0M | 82% | -54% | -54% | no |
-| USO | United States Oil Fund, LP | $1.7B | 82% | -1% | -2% | yes |
+| QCLS | TNF Pharmaceuticals, Inc. | $18.6M | 87% | -74% | -89% | no |
+| LNC | LINCOLN NATIONAL CORPORATION | $3.9B | 87% | 28% | 50% | yes |
+| TYGO | Tigo Energy, Inc. | $141.0M | 82% | -55% | -55% | no |
+| USO | United States Oil Fund, LP | $1.7B | 82% | 0% | -1% | yes |
 | USL | United States 12 Month Oil Fund, LP | $77.9M | 80% | 0% | -3% | no |
-| ANGO | AngioDynamics, Inc. | $258.6M | 71% | -4% | 4% | yes |
-| NEXT | NextDecade Corp. | $1.1B | 65% | 50% | 26% | yes |
-| AMTX | AEMETIS, INC | $191.3M | 64% | -9% | -42% | yes |
-| WLFC | WILLIS LEASE FINANCE CORP | $93.7M | 62% | 27% | 324% | no |
-| TAOX | Synaptogenix, Inc. | $5.0M | 61% | -35% | -60% | no |
-| DBE | INVESCO DB ENERGY FUND | $92.3M | 60% | -7% | -12% | no |
+| ANGO | AngioDynamics, Inc. | $258.6M | 71% | -5% | 3% | yes |
+| NEXT | NextDecade Corp. | $1.1B | 65% | 49% | 25% | yes |
+| AMTX | AEMETIS, INC | $191.3M | 64% | -11% | -43% | yes |
+| TAOX | Synaptogenix, Inc. | $5.0M | 61% | -33% | -59% | no |
+| DBE | INVESCO DB ENERGY FUND | $92.3M | 60% | -6% | -11% | no |
 
 Filers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):
 
