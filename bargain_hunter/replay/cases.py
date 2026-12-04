@@ -37,14 +37,15 @@ def status(it: dict) -> str:
     return "studied" if (d / "case.md").exists() else "replayed"
 
 
+def to_run(force: bool = False, only: list[str] | None = None) -> list[dict]:
+    return [it for it in load_inbox() if (not only or it["id"] in only)
+            and (force or status(it) in ("pending replay", "error"))]
+
+
 def run_pending(force: bool = False, only: list[str] | None = None, cfg: Config | None = None) -> dict:
     cfg = cfg or load_config()
     done, failed = [], []
-    for it in load_inbox():
-        if only and it["id"] not in only:
-            continue
-        if not force and status(it) not in ("pending replay", "error"):
-            continue
+    for it in to_run(force, only):
         d = CASES / it["id"]
         try:
             run_case(it["ticker"], dt.date.fromisoformat(it["start"]), dt.date.fromisoformat(it["end"]),

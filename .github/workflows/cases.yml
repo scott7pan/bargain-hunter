@@ -41,8 +41,10 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
 
-      - name: Replay
+      - name: Replay, committing after each case
         run: |
+          git config user.name "bargain-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
           ARGS=""
           if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="$ARGS --only ${{ github.event.inputs.only }}"; fi
           if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
@@ -51,14 +53,17 @@ jobs:
                | grep -qE '^(bargain_hunter/replay/|config.yaml)'; then
             ARGS="$ARGS --force"
           fi
-          python -m bargain_hunter cases $ARGS
-
-      - name: Commit replays
-        if: always()
-        run: |
-          git config user.name "bargain-hunter-bot"
-          git config user.email "actions@users.noreply.github.com"
+          FORCE=""; case "$ARGS" in *--force*) FORCE="--force";; esac
+          for id in $(python -m bargain_hunter cases --ids $ARGS); do
+            echo "::group::$id"
+            python -m bargain_hunter cases --only "$id" $FORCE || true
+            echo "::endgroup::"
+            git add research/cases
+            git diff --cached --quiet && continue
+            git commit -qm "case replay: $id"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          done
+          python -m bargain_hunter cases --scoreboard
           git add research/cases
-          git diff --cached --quiet && exit 0
-          git commit -qm "case replays: $(date -u +%FT%H%M)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          git diff --cached --quiet || { git commit -qm "case scoreboard"; \
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done; }

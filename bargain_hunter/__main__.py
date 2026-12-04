@@ -60,6 +60,7 @@ def main(argv: list[str] | None = None) -> int:
     cs.add_argument("--force", action="store_true")
     cs.add_argument("--only")
     cs.add_argument("--scoreboard", action="store_true", help="only rebuild SCOREBOARD.md")
+    cs.add_argument("--ids", action="store_true", help="print the case ids that would be replayed")
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -122,13 +123,15 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.cmd == "cases":
         from .replay import cases
+        only = args.only.upper().split(",") if args.only else None
         if args.list:
             print(json.dumps(cases.listing(), indent=2))
+        elif args.ids:
+            print(" ".join(it["id"] for it in cases.to_run(args.force, only)))
         elif args.scoreboard:
             print(cases.write_scoreboard())
         else:
-            print(json.dumps(cases.run_pending(args.force, args.only.upper().split(",") if args.only else None,
-                                               cfg), indent=2))
+            print(json.dumps(cases.run_pending(args.force, only, cfg), indent=2))
         return 0
     if args.cmd == "smoke":
         from .pipeline.smoke import run as smoke
