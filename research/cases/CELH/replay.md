@@ -10,6 +10,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | universe:in_universe | live | 2020-03-02 | $5.81 | $5.95 | 4081% | 245% | 976% |  |
 | forced_selling:sharp_drop | live | 2020-03-16 | $3.22 | $3.60 | 6810% | 487% | 1204% | -40% on 2020-03-16 |
 | growth:acceleration | live | 2020-05-12 | $6.33 | $6.35 | 3817% | 280% | 626% | revenue y/y 95% (accel +71%) |
+| events:litigation | live | 2021-06-14 | $64.55 | $64.55 | 285% | 3% | -15% | 8-K https://www.sec.gov/Archives/edgar/data/1341766/000119312521190125/d189439dex11.htm |
 | value:turnaround_inflection | live | 2021-12-01 | $62.91 | $63.51 | 292% | 9% | 79% | turnaround inflection: op margin -2% -> 6%, 43% below 5y high |
 | forced_selling:post_earnings_drop | live | 2022-05-09 | $41.89 | $43.35 | 474% | 101% | 196% | -17% on 2022-05-09 |
 
@@ -18,6 +19,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **universe:in_universe** (1027 days): 2020-03-02 to 2024-03-28
 - **forced_selling:sharp_drop** (9 days): 2020-03-16 to 2020-03-18, 2021-03-11 to 2021-03-15, 2021-06-10 to 2021-06-14
 - **growth:acceleration** (397 days): 2020-05-12 to 2020-11-11, 2021-08-12 to 2021-11-11, 2022-05-10 to 2022-08-08, 2023-08-08 to 2024-02-28
+- **events:litigation** (2 days): 2021-06-14, 2023-01-19
 - **value:turnaround_inflection** (57 days): 2021-12-01 to 2021-12-20, 2022-01-05 to 2022-03-15
 - **forced_selling:post_earnings_drop** (3 days): 2022-05-09 to 2022-05-11
 

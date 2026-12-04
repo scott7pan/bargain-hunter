@@ -98,6 +98,30 @@
         },
         "note": "revenue y/y 95% (accel +71%)"
       },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2021-06-14",
+        "days_on": 2,
+        "episodes": [
+          [
+            "2021-06-14",
+            "2021-06-14"
+          ],
+          [
+            "2023-01-19",
+            "2023-01-19"
+          ]
+        ],
+        "close_at_first": 64.549999,
+        "next_open": 64.549999,
+        "return_to_window_end": 2.853757,
+        "forward": {
+          "3m": 0.347018,
+          "6m": 0.026956,
+          "12m": -0.153989
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1341766/000119312521190125/d189439dex11.htm"
+      },
       "value:turnaround_inflection": {
         "kind": "live",
         "first": "2021-12-01",
@@ -2147,6 +2171,19 @@
         "2022-05-10": "-17% on 2022-05-09",
         "2022-05-11": "-17% on 2022-05-09"
       }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"final judgment\"",
+      "days": [
+        "2021-06-14",
+        "2023-01-19"
+      ],
+      "notes": {
+        "2021-06-14": "8-K https://www.sec.gov/Archives/edgar/data/1341766/000119312521190125/d189439dex11.htm",
+        "2023-01-19": "8-K https://www.sec.gov/Archives/edgar/data/1341766/000182912623000898/celsiusholdings_8k.htm"
+      }
     }
   },
   "monthly": [
@@ -2824,12 +2861,36 @@
   ],
   "event_hits": [
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2019-09-11",
+      "form": "8-K",
+      "query": "\"arbitral award\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341766/000121390019017754/f8k0919ex10-2_celsiushold.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2020-01-08",
       "form": "8-K/A",
       "query": "\"discontinued operations\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1341766/000121390020000513/f8k102519a1ex99-2_celsius.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2021-06-14",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341766/000119312521190125/d189439dex11.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2023-01-19",
+      "form": "8-K",
+      "query": "\"returned a verdict\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341766/000182912623000898/celsiusholdings_8k.htm"
     }
   ],
   "not_replayable": {
