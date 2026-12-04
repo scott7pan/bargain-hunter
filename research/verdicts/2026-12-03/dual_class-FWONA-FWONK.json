@@ -1,0 +1,23 @@
+{
+ "id": "dual_class:FWONA-FWONK",
+ "slug": "dual_class-FWONA-FWONK",
+ "date": "2026-12-03",
+ "tickers": [
+  "FWONA",
+  "FWONK"
+ ],
+ "name": "FWONA/FWONK",
+ "module": "dual_class",
+ "subtype": "share_class_spread",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 3,
+ "one_liner": "Ratio shift is a regime change, not noise: Nov-4 swap of Malone's Series B cut his vote to ~3%, so FWONA votes now matter for control; mean reversion to old median unlikely",
+ "spot": 0.964,
+ "memo": "research/memos/2026-12-03/dual_class-FWONA-FWONK.md",
+ "data_checked": "quick triage: pack data (delayed) + web; not verified live, no valuation run",
+ "sources": [
+  "https://www.investing.com/news/company-news/liberty-media-buys-back-john-malones-highvote-shares-93CH-5004292",
+  "https://www.stocktitan.net/sec-filings/FWONA/schedule-13d-a-liberty-media-corp-amended-major-shareholder-report-41976248f298.html"
+ ]
+}
