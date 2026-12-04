@@ -82,6 +82,30 @@
         },
         "note": "SHUMWAY LOGAN: $30.7k; BENNETHUM DEBRA: $15.1k"
       },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2025-06-13",
+        "days_on": 2,
+        "episodes": [
+          [
+            "2025-06-13",
+            "2025-06-13"
+          ],
+          [
+            "2025-10-06",
+            "2025-10-06"
+          ]
+        ],
+        "close_at_first": 5.62,
+        "next_open": 5.9,
+        "return_to_window_end": 2.80339,
+        "forward": {
+          "3m": 1.342373,
+          "6m": 1.469491,
+          "12m": 1.6
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm"
+      },
       "proposed:simplification_event": {
         "kind": "proposed",
         "first": "2025-06-13",
@@ -743,6 +767,19 @@
         "2025-08-21": "-18% on 2025-08-19"
       }
     },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"final judgment\"",
+      "days": [
+        "2025-06-13",
+        "2025-10-06"
+      ],
+      "notes": {
+        "2025-06-13": "8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm",
+        "2025-10-06": "8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325015938/form8k.htm"
+      }
+    },
     "proposed:simplification_event": {
       "key": "proposed:simplification_event",
       "kind": "proposed",
@@ -962,12 +999,44 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584925000004/efr-20241231.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-06-13",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2025-06-13",
       "form": "8-K",
       "query": "\"discontinued operations\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-10-06",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325015938/form8k.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-10-06",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325015938/exhibit10-2.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-10-06",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325015938/exhibit4-1.htm"
     },
     {
       "signal": "proposed:simplification_event",

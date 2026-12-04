@@ -10,6 +10,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | universe:in_universe | live | 2025-03-03 | $3.80 | $3.80 | 491% | 199% | 474% |  |
 | growth:acceleration | live | 2025-03-03 | $3.80 | $3.80 | 491% | 199% | 474% | revenue y/y 8485% (accel +8458%) |
 | proposed:insider_buying | proposed | 2025-03-07 | $4.07 | $4.00 | 461% | 197% | 408% | SHUMWAY LOGAN: $30.7k; BENNETHUM DEBRA: $15.1k |
+| events:litigation | live | 2025-06-13 | $5.62 | $5.90 | 280% | 147% | 160% | 8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm |
 | proposed:simplification_event | proposed | 2025-06-13 | $5.62 | $5.90 | 280% | 147% | 160% | 8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm |
 | forced_selling:sharp_drop | live | 2025-08-19 | $8.47 | $8.43 | 166% | 161% | 65% | -18% on 2025-08-19 |
 
@@ -18,6 +19,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **universe:in_universe** (231 days): 2025-03-03 to 2026-01-30
 - **growth:acceleration** (107 days): 2025-03-03 to 2025-05-06, 2025-11-03 to 2026-01-30
 - **proposed:insider_buying** (60 days): 2025-03-07 to 2025-06-02
+- **events:litigation** (2 days): 2025-06-13, 2025-10-06
 - **proposed:simplification_event** (4 days): 2025-06-13, 2025-10-06, 2026-01-13, 2026-01-26
 - **forced_selling:sharp_drop** (3 days): 2025-08-19 to 2025-08-21
 
