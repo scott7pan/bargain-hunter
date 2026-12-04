@@ -13,6 +13,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | forced_selling:post_earnings_drop | live | 2023-02-24 | $8.01 | $8.13 | 5091% | 407% | 889% | -21% on 2023-02-24 |
 | proposed:earnings_reversal | proposed | 2023-05-05 | $8.96 | $9.11 | 4532% | 254% | 1181% | 27% around the 2023-05-04 release, from 98% below the high |
 | forced_selling:sharp_drop | live | 2023-06-09 | $19.07 | $18.50 | 2181% | 118% | 463% | -21% on 2023-06-09 |
+| events:litigation | live | 2023-07-19 | $55.80 | $53.37 | 691% | -20% | 144% | 8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex102.htm |
 | info:13D_filed | info | 2023-08-25 | $41.20 | $41.79 | 910% | 92% | 280% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm |
 | proposed:quarterly_inflection | proposed | 2023-11-02 | $29.92 | $28.70 | 1370% | 328% | 688% | Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continu |
 
@@ -24,6 +25,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **forced_selling:post_earnings_drop** (6 days): 2023-02-24 to 2023-02-28, 2023-07-20 to 2023-07-24
 - **proposed:earnings_reversal** (6 days): 2023-05-05, 2023-07-20, 2023-11-03, 2024-02-23, 2024-05-02, 2024-08-01
 - **forced_selling:sharp_drop** (6 days): 2023-06-09 to 2023-06-13, 2023-06-23 to 2023-06-27
+- **events:litigation** (3 days): 2023-07-19, 2023-09-01, 2025-04-29
 - **info:13D_filed** (11 days): 2023-08-25, 2023-11-13, 2024-05-14, 2024-07-01, 2024-08-01, 2024-09-09, 2024-10-25, 2024-12-16
 - **proposed:quarterly_inflection** (75 days): 2023-11-02 to 2024-02-21
 
