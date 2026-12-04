@@ -5,11 +5,11 @@ Prices: yahoo. Window return 402%; low $19.31 on 2025-08-01; peak $129.44 on 202
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| universe:in_universe | live | 2025-07-01 | $22.85 | $22.53 | 402% | 63% | 427% |  |
-| proposed:simplification_event | proposed | 2025-07-24 | $22.63 | $20.68 | 407% | 99% | 305% | 10-Q https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm |
-| forced_selling:post_earnings_drop | live | 2026-01-23 | $45.07 | $44.28 | 154% | 103% | n/a | -17% on 2026-01-23 |
+| universe:in_universe | live | 2025-07-01 | $22.85 | $22.53 | 409% | 66% | 434% |  |
+| proposed:simplification_event | proposed | 2025-07-24 | $22.63 | $20.68 | 455% | 118% | 343% | 10-Q https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm |
+| forced_selling:post_earnings_drop | live | 2026-01-23 | $45.07 | $44.28 | 159% | 107% | n/a | -17% on 2026-01-23 |
 
 ## Episodes
 

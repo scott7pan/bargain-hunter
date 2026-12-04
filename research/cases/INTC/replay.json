@@ -30,11 +30,11 @@
         ],
         "close_at_first": 22.85,
         "next_open": 22.530001,
-        "return_to_window_end": 4.018818,
+        "return_to_window_end": 4.090102,
         "forward": {
-          "3m": 0.468271,
-          "6m": 0.632385,
-          "12m": 4.266958
+          "3m": 0.489126,
+          "6m": 0.65557,
+          "12m": 4.341766
         },
         "note": ""
       },
@@ -66,11 +66,11 @@
         ],
         "close_at_first": 22.629999,
         "next_open": 20.68,
-        "return_to_window_end": 4.06761,
+        "return_to_window_end": 4.545454,
         "forward": {
-          "3m": 0.631463,
-          "6m": 0.991604,
-          "12m": 3.050818
+          "3m": 0.7853,
+          "6m": 1.1794,
+          "12m": 3.432785
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm"
       },
@@ -86,10 +86,10 @@
         ],
         "close_at_first": 45.07,
         "next_open": 44.279999,
-        "return_to_window_end": 1.544486,
+        "return_to_window_end": 1.589883,
         "forward": {
-          "3m": 0.831373,
-          "6m": 1.033947,
+          "3m": 0.864047,
+          "6m": 1.070235,
           "12m": null
         },
         "note": "-17% on 2026-01-23"
