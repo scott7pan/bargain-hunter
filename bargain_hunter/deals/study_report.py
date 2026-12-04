@@ -56,6 +56,12 @@ def render(path: Path) -> str:
                                  labels=["<= 0", "0-2%", "2-5%", "5-10%", "10-20%", "> 20%"])
     xs = df["e_ann_return"] - 0.043
     df["screen_rule"] = ((xs >= 0.02) & (xs <= 0.6) & (df["e_spread"] > 0.005)).map({True: "picked by the live rule", False: "not picked"})
+    tt = df["terms"]
+    clean = df[(df["kind"] == "merger") & (tt.map(lambda t: t.get("role")) == "target") & tt.map(lambda t: bool(t.get("cash")))
+               & tt.map(lambda t: not t.get("ratio")) & tt.map(lambda t: not t.get("cvr"))
+               & (pd.to_numeric(df["entry"], errors="coerce") >= 1)
+               & (pd.to_numeric(df["deal_value"], errors="coerce") / pd.to_numeric(df["entry"], errors="coerce")).between(0.8, 1.35)
+               & ~df["name"].str.contains("Acquisition|Capital Corp", case=False, na=False)]
     res = df["result"].value_counts().to_dict()
     out = [f"# Hard-FV deal study: announcements {j['start']} to {j['end']}, priced to {j['asof']}", "",
            f"Deals collected: {len(df)}. Outcomes: " + ", ".join(f"{k} {v}" for k, v in sorted(res.items(), key=lambda x: -x[1])) + ".",
@@ -63,7 +69,13 @@ def render(path: Path) -> str:
            "last close. 'Delisted below value' means the stock stopped trading under 97% of the deal value (a re-cut, a "
            "stock deal that lost value, or a parse error). Deals still trading are left out unless they look broken. "
            "Dividends are ignored.", "",
-           "## All resolved deals", table(df.assign(all="all"), "all"), "",
+           "## Clean sample: cash-only deals, target's own filing, no CVR, price >= $1, offer within 0.8-1.35x the price",
+           "Read this section first: the wider tables below still include parse errors (acquirers read as targets, CVR "
+           "values left out, stock deals measured unhedged).", "",
+           table(clean.assign(all="clean cash deals"), "all"), "",
+           table(clean, "spread_bucket", ["<= 0", "0-2%", "2-5%", "5-10%", "10-20%", "> 20%"]), "",
+           table(clean, "screen_rule"), "",
+           "## All resolved deals (noisy)", table(df.assign(all="all"), "all"), "",
            "## By deal type", table(df, "kind"), "",
            "## Mergers by spread at entry", table(df[df["kind"] == "merger"], "spread_bucket",
                                                    ["<= 0", "0-2%", "2-5%", "5-10%", "10-20%", "> 20%"]), "",

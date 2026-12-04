@@ -35,6 +35,8 @@ SEARCHES = [
     ("litigation", '"final judgment"', ["8-K"], 0.55, False),
     ("litigation", '"final written decision"', ["8-K"], 0.55, False),
     ("litigation", '"Court of Appeals for the Federal Circuit"', ["8-K"], 0.55, False),
+    ("litigation", '"specific performance"', ["8-K"], 0.60, False),          # targets suing to force a deal to close
+    ("litigation", '"purported termination"', ["8-K"], 0.60, False),
 ]
 
 QUESTIONS = {
@@ -238,12 +240,20 @@ def _litigation_candidate(ctx: Context, h, p: dict, prior: float, universe: set 
     if not lit.fresh:
         return None
     mcap = _market_cap(ctx, ticker)
-    ratio = lit.amount_usd / mcap if lit.amount_usd and mcap else None
+    if lit.event == "deal enforcement suit":
+        if not lit.deal_price or lit.deal_price / close - 1 < 0.15:
+            return None
+        ratio = lit.deal_price / close - 1           # upside if the deal is enforced at its price
+    else:
+        ratio = lit.amount_usd / mcap if lit.amount_usd and mcap else None
     if ratio is None or ratio < float(p.get("litigation_min_ratio", 0.10)):
         return None
     pre = _unaffected(ctx, ticker, h.file_date, sessions_before=1)
     move = close / pre - 1 if pre else None
-    bits = [f"{lit.event} ({lit.direction.replace('_', ' ')})", f"${lit.amount_usd / 1e6:,.0f}M = {pct(ratio, 0)} of market cap"]
+    if lit.event == "deal enforcement suit":
+        bits = [lit.event, f"deal price ${lit.deal_price:g} vs ${close:.2f} ({pct(ratio, 0)} upside if enforced)"]
+    else:
+        bits = [f"{lit.event} ({lit.direction.replace('_', ' ')})", f"${lit.amount_usd / 1e6:,.0f}M = {pct(ratio, 0)} of market cap"]
     if move is not None:
         bits.append(f"stock {pct(move, 0)} since the day before the filing")
     if lit.funder:

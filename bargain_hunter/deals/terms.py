@@ -447,6 +447,11 @@ EARNINGS_RE = re.compile(r"(?:first|second|third|fourth) quarter (?:20\d\d )?(?:
                          r"(?:Q[1-4]|quarterly|full[- ]year)|Adjusted EBITDA|earnings per share", re.I)
 
 
+ENFORCE_RE = re.compile(r"(?:complaint|lawsuit|action|suit)[^.]{0,160}?(?:specific performance|to (?:compel|enforce|require)"
+                        r"[^.]{0,80}?(?:merger|Merger Agreement|the transaction|consummat|close))|"
+                        r"rejects?[^.]{0,40}purported termination|purported termination of the (?:Merger Agreement|merger)", re.I)
+
+
 @dataclass
 class Litigation:
     fresh: bool = False                 # the filing announces the ruling (not a recap in an earnings release)
@@ -456,6 +461,7 @@ class Litigation:
     funder: bool = False                # litigation funding mentioned: the company's net share is lower
     appeal: bool = False
     snippet: str = ""
+    deal_price: float | None = None     # deal-enforcement suits: the per-share price the target is suing for
 
     def to_dict(self) -> dict:
         return {k: v for k, v in asdict(self).items() if v not in (None, "", False)}
@@ -474,6 +480,14 @@ def parse_litigation(texts: list[str], name: str = "", main_count: int = 2) -> L
     ours = _flat(" \n ".join(texts[:main_count]))
     lit = Litigation()
     body = ours[ours.find("Item "):] if "Item " in ours else ours
+    enf = ENFORCE_RE.search(body[:6000])
+    if enf and not EARNINGS_RE.search(body[:2500]):
+        # a target suing its buyer to close (or for damages) after a contested termination
+        lit.fresh, lit.event, lit.direction = True, "deal enforcement suit", "pending"
+        lit.deal_price = _mode(_cash_prices(_flat(" \n ".join(texts))))
+        lit.snippet = body[max(0, enf.start() - 400): enf.end() + 400]
+        lit.funder = bool(FUNDER_RE.search(ours))
+        return lit
     m = LIT_EVENT_RE.search(body)
     if not m:
         return lit

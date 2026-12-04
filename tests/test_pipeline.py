@@ -404,3 +404,13 @@ def test_litigation_parser_and_candidate():
     recap = ("Item 2.02 Results. Nektar reports third quarter 2026 financial results. Adjusted EBITDA ... a jury verdict "
              "in favor of the Company of $90 million earlier this year.")
     assert not parse_litigation([recap], "NEKTAR THERAPEUTICS").fresh
+
+
+def test_deal_enforcement_suit_parsed():
+    from bargain_hunter.deals.terms import parse_litigation
+    txt = ("Item 8.01 Other Events. On November 12, 2026, International Money Express, Inc. (the \"Company\") filed a "
+           "complaint in the Court of Chancery of the State of Delaware seeking specific performance of the Merger "
+           "Agreement, under which each share would be converted into the right to receive $16.00 in cash. The Company "
+           "rejects Western Union's purported termination.")
+    lit = parse_litigation([txt], "International Money Express, Inc.")
+    assert lit.fresh and lit.event == "deal enforcement suit" and lit.deal_price == 16.0

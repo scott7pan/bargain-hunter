@@ -39,6 +39,16 @@ Read `config.yaml` (sections `valuation`, `alerts`), `research/RUBRIC.md` and
   stock, and how far the price would fall on a break. A deal is a BARGAIN only if your
   completion probability clearly beats the market-implied one, or the annualised spread
   is well above T-bills for a risk you can name and size.
+- **Base rates** (`research/studies/hard_fv_deals_2025.md`: 71 clean cash deals announced
+  Jan 2025–Mar 2026, entry at the next open): all 60 deals with spreads of 0–5% closed
+  (about 5.5%/yr at 0–2%, 8%/yr at 2–5%, vs T-bills 4.3%), while 4 of the 6 deals with spreads
+  above 5% broke or fell far short (TaskUs vote failed, Intermex terminated, Brighthouse,
+  UniFirst). Buying every deal mechanically returned −2%/yr. A wide spread is the market's
+  warning, not a gift: a BARGAIN on one needs a specific, sourced reason the market is wrong.
+- **Deal enforcement suits** (litigation subtype, e.g. a target suing its buyer to close
+  after a contested termination): value as litigation (Delaware specific-performance odds,
+  timing, damages if not enforced, the buyer's ability to pay) against the gap to the deal
+  price.
 - **Litigation outcomes** (subtype `litigation`): a jury verdict, arbitral award, final
   judgment, PTAB decision or Federal Circuit ruling worth at least 10% of market cap. The
   parser's direction (favorable / adverse / defense win) and amount are hints; read the
