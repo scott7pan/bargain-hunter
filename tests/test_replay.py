@@ -191,3 +191,16 @@ def test_multiclass_shares_fall_back_to_eps_count():
         q("2022-10-01", "2022-12-31", 106e6, "2023-02-23", "10-K")]}}}}})
     assert f.shares(dt.date(2023, 1, 3)) == {}
     assert f.shares(dt.date(2023, 3, 1))["val"] == 106e6
+
+
+def test_price_history_appends_otc_q_series(monkeypatch):
+    from bargain_hunter.replay import prices as rp
+    idx1 = pd.bdate_range("2022-01-03", "2022-12-09")
+    idx2 = pd.bdate_range("2022-12-12", "2023-03-31")
+    mk = lambda idx, v: pd.DataFrame({c: v for c in rp.COLS}, index=pd.DatetimeIndex(idx, name="date"))
+    monkeypatch.setattr(rp, "yahoo", lambda t, s, e: rp._empty())
+    monkeypatch.setattr(rp, "tiingo", lambda h, k, t, s, e: {"FNHC": mk(idx1, 1.0), "FNHCQ": mk(idx2, 0.05)}.get(t, rp._empty()))
+    monkeypatch.setenv("TIINGO_API_KEY", "x")
+    monkeypatch.delenv("MASSIVE_API_KEY", raising=False)
+    df, src = rp.history(None, "FNHC", dt.date(2022, 1, 3), dt.date(2023, 3, 31))
+    assert len(df) == len(idx1) + len(idx2) and src == "tiingo (FNHC) then tiingo (FNHCQ)"

@@ -76,16 +76,27 @@ def tiingo(http: Http, key: str, ticker: str, start: dt.date, end: dt.date) -> p
 
 
 def history(http: Http, ticker: str, start: dt.date, end: dt.date) -> tuple[pd.DataFrame, str]:
-    """Best available history and the name of the source used."""
+    """Best available history and the name of the source used. A bankrupt company's shares often
+    keep trading over the counter with a Q suffix (FNHC -> FNHCQ); that series is appended to the
+    listed one when it exists."""
     df = yahoo(ticker, start, end)
-    if len(df) > 20:
+    if len(df) > 20 and df.index[-1].date() >= end - dt.timedelta(days=10):
         return df, "yahoo"
-    if os.environ.get("MASSIVE_API_KEY"):
-        m = massive(http, os.environ["MASSIVE_API_KEY"], ticker, start, end)
-        if len(m) > 20:
-            return m, "massive"
-    if os.environ.get("TIINGO_API_KEY"):
-        t = tiingo(http, os.environ["TIINGO_API_KEY"], ticker, start, end)
-        if len(t) > 20:
-            return t, "tiingo"
-    return df, "yahoo" if len(df) else "none"
+    massive_start = max(start, dt.date.today() - dt.timedelta(days=2 * 365 - 5))   # free plan: 2 years
+
+    def best_for(t: str) -> tuple[pd.DataFrame, str]:
+        got = [(yahoo(t, start, end) if t != ticker else df, "yahoo")]
+        if os.environ.get("MASSIVE_API_KEY") and end > massive_start:
+            got.append((massive(http, os.environ["MASSIVE_API_KEY"], t, massive_start, end), "massive"))
+        if os.environ.get("TIINGO_API_KEY"):
+            got.append((tiingo(http, os.environ["TIINGO_API_KEY"], t, start, end), "tiingo"))
+        return max(got, key=lambda x: len(x[0]))
+
+    listed, src = best_for(ticker)
+    otc, src_q = best_for(ticker + "Q")
+    if len(otc) > 20:
+        tail = otc[otc.index > listed.index[-1]] if len(listed) else otc
+        if len(tail):
+            return pd.concat([listed, tail]) if len(listed) else otc, \
+                (f"{src} ({ticker}) then {src_q} ({ticker}Q)" if len(listed) else f"{src_q} ({ticker}Q)")
+    return listed, (f"{src} ({ticker})" if len(listed) else "none")
