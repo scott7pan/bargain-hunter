@@ -12,6 +12,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | proposed:earnings_reversal | proposed | 2023-08-10 | $37.20 | $37.20 | 1711% | 25% | 101% | 24% around the 2023-08-09 release, from 74% below the high |
 | value:turnaround_inflection | live | 2024-02-26 | $58.99 | $59.91 | 1025% | 50% | 435% | turnaround inflection: op margin -2% -> 20%, 49% below 5y high |
 | growth:acceleration | live | 2024-02-26 | $58.99 | $59.91 | 1025% | 50% | 435% | revenue y/y 36% (accel +39%) |
+| events:litigation | live | 2024-03-04 | $61.87 | $60.75 | 1009% | 45% | 327% | 8-K https://www.sec.gov/Archives/edgar/data/1751008/000119312524058014/d801640dex11.htm |
 | forced_selling:sharp_drop | live | 2025-03-06 | $259.63 | $256.14 | 163% | 91% | 102% | -18% on 2025-03-06 |
 
 ## Episodes
@@ -21,6 +22,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **proposed:earnings_reversal** (2 days): 2023-08-10, 2024-02-15
 - **value:turnaround_inflection** (69 days): 2024-02-26 to 2024-03-19, 2024-03-27 to 2024-04-01, 2024-04-18 to 2024-04-25, 2024-08-02 to 2024-08-07, 2025-03-06 to 2025-05-07
 - **growth:acceleration** (280 days): 2024-02-26 to 2024-11-05, 2025-08-06 to 2025-12-31
+- **events:litigation** (4 days): 2024-03-04, 2024-11-22, 2024-12-05, 2025-05-07
 - **forced_selling:sharp_drop** (9 days): 2025-03-06 to 2025-03-10, 2025-03-27 to 2025-04-08
 
 ## Monthly state

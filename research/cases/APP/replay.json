@@ -166,6 +166,38 @@
         },
         "note": "revenue y/y 36% (accel +39%)"
       },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2024-03-04",
+        "days_on": 4,
+        "episodes": [
+          [
+            "2024-03-04",
+            "2024-03-04"
+          ],
+          [
+            "2024-11-22",
+            "2024-11-22"
+          ],
+          [
+            "2024-12-05",
+            "2024-12-05"
+          ],
+          [
+            "2025-05-07",
+            "2025-05-07"
+          ]
+        ],
+        "close_at_first": 61.869999,
+        "next_open": 60.75,
+        "return_to_window_end": 10.091687,
+        "forward": {
+          "3m": 0.361317,
+          "6m": 0.4507,
+          "12m": 3.273745
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000119312524058014/d801640dex11.htm"
+      },
       "forced_selling:sharp_drop": {
         "kind": "live",
         "first": "2025-03-06",
@@ -1628,6 +1660,23 @@
         "2025-08-06": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000175100825000069/exhibit991-2q25earningspre.htm",
         "2025-11-05": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000175100825000079/exhibit991-3q25earningspre.htm"
       }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"final judgment\"",
+      "days": [
+        "2024-03-04",
+        "2024-11-22",
+        "2024-12-05",
+        "2025-05-07"
+      ],
+      "notes": {
+        "2024-03-04": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000119312524058014/d801640dex11.htm",
+        "2024-11-22": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000119312524264365/d890104dex11.htm",
+        "2024-12-05": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000119312524271603/d896321dex101.htm",
+        "2025-05-07": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000175100825000051/exhibit21purchaseagreement.htm"
+      }
     }
   },
   "monthly": [
@@ -2038,6 +2087,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100823000064/exhibit101-amendmentno9toc.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-03-04",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312524058014/d801640dex11.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2024-03-14",
@@ -2054,12 +2111,44 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100824000043/exhibit101-amendmentno10to.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-11-22",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312524264365/d890104dex11.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-12-05",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312524271603/d896321dex101.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-12-05",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312524271603/d896321dex41.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2024-12-05",
       "form": "8-K",
       "query": "\"receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312524271603/d896321dex101.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-05-07",
+      "form": "8-K",
+      "query": "\"arbitral award\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000051/exhibit21purchaseagreement.htm"
     },
     {
       "signal": "proposed:simplification_event",
