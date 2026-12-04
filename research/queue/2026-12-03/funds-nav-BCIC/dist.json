@@ -1,0 +1,5 @@
+{"spot": 5.59, "horizon_months": 18, "market_vol": 0.70, "div_yield": 0.17,
+ "scenarios": [
+  {"name": "bear: NAV falls to ~10, asset coverage breach forces deleveraging/dividend cut, 60% discount", "prob": 0.35, "value": 4.0, "sigma": 0.30},
+  {"name": "base: NAV ~12 after ICMB merger, 50% discount", "prob": 0.45, "value": 6.0, "sigma": 0.25},
+  {"name": "bull: credit stabilises, buybacks at discount, discount narrows to 35% of NAV 12.5", "prob": 0.20, "value": 8.1, "sigma": 0.25}]}

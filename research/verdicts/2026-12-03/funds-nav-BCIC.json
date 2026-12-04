@@ -1,0 +1,89 @@
+{
+ "id": "funds:nav-BCIC",
+ "slug": "funds-nav-BCIC",
+ "date": "2026-12-03",
+ "tickers": [
+  "BCIC"
+ ],
+ "name": "BCP Investment Corporation",
+ "module": "funds",
+ "subtype": "nav_discount",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 2,
+ "one_liner": "57% NAV discount, 19% yield covered 1.37x, but NAV -21% YTD, asset coverage 157% vs 150% floor, ICMB merger adds risk; asymmetry 1.2",
+ "spot": 5.59,
+ "memo": "research/memos/2026-12-03/funds-nav-BCIC.md",
+ "fair_value": {
+  "method": "NAV x discount scenarios + dividend, 18m",
+  "horizon_months": 18,
+  "scenarios": [
+   {
+    "name": "bear: NAV falls to ~10, asset coverage breach forces deleveraging/dividend cut, 60% discount",
+    "prob": 0.35,
+    "value": 4.0,
+    "sigma": 0.3
+   },
+   {
+    "name": "base: NAV ~12 after ICMB merger, 50% discount",
+    "prob": 0.45,
+    "value": 6.0,
+    "sigma": 0.25
+   },
+   {
+    "name": "bull: credit stabilises, buybacks at discount, discount narrows to 35% of NAV 12.5",
+    "prob": 0.2,
+    "value": 8.1,
+    "sigma": 0.25
+   }
+  ],
+  "expected_value": 5.72,
+  "upside_pct": 0.023256,
+  "asymmetry": 1.233603,
+  "prob_below_spot": 0.35
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": 0.2038,
+  "annualized_return": 0.1316,
+  "prob_loss": 0.3217,
+  "capital_at_risk": 5.9357,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 5.59,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "catalysts": [
+  "ICMB merger close Q1 2027",
+  "Q4 NAV ~Mar 2027",
+  "possible post-merger buyback/tender"
+ ],
+ "key_risks": [
+  "asset-coverage breach",
+  "further markdowns",
+  "ICMB RIC tax issue",
+  "external fees"
+ ],
+ "kill_criteria": [
+  "asset coverage < 155%",
+  "dividend cut",
+  "Dec-qtr NAV down >7%"
+ ],
+ "sizing_note": "No position; illiquid ($69M cap, wide spread) - limit orders only if ever.",
+ "data_checked": "IBKR last 5.59 (prior close), pre-market quote 5.28/7.20; Q3 release, 10-Q (partial), 425s, Form 4s read; covenants not verified",
+ "sources": [
+  "https://finviz.com/news/421310/bcp-investment-corporation-announces-third-quarter-2026-financial-results",
+  "https://finviz.com/news/421304/investcorp-credit-management-bdc-inc-to-merge-into-bcp-investment-corporation",
+  "https://www.sec.gov/Archives/edgar/data/1372807/000119312526456879/bcic-20260930.htm"
+ ]
+}
