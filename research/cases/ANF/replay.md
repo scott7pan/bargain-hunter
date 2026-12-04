@@ -5,13 +5,13 @@ Prices: yahoo. Window return 1052%; low $15.05 on 2022-09-15; peak $192.34 on 20
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| universe:in_universe | live | 2022-09-01 | $15.44 | $15.67 | 1052% | 80% | 255% |  |
-| value:cheap_cash_generator | live | 2022-09-01 | $15.44 | $15.67 | 1052% | 80% | 255% | cheap cash generator: FCF yield 23%, EV/EBIT 1.8 |
-| forced_selling:tax_loss | live | 2022-11-01 | $17.74 | $17.59 | 902% | 23% | 257% | -49% YTD |
-| proposed:simplification_event | proposed | 2023-03-27 | $25.20 | $25.33 | 606% | 110% | 382% | 10-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000011/anf-20230128.htm |
-| growth:acceleration | live | 2023-09-01 | $54.50 | $54.14 | 226% | 157% | 156% | revenue y/y 16% (accel +13%) |
+| universe:in_universe | live | 2022-09-01 | $15.44 | $15.67 | 1035% | 77% | 250% |  |
+| value:cheap_cash_generator | live | 2022-09-01 | $15.44 | $15.67 | 1035% | 77% | 250% | cheap cash generator: FCF yield 23%, EV/EBIT 1.8 |
+| forced_selling:tax_loss | live | 2022-11-01 | $17.74 | $17.59 | 911% | 24% | 260% | -49% YTD |
+| proposed:simplification_event | proposed | 2023-03-27 | $25.20 | $25.33 | 602% | 109% | 379% | 10-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000011/anf-20230128.htm |
+| growth:acceleration | live | 2023-09-01 | $54.50 | $54.14 | 228% | 158% | 158% | revenue y/y 16% (accel +13%) |
 
 ## Episodes
 

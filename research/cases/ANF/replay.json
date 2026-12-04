@@ -30,11 +30,11 @@
         ],
         "close_at_first": 15.44,
         "next_open": 15.67,
-        "return_to_window_end": 10.518135,
+        "return_to_window_end": 10.349074,
         "forward": {
-          "3m": 0.546632,
-          "6m": 0.795984,
-          "12m": 2.552461
+          "3m": 0.523931,
+          "6m": 0.769623,
+          "12m": 2.500319
         },
         "note": ""
       },
@@ -50,11 +50,11 @@
         ],
         "close_at_first": 15.44,
         "next_open": 15.67,
-        "return_to_window_end": 10.518135,
+        "return_to_window_end": 10.349074,
         "forward": {
-          "3m": 0.546632,
-          "6m": 0.795984,
-          "12m": 2.552461
+          "3m": 0.523931,
+          "6m": 0.769623,
+          "12m": 2.500319
         },
         "note": "cheap cash generator: FCF yield 23%, EV/EBIT 1.8"
       },
@@ -70,11 +70,11 @@
         ],
         "close_at_first": 17.74,
         "next_open": 17.59,
-        "return_to_window_end": 9.024803,
+        "return_to_window_end": 9.11029,
         "forward": {
-          "3m": 0.683766,
-          "6m": 0.230552,
-          "12m": 2.568771
+          "3m": 0.698124,
+          "6m": 0.241046,
+          "12m": 2.599204
         },
         "note": "-49% YTD"
       },
@@ -94,11 +94,11 @@
         ],
         "close_at_first": 25.200001,
         "next_open": 25.33,
-        "return_to_window_end": 6.057142,
+        "return_to_window_end": 6.020924,
         "forward": {
-          "3m": 0.486905,
-          "6m": 1.096825,
-          "12m": 3.815873
+          "3m": 0.479274,
+          "6m": 1.086064,
+          "12m": 3.791157
         },
         "note": "10-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000011/anf-20230128.htm"
       },
@@ -114,11 +114,11 @@
         ],
         "close_at_first": 54.5,
         "next_open": 54.139999,
-        "return_to_window_end": 2.263119,
+        "return_to_window_end": 2.284817,
         "forward": {
-          "3m": 0.428991,
-          "6m": 1.56789,
-          "12m": 1.562569
+          "3m": 0.438493,
+          "6m": 1.584965,
+          "12m": 1.579609
         },
         "note": "revenue y/y 16% (accel +13%)"
       }
