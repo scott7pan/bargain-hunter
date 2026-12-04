@@ -217,10 +217,17 @@ def _market_cap(ctx: Context, ticker: str) -> float | None:
     return float(m.iloc[0]) if len(m) and m.iloc[0] == m.iloc[0] else None
 
 
-def _litigation_candidate(ctx: Context, h, p: dict, prior: float) -> Candidate | None:
+def _universe_set(ctx: Context, p: dict) -> set | None:
+    u = getattr(ctx, "universe", None)
+    if not p.get("deal_universe", True) or u is None or "in_universe" not in u:
+        return None
+    return set(u.loc[u["in_universe"].fillna(False).astype(bool), "ticker"])
+
+
+def _litigation_candidate(ctx: Context, h, p: dict, prior: float, universe: set | None = None) -> Candidate | None:
     ticker = h.tickers[0] if h.tickers else ctx.ticker_for(h.cik)
     close = ctx.close(ticker) if ticker else None
-    if not ticker or close is None:
+    if not ticker or close is None or (universe is not None and ticker not in universe):
         return None
     try:
         texts, n = deal_texts(ctx.sec, h)
@@ -270,6 +277,7 @@ def run(ctx: Context) -> list[Candidate]:
         for h in ctx.sec.search(query, forms, start, end, max_pages=pages):
             hits.append((sub, prior, hard_search, h))
     hits.sort(key=lambda x: x[3].file_date, reverse=True)       # newest first: a completion beats the announcement
+    universe = _universe_set(ctx, p)
     seen: set[tuple[str, str]] = set()
     decided: set[str] = set()
     fresh: dict[str, dict] = {}
@@ -309,7 +317,7 @@ def run(ctx: Context) -> list[Candidate]:
             if (sub, h.adsh) in seen or (sub, h.cik) in seen:
                 continue
             seen.update({(sub, h.adsh), (sub, h.cik)})
-            c = _litigation_candidate(ctx, h, p, prior)
+            c = _litigation_candidate(ctx, h, p, prior, universe)
             if c:
                 out.append(c)
             continue
@@ -348,10 +356,7 @@ def run(ctx: Context) -> list[Candidate]:
                     tm, px, ctx.asof, d.get("unaffected"), ctx.close(d["acq_ticker"]) if d.get("acq_ticker") else None,
                     ctx.r).items() if v is not None}
         deals = list(fresh.values())
-    in_universe = None
-    if p.get("deal_universe", True) and getattr(ctx, "universe", None) is not None and "in_universe" in ctx.universe:
-        u = ctx.universe
-        in_universe = set(u.loc[u["in_universe"].fillna(False).astype(bool), "ticker"])
+    in_universe = universe
     for d in deals:
         tm, econ = book.terms_of(d), d.get("econ", {})
         if not tm.live or not d.get("last_close"):
@@ -385,5 +390,14 @@ def run(ctx: Context) -> list[Candidate]:
             score=score, metrics=metrics, hard_fv=hard, quick_fv=v if hard else None,
             links=[f["url"] for f in d["filings"][-3:] if f.get("url")], questions=QUESTIONS.get(sub, []),
             instruments=["stock"] if hard else ["stock", "leaps", "cash_secured_put"]))
+    # one candidate per security: a two-step deal files both a tender offer and a merger agreement
     out.sort(key=lambda c: c.score, reverse=True)
-    return out[: int(p.get("top_n", 15))]
+    best, seen_t = [], set()
+    for c in out:
+        t = c.tickers[0] if c.tickers else c.key
+        if c.subtype in DEAL_SUBS and t in seen_t:
+            continue
+        if c.subtype in DEAL_SUBS:
+            seen_t.add(t)
+        best.append(c)
+    return best[: int(p.get("top_n", 15))]

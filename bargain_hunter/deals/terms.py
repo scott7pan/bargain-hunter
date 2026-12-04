@@ -404,11 +404,15 @@ def economics(tm: Terms, price: float, asof: dt.date, unaffected: float | None =
         return out
     end = tm.expires or tm.expected_close
     days = (dt.date.fromisoformat(end) - asof).days if end else default_days
+    assumed = end is None
     if tm.kind == "tender" and tm.expires:
         days += 5  # payment follows expiry
+    if end and days < 0:
+        # the stated date has passed but the deal still trades: an extension or a slipped close
+        days, assumed = (30 if tm.kind == "tender" else 90), True
     days = max(days, 14)
     spread = v / price - 1
-    out.update({"spread": spread, "days": days, "days_assumed": end is None,
+    out.update({"spread": spread, "days": days, "days_assumed": assumed,
                 "ann_return": (1 + spread) ** (365 / days) - 1 if spread > -1 else None,
                 "excess_vs_tbill": (1 + spread) ** (365 / days) - 1 - r if spread > -1 else None})
     if tm.kind == "tender" and tm.price_high:
