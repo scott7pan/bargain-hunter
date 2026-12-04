@@ -30,11 +30,11 @@
         ],
         "close_at_first": 5.810001,
         "next_open": 5.949999,
-        "return_to_window_end": 41.815827,
+        "return_to_window_end": 40.80841,
         "forward": {
-          "3m": 0.53012,
-          "6m": 2.535284,
-          "12m": 10.015488
+          "3m": 0.494118,
+          "6m": 2.452102,
+          "12m": 9.756304
         },
         "note": ""
       },
@@ -58,11 +58,11 @@
         ],
         "close_at_first": 3.219999,
         "next_open": 3.6,
-        "return_to_window_end": 76.254679,
+        "return_to_window_end": 68.099996,
         "forward": {
-          "3m": 1.981367,
-          "6m": 5.562113,
-          "12m": 13.580749
+          "3m": 1.666667,
+          "6m": 4.869444,
+          "12m": 12.041666
         },
         "note": "-40% on 2020-03-16"
       },
@@ -90,11 +90,11 @@
         ],
         "close_at_first": 6.33,
         "next_open": 6.350001,
-        "return_to_window_end": 38.298579,
+        "return_to_window_end": 38.174796,
         "forward": {
-          "3m": 2.135861,
-          "6m": 2.808847,
-          "12m": 6.28752
+          "3m": 2.125984,
+          "6m": 2.79685,
+          "12m": 6.264566
         },
         "note": "revenue y/y 95% (accel +71%)"
       },
@@ -114,11 +114,11 @@
         ],
         "close_at_first": 62.909998,
         "next_open": 63.51,
-        "return_to_window_end": 2.95422,
+        "return_to_window_end": 2.916863,
         "forward": {
-          "3m": -0.084406,
-          "6m": 0.096169,
-          "12m": 0.802257
+          "3m": -0.093056,
+          "6m": 0.085813,
+          "12m": 0.785231
         },
         "note": "turnaround inflection: op margin -2% -> 6%, 43% below 5y high"
       },
@@ -134,11 +134,11 @@
         ],
         "close_at_first": 41.889999,
         "next_open": 43.349999,
-        "return_to_window_end": 4.93841,
+        "return_to_window_end": 4.738408,
         "forward": {
-          "3m": 1.229172,
-          "6m": 1.076868,
-          "12m": 2.062545
+          "3m": 1.154095,
+          "6m": 1.00692,
+          "12m": 1.9594
         },
         "note": "-17% on 2022-05-09"
       }

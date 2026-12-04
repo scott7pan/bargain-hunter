@@ -5,13 +5,13 @@ Prices: yahoo. Window return 4182%; low $3.22 on 2020-03-16; peak $96.11 on 2024
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| universe:in_universe | live | 2020-03-02 | $5.81 | $5.95 | 4182% | 254% | 1002% |  |
-| forced_selling:sharp_drop | live | 2020-03-16 | $3.22 | $3.60 | 7625% | 556% | 1358% | -40% on 2020-03-16 |
-| growth:acceleration | live | 2020-05-12 | $6.33 | $6.35 | 3830% | 281% | 629% | revenue y/y 95% (accel +71%) |
-| value:turnaround_inflection | live | 2021-12-01 | $62.91 | $63.51 | 295% | 10% | 80% | turnaround inflection: op margin -2% -> 6%, 43% below 5y high |
-| forced_selling:post_earnings_drop | live | 2022-05-09 | $41.89 | $43.35 | 494% | 108% | 206% | -17% on 2022-05-09 |
+| universe:in_universe | live | 2020-03-02 | $5.81 | $5.95 | 4081% | 245% | 976% |  |
+| forced_selling:sharp_drop | live | 2020-03-16 | $3.22 | $3.60 | 6810% | 487% | 1204% | -40% on 2020-03-16 |
+| growth:acceleration | live | 2020-05-12 | $6.33 | $6.35 | 3817% | 280% | 626% | revenue y/y 95% (accel +71%) |
+| value:turnaround_inflection | live | 2021-12-01 | $62.91 | $63.51 | 292% | 9% | 79% | turnaround inflection: op margin -2% -> 6%, 43% below 5y high |
+| forced_selling:post_earnings_drop | live | 2022-05-09 | $41.89 | $43.35 | 474% | 101% | 196% | -17% on 2022-05-09 |
 
 ## Episodes
 
