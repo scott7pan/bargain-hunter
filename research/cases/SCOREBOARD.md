@@ -20,7 +20,7 @@ A live signal means the nightly scan would have listed the stock as a candidate 
 | UUUU | replayed | $3.44 → $27.72 (8.1x) | 2025-03-03 | acceleration 2025-03-03 @ $3.80, 7.3x left to peak | insider_buying 2025-03-07 @ $4.07, 6.8x left to peak |
 | APP | replayed | $21.54 → $733.60 (34.1x) | 2023-06-01 | acceleration 2024-02-26 @ $58.99, 12.4x left to peak | simplification_event 2023-06-12 @ $22.38, 32.8x left to peak |
 | CELH | replayed | $3.22 → $96.11 (29.8x) | 2020-03-02 | sharp_drop 2020-03-16 @ $3.22, 29.8x left to peak | none |
-| MAMA | replayed | $1.00 → $17.38 (17.4x) | 2023-06-30 | litigation 2023-12-19 @ $4.23, 4.1x left to peak | simplification_event 2023-04-26 @ $1.88, 9.2x left to peak |
+| MAMA | replayed | $1.00 → $17.38 (17.4x) | 2023-06-30 | litigation 2023-06-29 @ $3.17, 5.5x left to peak | simplification_event 2023-04-26 @ $1.88, 9.2x left to peak |
 | INTC | replayed | $19.31 → $129.44 (6.7x) | 2025-07-01 | litigation 2025-08-25 @ $24.55, 5.3x left to peak | simplification_event 2025-07-24 @ $22.63, 5.7x left to peak |
 
 ## Rule precision (lookalikes on the case's fire day)

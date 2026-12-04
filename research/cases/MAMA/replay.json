@@ -58,6 +58,34 @@
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm"
       },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2023-06-29",
+        "days_on": 3,
+        "episodes": [
+          [
+            "2023-06-29",
+            "2023-06-29"
+          ],
+          [
+            "2023-12-19",
+            "2023-12-19"
+          ],
+          [
+            "2025-09-02",
+            "2025-09-02"
+          ]
+        ],
+        "close_at_first": 3.17,
+        "next_open": 3.17,
+        "return_to_window_end": 4.40694,
+        "forward": {
+          "3m": 0.369085,
+          "6m": 0.523659,
+          "12m": 1.044164
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223022846/ex10-1.htm"
+      },
       "universe:in_universe": {
         "kind": "live",
         "first": "2023-06-30",
@@ -77,30 +105,6 @@
           "12m": 1.287625
         },
         "note": ""
-      },
-      "events:litigation": {
-        "kind": "live",
-        "first": "2023-12-19",
-        "days_on": 2,
-        "episodes": [
-          [
-            "2023-12-19",
-            "2023-12-19"
-          ],
-          [
-            "2025-09-02",
-            "2025-09-02"
-          ]
-        ],
-        "close_at_first": 4.23,
-        "next_open": 4.35,
-        "return_to_window_end": 2.94023,
-        "forward": {
-          "3m": 0.126437,
-          "6m": 0.434483,
-          "12m": 0.724138
-        },
-        "note": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223045440/ex1-1.htm"
       },
       "value:turnaround_inflection": {
         "kind": "live",
@@ -1122,12 +1126,14 @@
     "events:litigation": {
       "key": "events:litigation",
       "kind": "live",
-      "description": "EDGAR filing matched \"final judgment\"",
+      "description": "EDGAR filing matched \"specific performance\"",
       "days": [
+        "2023-06-29",
         "2023-12-19",
         "2025-09-02"
       ],
       "notes": {
+        "2023-06-29": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223022846/ex10-1.htm",
         "2023-12-19": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223045440/ex1-1.htm",
         "2025-09-02": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex10-5.htm"
       }
@@ -1583,6 +1589,14 @@
   "insider_buys": [],
   "event_hits": [
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2022-07-08",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315222018895/ex2-1.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2023-04-26",
@@ -1597,6 +1611,14 @@
       "form": "SC 13D/A",
       "query": "",
       "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2023-06-29",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315223022846/ex10-1.htm"
     },
     {
       "signal": "events:litigation",
@@ -1621,6 +1643,14 @@
       "form": "8-K",
       "query": "\"final judgment\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex2-1.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-09-02",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex10-6.htm"
     }
   ],
   "not_replayable": {
