@@ -1,7 +1,7 @@
 name: dev-data
 
 # Developer helper: run a read-only bargain_hunter command and push its output file to the
-# throwaway orphan branch `dev-data` (force-pushed each time; main is never touched). Example: deal-samples --start 2026-10-01 --end 2026-12-04
+# throwaway orphan branch `dev-data-<output name>` (force-pushed each time; main is never touched). Example: deal-samples --start 2026-10-01 --end 2026-12-04
 on:
   workflow_dispatch:
     inputs:
@@ -47,4 +47,6 @@ jobs:
           mkdir /tmp/dd && cp "$OUT" /tmp/dd/
           cd /tmp/dd && git init -q -b dev-data && git add -A
           git -c user.name=bargain-hunter-bot -c user.email=actions@users.noreply.github.com commit -qm "dev output: $OUT"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" dev-data
+          B="dev-data-$(basename "${OUT%%.*}" | tr -c 'A-Za-z0-9_\n-' '-')"
+          git branch -m "$B"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$B"
