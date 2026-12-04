@@ -1,0 +1,22 @@
+{
+ "id": "vol:UNIT",
+ "slug": "vol-UNIT",
+ "date": "2026-12-03",
+ "tickers": [
+  "UNIT"
+ ],
+ "name": "Uniti Group Inc.",
+ "module": "vol",
+ "subtype": "rich_premium",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 3,
+ "one_liner": "IV30 144% is justified: realized 20d vol 116%, thin equity (~$1B cap vs $11.3B net debt), Q3 miss, Kinetic guide cut, pending hyperscaler deal/asset sales - selling vol = short jump risk",
+ "spot": 4.11,
+ "memo": "research/memos/2026-12-03/vol-UNIT.md",
+ "data_checked": "quick triage: pack data (delayed) + web; not verified live, no valuation run",
+ "sources": [
+  "https://finviz.com/news/419306/uniti-misses-badly-on-eps-as-ai-fiber-upside-merely-offsets-a-kinetic-guidance-cut",
+  "https://www.sec.gov/Archives/edgar/data/2020795/000095010326018539/dp257897_8k.htm"
+ ]
+}
