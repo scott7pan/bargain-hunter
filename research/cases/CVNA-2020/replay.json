@@ -1,0 +1,859 @@
+{
+  "summary": {
+    "ticker": "CVNA",
+    "cik": 1690820,
+    "name": "CARVANA CO.",
+    "window": [
+      "2020-03-02",
+      "2021-08-31"
+    ],
+    "price_source": "yahoo",
+    "window_return": 2.983244,
+    "window_low": [
+      "2020-03-20",
+      5.87
+    ],
+    "window_peak": [
+      "2021-08-10",
+      74.019997
+    ],
+    "signals": {
+      "proposed:insider_buying": {
+        "kind": "proposed",
+        "first": "2020-04-03",
+        "days_on": 2,
+        "episodes": [
+          [
+            "2020-04-03",
+            "2020-04-06"
+          ]
+        ],
+        "close_at_first": 9.182,
+        "next_open": 10.198,
+        "return_to_window_end": 6.14572,
+        "forward": {
+          "3m": 1.928338,
+          "6m": 3.850795,
+          "12m": 5.046613
+        },
+        "note": "GARCIA ERNEST C. II: $25.0M; CVAN Holdings LLC: $18.0M"
+      },
+      "info:13D_filed": {
+        "kind": "info",
+        "first": "2020-04-03",
+        "days_on": 15,
+        "episodes": [
+          [
+            "2020-04-03",
+            "2020-04-03"
+          ],
+          [
+            "2020-06-16",
+            "2020-06-16"
+          ],
+          [
+            "2020-11-06",
+            "2020-11-06"
+          ],
+          [
+            "2020-12-09",
+            "2020-12-09"
+          ],
+          [
+            "2021-01-07",
+            "2021-01-07"
+          ],
+          [
+            "2021-01-28",
+            "2021-01-28"
+          ],
+          [
+            "2021-02-24",
+            "2021-02-24"
+          ],
+          [
+            "2021-03-16",
+            "2021-03-16"
+          ],
+          [
+            "2021-04-14",
+            "2021-04-14"
+          ],
+          [
+            "2021-05-12",
+            "2021-05-12"
+          ],
+          [
+            "2021-05-27",
+            "2021-05-27"
+          ],
+          [
+            "2021-06-22",
+            "2021-06-22"
+          ],
+          [
+            "2021-07-13",
+            "2021-07-13"
+          ],
+          [
+            "2021-08-02",
+            "2021-08-02"
+          ],
+          [
+            "2021-08-26",
+            "2021-08-26"
+          ]
+        ],
+        "close_at_first": 9.182,
+        "next_open": 10.198,
+        "return_to_window_end": 6.14572,
+        "forward": {
+          "3m": 1.928338,
+          "6m": 3.850795,
+          "12m": 5.046613
+        },
+        "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312520098311/d912834dsc13da.htm"
+      },
+      "proposed:simplification_event": {
+        "kind": "proposed",
+        "first": "2020-05-06",
+        "days_on": 6,
+        "episodes": [
+          [
+            "2020-05-06",
+            "2020-05-06"
+          ],
+          [
+            "2020-10-05",
+            "2020-10-05"
+          ],
+          [
+            "2020-10-29",
+            "2020-10-29"
+          ],
+          [
+            "2021-02-25",
+            "2021-02-25"
+          ],
+          [
+            "2021-03-30",
+            "2021-03-30"
+          ],
+          [
+            "2021-08-16",
+            "2021-08-16"
+          ]
+        ],
+        "close_at_first": 18.23,
+        "next_open": 17.191999,
+        "return_to_window_end": 2.599122,
+        "forward": {
+          "3m": 0.910258,
+          "6m": 1.095447,
+          "12m": 1.890291
+        },
+        "note": "10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082020000139/exhibit104receivablest.htm"
+      }
+    }
+  },
+  "signals": {
+    "universe:in_universe": {
+      "key": "universe:in_universe",
+      "kind": "live",
+      "description": "Passes the size/liquidity floor (market cap and 20-day $ volume)",
+      "days": [],
+      "notes": {}
+    },
+    "proposed:insider_buying": {
+      "key": "proposed:insider_buying",
+      "kind": "proposed",
+      "description": "Open-market insider buys (>= 2 people or >= $100.0k by one) in 90 days while >= 50% below the 1260-day high",
+      "days": [
+        "2020-04-03",
+        "2020-04-06"
+      ],
+      "notes": {
+        "2020-04-03": "GARCIA ERNEST C. II: $25.0M; CVAN Holdings LLC: $18.0M",
+        "2020-04-06": "GARCIA ERNEST C. II: $25.0M; CVAN Holdings LLC: $18.0M"
+      }
+    },
+    "info:13D_filed": {
+      "key": "info:13D_filed",
+      "kind": "info",
+      "description": "Schedule 13D filed on the company",
+      "days": [
+        "2020-04-03",
+        "2020-06-16",
+        "2020-11-06",
+        "2020-12-09",
+        "2021-01-07",
+        "2021-01-28",
+        "2021-02-24",
+        "2021-03-16",
+        "2021-04-14",
+        "2021-05-12",
+        "2021-05-27",
+        "2021-06-22",
+        "2021-07-13",
+        "2021-08-02",
+        "2021-08-26"
+      ],
+      "notes": {
+        "2020-04-03": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312520098311/d912834dsc13da.htm",
+        "2020-06-16": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312520170259/d947228dsc13da.htm",
+        "2020-11-06": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312520288024/d715970dsc13da.htm",
+        "2020-12-09": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312520313950/d47342dsc13da.htm",
+        "2021-01-07": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521004329/d66005dsc13da.htm",
+        "2021-01-28": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521020899/d119574dsc13da.htm",
+        "2021-02-24": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521052647/d30638dsc13da.htm",
+        "2021-03-16": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521081696/d145600dsc13da.htm",
+        "2021-04-14": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521116543/d253972dsc13da.htm",
+        "2021-05-12": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521159020/d912622dsc13da.htm",
+        "2021-05-27": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521173977/d157706dsc13da.htm",
+        "2021-06-22": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521196347/d179826dsc13da.htm",
+        "2021-07-13": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521214192/d202196dsc13da.htm",
+        "2021-08-02": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521233392/d207166dsc13da.htm",
+        "2021-08-26": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312521257398/d208652dsc13da.htm"
+      }
+    },
+    "proposed:simplification_event": {
+      "key": "proposed:simplification_event",
+      "kind": "proposed",
+      "description": "EDGAR filing matched \"receivership\"",
+      "days": [
+        "2020-05-06",
+        "2020-10-05",
+        "2020-10-29",
+        "2021-02-25",
+        "2021-03-30",
+        "2021-08-16"
+      ],
+      "notes": {
+        "2020-05-06": "10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082020000139/exhibit104receivablest.htm",
+        "2020-10-05": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex42.htm",
+        "2020-10-29": "10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082020000265/exhibit103secondamendm.htm",
+        "2021-02-25": "10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082021000069/cvna-20201231.htm",
+        "2021-03-30": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312521100307/d151490dex41.htm",
+        "2021-08-16": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312521247745/d216606dex41.htm"
+      }
+    }
+  },
+  "monthly": [
+    {
+      "date": "2020-03-02",
+      "close": 16.472,
+      "market_cap": null,
+      "dollar_vol_20d": 177351274.180889,
+      "in_universe": false,
+      "drawdown_1y": 0.251885,
+      "on": []
+    },
+    {
+      "date": "2020-04-01",
+      "close": 10.112,
+      "market_cap": null,
+      "dollar_vol_20d": 237081701.10631,
+      "in_universe": false,
+      "drawdown_1y": 0.540739,
+      "on": []
+    },
+    {
+      "date": "2020-05-01",
+      "close": 15.2,
+      "market_cap": null,
+      "dollar_vol_20d": 233962988.369465,
+      "in_universe": false,
+      "drawdown_1y": 0.309656,
+      "on": []
+    },
+    {
+      "date": "2020-06-01",
+      "close": 18.37,
+      "market_cap": null,
+      "dollar_vol_20d": 201609161.711693,
+      "in_universe": false,
+      "drawdown_1y": 0.165683,
+      "on": []
+    },
+    {
+      "date": "2020-07-01",
+      "close": 25.076,
+      "market_cap": null,
+      "dollar_vol_20d": 205424748.510361,
+      "in_universe": false,
+      "drawdown_1y": 0.017475,
+      "on": []
+    },
+    {
+      "date": "2020-08-03",
+      "close": 31.898,
+      "market_cap": null,
+      "dollar_vol_20d": 168802576.963425,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2020-09-01",
+      "close": 45.438,
+      "market_cap": null,
+      "dollar_vol_20d": 230728903.816223,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2020-10-01",
+      "close": 47.62,
+      "market_cap": null,
+      "dollar_vol_20d": 327159543.009758,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2020-11-02",
+      "close": 37.002,
+      "market_cap": null,
+      "dollar_vol_20d": 293572320.724487,
+      "in_universe": false,
+      "drawdown_1y": 0.222974,
+      "on": []
+    },
+    {
+      "date": "2020-12-01",
+      "close": 50.226,
+      "market_cap": null,
+      "dollar_vol_20d": 338360115.643501,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2021-01-04",
+      "close": 47.254,
+      "market_cap": null,
+      "dollar_vol_20d": 365634284.706116,
+      "in_universe": false,
+      "drawdown_1y": 0.189524,
+      "on": []
+    },
+    {
+      "date": "2021-02-01",
+      "close": 52.848,
+      "market_cap": null,
+      "dollar_vol_20d": 420726776.488304,
+      "in_universe": false,
+      "drawdown_1y": 0.109794,
+      "on": []
+    },
+    {
+      "date": "2021-03-01",
+      "close": 62.384,
+      "market_cap": null,
+      "dollar_vol_20d": 311193550.041199,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2021-04-01",
+      "close": 53.064,
+      "market_cap": null,
+      "dollar_vol_20d": 338026320.37735,
+      "in_universe": false,
+      "drawdown_1y": 0.157286,
+      "on": []
+    },
+    {
+      "date": "2021-05-03",
+      "close": 58.0,
+      "market_cap": null,
+      "dollar_vol_20d": 256331879.338264,
+      "in_universe": false,
+      "drawdown_1y": 0.078897,
+      "on": []
+    },
+    {
+      "date": "2021-06-01",
+      "close": 54.628,
+      "market_cap": null,
+      "dollar_vol_20d": 486945520.112991,
+      "in_universe": false,
+      "drawdown_1y": 0.132448,
+      "on": []
+    },
+    {
+      "date": "2021-07-01",
+      "close": 61.602,
+      "market_cap": null,
+      "dollar_vol_20d": 391552056.400299,
+      "in_universe": false,
+      "drawdown_1y": 0.021694,
+      "on": []
+    },
+    {
+      "date": "2021-08-02",
+      "close": 66.79,
+      "market_cap": null,
+      "dollar_vol_20d": 373575244.262695,
+      "in_universe": false,
+      "drawdown_1y": 0.015826,
+      "on": []
+    }
+  ],
+  "earnings_dates": [
+    "2019-02-27",
+    "2019-05-08",
+    "2019-08-07",
+    "2019-11-06",
+    "2020-02-26",
+    "2020-05-06",
+    "2020-08-05",
+    "2020-10-29",
+    "2021-02-25",
+    "2021-05-06",
+    "2021-08-05",
+    "2021-11-04",
+    "2022-02-24",
+    "2022-04-20",
+    "2022-08-04",
+    "2022-11-03",
+    "2023-02-23",
+    "2023-05-04",
+    "2023-07-19",
+    "2023-11-02",
+    "2024-02-22",
+    "2024-05-01",
+    "2024-07-31",
+    "2024-10-30",
+    "2025-02-19",
+    "2025-05-07",
+    "2025-07-30",
+    "2025-10-29",
+    "2026-02-18",
+    "2026-04-29",
+    "2026-07-29",
+    "2026-10-28"
+  ],
+  "insider_buys": [
+    {
+      "date": "2020-04-01",
+      "code": "P",
+      "shares": 400000.0,
+      "price": 45.0,
+      "value": 18000000.0,
+      "owned_after": 900000.0,
+      "insider": "CVAN Holdings LLC",
+      "role": "10% owner",
+      "filed": "2020-04-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000089924320010238/doc4.xml"
+    },
+    {
+      "date": "2020-04-01",
+      "code": "P",
+      "shares": 555556.0,
+      "price": 45.0,
+      "value": 25000020.0,
+      "owned_after": 555556.0,
+      "insider": "GARCIA ERNEST C. II",
+      "role": "10% owner",
+      "filed": "2020-04-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000120919120023091/doc4.xml"
+    },
+    {
+      "date": "2020-11-03",
+      "code": "P",
+      "shares": 259.0,
+      "price": 190.5,
+      "value": 49339.5,
+      "owned_after": 9201.0,
+      "insider": "PARIKH NEHA",
+      "role": "director",
+      "filed": "2021-01-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082021000016/wf-form4_161057560048638.xml"
+    }
+  ],
+  "event_hits": [
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2019-03-15",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312519076740/d725383dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2019-04-01",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312519094733/d731172dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2019-05-20",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312519151944/d616391dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2019-06-26",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312519182727/d767840dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2019-10-01",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082019000231/ex991transferagreement.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2019-12-30",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082019000298/ex991transferagreement.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-02-26",
+      "form": "10-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082020000052/cvna-20191231.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2020-04-03",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520098311/d912834dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-05-06",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082020000139/exhibit104receivablest.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2020-06-16",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520170259/d947228dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-10-05",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex42.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-10-05",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex41.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-10-29",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082020000265/exhibit103secondamendm.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2020-11-06",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520288024/d715970dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2020-12-09",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520313950/d47342dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-01-07",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521004329/d66005dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-01-28",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521020899/d119574dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-02-24",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521052647/d30638dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-25",
+      "form": "10-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082021000069/cvna-20201231.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-03-16",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521081696/d145600dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-03-30",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521100307/d151490dex41.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-04-14",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521116543/d253972dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-05-12",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521159020/d912622dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-05-27",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521173977/d157706dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-06-22",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521196347/d179826dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-07-13",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521214192/d202196dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-08-02",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521233392/d207166dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-08-16",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521247745/d216606dex41.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-08-26",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521257398/d208652dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-02-07",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312522028571/d273122dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-04-29",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312522134240/d193123dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-06-15",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312522174845/d256911dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-08-25",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-11-13",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523275213/d565504dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-05-14",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524138445/d839366dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-07-01",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524173408/d810451dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-08-01",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524191841/d845647dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-09-09",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524216148/d815923dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-10-25",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524244398/d886697dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-12-16",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524279801/d882735dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2025-02-28",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000110465925019162/xslSCHEDULE_13D_X01/primary_doc.xml"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2025-05-13",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000095017025070726/xslSCHEDULE_13D_X01/primary_doc.xml"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2025-08-01",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000095017025101571/xslSCHEDULE_13D_X01/primary_doc.xml"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2026-05-01",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312526201879/xslSCHEDULE_13D_X02/primary_doc.xml"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2026-11-03",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312526445725/xslSCHEDULE_13D_X02/primary_doc.xml"
+    }
+  ],
+  "not_replayable": {
+    "growth:forward_cheap": "needs consensus estimates as they stood on each day (no free history)",
+    "growth:revision_momentum": "needs the consensus revision history (no free history)",
+    "value:insider overlay": "the live insider feed (CEO/CFO buys) has no history; the replay's proposed insider rule uses EDGAR Form 4s instead",
+    "vol, earnings_move, futures, kalshi": "need historical option chains or markets not stored",
+    "funds, dual_class": "need NAV or pair data not relevant to single-company cases"
+  },
+  "params": {
+    "inflection_min_ey": 0.15,
+    "inflection_multiple": 2.0,
+    "inflection_fresh_days": 120,
+    "reversal_jump": 0.15,
+    "reversal_dd": 0.5,
+    "reversal_dd_days": 1260,
+    "insider_window": 90,
+    "insider_min_people": 2,
+    "insider_min_usd": 100000.0,
+    "insider_dd": 0.5,
+    "insider_dd_days": 1260
+  }
+}

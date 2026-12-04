@@ -1,0 +1,1239 @@
+{
+  "summary": {
+    "ticker": "CVNA",
+    "cik": 1690820,
+    "name": "CARVANA CO.",
+    "window": [
+      "2023-01-03",
+      "2025-12-31"
+    ],
+    "price_source": "yahoo",
+    "window_return": 90.149027,
+    "window_low": [
+      "2023-01-06",
+      4.41
+    ],
+    "window_peak": [
+      "2025-12-11",
+      472.729988
+    ],
+    "signals": {
+      "proposed:insider_buying": {
+        "kind": "proposed",
+        "first": "2023-01-03",
+        "days_on": 95,
+        "episodes": [
+          [
+            "2023-01-03",
+            "2023-02-17"
+          ],
+          [
+            "2024-03-04",
+            "2024-05-30"
+          ]
+        ],
+        "close_at_first": 4.63,
+        "next_open": 4.66,
+        "return_to_window_end": 90.149027,
+        "forward": {
+          "3m": 1.051836,
+          "6m": 4.2527,
+          "12m": 9.062635
+        },
+        "note": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k"
+      },
+      "proposed:simplification_event": {
+        "kind": "proposed",
+        "first": "2023-02-23",
+        "days_on": 7,
+        "episodes": [
+          [
+            "2023-02-23",
+            "2023-02-23"
+          ],
+          [
+            "2023-07-19",
+            "2023-07-19"
+          ],
+          [
+            "2023-09-01",
+            "2023-09-01"
+          ],
+          [
+            "2023-11-02",
+            "2023-11-02"
+          ],
+          [
+            "2024-02-22",
+            "2024-02-22"
+          ],
+          [
+            "2025-02-19",
+            "2025-02-19"
+          ],
+          [
+            "2025-04-29",
+            "2025-04-29"
+          ]
+        ],
+        "close_at_first": 10.08,
+        "next_open": 8.89,
+        "return_to_window_end": 40.867062,
+        "forward": {
+          "3m": 0.143849,
+          "6m": 2.746032,
+          "12m": 5.932539
+        },
+        "note": "10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm"
+      },
+      "proposed:earnings_reversal": {
+        "kind": "proposed",
+        "first": "2023-05-05",
+        "days_on": 6,
+        "episodes": [
+          [
+            "2023-05-05",
+            "2023-05-05"
+          ],
+          [
+            "2023-07-20",
+            "2023-07-20"
+          ],
+          [
+            "2023-11-03",
+            "2023-11-03"
+          ],
+          [
+            "2024-02-23",
+            "2024-02-23"
+          ],
+          [
+            "2024-05-02",
+            "2024-05-02"
+          ],
+          [
+            "2024-08-01",
+            "2024-08-01"
+          ]
+        ],
+        "close_at_first": 8.96,
+        "next_open": 9.11,
+        "return_to_window_end": 46.100445,
+        "forward": {
+          "3m": 4.001116,
+          "6m": 2.602678,
+          "12m": 12.020089
+        },
+        "note": "27% around the 2023-05-04 release, from 98% below the high"
+      },
+      "events:liquidation": {
+        "kind": "live",
+        "first": "2023-07-19",
+        "days_on": 1,
+        "episodes": [
+          [
+            "2023-07-19",
+            "2023-07-19"
+          ]
+        ],
+        "close_at_first": 55.799999,
+        "next_open": 53.369999,
+        "return_to_window_end": 6.563082,
+        "forward": {
+          "3m": -0.3819,
+          "6m": -0.232258,
+          "12m": 1.330824
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm"
+      },
+      "info:13D_filed": {
+        "kind": "info",
+        "first": "2023-08-25",
+        "days_on": 11,
+        "episodes": [
+          [
+            "2023-08-25",
+            "2023-08-25"
+          ],
+          [
+            "2023-11-13",
+            "2023-11-13"
+          ],
+          [
+            "2024-05-14",
+            "2024-05-14"
+          ],
+          [
+            "2024-07-01",
+            "2024-07-01"
+          ],
+          [
+            "2024-08-01",
+            "2024-08-01"
+          ],
+          [
+            "2024-09-09",
+            "2024-09-09"
+          ],
+          [
+            "2024-10-25",
+            "2024-10-25"
+          ],
+          [
+            "2024-12-16",
+            "2024-12-16"
+          ],
+          [
+            "2025-02-28",
+            "2025-02-28"
+          ],
+          [
+            "2025-05-13",
+            "2025-05-13"
+          ],
+          [
+            "2025-08-01",
+            "2025-08-01"
+          ]
+        ],
+        "close_at_first": 41.199999,
+        "next_open": 41.789999,
+        "return_to_window_end": 9.243204,
+        "forward": {
+          "3m": -0.237621,
+          "6m": 0.951942,
+          "12m": 2.852913
+        },
+        "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm"
+      }
+    }
+  },
+  "signals": {
+    "universe:in_universe": {
+      "key": "universe:in_universe",
+      "kind": "live",
+      "description": "Passes the size/liquidity floor (market cap and 20-day $ volume)",
+      "days": [],
+      "notes": {}
+    },
+    "proposed:insider_buying": {
+      "key": "proposed:insider_buying",
+      "kind": "proposed",
+      "description": "Open-market insider buys (>= 2 people or >= $100.0k by one) in 90 days while >= 50% below the 1260-day high",
+      "days": [
+        "2023-01-03",
+        "2023-01-04",
+        "2023-01-05",
+        "2023-01-06",
+        "2023-01-09",
+        "2023-01-10",
+        "2023-01-11",
+        "2023-01-12",
+        "2023-01-13",
+        "2023-01-17",
+        "2023-01-18",
+        "2023-01-19",
+        "2023-01-20",
+        "2023-01-23",
+        "2023-01-24",
+        "2023-01-25",
+        "2023-01-26",
+        "2023-01-27",
+        "2023-01-30",
+        "2023-01-31",
+        "2023-02-01",
+        "2023-02-02",
+        "2023-02-03",
+        "2023-02-06",
+        "2023-02-07",
+        "2023-02-08",
+        "2023-02-09",
+        "2023-02-10",
+        "2023-02-13",
+        "2023-02-14",
+        "2023-02-15",
+        "2023-02-16",
+        "2023-02-17",
+        "2024-03-04",
+        "2024-03-05",
+        "2024-03-06",
+        "2024-03-07",
+        "2024-03-08",
+        "2024-03-11",
+        "2024-03-12",
+        "2024-03-13",
+        "2024-03-14",
+        "2024-03-15",
+        "2024-03-18",
+        "2024-03-19",
+        "2024-03-20",
+        "2024-03-21",
+        "2024-03-22",
+        "2024-03-25",
+        "2024-03-26",
+        "2024-03-27",
+        "2024-03-28",
+        "2024-04-01",
+        "2024-04-02",
+        "2024-04-03",
+        "2024-04-04",
+        "2024-04-05",
+        "2024-04-08",
+        "2024-04-09",
+        "2024-04-10",
+        "2024-04-11",
+        "2024-04-12",
+        "2024-04-15",
+        "2024-04-16",
+        "2024-04-17",
+        "2024-04-18",
+        "2024-04-19",
+        "2024-04-22",
+        "2024-04-23",
+        "2024-04-24",
+        "2024-04-25",
+        "2024-04-26",
+        "2024-04-29",
+        "2024-04-30",
+        "2024-05-01",
+        "2024-05-02",
+        "2024-05-03",
+        "2024-05-06",
+        "2024-05-07",
+        "2024-05-08",
+        "2024-05-09",
+        "2024-05-10",
+        "2024-05-13",
+        "2024-05-14",
+        "2024-05-15",
+        "2024-05-16",
+        "2024-05-17",
+        "2024-05-20",
+        "2024-05-21",
+        "2024-05-22",
+        "2024-05-23",
+        "2024-05-24",
+        "2024-05-28",
+        "2024-05-29",
+        "2024-05-30"
+      ],
+      "notes": {
+        "2023-01-03": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-04": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-05": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-06": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-09": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-10": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-11": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-12": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-13": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-17": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-18": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-19": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-20": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-23": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-24": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-25": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-26": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-27": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-30": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-01-31": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-01": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-02": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-03": "GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-06": "GILL DANIEL J.: $1.0M; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-07": "GILL DANIEL J.: $1.0M; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-08": "GILL DANIEL J.: $1.0M; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-09": "GILL DANIEL J.: $1.0M; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-10": "GILL DANIEL J.: $1.0M; Taira Thomas: $240.1k; SULLIVAN GREGORY B: $80.0k",
+        "2023-02-13": "GILL DANIEL J.: $1.0M; Taira Thomas: $240.1k",
+        "2023-02-14": "GILL DANIEL J.: $1.0M; Taira Thomas: $240.1k",
+        "2023-02-15": "GILL DANIEL J.: $1.0M; Taira Thomas: $240.1k",
+        "2023-02-16": "GILL DANIEL J.: $1.0M; Taira Thomas: $240.1k",
+        "2023-02-17": "GILL DANIEL J.: $1.0M; Taira Thomas: $240.1k",
+        "2024-03-04": "PARIKH NEHA: $100.1k",
+        "2024-03-05": "PARIKH NEHA: $100.1k",
+        "2024-03-06": "PARIKH NEHA: $199.8k",
+        "2024-03-07": "PARIKH NEHA: $199.8k",
+        "2024-03-08": "PARIKH NEHA: $199.8k",
+        "2024-03-11": "PARIKH NEHA: $199.8k",
+        "2024-03-12": "PARIKH NEHA: $199.8k",
+        "2024-03-13": "PARIKH NEHA: $199.8k",
+        "2024-03-14": "PARIKH NEHA: $199.8k",
+        "2024-03-15": "PARIKH NEHA: $199.8k",
+        "2024-03-18": "PARIKH NEHA: $199.8k",
+        "2024-03-19": "PARIKH NEHA: $199.8k",
+        "2024-03-20": "PARIKH NEHA: $199.8k",
+        "2024-03-21": "PARIKH NEHA: $199.8k",
+        "2024-03-22": "PARIKH NEHA: $199.8k",
+        "2024-03-25": "PARIKH NEHA: $199.8k",
+        "2024-03-26": "PARIKH NEHA: $199.8k",
+        "2024-03-27": "PARIKH NEHA: $199.8k",
+        "2024-03-28": "PARIKH NEHA: $199.8k",
+        "2024-04-01": "PARIKH NEHA: $199.8k",
+        "2024-04-02": "PARIKH NEHA: $199.8k",
+        "2024-04-03": "PARIKH NEHA: $199.8k",
+        "2024-04-04": "PARIKH NEHA: $199.8k",
+        "2024-04-05": "PARIKH NEHA: $199.8k",
+        "2024-04-08": "PARIKH NEHA: $199.8k",
+        "2024-04-09": "PARIKH NEHA: $199.8k",
+        "2024-04-10": "PARIKH NEHA: $199.8k",
+        "2024-04-11": "PARIKH NEHA: $199.8k",
+        "2024-04-12": "PARIKH NEHA: $199.8k",
+        "2024-04-15": "PARIKH NEHA: $199.8k",
+        "2024-04-16": "PARIKH NEHA: $199.8k",
+        "2024-04-17": "PARIKH NEHA: $199.8k",
+        "2024-04-18": "PARIKH NEHA: $199.8k",
+        "2024-04-19": "PARIKH NEHA: $199.8k",
+        "2024-04-22": "PARIKH NEHA: $199.8k",
+        "2024-04-23": "PARIKH NEHA: $199.8k",
+        "2024-04-24": "PARIKH NEHA: $199.8k",
+        "2024-04-25": "PARIKH NEHA: $199.8k",
+        "2024-04-26": "PARIKH NEHA: $199.8k",
+        "2024-04-29": "PARIKH NEHA: $199.8k",
+        "2024-04-30": "PARIKH NEHA: $199.8k",
+        "2024-05-01": "PARIKH NEHA: $199.8k",
+        "2024-05-02": "PARIKH NEHA: $199.8k",
+        "2024-05-03": "PARIKH NEHA: $199.8k",
+        "2024-05-06": "PARIKH NEHA: $199.8k",
+        "2024-05-07": "PARIKH NEHA: $199.8k",
+        "2024-05-08": "PARIKH NEHA: $199.8k",
+        "2024-05-09": "PARIKH NEHA: $199.8k",
+        "2024-05-10": "PARIKH NEHA: $199.8k",
+        "2024-05-13": "PARIKH NEHA: $199.8k",
+        "2024-05-14": "PARIKH NEHA: $199.8k",
+        "2024-05-15": "PARIKH NEHA: $199.8k",
+        "2024-05-16": "PARIKH NEHA: $199.8k",
+        "2024-05-17": "PARIKH NEHA: $199.8k",
+        "2024-05-20": "PARIKH NEHA: $199.8k",
+        "2024-05-21": "PARIKH NEHA: $199.8k",
+        "2024-05-22": "PARIKH NEHA: $199.8k",
+        "2024-05-23": "PARIKH NEHA: $199.8k",
+        "2024-05-24": "PARIKH NEHA: $199.8k",
+        "2024-05-28": "PARIKH NEHA: $199.8k",
+        "2024-05-29": "PARIKH NEHA: $199.8k",
+        "2024-05-30": "PARIKH NEHA: $199.8k"
+      }
+    },
+    "proposed:earnings_reversal": {
+      "key": "proposed:earnings_reversal",
+      "kind": "proposed",
+      "description": "Two-session move >= 15% around an earnings release while >= 50% below the 1260-day high",
+      "days": [
+        "2023-05-05",
+        "2023-07-20",
+        "2023-11-03",
+        "2024-02-23",
+        "2024-05-02",
+        "2024-08-01"
+      ],
+      "notes": {
+        "2023-05-05": "27% around the 2023-05-04 release, from 98% below the high",
+        "2023-07-20": "17% around the 2023-07-19 release, from 89% below the high",
+        "2023-11-03": "24% around the 2023-11-02 release, from 93% below the high",
+        "2024-02-23": "40% around the 2024-02-22 release, from 87% below the high",
+        "2024-05-02": "40% around the 2024-05-01 release, from 78% below the high",
+        "2024-08-01": "16% around the 2024-07-31 release, from 66% below the high"
+      }
+    },
+    "proposed:simplification_event": {
+      "key": "proposed:simplification_event",
+      "kind": "proposed",
+      "description": "EDGAR filing matched \"receivership\"",
+      "days": [
+        "2023-02-23",
+        "2023-07-19",
+        "2023-09-01",
+        "2023-11-02",
+        "2024-02-22",
+        "2025-02-19",
+        "2025-04-29"
+      ],
+      "notes": {
+        "2023-02-23": "10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm",
+        "2023-07-19": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm",
+        "2023-09-01": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex101-cvnaxallyxfirstamend.htm",
+        "2023-11-02": "10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082023000323/ex10_7q32023cvna-allyxcons.htm",
+        "2024-02-22": "10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082024000093/cvna-20231231.htm",
+        "2025-02-19": "10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082025000074/cvna-20241231.htm",
+        "2025-04-29": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082025000134/secondamendedandrestatedif.htm"
+      }
+    },
+    "events:liquidation": {
+      "key": "events:liquidation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"plan of liquidation\"",
+      "days": [
+        "2023-07-19"
+      ],
+      "notes": {
+        "2023-07-19": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm"
+      }
+    },
+    "info:13D_filed": {
+      "key": "info:13D_filed",
+      "kind": "info",
+      "description": "Schedule 13D filed on the company",
+      "days": [
+        "2023-08-25",
+        "2023-11-13",
+        "2024-05-14",
+        "2024-07-01",
+        "2024-08-01",
+        "2024-09-09",
+        "2024-10-25",
+        "2024-12-16",
+        "2025-02-28",
+        "2025-05-13",
+        "2025-08-01"
+      ],
+      "notes": {
+        "2023-08-25": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm",
+        "2023-11-13": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523275213/d565504dsc13da.htm",
+        "2024-05-14": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312524138445/d839366dsc13da.htm",
+        "2024-07-01": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312524173408/d810451dsc13da.htm",
+        "2024-08-01": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312524191841/d845647dsc13da.htm",
+        "2024-09-09": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312524216148/d815923dsc13da.htm",
+        "2024-10-25": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312524244398/d886697dsc13da.htm",
+        "2024-12-16": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312524279801/d882735dsc13da.htm",
+        "2025-02-28": "SCHEDULE 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000110465925019162/xslSCHEDULE_13D_X01/primary_doc.xml",
+        "2025-05-13": "SCHEDULE 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000095017025070726/xslSCHEDULE_13D_X01/primary_doc.xml",
+        "2025-08-01": "SCHEDULE 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000095017025101571/xslSCHEDULE_13D_X01/primary_doc.xml"
+      }
+    }
+  },
+  "monthly": [
+    {
+      "date": "2023-01-03",
+      "close": 4.63,
+      "market_cap": null,
+      "dollar_vol_20d": 82071125.563055,
+      "in_universe": false,
+      "drawdown_1y": 0.980679,
+      "on": [
+        "proposed:insider_buying"
+      ]
+    },
+    {
+      "date": "2023-02-01",
+      "close": 13.56,
+      "market_cap": null,
+      "dollar_vol_20d": 151484308.081836,
+      "in_universe": false,
+      "drawdown_1y": 0.917708,
+      "on": [
+        "proposed:insider_buying"
+      ]
+    },
+    {
+      "date": "2023-03-01",
+      "close": 8.91,
+      "market_cap": null,
+      "dollar_vol_20d": 256233841.767788,
+      "in_universe": false,
+      "drawdown_1y": 0.940061,
+      "on": []
+    },
+    {
+      "date": "2023-04-03",
+      "close": 9.29,
+      "market_cap": null,
+      "dollar_vol_20d": 82647632.538438,
+      "in_universe": false,
+      "drawdown_1y": 0.930129,
+      "on": []
+    },
+    {
+      "date": "2023-05-01",
+      "close": 6.93,
+      "market_cap": null,
+      "dollar_vol_20d": 69374416.530609,
+      "in_universe": false,
+      "drawdown_1y": 0.885398,
+      "on": []
+    },
+    {
+      "date": "2023-06-01",
+      "close": 15.8,
+      "market_cap": null,
+      "dollar_vol_20d": 181946195.446134,
+      "in_universe": false,
+      "drawdown_1y": 0.71057,
+      "on": []
+    },
+    {
+      "date": "2023-07-03",
+      "close": 25.8,
+      "market_cap": null,
+      "dollar_vol_20d": 592496855.077982,
+      "in_universe": false,
+      "drawdown_1y": 0.527386,
+      "on": []
+    },
+    {
+      "date": "2023-08-01",
+      "close": 49.11,
+      "market_cap": null,
+      "dollar_vol_20d": 1033266219.108343,
+      "in_universe": false,
+      "drawdown_1y": 0.119893,
+      "on": []
+    },
+    {
+      "date": "2023-09-01",
+      "close": 50.85,
+      "market_cap": null,
+      "dollar_vol_20d": 392124046.188354,
+      "in_universe": false,
+      "drawdown_1y": 0.08871,
+      "on": []
+    },
+    {
+      "date": "2023-10-02",
+      "close": 39.25,
+      "market_cap": null,
+      "dollar_vol_20d": 349213389.933586,
+      "in_universe": false,
+      "drawdown_1y": 0.297351,
+      "on": []
+    },
+    {
+      "date": "2023-11-01",
+      "close": 25.99,
+      "market_cap": null,
+      "dollar_vol_20d": 173415573.8976,
+      "in_universe": false,
+      "drawdown_1y": 0.53473,
+      "on": []
+    },
+    {
+      "date": "2023-12-01",
+      "close": 35.2,
+      "market_cap": null,
+      "dollar_vol_20d": 233540313.331246,
+      "in_universe": false,
+      "drawdown_1y": 0.369853,
+      "on": []
+    },
+    {
+      "date": "2024-01-02",
+      "close": 48.87,
+      "market_cap": null,
+      "dollar_vol_20d": 541316766.78896,
+      "in_universe": false,
+      "drawdown_1y": 0.182776,
+      "on": []
+    },
+    {
+      "date": "2024-02-01",
+      "close": 42.53,
+      "market_cap": null,
+      "dollar_vol_20d": 236060504.161119,
+      "in_universe": false,
+      "drawdown_1y": 0.288796,
+      "on": []
+    },
+    {
+      "date": "2024-03-01",
+      "close": 82.96,
+      "market_cap": null,
+      "dollar_vol_20d": 410493736.562014,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2024-04-01",
+      "close": 86.79,
+      "market_cap": null,
+      "dollar_vol_20d": 370507418.891191,
+      "in_universe": false,
+      "drawdown_1y": 0.044268,
+      "on": [
+        "proposed:insider_buying"
+      ]
+    },
+    {
+      "date": "2024-05-01",
+      "close": 87.09,
+      "market_cap": null,
+      "dollar_vol_20d": 309018821.117163,
+      "in_universe": false,
+      "drawdown_1y": 0.040965,
+      "on": [
+        "proposed:insider_buying"
+      ]
+    },
+    {
+      "date": "2024-06-03",
+      "close": 98.96,
+      "market_cap": null,
+      "dollar_vol_20d": 356533409.128189,
+      "in_universe": false,
+      "drawdown_1y": 0.195251,
+      "on": []
+    },
+    {
+      "date": "2024-07-01",
+      "close": 124.35,
+      "market_cap": null,
+      "dollar_vol_20d": 483407602.457047,
+      "in_universe": false,
+      "drawdown_1y": 0.064193,
+      "on": []
+    },
+    {
+      "date": "2024-08-01",
+      "close": 146.52,
+      "market_cap": null,
+      "dollar_vol_20d": 547909562.838554,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": [
+        "proposed:earnings_reversal"
+      ]
+    },
+    {
+      "date": "2024-09-03",
+      "close": 144.52,
+      "market_cap": null,
+      "dollar_vol_20d": 359079919.374466,
+      "in_universe": false,
+      "drawdown_1y": 0.095506,
+      "on": []
+    },
+    {
+      "date": "2024-10-01",
+      "close": 175.8,
+      "market_cap": null,
+      "dollar_vol_20d": 476448591.26091,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2024-11-01",
+      "close": 229.08,
+      "market_cap": null,
+      "dollar_vol_20d": 498571974.097252,
+      "in_universe": false,
+      "drawdown_1y": 0.073713,
+      "on": []
+    },
+    {
+      "date": "2024-12-02",
+      "close": 254.94,
+      "market_cap": null,
+      "dollar_vol_20d": 476649287.423134,
+      "in_universe": false,
+      "drawdown_1y": 0.022469,
+      "on": []
+    },
+    {
+      "date": "2025-01-02",
+      "close": 199.56,
+      "market_cap": null,
+      "dollar_vol_20d": 575175895.762444,
+      "in_universe": false,
+      "drawdown_1y": 0.234816,
+      "on": []
+    },
+    {
+      "date": "2025-02-03",
+      "close": 251.63,
+      "market_cap": null,
+      "dollar_vol_20d": 590625162.425041,
+      "in_universe": false,
+      "drawdown_1y": 0.035161,
+      "on": []
+    },
+    {
+      "date": "2025-03-03",
+      "close": 219.45,
+      "market_cap": null,
+      "dollar_vol_20d": 695104571.391106,
+      "in_universe": false,
+      "drawdown_1y": 0.230891,
+      "on": []
+    },
+    {
+      "date": "2025-04-01",
+      "close": 212.59,
+      "market_cap": null,
+      "dollar_vol_20d": 1011241234.481812,
+      "in_universe": false,
+      "drawdown_1y": 0.254933,
+      "on": []
+    },
+    {
+      "date": "2025-05-01",
+      "close": 251.87,
+      "market_cap": null,
+      "dollar_vol_20d": 954320386.950493,
+      "in_universe": false,
+      "drawdown_1y": 0.117268,
+      "on": []
+    },
+    {
+      "date": "2025-06-02",
+      "close": 331.44,
+      "market_cap": null,
+      "dollar_vol_20d": 1145977270.092964,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2025-07-01",
+      "close": 338.26,
+      "market_cap": null,
+      "dollar_vol_20d": 1134895736.537933,
+      "in_universe": false,
+      "drawdown_1y": 0.021352,
+      "on": []
+    },
+    {
+      "date": "2025-08-01",
+      "close": 367.78,
+      "market_cap": null,
+      "dollar_vol_20d": 935919943.332672,
+      "in_universe": false,
+      "drawdown_1y": 0.057385,
+      "on": []
+    },
+    {
+      "date": "2025-09-02",
+      "close": 366.39,
+      "market_cap": null,
+      "dollar_vol_20d": 818706598.760605,
+      "in_universe": false,
+      "drawdown_1y": 0.060948,
+      "on": []
+    },
+    {
+      "date": "2025-10-01",
+      "close": 395.41,
+      "market_cap": null,
+      "dollar_vol_20d": 1059669447.540283,
+      "in_universe": false,
+      "drawdown_1y": 0.0,
+      "on": []
+    },
+    {
+      "date": "2025-11-03",
+      "close": 332.33,
+      "market_cap": null,
+      "dollar_vol_20d": 979483177.061081,
+      "in_universe": false,
+      "drawdown_1y": 0.159531,
+      "on": []
+    },
+    {
+      "date": "2025-12-01",
+      "close": 375.26,
+      "market_cap": null,
+      "dollar_vol_20d": 966586377.975464,
+      "in_universe": false,
+      "drawdown_1y": 0.05096,
+      "on": []
+    }
+  ],
+  "earnings_dates": [
+    "2022-02-24",
+    "2022-04-20",
+    "2022-08-04",
+    "2022-11-03",
+    "2023-02-23",
+    "2023-05-04",
+    "2023-07-19",
+    "2023-11-02",
+    "2024-02-22",
+    "2024-05-01",
+    "2024-07-31",
+    "2024-10-30",
+    "2025-02-19",
+    "2025-05-07",
+    "2025-07-30",
+    "2025-10-29",
+    "2026-02-18",
+    "2026-04-29",
+    "2026-07-29",
+    "2026-10-28"
+  ],
+  "insider_buys": [
+    {
+      "date": "2022-11-07",
+      "code": "P",
+      "shares": 50000.0,
+      "price": 7.4,
+      "value": 370000.0,
+      "owned_after": 64999.0,
+      "insider": "PLATT IRA J.",
+      "role": "director",
+      "filed": "2022-11-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000324/wf-form4_166794651796322.xml"
+    },
+    {
+      "date": "2022-11-07",
+      "code": "P",
+      "shares": 100000.0,
+      "price": 8.61,
+      "value": 861000.0,
+      "owned_after": 154392.0,
+      "insider": "MAROONE MICHAEL E",
+      "role": "director",
+      "filed": "2022-11-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000325/wf-form4_166794653806975.xml"
+    },
+    {
+      "date": "2022-11-11",
+      "code": "P",
+      "shares": 10000.0,
+      "price": 11.13,
+      "value": 111300.0,
+      "owned_after": 42518.0,
+      "insider": "Taira Thomas",
+      "role": "President, Special Projects",
+      "filed": "2022-11-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000327/wf-form4_166846856800561.xml"
+    },
+    {
+      "date": "2022-11-14",
+      "code": "P",
+      "shares": 8000.0,
+      "price": 10.0,
+      "value": 80000.0,
+      "owned_after": 17392.0,
+      "insider": "SULLIVAN GREGORY B",
+      "role": "director",
+      "filed": "2022-11-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000329/wf-form4_166855395996305.xml"
+    },
+    {
+      "date": "2022-11-21",
+      "code": "P",
+      "shares": 133000.0,
+      "price": 7.62,
+      "value": 1013460.0,
+      "owned_after": 263415.0,
+      "insider": "GILL DANIEL J.",
+      "role": "Chief Product Officer",
+      "filed": "2022-11-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000334/wf-form4_166916234940312.xml"
+    },
+    {
+      "date": "2022-11-22",
+      "code": "P",
+      "shares": 35000.0,
+      "price": 6.86,
+      "value": 240100.0,
+      "owned_after": 77518.0,
+      "insider": "Taira Thomas",
+      "role": "President, Special Projects",
+      "filed": "2022-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000336/wf-form4_166924191268683.xml"
+    },
+    {
+      "date": "2024-03-01",
+      "code": "P",
+      "shares": 1300.0,
+      "price": 77.0,
+      "value": 100100.0,
+      "owned_after": 58495.0,
+      "insider": "PARIKH NEHA",
+      "role": "director",
+      "filed": "2024-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082024000106/wk-form4_1709593196.xml"
+    },
+    {
+      "date": "2024-03-05",
+      "code": "P",
+      "shares": 1300.0,
+      "price": 76.68,
+      "value": 99684.0,
+      "owned_after": 59795.0,
+      "insider": "PARIKH NEHA",
+      "role": "director",
+      "filed": "2024-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082024000124/wk-form4_1709764459.xml"
+    }
+  ],
+  "event_hits": [
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-02-07",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312522028571/d273122dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-04-29",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312522134240/d193123dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-06-15",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312522174845/d256911dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-09-22",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000275/exhibit101922228k.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-09-22",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000275/exhibit102922228k.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-11-03",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082022000313/exhibit103_secondamendedan.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-02-23",
+      "form": "10-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2023-07-19",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-07-19",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-07-19",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex992.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-08-25",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-09-01",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex101-cvnaxallyxfirstamend.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-09-01",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex48-cvnaxexchangeofferxin.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-09-01",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex46-cvnaxexchangeofferxin.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-09-01",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex47-cvnaxexchangeofferxin.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-11-02",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000323/ex10_7q32023cvna-allyxcons.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2023-11-02",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000323/ex10_6q32023cvna-amended.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-11-13",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523275213/d565504dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2024-02-22",
+      "form": "10-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082024000093/cvna-20231231.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-05-14",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524138445/d839366dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-07-01",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524173408/d810451dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-08-01",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524191841/d845647dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-09-09",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524216148/d815923dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-10-25",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524244398/d886697dsc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-12-16",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312524279801/d882735dsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-02-19",
+      "form": "10-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082025000074/cvna-20241231.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2025-02-28",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000110465925019162/xslSCHEDULE_13D_X01/primary_doc.xml"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2025-04-29",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082025000134/secondamendedandrestatedif.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2025-05-13",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000095017025070726/xslSCHEDULE_13D_X01/primary_doc.xml"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2025-08-01",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000095017025101571/xslSCHEDULE_13D_X01/primary_doc.xml"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2026-05-01",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312526201879/xslSCHEDULE_13D_X02/primary_doc.xml"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2026-11-03",
+      "form": "SCHEDULE 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312526445725/xslSCHEDULE_13D_X02/primary_doc.xml"
+    }
+  ],
+  "not_replayable": {
+    "growth:forward_cheap": "needs consensus estimates as they stood on each day (no free history)",
+    "growth:revision_momentum": "needs the consensus revision history (no free history)",
+    "value:insider overlay": "the live insider feed (CEO/CFO buys) has no history; the replay's proposed insider rule uses EDGAR Form 4s instead",
+    "vol, earnings_move, futures, kalshi": "need historical option chains or markets not stored",
+    "funds, dual_class": "need NAV or pair data not relevant to single-company cases"
+  },
+  "params": {
+    "inflection_min_ey": 0.15,
+    "inflection_multiple": 2.0,
+    "inflection_fresh_days": 120,
+    "reversal_jump": 0.15,
+    "reversal_dd": 0.5,
+    "reversal_dd_days": 1260,
+    "insider_window": 90,
+    "insider_min_people": 2,
+    "insider_min_usd": 100000.0,
+    "insider_dd": 0.5,
+    "insider_dd_days": 1260
+  }
+}

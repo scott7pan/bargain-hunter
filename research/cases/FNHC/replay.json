@@ -1,0 +1,650 @@
+{
+  "summary": {
+    "ticker": "FNHC",
+    "cik": 1069996,
+    "name": "FEDNAT HOLDING COMPANY",
+    "window": [
+      "2022-01-03",
+      "2022-12-30"
+    ],
+    "price_source": "none",
+    "window_return": null,
+    "window_low": null,
+    "window_peak": null,
+    "signals": {
+      "proposed:simplification_event": {
+        "kind": "proposed",
+        "first": "2022-03-03",
+        "days_on": 10,
+        "episodes": [
+          [
+            "2022-03-03",
+            "2022-03-03"
+          ],
+          [
+            "2022-04-21",
+            "2022-05-09"
+          ],
+          [
+            "2022-05-18",
+            "2022-05-24"
+          ],
+          [
+            "2022-07-06",
+            "2022-07-06"
+          ],
+          [
+            "2022-09-23",
+            "2022-09-23"
+          ],
+          [
+            "2022-12-12",
+            "2022-12-12"
+          ]
+        ],
+        "close_at_first": null,
+        "next_open": null,
+        "return_to_window_end": null,
+        "forward": {
+          "3m": null,
+          "6m": null,
+          "12m": null
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm"
+      },
+      "info:13D_filed": {
+        "kind": "info",
+        "first": "2022-04-06",
+        "days_on": 2,
+        "episodes": [
+          [
+            "2022-04-06",
+            "2022-04-06"
+          ],
+          [
+            "2022-05-25",
+            "2022-05-25"
+          ]
+        ],
+        "close_at_first": null,
+        "next_open": null,
+        "return_to_window_end": null,
+        "forward": {
+          "3m": null,
+          "6m": null,
+          "12m": null
+        },
+        "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm"
+      }
+    }
+  },
+  "signals": {
+    "universe:in_universe": {
+      "key": "universe:in_universe",
+      "kind": "live",
+      "description": "Passes the size/liquidity floor (market cap and 20-day $ volume)",
+      "days": [],
+      "notes": {}
+    },
+    "proposed:simplification_event": {
+      "key": "proposed:simplification_event",
+      "kind": "proposed",
+      "description": "EDGAR filing matched \"discontinued operations\"",
+      "days": [
+        "2022-03-03",
+        "2022-04-21",
+        "2022-04-25",
+        "2022-05-02",
+        "2022-05-09",
+        "2022-05-18",
+        "2022-05-24",
+        "2022-07-06",
+        "2022-09-23",
+        "2022-12-12"
+      ],
+      "notes": {
+        "2022-03-03": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm",
+        "2022-04-21": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000023/fnhc-20220421.htm",
+        "2022-04-25": "10-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000027/fnhc-20211231.htm",
+        "2022-05-02": "10-K/A https://www.sec.gov/Archives/edgar/data/1069996/000106999622000034/fnhc-20211231.htm",
+        "2022-05-09": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000040/fnhcq1-2022pressrelease.htm",
+        "2022-05-18": "10-Q https://www.sec.gov/Archives/edgar/data/1069996/000106999622000058/fnhc-20220331.htm",
+        "2022-05-24": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000063/stockinvestmentsubscript.htm",
+        "2022-07-06": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000072/exhibit991.htm",
+        "2022-09-23": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000092/fnhc-20220922.htm",
+        "2022-12-12": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000102/fnhc-20221211.htm"
+      }
+    },
+    "info:13D_filed": {
+      "key": "info:13D_filed",
+      "kind": "info",
+      "description": "Schedule 13D filed on the company",
+      "days": [
+        "2022-04-06",
+        "2022-05-25"
+      ],
+      "notes": {
+        "2022-04-06": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm",
+        "2022-05-25": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000116169722000265/sc13d.htm"
+      }
+    }
+  },
+  "monthly": [],
+  "earnings_dates": [
+    "2021-02-12",
+    "2021-03-02",
+    "2021-04-26",
+    "2021-05-04",
+    "2021-07-20",
+    "2021-08-09",
+    "2021-10-29",
+    "2021-11-08",
+    "2022-02-22",
+    "2022-03-03",
+    "2022-04-27",
+    "2022-05-09"
+  ],
+  "insider_buys": [],
+  "event_hits": [
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-05-28",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000149315221013159/formsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-08-09",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000120/fnhcq2-2021pressrelease.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-08-09",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000121/fnhc-20210630.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-08-11",
+      "form": "SC 13D",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000116169721000371/sc13d.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-09-15",
+      "form": "8-K",
+      "query": "\"strategic alternatives\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000129/exhibit992.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-08",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000135/fnhcq3-2021pressrelease.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1030xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1010xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1014xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1015xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit103xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1012xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1019xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1011xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1027xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1033xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1013xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1018xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1034xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1036xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1029xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1035xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit107xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1026xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1020xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1025q321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit106xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit109xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1032xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1024xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1021xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1016xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1028xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1031xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit104xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1017xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit102xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1022xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit108xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit105xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit101xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/fnhc-20210930.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-12-08",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000149315221030821/formsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-03-03",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-04-06",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-04-21",
+      "form": "8-K",
+      "query": "\"strategic alternatives\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000023/fnhc-20220421.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-04-25",
+      "form": "10-K",
+      "query": "\"placed into receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000027/fnhc-20211231.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-04-25",
+      "form": "10-K",
+      "query": "\"sale of substantially all\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000027/exhibit41.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-05-02",
+      "form": "10-K/A",
+      "query": "\"strategic alternatives\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000034/fnhc-20211231.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-05-09",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000040/fnhcq1-2022pressrelease.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-05-18",
+      "form": "10-Q",
+      "query": "\"placed into receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000058/fnhc-20220331.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-05-24",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000063/stockinvestmentsubscript.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-05-24",
+      "form": "8-K",
+      "query": "\"run-off\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000063/pr52422.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-05-25",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000116169722000265/sc13d.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-07-06",
+      "form": "8-K",
+      "query": "\"run-off\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000072/exhibit991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-07-06",
+      "form": "8-K",
+      "query": "\"run-off\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000072/fnhc-20220630.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-09-23",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000092/fnhc-20220922.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-12-12",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000102/fnhc-20221211.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-12-12",
+      "form": "8-K",
+      "query": "\"strategic alternatives\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000102/pressreleaserechapter11f.htm"
+    }
+  ],
+  "not_replayable": {
+    "growth:forward_cheap": "needs consensus estimates as they stood on each day (no free history)",
+    "growth:revision_momentum": "needs the consensus revision history (no free history)",
+    "value:insider overlay": "the live insider feed (CEO/CFO buys) has no history; the replay's proposed insider rule uses EDGAR Form 4s instead",
+    "vol, earnings_move, futures, kalshi": "need historical option chains or markets not stored",
+    "funds, dual_class": "need NAV or pair data not relevant to single-company cases"
+  },
+  "params": {
+    "inflection_min_ey": 0.15,
+    "inflection_multiple": 2.0,
+    "inflection_fresh_days": 120,
+    "reversal_jump": 0.15,
+    "reversal_dd": 0.5,
+    "reversal_dd_days": 1260,
+    "insider_window": 90,
+    "insider_min_people": 2,
+    "insider_min_usd": 100000.0,
+    "insider_dd": 0.5,
+    "insider_dd_days": 1260
+  }
+}

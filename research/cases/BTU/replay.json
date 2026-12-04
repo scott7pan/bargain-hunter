@@ -1,0 +1,2579 @@
+{
+  "summary": {
+    "ticker": "BTU",
+    "cik": 1064728,
+    "name": "PEABODY ENERGY CORP",
+    "window": [
+      "2020-11-02",
+      "2022-03-31"
+    ],
+    "price_source": "yahoo",
+    "window_return": 17.725186,
+    "window_low": [
+      "2020-11-10",
+      0.831
+    ],
+    "window_peak": [
+      "2022-03-04",
+      26.35
+    ],
+    "signals": {
+      "universe:in_universe": {
+        "kind": "live",
+        "first": "2020-11-02",
+        "days_on": 353,
+        "episodes": [
+          [
+            "2020-11-02",
+            "2022-03-31"
+          ]
+        ],
+        "close_at_first": 1.31,
+        "next_open": 1.34,
+        "return_to_window_end": 17.725186,
+        "forward": {
+          "3m": 2.320611,
+          "6m": 2.618321,
+          "12m": 7.786259
+        },
+        "note": ""
+      },
+      "proposed:simplification_event": {
+        "kind": "proposed",
+        "first": "2020-11-09",
+        "days_on": 17,
+        "episodes": [
+          [
+            "2020-11-09",
+            "2020-11-09"
+          ],
+          [
+            "2020-12-28",
+            "2021-01-04"
+          ],
+          [
+            "2021-02-01",
+            "2021-02-05"
+          ],
+          [
+            "2021-02-23",
+            "2021-02-23"
+          ],
+          [
+            "2021-04-29",
+            "2021-05-05"
+          ],
+          [
+            "2021-06-04",
+            "2021-06-04"
+          ],
+          [
+            "2021-07-29",
+            "2021-07-29"
+          ],
+          [
+            "2021-08-06",
+            "2021-08-06"
+          ],
+          [
+            "2021-10-28",
+            "2021-10-28"
+          ],
+          [
+            "2021-11-05",
+            "2021-11-05"
+          ],
+          [
+            "2022-02-10",
+            "2022-02-10"
+          ],
+          [
+            "2022-02-18",
+            "2022-02-18"
+          ],
+          [
+            "2022-03-07",
+            "2022-03-07"
+          ]
+        ],
+        "close_at_first": 1.08,
+        "next_open": 1.08,
+        "return_to_window_end": 21.712963,
+        "forward": {
+          "3m": 2.361112,
+          "6m": 5.185186,
+          "12m": 9.93519
+        },
+        "note": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm"
+      },
+      "forced_selling:sharp_drop": {
+        "kind": "live",
+        "first": "2020-11-30",
+        "days_on": 15,
+        "episodes": [
+          [
+            "2020-11-30",
+            "2020-12-02"
+          ],
+          [
+            "2021-05-18",
+            "2021-05-20"
+          ],
+          [
+            "2021-07-16",
+            "2021-07-20"
+          ],
+          [
+            "2022-02-24",
+            "2022-03-09"
+          ]
+        ],
+        "close_at_first": 1.35,
+        "next_open": 1.46,
+        "return_to_window_end": 17.170367,
+        "forward": {
+          "3m": 2.08889,
+          "6m": 4.562964,
+          "12m": 6.377777
+        },
+        "note": "-17% on 2020-11-30"
+      },
+      "events:liquidation": {
+        "kind": "live",
+        "first": "2021-03-05",
+        "days_on": 1,
+        "episodes": [
+          [
+            "2021-03-05",
+            "2021-03-05"
+          ]
+        ],
+        "close_at_first": 4.02,
+        "next_open": 4.1,
+        "return_to_window_end": 5.101989,
+        "forward": {
+          "3m": 1.064677,
+          "6m": 3.256219,
+          "12m": 5.554727
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521071620/d151624dex101.htm"
+      },
+      "growth:acceleration": {
+        "kind": "live",
+        "first": "2021-08-06",
+        "days_on": 93,
+        "episodes": [
+          [
+            "2021-08-06",
+            "2021-11-04"
+          ],
+          [
+            "2022-02-18",
+            "2022-03-31"
+          ]
+        ],
+        "close_at_first": 12.35,
+        "next_open": 11.95,
+        "return_to_window_end": 0.986234,
+        "forward": {
+          "3m": -0.08583,
+          "6m": 0.055871,
+          "12m": 0.556275
+        },
+        "note": "revenue y/y 15% (accel +49%)"
+      },
+      "info:13D_filed": {
+        "kind": "info",
+        "first": "2021-09-17",
+        "days_on": 3,
+        "episodes": [
+          [
+            "2021-09-17",
+            "2021-09-17"
+          ],
+          [
+            "2021-10-18",
+            "2021-10-18"
+          ],
+          [
+            "2021-11-10",
+            "2021-11-10"
+          ]
+        ],
+        "close_at_first": 14.72,
+        "next_open": 13.66,
+        "return_to_window_end": 0.66644,
+        "forward": {
+          "3m": -0.336957,
+          "6m": 0.486413,
+          "12m": 0.442255
+        },
+        "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004262/p21-2166sc13da.htm"
+      },
+      "forced_selling:post_earnings_drop": {
+        "kind": "live",
+        "first": "2021-10-19",
+        "days_on": 3,
+        "episodes": [
+          [
+            "2021-10-19",
+            "2021-10-21"
+          ]
+        ],
+        "close_at_first": 15.9,
+        "next_open": 15.73,
+        "return_to_window_end": 0.542767,
+        "forward": {
+          "3m": -0.215094,
+          "6m": 0.962264,
+          "12m": 0.528931
+        },
+        "note": "-19% on 2021-10-19"
+      },
+      "proposed:earnings_reversal": {
+        "kind": "proposed",
+        "first": "2022-02-11",
+        "days_on": 1,
+        "episodes": [
+          [
+            "2022-02-11",
+            "2022-02-11"
+          ]
+        ],
+        "close_at_first": 17.02,
+        "next_open": 16.9,
+        "return_to_window_end": 0.441245,
+        "forward": {
+          "3m": 0.257344,
+          "6m": 0.360752,
+          "12m": 0.753818
+        },
+        "note": "25% around the 2022-02-10 release, from 69% below the high"
+      },
+      "value:turnaround_inflection": {
+        "kind": "live",
+        "first": "2022-02-18",
+        "days_on": 28,
+        "episodes": [
+          [
+            "2022-02-18",
+            "2022-03-31"
+          ]
+        ],
+        "close_at_first": 16.780001,
+        "next_open": 17.25,
+        "return_to_window_end": 0.461859,
+        "forward": {
+          "3m": 0.275328,
+          "6m": 0.623361,
+          "12m": 0.560787
+        },
+        "note": "turnaround inflection: op margin -60% -> 13%, 61% below 5y high"
+      },
+      "proposed:quarterly_inflection": {
+        "kind": "proposed",
+        "first": "2022-02-18",
+        "days_on": 29,
+        "episodes": [
+          [
+            "2022-02-18",
+            "2022-03-31"
+          ]
+        ],
+        "close_at_first": 16.780001,
+        "next_open": 17.25,
+        "return_to_window_end": 0.461859,
+        "forward": {
+          "3m": 0.275328,
+          "6m": 0.623361,
+          "12m": 0.560787
+        },
+        "note": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1"
+      }
+    }
+  },
+  "signals": {
+    "universe:in_universe": {
+      "key": "universe:in_universe",
+      "kind": "live",
+      "description": "Passes the size/liquidity floor (market cap and 20-day $ volume)",
+      "days": [
+        "2020-11-02",
+        "2020-11-03",
+        "2020-11-04",
+        "2020-11-05",
+        "2020-11-06",
+        "2020-11-09",
+        "2020-11-13",
+        "2020-11-16",
+        "2020-11-17",
+        "2020-11-18",
+        "2020-11-19",
+        "2020-11-20",
+        "2020-11-23",
+        "2020-11-24",
+        "2020-11-25",
+        "2020-11-27",
+        "2020-11-30",
+        "2020-12-01",
+        "2020-12-02",
+        "2020-12-03",
+        "2020-12-04",
+        "2020-12-07",
+        "2020-12-08",
+        "2020-12-09",
+        "2020-12-10",
+        "2020-12-11",
+        "2020-12-14",
+        "2020-12-15",
+        "2020-12-16",
+        "2020-12-17",
+        "2020-12-18",
+        "2020-12-21",
+        "2020-12-22",
+        "2020-12-23",
+        "2020-12-24",
+        "2020-12-28",
+        "2020-12-29",
+        "2020-12-30",
+        "2020-12-31",
+        "2021-01-04",
+        "2021-01-05",
+        "2021-01-06",
+        "2021-01-07",
+        "2021-01-08",
+        "2021-01-11",
+        "2021-01-12",
+        "2021-01-13",
+        "2021-01-14",
+        "2021-01-15",
+        "2021-01-19",
+        "2021-01-20",
+        "2021-01-21",
+        "2021-01-22",
+        "2021-01-25",
+        "2021-01-26",
+        "2021-01-27",
+        "2021-01-28",
+        "2021-01-29",
+        "2021-02-01",
+        "2021-02-02",
+        "2021-02-03",
+        "2021-02-04",
+        "2021-02-05",
+        "2021-02-08",
+        "2021-02-09",
+        "2021-02-10",
+        "2021-02-11",
+        "2021-02-12",
+        "2021-02-16",
+        "2021-02-17",
+        "2021-02-18",
+        "2021-02-19",
+        "2021-02-22",
+        "2021-02-23",
+        "2021-02-24",
+        "2021-02-25",
+        "2021-02-26",
+        "2021-03-01",
+        "2021-03-02",
+        "2021-03-03",
+        "2021-03-04",
+        "2021-03-05",
+        "2021-03-08",
+        "2021-03-09",
+        "2021-03-10",
+        "2021-03-11",
+        "2021-03-12",
+        "2021-03-15",
+        "2021-03-16",
+        "2021-03-17",
+        "2021-03-18",
+        "2021-03-19",
+        "2021-03-22",
+        "2021-03-23",
+        "2021-03-24",
+        "2021-03-25",
+        "2021-03-26",
+        "2021-03-29",
+        "2021-03-30",
+        "2021-03-31",
+        "2021-04-01",
+        "2021-04-05",
+        "2021-04-06",
+        "2021-04-07",
+        "2021-04-08",
+        "2021-04-09",
+        "2021-04-12",
+        "2021-04-13",
+        "2021-04-14",
+        "2021-04-15",
+        "2021-04-16",
+        "2021-04-19",
+        "2021-04-20",
+        "2021-04-21",
+        "2021-04-22",
+        "2021-04-23",
+        "2021-04-26",
+        "2021-04-27",
+        "2021-04-28",
+        "2021-04-29",
+        "2021-04-30",
+        "2021-05-03",
+        "2021-05-04",
+        "2021-05-05",
+        "2021-05-06",
+        "2021-05-07",
+        "2021-05-10",
+        "2021-05-11",
+        "2021-05-12",
+        "2021-05-13",
+        "2021-05-14",
+        "2021-05-17",
+        "2021-05-18",
+        "2021-05-19",
+        "2021-05-20",
+        "2021-05-21",
+        "2021-05-24",
+        "2021-05-25",
+        "2021-05-26",
+        "2021-05-27",
+        "2021-05-28",
+        "2021-06-01",
+        "2021-06-02",
+        "2021-06-03",
+        "2021-06-04",
+        "2021-06-07",
+        "2021-06-08",
+        "2021-06-09",
+        "2021-06-10",
+        "2021-06-11",
+        "2021-06-14",
+        "2021-06-15",
+        "2021-06-16",
+        "2021-06-17",
+        "2021-06-18",
+        "2021-06-21",
+        "2021-06-22",
+        "2021-06-23",
+        "2021-06-24",
+        "2021-06-25",
+        "2021-06-28",
+        "2021-06-29",
+        "2021-06-30",
+        "2021-07-01",
+        "2021-07-02",
+        "2021-07-06",
+        "2021-07-07",
+        "2021-07-08",
+        "2021-07-09",
+        "2021-07-12",
+        "2021-07-13",
+        "2021-07-14",
+        "2021-07-15",
+        "2021-07-16",
+        "2021-07-19",
+        "2021-07-20",
+        "2021-07-21",
+        "2021-07-22",
+        "2021-07-23",
+        "2021-07-26",
+        "2021-07-27",
+        "2021-07-28",
+        "2021-07-29",
+        "2021-07-30",
+        "2021-08-02",
+        "2021-08-03",
+        "2021-08-04",
+        "2021-08-05",
+        "2021-08-06",
+        "2021-08-09",
+        "2021-08-10",
+        "2021-08-11",
+        "2021-08-12",
+        "2021-08-13",
+        "2021-08-16",
+        "2021-08-17",
+        "2021-08-18",
+        "2021-08-19",
+        "2021-08-20",
+        "2021-08-23",
+        "2021-08-24",
+        "2021-08-25",
+        "2021-08-26",
+        "2021-08-27",
+        "2021-08-30",
+        "2021-08-31",
+        "2021-09-01",
+        "2021-09-02",
+        "2021-09-03",
+        "2021-09-07",
+        "2021-09-08",
+        "2021-09-09",
+        "2021-09-10",
+        "2021-09-13",
+        "2021-09-14",
+        "2021-09-15",
+        "2021-09-16",
+        "2021-09-17",
+        "2021-09-20",
+        "2021-09-21",
+        "2021-09-22",
+        "2021-09-23",
+        "2021-09-24",
+        "2021-09-27",
+        "2021-09-28",
+        "2021-09-29",
+        "2021-09-30",
+        "2021-10-01",
+        "2021-10-04",
+        "2021-10-05",
+        "2021-10-06",
+        "2021-10-07",
+        "2021-10-08",
+        "2021-10-11",
+        "2021-10-12",
+        "2021-10-13",
+        "2021-10-14",
+        "2021-10-15",
+        "2021-10-18",
+        "2021-10-19",
+        "2021-10-20",
+        "2021-10-21",
+        "2021-10-22",
+        "2021-10-25",
+        "2021-10-26",
+        "2021-10-27",
+        "2021-10-28",
+        "2021-10-29",
+        "2021-11-01",
+        "2021-11-02",
+        "2021-11-03",
+        "2021-11-04",
+        "2021-11-05",
+        "2021-11-08",
+        "2021-11-09",
+        "2021-11-10",
+        "2021-11-11",
+        "2021-11-12",
+        "2021-11-15",
+        "2021-11-16",
+        "2021-11-17",
+        "2021-11-18",
+        "2021-11-19",
+        "2021-11-22",
+        "2021-11-23",
+        "2021-11-24",
+        "2021-11-26",
+        "2021-11-29",
+        "2021-11-30",
+        "2021-12-01",
+        "2021-12-02",
+        "2021-12-03",
+        "2021-12-06",
+        "2021-12-07",
+        "2021-12-08",
+        "2021-12-09",
+        "2021-12-10",
+        "2021-12-13",
+        "2021-12-14",
+        "2021-12-15",
+        "2021-12-16",
+        "2021-12-17",
+        "2021-12-20",
+        "2021-12-21",
+        "2021-12-22",
+        "2021-12-23",
+        "2021-12-27",
+        "2021-12-28",
+        "2021-12-29",
+        "2021-12-30",
+        "2021-12-31",
+        "2022-01-03",
+        "2022-01-04",
+        "2022-01-05",
+        "2022-01-06",
+        "2022-01-07",
+        "2022-01-10",
+        "2022-01-11",
+        "2022-01-12",
+        "2022-01-13",
+        "2022-01-14",
+        "2022-01-18",
+        "2022-01-19",
+        "2022-01-20",
+        "2022-01-21",
+        "2022-01-24",
+        "2022-01-25",
+        "2022-01-26",
+        "2022-01-27",
+        "2022-01-28",
+        "2022-01-31",
+        "2022-02-01",
+        "2022-02-02",
+        "2022-02-03",
+        "2022-02-04",
+        "2022-02-07",
+        "2022-02-08",
+        "2022-02-09",
+        "2022-02-10",
+        "2022-02-11",
+        "2022-02-14",
+        "2022-02-15",
+        "2022-02-16",
+        "2022-02-17",
+        "2022-02-18",
+        "2022-02-22",
+        "2022-02-23",
+        "2022-02-24",
+        "2022-02-25",
+        "2022-02-28",
+        "2022-03-01",
+        "2022-03-02",
+        "2022-03-03",
+        "2022-03-04",
+        "2022-03-07",
+        "2022-03-08",
+        "2022-03-09",
+        "2022-03-10",
+        "2022-03-11",
+        "2022-03-14",
+        "2022-03-15",
+        "2022-03-16",
+        "2022-03-17",
+        "2022-03-18",
+        "2022-03-21",
+        "2022-03-22",
+        "2022-03-23",
+        "2022-03-24",
+        "2022-03-25",
+        "2022-03-28",
+        "2022-03-29",
+        "2022-03-30",
+        "2022-03-31"
+      ],
+      "notes": {}
+    },
+    "forced_selling:sharp_drop": {
+      "key": "forced_selling:sharp_drop",
+      "kind": "live",
+      "description": "Live sharp-drop screen",
+      "days": [
+        "2020-11-30",
+        "2020-12-01",
+        "2020-12-02",
+        "2021-05-18",
+        "2021-05-19",
+        "2021-05-20",
+        "2021-07-16",
+        "2021-07-19",
+        "2021-07-20",
+        "2022-02-24",
+        "2022-02-25",
+        "2022-02-28",
+        "2022-03-07",
+        "2022-03-08",
+        "2022-03-09"
+      ],
+      "notes": {
+        "2020-11-30": "-17% on 2020-11-30",
+        "2020-12-01": "-17% on 2020-11-30",
+        "2020-12-02": "-17% on 2020-11-30",
+        "2021-05-18": "-22% on 2021-05-18",
+        "2021-05-19": "-22% on 2021-05-18",
+        "2021-05-20": "-22% on 2021-05-18",
+        "2021-07-16": "-16% on 2021-07-16",
+        "2021-07-19": "-16% on 2021-07-16",
+        "2021-07-20": "-16% on 2021-07-16",
+        "2022-02-24": "-20% on 2022-02-24",
+        "2022-02-25": "-20% on 2022-02-24",
+        "2022-02-28": "-20% on 2022-02-24",
+        "2022-03-07": "-17% on 2022-03-07",
+        "2022-03-08": "-17% on 2022-03-07",
+        "2022-03-09": "-17% on 2022-03-07"
+      }
+    },
+    "growth:acceleration": {
+      "key": "growth:acceleration",
+      "kind": "live",
+      "description": "Live growth screen, revenue-acceleration flag",
+      "days": [
+        "2021-08-06",
+        "2021-08-09",
+        "2021-08-10",
+        "2021-08-11",
+        "2021-08-12",
+        "2021-08-13",
+        "2021-08-16",
+        "2021-08-17",
+        "2021-08-18",
+        "2021-08-19",
+        "2021-08-20",
+        "2021-08-23",
+        "2021-08-24",
+        "2021-08-25",
+        "2021-08-26",
+        "2021-08-27",
+        "2021-08-30",
+        "2021-08-31",
+        "2021-09-01",
+        "2021-09-02",
+        "2021-09-03",
+        "2021-09-07",
+        "2021-09-08",
+        "2021-09-09",
+        "2021-09-10",
+        "2021-09-13",
+        "2021-09-14",
+        "2021-09-15",
+        "2021-09-16",
+        "2021-09-17",
+        "2021-09-20",
+        "2021-09-21",
+        "2021-09-22",
+        "2021-09-23",
+        "2021-09-24",
+        "2021-09-27",
+        "2021-09-28",
+        "2021-09-29",
+        "2021-09-30",
+        "2021-10-01",
+        "2021-10-04",
+        "2021-10-05",
+        "2021-10-06",
+        "2021-10-07",
+        "2021-10-08",
+        "2021-10-11",
+        "2021-10-12",
+        "2021-10-13",
+        "2021-10-14",
+        "2021-10-15",
+        "2021-10-18",
+        "2021-10-19",
+        "2021-10-20",
+        "2021-10-21",
+        "2021-10-22",
+        "2021-10-25",
+        "2021-10-26",
+        "2021-10-27",
+        "2021-10-28",
+        "2021-10-29",
+        "2021-11-01",
+        "2021-11-02",
+        "2021-11-03",
+        "2021-11-04",
+        "2022-02-18",
+        "2022-02-22",
+        "2022-02-23",
+        "2022-02-24",
+        "2022-02-25",
+        "2022-02-28",
+        "2022-03-01",
+        "2022-03-02",
+        "2022-03-03",
+        "2022-03-04",
+        "2022-03-07",
+        "2022-03-08",
+        "2022-03-09",
+        "2022-03-10",
+        "2022-03-11",
+        "2022-03-14",
+        "2022-03-15",
+        "2022-03-16",
+        "2022-03-17",
+        "2022-03-18",
+        "2022-03-21",
+        "2022-03-22",
+        "2022-03-23",
+        "2022-03-24",
+        "2022-03-25",
+        "2022-03-28",
+        "2022-03-29",
+        "2022-03-30",
+        "2022-03-31"
+      ],
+      "notes": {
+        "2021-08-06": "revenue y/y 15% (accel +49%)",
+        "2021-08-09": "revenue y/y 15% (accel +49%)",
+        "2021-08-10": "revenue y/y 15% (accel +49%)",
+        "2021-08-11": "revenue y/y 15% (accel +49%)",
+        "2021-08-12": "revenue y/y 15% (accel +49%)",
+        "2021-08-13": "revenue y/y 15% (accel +49%)",
+        "2021-08-16": "revenue y/y 15% (accel +49%)",
+        "2021-08-17": "revenue y/y 15% (accel +49%)",
+        "2021-08-18": "revenue y/y 15% (accel +49%)",
+        "2021-08-19": "revenue y/y 15% (accel +49%)",
+        "2021-08-20": "revenue y/y 15% (accel +49%)",
+        "2021-08-23": "revenue y/y 15% (accel +49%)",
+        "2021-08-24": "revenue y/y 15% (accel +49%)",
+        "2021-08-25": "revenue y/y 15% (accel +49%)",
+        "2021-08-26": "revenue y/y 15% (accel +49%)",
+        "2021-08-27": "revenue y/y 15% (accel +49%)",
+        "2021-08-30": "revenue y/y 15% (accel +49%)",
+        "2021-08-31": "revenue y/y 15% (accel +49%)",
+        "2021-09-01": "revenue y/y 15% (accel +49%)",
+        "2021-09-02": "revenue y/y 15% (accel +49%)",
+        "2021-09-03": "revenue y/y 15% (accel +49%)",
+        "2021-09-07": "revenue y/y 15% (accel +49%)",
+        "2021-09-08": "revenue y/y 15% (accel +49%)",
+        "2021-09-09": "revenue y/y 15% (accel +49%)",
+        "2021-09-10": "revenue y/y 15% (accel +49%)",
+        "2021-09-13": "revenue y/y 15% (accel +49%)",
+        "2021-09-14": "revenue y/y 15% (accel +49%)",
+        "2021-09-15": "revenue y/y 15% (accel +49%)",
+        "2021-09-16": "revenue y/y 15% (accel +49%)",
+        "2021-09-17": "revenue y/y 15% (accel +49%)",
+        "2021-09-20": "revenue y/y 15% (accel +49%)",
+        "2021-09-21": "revenue y/y 15% (accel +49%)",
+        "2021-09-22": "revenue y/y 15% (accel +49%)",
+        "2021-09-23": "revenue y/y 15% (accel +49%)",
+        "2021-09-24": "revenue y/y 15% (accel +49%)",
+        "2021-09-27": "revenue y/y 15% (accel +49%)",
+        "2021-09-28": "revenue y/y 15% (accel +49%)",
+        "2021-09-29": "revenue y/y 15% (accel +49%)",
+        "2021-09-30": "revenue y/y 15% (accel +49%)",
+        "2021-10-01": "revenue y/y 15% (accel +49%)",
+        "2021-10-04": "revenue y/y 15% (accel +49%)",
+        "2021-10-05": "revenue y/y 15% (accel +49%)",
+        "2021-10-06": "revenue y/y 15% (accel +49%)",
+        "2021-10-07": "revenue y/y 15% (accel +49%)",
+        "2021-10-08": "revenue y/y 15% (accel +49%)",
+        "2021-10-11": "revenue y/y 15% (accel +49%)",
+        "2021-10-12": "revenue y/y 15% (accel +49%)",
+        "2021-10-13": "revenue y/y 15% (accel +49%)",
+        "2021-10-14": "revenue y/y 15% (accel +49%)",
+        "2021-10-15": "revenue y/y 15% (accel +49%)",
+        "2021-10-18": "revenue y/y 15% (accel +49%)",
+        "2021-10-19": "revenue y/y 15% (accel +49%)",
+        "2021-10-20": "revenue y/y 15% (accel +49%)",
+        "2021-10-21": "revenue y/y 15% (accel +49%)",
+        "2021-10-22": "revenue y/y 15% (accel +49%)",
+        "2021-10-25": "revenue y/y 15% (accel +49%)",
+        "2021-10-26": "revenue y/y 15% (accel +49%)",
+        "2021-10-27": "revenue y/y 15% (accel +49%)",
+        "2021-10-28": "revenue y/y 15% (accel +49%)",
+        "2021-10-29": "revenue y/y 15% (accel +49%)",
+        "2021-11-01": "revenue y/y 15% (accel +49%)",
+        "2021-11-02": "revenue y/y 15% (accel +49%)",
+        "2021-11-03": "revenue y/y 15% (accel +49%)",
+        "2021-11-04": "revenue y/y 15% (accel +49%)",
+        "2022-02-18": "revenue y/y 72% (accel +56%)",
+        "2022-02-22": "revenue y/y 72% (accel +56%)",
+        "2022-02-23": "revenue y/y 72% (accel +56%)",
+        "2022-02-24": "revenue y/y 72% (accel +56%)",
+        "2022-02-25": "revenue y/y 72% (accel +56%)",
+        "2022-02-28": "revenue y/y 72% (accel +56%)",
+        "2022-03-01": "revenue y/y 72% (accel +56%)",
+        "2022-03-02": "revenue y/y 72% (accel +56%)",
+        "2022-03-03": "revenue y/y 72% (accel +56%)",
+        "2022-03-04": "revenue y/y 72% (accel +56%)",
+        "2022-03-07": "revenue y/y 72% (accel +56%)",
+        "2022-03-08": "revenue y/y 72% (accel +56%)",
+        "2022-03-09": "revenue y/y 72% (accel +56%)",
+        "2022-03-10": "revenue y/y 72% (accel +56%)",
+        "2022-03-11": "revenue y/y 72% (accel +56%)",
+        "2022-03-14": "revenue y/y 72% (accel +56%)",
+        "2022-03-15": "revenue y/y 72% (accel +56%)",
+        "2022-03-16": "revenue y/y 72% (accel +56%)",
+        "2022-03-17": "revenue y/y 72% (accel +56%)",
+        "2022-03-18": "revenue y/y 72% (accel +56%)",
+        "2022-03-21": "revenue y/y 72% (accel +56%)",
+        "2022-03-22": "revenue y/y 72% (accel +56%)",
+        "2022-03-23": "revenue y/y 72% (accel +56%)",
+        "2022-03-24": "revenue y/y 72% (accel +56%)",
+        "2022-03-25": "revenue y/y 72% (accel +56%)",
+        "2022-03-28": "revenue y/y 72% (accel +56%)",
+        "2022-03-29": "revenue y/y 72% (accel +56%)",
+        "2022-03-30": "revenue y/y 72% (accel +56%)",
+        "2022-03-31": "revenue y/y 72% (accel +56%)"
+      }
+    },
+    "forced_selling:post_earnings_drop": {
+      "key": "forced_selling:post_earnings_drop",
+      "kind": "live",
+      "description": "Live sharp-drop screen",
+      "days": [
+        "2021-10-19",
+        "2021-10-20",
+        "2021-10-21"
+      ],
+      "notes": {
+        "2021-10-19": "-19% on 2021-10-19",
+        "2021-10-20": "-19% on 2021-10-19",
+        "2021-10-21": "-19% on 2021-10-19"
+      }
+    },
+    "proposed:earnings_reversal": {
+      "key": "proposed:earnings_reversal",
+      "kind": "proposed",
+      "description": "Two-session move >= 15% around an earnings release while >= 50% below the 1260-day high",
+      "days": [
+        "2022-02-11"
+      ],
+      "notes": {
+        "2022-02-11": "25% around the 2022-02-10 release, from 69% below the high"
+      }
+    },
+    "value:turnaround_inflection": {
+      "key": "value:turnaround_inflection",
+      "kind": "live",
+      "description": "Live value screen (annual figures)",
+      "days": [
+        "2022-02-18",
+        "2022-02-22",
+        "2022-02-23",
+        "2022-02-24",
+        "2022-02-25",
+        "2022-02-28",
+        "2022-03-01",
+        "2022-03-02",
+        "2022-03-03",
+        "2022-03-07",
+        "2022-03-08",
+        "2022-03-09",
+        "2022-03-10",
+        "2022-03-11",
+        "2022-03-14",
+        "2022-03-15",
+        "2022-03-16",
+        "2022-03-17",
+        "2022-03-18",
+        "2022-03-21",
+        "2022-03-22",
+        "2022-03-23",
+        "2022-03-24",
+        "2022-03-25",
+        "2022-03-28",
+        "2022-03-29",
+        "2022-03-30",
+        "2022-03-31"
+      ],
+      "notes": {
+        "2022-02-18": "turnaround inflection: op margin -60% -> 13%, 61% below 5y high",
+        "2022-02-22": "turnaround inflection: op margin -60% -> 13%, 61% below 5y high",
+        "2022-02-23": "turnaround inflection: op margin -60% -> 13%, 57% below 5y high",
+        "2022-02-24": "turnaround inflection: op margin -60% -> 13%, 66% below 5y high",
+        "2022-02-25": "turnaround inflection: op margin -60% -> 13%, 63% below 5y high",
+        "2022-02-28": "turnaround inflection: op margin -60% -> 13%, 60% below 5y high",
+        "2022-03-01": "turnaround inflection: op margin -60% -> 13%, 57% below 5y high",
+        "2022-03-02": "turnaround inflection: op margin -60% -> 13%, 52% below 5y high",
+        "2022-03-03": "turnaround inflection: op margin -60% -> 13%, 47% below 5y high",
+        "2022-03-07": "turnaround inflection: op margin -60% -> 13%, 49% below 5y high",
+        "2022-03-08": "turnaround inflection: op margin -60% -> 13%, 48% below 5y high",
+        "2022-03-09": "turnaround inflection: op margin -60% -> 13%, 51% below 5y high",
+        "2022-03-10": "turnaround inflection: op margin -60% -> 13%, 46% below 5y high",
+        "2022-03-11": "turnaround inflection: op margin -60% -> 13%, 47% below 5y high",
+        "2022-03-14": "turnaround inflection: op margin -60% -> 13%, 54% below 5y high",
+        "2022-03-15": "turnaround inflection: op margin -60% -> 13%, 51% below 5y high",
+        "2022-03-16": "turnaround inflection: op margin -60% -> 13%, 53% below 5y high",
+        "2022-03-17": "turnaround inflection: op margin -60% -> 13%, 50% below 5y high",
+        "2022-03-18": "turnaround inflection: op margin -60% -> 13%, 50% below 5y high",
+        "2022-03-21": "turnaround inflection: op margin -60% -> 13%, 45% below 5y high",
+        "2022-03-22": "turnaround inflection: op margin -60% -> 13%, 46% below 5y high",
+        "2022-03-23": "turnaround inflection: op margin -60% -> 13%, 40% below 5y high",
+        "2022-03-24": "turnaround inflection: op margin -60% -> 13%, 42% below 5y high",
+        "2022-03-25": "turnaround inflection: op margin -60% -> 13%, 40% below 5y high",
+        "2022-03-28": "turnaround inflection: op margin -60% -> 13%, 44% below 5y high",
+        "2022-03-29": "turnaround inflection: op margin -60% -> 13%, 45% below 5y high",
+        "2022-03-30": "turnaround inflection: op margin -60% -> 13%, 44% below 5y high",
+        "2022-03-31": "turnaround inflection: op margin -60% -> 13%, 44% below 5y high"
+      }
+    },
+    "proposed:quarterly_inflection": {
+      "key": "proposed:quarterly_inflection",
+      "kind": "proposed",
+      "description": "Latest quarter's continuing-ops profit turned positive or doubled y/y, and annualised it is >= 15% of market cap",
+      "days": [
+        "2022-02-18",
+        "2022-02-22",
+        "2022-02-23",
+        "2022-02-24",
+        "2022-02-25",
+        "2022-02-28",
+        "2022-03-01",
+        "2022-03-02",
+        "2022-03-03",
+        "2022-03-04",
+        "2022-03-07",
+        "2022-03-08",
+        "2022-03-09",
+        "2022-03-10",
+        "2022-03-11",
+        "2022-03-14",
+        "2022-03-15",
+        "2022-03-16",
+        "2022-03-17",
+        "2022-03-18",
+        "2022-03-21",
+        "2022-03-22",
+        "2022-03-23",
+        "2022-03-24",
+        "2022-03-25",
+        "2022-03-28",
+        "2022-03-29",
+        "2022-03-30",
+        "2022-03-31"
+      ],
+      "notes": {
+        "2022-02-18": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1",
+        "2022-02-22": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1",
+        "2022-02-23": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.2",
+        "2022-02-24": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.0",
+        "2022-02-25": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1",
+        "2022-02-28": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1",
+        "2022-03-01": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.2",
+        "2022-03-02": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.4",
+        "2022-03-03": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.5",
+        "2022-03-04": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.7",
+        "2022-03-07": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.4",
+        "2022-03-08": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.5",
+        "2022-03-09": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.4",
+        "2022-03-10": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.5",
+        "2022-03-11": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.5",
+        "2022-03-14": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.3",
+        "2022-03-15": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.4",
+        "2022-03-16": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.3",
+        "2022-03-17": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.4",
+        "2022-03-18": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.4",
+        "2022-03-21": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.6",
+        "2022-03-22": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.5",
+        "2022-03-23": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.7",
+        "2022-03-24": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.7",
+        "2022-03-25": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.7",
+        "2022-03-28": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.6",
+        "2022-03-29": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.6",
+        "2022-03-30": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.6",
+        "2022-03-31": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.6"
+      }
+    },
+    "proposed:simplification_event": {
+      "key": "proposed:simplification_event",
+      "kind": "proposed",
+      "description": "EDGAR filing matched \"receivership\"",
+      "days": [
+        "2020-11-09",
+        "2020-12-28",
+        "2021-01-04",
+        "2021-02-01",
+        "2021-02-04",
+        "2021-02-05",
+        "2021-02-23",
+        "2021-04-29",
+        "2021-05-05",
+        "2021-06-04",
+        "2021-07-29",
+        "2021-08-06",
+        "2021-10-28",
+        "2021-11-05",
+        "2022-02-10",
+        "2022-02-18",
+        "2022-03-07"
+      ],
+      "notes": {
+        "2020-11-09": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm",
+        "2020-12-28": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312520326738/d81300dex992.htm",
+        "2021-01-04": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521000153/d103420dex101.htm",
+        "2021-02-01": "8-K/A https://www.sec.gov/Archives/edgar/data/1064728/000119312521023705/d121438dex41.htm",
+        "2021-02-04": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000106472821000004/btu8k20210204exh991.htm",
+        "2021-02-05": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521030798/d19105dex41.htm",
+        "2021-02-23": "10-K https://www.sec.gov/Archives/edgar/data/1064728/000106472821000008/btu-20201231.htm",
+        "2021-04-29": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000106472821000014/btu8k20210429ex991.htm",
+        "2021-05-05": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472821000017/btu-20210331.htm",
+        "2021-06-04": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521182946/d194127dex11.htm",
+        "2021-07-29": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000106472821000020/btu8k20210729ex991.htm",
+        "2021-08-06": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472821000023/btu-20210630.htm",
+        "2021-10-28": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000106472821000041/btu8k20211028ex991.htm",
+        "2021-11-05": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472821000045/btu-20210930.htm",
+        "2022-02-10": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000106472822000005/btu8k20220210ex991.htm",
+        "2022-02-18": "10-K https://www.sec.gov/Archives/edgar/data/1064728/000106472822000008/btu-20211231.htm",
+        "2022-03-07": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312522067145/d324900dex101.htm"
+      }
+    },
+    "events:liquidation": {
+      "key": "events:liquidation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"plan of liquidation\"",
+      "days": [
+        "2021-03-05"
+      ],
+      "notes": {
+        "2021-03-05": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312521071620/d151624dex101.htm"
+      }
+    },
+    "info:13D_filed": {
+      "key": "info:13D_filed",
+      "kind": "info",
+      "description": "Schedule 13D filed on the company",
+      "days": [
+        "2021-09-17",
+        "2021-10-18",
+        "2021-11-10"
+      ],
+      "notes": {
+        "2021-09-17": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004262/p21-2166sc13da.htm",
+        "2021-10-18": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004532/p21-2316sc13da.htm",
+        "2021-11-10": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004854/p21-2483sc13da.htm"
+      }
+    }
+  },
+  "monthly": [
+    {
+      "date": "2020-11-02",
+      "close": 1.31,
+      "market_cap": 128117994.403839,
+      "dollar_vol_20d": 3671001.006103,
+      "in_universe": true,
+      "drawdown_1y": 0.879485,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2020-12-01",
+      "close": 1.34,
+      "market_cap": 131052003.264427,
+      "dollar_vol_20d": 2875249.966556,
+      "in_universe": true,
+      "drawdown_1y": 0.870155,
+      "on": [
+        "forced_selling:sharp_drop",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-01-04",
+      "close": 2.94,
+      "market_cap": 287532005.596161,
+      "dollar_vol_20d": 6917642.805123,
+      "in_universe": true,
+      "drawdown_1y": 0.70333,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-02-01",
+      "close": 4.03,
+      "market_cap": 394134020.519257,
+      "dollar_vol_20d": 14538041.655815,
+      "in_universe": true,
+      "drawdown_1y": 0.567132,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-03-01",
+      "close": 4.08,
+      "market_cap": 400836083.704567,
+      "dollar_vol_20d": 13946926.408446,
+      "in_universe": true,
+      "drawdown_1y": 0.204679,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "close": 3.01,
+      "market_cap": 295714860.463071,
+      "dollar_vol_20d": 10796521.888137,
+      "in_universe": true,
+      "drawdown_1y": 0.408644,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-05-03",
+      "close": 4.2,
+      "market_cap": 412625369.261417,
+      "dollar_vol_20d": 10541004.337955,
+      "in_universe": true,
+      "drawdown_1y": 0.174853,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-06-01",
+      "close": 7.41,
+      "market_cap": 728402985.00061,
+      "dollar_vol_20d": 40652928.344011,
+      "in_universe": true,
+      "drawdown_1y": 0.138372,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-07-01",
+      "close": 8.19,
+      "market_cap": 805076958.751678,
+      "dollar_vol_20d": 51677779.919481,
+      "in_universe": true,
+      "drawdown_1y": 0.110749,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-08-02",
+      "close": 11.7,
+      "market_cap": 1150109981.250763,
+      "dollar_vol_20d": 91165538.960266,
+      "in_universe": true,
+      "drawdown_1y": 0.027431,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-09-01",
+      "close": 17.17,
+      "market_cap": 1962531008.720398,
+      "dollar_vol_20d": 85605744.417858,
+      "in_universe": true,
+      "drawdown_1y": 0.0,
+      "on": [
+        "growth:acceleration",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-10-01",
+      "close": 15.65,
+      "market_cap": 1788794956.39801,
+      "dollar_vol_20d": 99409530.837107,
+      "in_universe": true,
+      "drawdown_1y": 0.175013,
+      "on": [
+        "growth:acceleration",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-11-01",
+      "close": 12.12,
+      "market_cap": 1385315986.919403,
+      "dollar_vol_20d": 108241993.360138,
+      "in_universe": true,
+      "drawdown_1y": 0.38352,
+      "on": [
+        "growth:acceleration",
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2021-12-01",
+      "close": 9.48,
+      "market_cap": 1207751941.680908,
+      "dollar_vol_20d": 55915109.124136,
+      "in_universe": true,
+      "drawdown_1y": 0.517803,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2022-01-03",
+      "close": 11.34,
+      "market_cap": 1444716019.439697,
+      "dollar_vol_20d": 40643588.137913,
+      "in_universe": true,
+      "drawdown_1y": 0.423194,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2022-02-01",
+      "close": 11.96,
+      "market_cap": 1523704004.859924,
+      "dollar_vol_20d": 64712637.120771,
+      "in_universe": true,
+      "drawdown_1y": 0.391658,
+      "on": [
+        "universe:in_universe"
+      ]
+    },
+    {
+      "date": "2022-03-01",
+      "close": 18.76,
+      "market_cap": 2506469901.940247,
+      "dollar_vol_20d": 128996856.056881,
+      "in_universe": true,
+      "drawdown_1y": 0.045778,
+      "on": [
+        "growth:acceleration",
+        "proposed:quarterly_inflection",
+        "universe:in_universe",
+        "value:turnaround_inflection"
+      ]
+    }
+  ],
+  "earnings_dates": [
+    "2019-10-29",
+    "2020-02-05",
+    "2020-04-29",
+    "2020-08-05",
+    "2020-11-09",
+    "2021-02-04",
+    "2021-04-29",
+    "2021-07-29",
+    "2021-10-18",
+    "2021-10-28",
+    "2022-02-10",
+    "2022-04-28",
+    "2022-07-14",
+    "2022-07-28",
+    "2022-11-03",
+    "2023-02-14",
+    "2023-04-27",
+    "2023-07-27",
+    "2023-10-26",
+    "2024-02-08",
+    "2024-04-11",
+    "2024-05-02",
+    "2024-08-01",
+    "2024-10-31",
+    "2025-02-06",
+    "2025-05-06",
+    "2025-07-31",
+    "2025-10-30",
+    "2026-02-05",
+    "2026-05-05",
+    "2026-07-29",
+    "2026-11-04"
+  ],
+  "insider_buys": [],
+  "event_hits": [
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2020-01-13",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266420000181/p20-0069sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2020-02-05",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266420000737/p20-0474sc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-04-29",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472820000010/btu8k20200429ex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-05-06",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472820000013/btu20200331.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-08-05",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472820000020/btu8k20200805ex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-08-07",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472820000026/btu-20200630.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu-20200930.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-11-09",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472820000032/btu8k20201109ex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-12-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312520326738/d81300dex992.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-12-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312520326738/d81300dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-12-28",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312520326738/d81300dex993.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2020-12-28",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312520326738/d81300dex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-01-04",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521000153/d103420dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-01-04",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521000153/d103420dex102.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-01",
+      "form": "8-K/A",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521023705/d121438dex41.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-01",
+      "form": "8-K/A",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521023701/d115217dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-01",
+      "form": "8-K/A",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521023705/d121438dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-01",
+      "form": "8-K/A",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521023705/d121438dex42.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-01",
+      "form": "8-K/A",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521023705/d121438dex102.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-04",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000004/btu8k20210204exh991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-05",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521030798/d19105dex41.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-05",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521030798/d19105dex42.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-02-23",
+      "form": "10-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000008/btu-20201231.htm"
+    },
+    {
+      "signal": "events:liquidation",
+      "kind": "live",
+      "date": "2021-03-05",
+      "form": "8-K",
+      "query": "\"plan of liquidation\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521071620/d151624dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-04-29",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000014/btu8k20210429ex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-05-05",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000017/btu-20210331.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-06-04",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312521182946/d194127dex11.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-07-29",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000020/btu8k20210729ex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-08-06",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000023/btu-20210630.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-09-17",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266421004262/p21-2166sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-10-18",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266421004532/p21-2316sc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-10-28",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000041/btu8k20211028ex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-05",
+      "form": "10-Q",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472821000045/btu-20210930.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2021-11-10",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266421004854/p21-2483sc13da.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-02-10",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472822000005/btu8k20220210ex991.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-02-18",
+      "form": "10-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472822000008/btu-20211231.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-02-18",
+      "form": "10-K",
+      "query": "\"run-off\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472822000008/btu_20211231xex964.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-03-07",
+      "form": "8-K",
+      "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312522067145/d324900dex101.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2022-03-07",
+      "form": "8-K",
+      "query": "\"discontinued operations\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312522067145/d324900dex11.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-12-02",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266422005018/p22-2563sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2022-12-20",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266422005230/p22-2687sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-02-21",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266423001938/p23-0967sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-12-05",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266423005783/p23-2921sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-12-15",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266423005900/p23-2982sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2023-12-21",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266423005976/p23-3026sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-01-23",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266424000520/p24-0294sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-02-20",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266424001874/p24-0925sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-03-01",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000090266424002173/p24-1098sc13da.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-08-20",
+      "form": "SC 13D",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000119312524203869/d817154dsc13d.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-09-24",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000131586324000675/form_sc13da-peabody.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-10-16",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000101143824000489/form_sc13da-peabody.htm"
+    },
+    {
+      "signal": "info:13D_filed",
+      "kind": "info",
+      "date": "2024-11-13",
+      "form": "SC 13D/A",
+      "query": "",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064728/000101143824000645/form_sc13da-peabody.htm"
+    }
+  ],
+  "not_replayable": {
+    "growth:forward_cheap": "needs consensus estimates as they stood on each day (no free history)",
+    "growth:revision_momentum": "needs the consensus revision history (no free history)",
+    "value:insider overlay": "the live insider feed (CEO/CFO buys) has no history; the replay's proposed insider rule uses EDGAR Form 4s instead",
+    "vol, earnings_move, futures, kalshi": "need historical option chains or markets not stored",
+    "funds, dual_class": "need NAV or pair data not relevant to single-company cases"
+  },
+  "params": {
+    "inflection_min_ey": 0.15,
+    "inflection_multiple": 2.0,
+    "inflection_fresh_days": 120,
+    "reversal_jump": 0.15,
+    "reversal_dd": 0.5,
+    "reversal_dd_days": 1260,
+    "insider_window": 90,
+    "insider_min_people": 2,
+    "insider_min_usd": 100000.0,
+    "insider_dd": 0.5,
+    "insider_dd_days": 1260
+  },
+  "lookalikes": {
+    "quarterly_inflection": {
+      "date": "2022-02-18",
+      "quarter": "CY2021Q4",
+      "rule": {
+        "inflection_min_ey": 0.15,
+        "inflection_multiple": 2.0,
+        "inflection_fresh_days": 120
+      },
+      "turned_or_doubled": 254,
+      "flagged_priced": {
+        "n": 46,
+        "3m": {
+          "n": 46,
+          "median": -0.034796,
+          "mean": -0.060392,
+          "hit_rate": 0.23913,
+          "beat_spy": 0.586957
+        },
+        "6m": {
+          "n": 46,
+          "median": -0.047763,
+          "mean": -0.027347,
+          "hit_rate": 0.391304,
+          "beat_spy": 0.478261
+        },
+        "12m": {
+          "n": 46,
+          "median": -0.040862,
+          "mean": -0.036617,
+          "hit_rate": 0.434783,
+          "beat_spy": 0.543478
+        }
+      },
+      "flagged_in_universe": {
+        "n": 33,
+        "3m": {
+          "n": 33,
+          "median": -0.048206,
+          "mean": -0.049758,
+          "hit_rate": 0.242424,
+          "beat_spy": 0.575758
+        },
+        "6m": {
+          "n": 33,
+          "median": -0.043626,
+          "mean": -0.012148,
+          "hit_rate": 0.393939,
+          "beat_spy": 0.484848
+        },
+        "12m": {
+          "n": 33,
+          "median": 0.032856,
+          "mean": 0.035805,
+          "hit_rate": 0.545455,
+          "beat_spy": 0.636364
+        }
+      },
+      "spy": {
+        "3m": -0.099923,
+        "6m": -0.041003,
+        "12m": -0.067301
+      },
+      "no_current_ticker": 82,
+      "no_price_but_ticker": 126,
+      "no_ticker_outcomes": [
+        {
+          "cik": 10254,
+          "name": "EARTHSTONE ENERGY, INC.",
+          "outcome": "delisted 2023-11-01 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 21510,
+          "name": "COHERENT, INC.",
+          "outcome": "delisted 2022-07-01 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 54480,
+          "name": "KANSAS CITY SOUTHERN",
+          "outcome": "deregistered 2023-04-24"
+        },
+        {
+          "cik": 98338,
+          "name": "TSR, Inc.",
+          "outcome": "delisted 2024-06-28 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 205402,
+          "name": "GRAYBAR ELECTRIC COMPANY, INC.",
+          "outcome": "still filing (last 2026-10-30); ticker changed or not on Yahoo"
+        },
+        {
+          "cik": 315131,
+          "name": "PHX MINERALS INC.",
+          "outcome": "delisted 2025-06-23 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 708818,
+          "name": "NEXTGEN HEALTHCARE, INC.",
+          "outcome": "delisted 2023-11-09 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 715812,
+          "name": "BIOSYNERGY INC",
+          "outcome": "deregistered 2022-04-20"
+        },
+        {
+          "cik": 742112,
+          "name": "INVACARE CORPORATION",
+          "outcome": "bankruptcy filing (8-K 1.03)"
+        },
+        {
+          "cik": 775368,
+          "name": "ALLEGHANY CORP /DE",
+          "outcome": "delisted 2022-10-19 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 812128,
+          "name": "Sanderson Farms, Inc",
+          "outcome": "delisted 2022-07-22 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 846475,
+          "name": "ZYNEX, INC.",
+          "outcome": "bankruptcy filing (8-K 1.03)"
+        },
+        {
+          "cik": 850460,
+          "name": "ENCORE WIRE CORPORATION",
+          "outcome": "delisted 2024-07-02 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 858655,
+          "name": "HAYNES INTERNATIONAL, INC.",
+          "outcome": "delisted 2024-11-21 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 896841,
+          "name": "Avid Technology, Inc.",
+          "outcome": "delisted 2023-11-07 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 897429,
+          "name": "Chico’s FAS, Inc.",
+          "outcome": "delisted 2024-01-05 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 912603,
+          "name": "SCHNITZER STEEL INDUSTRIES, INC.",
+          "outcome": "delisted 2025-07-10 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 915840,
+          "name": "BEAZER HOMES USA, INC.",
+          "outcome": "delisted 2026-10-20 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 922612,
+          "name": "SCHMITT INDUSTRIES, INC.",
+          "outcome": "delisted 2023-01-25 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 927355,
+          "name": "TESSCO Technologies Incorporated",
+          "outcome": "delisted 2023-07-17 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 932021,
+          "name": "GLOBAL TECHNOLOGIES, LTD",
+          "outcome": "still filing (last 2026-09-29); ticker changed or not on Yahoo"
+        },
+        {
+          "cik": 1021162,
+          "name": "TRIUMPH GROUP, INC.",
+          "outcome": "delisted 2022-03-14 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 1046203,
+          "name": "Guaranty Federal Bancshares Inc",
+          "outcome": "delisted 2022-03-31 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 1050825,
+          "name": "STEELCASE INC",
+          "outcome": "delisted 2025-12-10 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 1088638,
+          "name": "MASTERMIND, INC.",
+          "outcome": "still filing (last 2025-03-31); ticker changed or not on Yahoo"
+        },
+        {
+          "cik": 1124804,
+          "name": "VERADIGM INC.",
+          "outcome": "delisted 2024-04-25 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 1126115,
+          "name": "LZG INTERNATIONAL, INC.",
+          "outcome": "still filing (last 2026-11-10); ticker changed or not on Yahoo"
+        },
+        {
+          "cik": 1141103,
+          "name": "Cross Country Healthcare, Inc",
+          "outcome": "delisted 2026-07-21 after a completed deal (8-K 2.01)"
+        },
+        {
+          "cik": 1156174,
+          "name": "LAKE AREA CORN PROCESSORS, LLC",
+          "outcome": "deregistered 2024-10-23"
+        },
+        {
+          "cik": 1160951,
+          "name": "Duck Creek Technologies, Inc.",
+          "outcome": "delisted 2023-03-30 after a completed deal (8-K 2.01)"
+        }
+      ],
+      "case_included": false,
+      "top": [
+        {
+          "ticker": "GTX",
+          "name": "Garrett Motion Inc.",
+          "cik": 1735707,
+          "quarter_income": 128000000.0,
+          "year_ago": 26000000.0,
+          "market_cap": 452299332.907917,
+          "earnings_yield": 1.131994,
+          "dollar_vol_20d": 1161113.506198,
+          "in_universe": true,
+          "3m": -0.17689,
+          "6m": 0.087019,
+          "12m": 0.134094
+        },
+        {
+          "ticker": "AOSL",
+          "name": "Alpha and Omega Semiconductor Limited",
+          "cik": 1387467,
+          "quarter_income": 385005000.0,
+          "year_ago": 12903000.0,
+          "market_cap": 1413357146.697235,
+          "earnings_yield": 1.089618,
+          "dollar_vol_20d": 29330468.5709,
+          "in_universe": true,
+          "3m": -0.24263,
+          "6m": -0.248488,
+          "12m": -0.494898
+        },
+        {
+          "ticker": "FREVS",
+          "name": "FIRST REAL ESTATE INVESTMENT TRUST OF NEW JERSEY, INC.",
+          "cik": 36840,
+          "quarter_income": 45777000.0,
+          "year_ago": 558000.0,
+          "market_cap": 171089600.783661,
+          "earnings_yield": 1.070246,
+          "dollar_vol_20d": 2500.0,
+          "in_universe": false,
+          "3m": -0.033671,
+          "6m": 0.051237,
+          "12m": -0.018701
+        },
+        {
+          "ticker": "BNET",
+          "name": "Bion Environmental Technologies, Inc",
+          "cik": 875729,
+          "quarter_income": 9444706.0,
+          "year_ago": -750445.0,
+          "market_cap": 36728085.380195,
+          "earnings_yield": 1.028609,
+          "dollar_vol_20d": 13310.999858,
+          "in_universe": false,
+          "3m": 0.058823,
+          "6m": 0.788235,
+          "12m": 0.964706
+        },
+        {
+          "ticker": "PIPR",
+          "name": "PIPER SANDLER COMPANIES",
+          "cik": 1230245,
+          "quarter_income": 113513000.0,
+          "year_ago": 42160000.0,
+          "market_cap": 532612214.393013,
+          "earnings_yield": 0.8525,
+          "dollar_vol_20d": 15522251.49231,
+          "in_universe": true,
+          "3m": -0.169142,
+          "6m": -0.153983,
+          "12m": 0.055471
+        },
+        {
+          "ticker": "HYSR",
+          "name": "SUNHYDROGEN, INC.",
+          "cik": 1481028,
+          "quarter_income": 24431762.0,
+          "year_ago": -141048695.0,
+          "market_cap": 148076794.495433,
+          "earnings_yield": 0.659975,
+          "dollar_vol_20d": 233881.994772,
+          "in_universe": false,
+          "3m": -0.028571,
+          "6m": -0.057143,
+          "12m": -0.285714
+        },
+        {
+          "ticker": "MLI",
+          "name": "MUELLER INDUSTRIES, INC.",
+          "cik": 89439,
+          "quarter_income": 125601000.0,
+          "year_ago": 36420000.0,
+          "market_cap": 837953429.625,
+          "earnings_yield": 0.599561,
+          "dollar_vol_20d": 17378895.877457,
+          "in_universe": true,
+          "3m": -0.065882,
+          "6m": 0.161061,
+          "12m": 0.264294
+        },
+        {
+          "ticker": "SNEX",
+          "name": "StoneX Group Inc.",
+          "cik": 913760,
+          "quarter_income": 41700000.0,
+          "year_ago": 19500000.0,
+          "market_cap": 305415822.506739,
+          "earnings_yield": 0.546141,
+          "dollar_vol_20d": 4889257.488734,
+          "in_universe": true,
+          "3m": -0.064974,
+          "6m": 0.227083,
+          "12m": 0.310286
+        },
+        {
+          "ticker": "MOD",
+          "name": "MODINE MANUFACTURING CO",
+          "cik": 67347,
+          "quarter_income": 74100000.0,
+          "year_ago": -195700000.0,
+          "market_cap": 543019354.140358,
+          "earnings_yield": 0.545837,
+          "dollar_vol_20d": 2367189.048958,
+          "in_universe": true,
+          "3m": -0.206501,
+          "6m": 0.535373,
+          "12m": 1.390057
+        },
+        {
+          "ticker": "KOAN",
+          "name": "Resonate Blends, Inc.",
+          "cik": 897078,
+          "quarter_income": 623775.0,
+          "year_ago": 201017.0,
+          "market_cap": 4962762.023023,
+          "earnings_yield": 0.502764,
+          "dollar_vol_20d": 401.410012,
+          "in_universe": false,
+          "3m": 0.006352,
+          "6m": -0.546279,
+          "12m": -0.768603
+        },
+        {
+          "ticker": "BLIN",
+          "name": "Bridgeline Digital, Inc.",
+          "cik": 1378590,
+          "quarter_income": 1872000.0,
+          "year_ago": -1162000.0,
+          "market_cap": 18744315.860032,
+          "earnings_yield": 0.399481,
+          "dollar_vol_20d": 131260.499507,
+          "in_universe": false,
+          "3m": -0.353261,
+          "6m": -0.233696,
+          "12m": -0.461957
+        },
+        {
+          "ticker": "BATL",
+          "name": "Battalion Oil Corp",
+          "cik": 1282648,
+          "quarter_income": 25935000.0,
+          "year_ago": -63757000.0,
+          "market_cap": 292604948.290394,
+          "earnings_yield": 0.354539,
+          "dollar_vol_20d": 412533.49824,
+          "in_universe": false,
+          "3m": -0.005006,
+          "6m": -0.319244,
+          "12m": -0.467186
+        },
+        {
+          "ticker": "REX",
+          "name": "REX AMERICAN RESOURCES CORPORATION",
+          "cik": 744187,
+          "quarter_income": 21267000.0,
+          "year_ago": 3543000.0,
+          "market_cap": 252532570.324096,
+          "earnings_yield": 0.33686,
+          "dollar_vol_20d": 2256127.021408,
+          "in_universe": true,
+          "3m": 0.016645,
+          "6m": 0.119681,
+          "12m": 0.136561
+        },
+        {
+          "ticker": "PDLB",
+          "name": "Ponce Financial Group, Inc.",
+          "cik": 1874071,
+          "quarter_income": 14979000.0,
+          "year_ago": 1628000.0,
+          "market_cap": 185412507.662738,
+          "earnings_yield": 0.32315,
+          "dollar_vol_20d": 1079354.974747,
+          "in_universe": true,
+          "3m": -0.138158,
+          "6m": -0.097744,
+          "12m": -0.132519
+        },
+        {
+          "ticker": "ZD",
+          "name": "ZIFF DAVIS, INC.",
+          "cik": 1084048,
+          "quarter_income": 383612000.0,
+          "year_ago": 41962000.0,
+          "market_cap": 5059490683.437904,
+          "earnings_yield": 0.303281,
+          "dollar_vol_20d": 43952539.155197,
+          "in_universe": true,
+          "3m": -0.261885,
+          "6m": -0.231317,
+          "12m": -0.229723
+        },
+        {
+          "ticker": "EACO",
+          "name": "EACO CORP",
+          "cik": 784539,
+          "quarter_income": 6786000.0,
+          "year_ago": 851000.0,
+          "market_cap": 92370210.0,
+          "earnings_yield": 0.293861,
+          "dollar_vol_20d": 0.0,
+          "in_universe": false,
+          "3m": 0.0,
+          "6m": 0.0,
+          "12m": 0.605263
+        },
+        {
+          "ticker": "FF",
+          "name": "FUTUREFUEL CORP.",
+          "cik": 1337298,
+          "quarter_income": 22345000.0,
+          "year_ago": 5472000.0,
+          "market_cap": 320637967.852655,
+          "earnings_yield": 0.278757,
+          "dollar_vol_20d": 1120217.023516,
+          "in_universe": true,
+          "3m": -0.017915,
+          "6m": -0.00566,
+          "12m": 0.242187
+        },
+        {
+          "ticker": "PANL",
+          "name": "PANGAEA LOGISTICS SOLUTIONS, LTD.",
+          "cik": 1606909,
+          "quarter_income": 15200000.0,
+          "year_ago": 7600000.0,
+          "market_cap": 219421807.789726,
+          "earnings_yield": 0.277092,
+          "dollar_vol_20d": 533774.987912,
+          "in_universe": true,
+          "3m": 0.251912,
+          "6m": 0.077514,
+          "12m": 0.386124
+        },
+        {
+          "ticker": "TRT",
+          "name": "TRIO-TECH INTERNATIONAL",
+          "cik": 732026,
+          "quarter_income": 856000.0,
+          "year_ago": 246000.0,
+          "market_cap": 13328482.5,
+          "earnings_yield": 0.256893,
+          "dollar_vol_20d": 697165.49263,
+          "in_universe": false,
+          "3m": -0.317037,
+          "6m": -0.278519,
+          "12m": -0.342222
+        },
+        {
+          "ticker": "LXU",
+          "name": "LSB INDUSTRIES, INC.",
+          "cik": 60714,
+          "quarter_income": 42082000.0,
+          "year_ago": -21692000.0,
+          "market_cap": 657696008.300781,
+          "earnings_yield": 0.255936,
+          "dollar_vol_20d": 3304243.448067,
+          "in_universe": true,
+          "3m": 0.573201,
+          "6m": 0.174524,
+          "12m": 0.055418
+        },
+        {
+          "ticker": "WOR",
+          "name": "WORTHINGTON INDUSTRIES, INC",
+          "cik": 108516,
+          "quarter_income": 110301000.0,
+          "year_ago": -74044000.0,
+          "market_cap": 1792753229.610649,
+          "earnings_yield": 0.246104,
+          "dollar_vol_20d": 11111200.061893,
+          "in_universe": true,
+          "3m": -0.242127,
+          "6m": -0.0595,
+          "12m": 0.063285
+        },
+        {
+          "ticker": "LNC",
+          "name": "LINCOLN NATIONAL CORPORATION",
+          "cik": 59558,
+          "quarter_income": 708000000.0,
+          "year_ago": 143000000.0,
+          "market_cap": 12011471232.545013,
+          "earnings_yield": 0.235775,
+          "dollar_vol_20d": 126453118.523026,
+          "in_universe": true,
+          "3m": -0.238242,
+          "6m": -0.304902,
+          "12m": -0.517005
+        },
+        {
+          "ticker": "MATV",
+          "name": "SCHWEITZER-MAUDUIT INTERNATIONAL, INC.",
+          "cik": 1000623,
+          "quarter_income": 53300000.0,
+          "year_ago": 15300000.0,
+          "market_cap": 978395924.12529,
+          "earnings_yield": 0.217908,
+          "dollar_vol_20d": 5210936.544132,
+          "in_universe": true,
+          "3m": -0.127763,
+          "6m": -0.177594,
+          "12m": -0.116613
+        },
+        {
+          "ticker": "TG",
+          "name": "TREDEGAR CORPORATION",
+          "cik": 850429,
+          "quarter_income": 21358000.0,
+          "year_ago": 6475000.0,
+          "market_cap": 397080138.773403,
+          "earnings_yield": 0.215151,
+          "dollar_vol_20d": 1308900.989342,
+          "in_universe": true,
+          "3m": 0.027605,
+          "6m": -0.068834,
+          "12m": 0.043921
+        },
+        {
+          "ticker": "ITP",
+          "name": "IT Tech Packaging, Inc.",
+          "cik": 1358190,
+          "quarter_income": 4155063.0,
+          "year_ago": -1616710.0,
+          "market_cap": 79327360.0,
+          "earnings_yield": 0.209515,
+          "dollar_vol_20d": 91140.0,
+          "in_universe": false,
+          "3m": -0.25,
+          "6m": -0.5,
+          "12m": -0.72
+        },
+        {
+          "ticker": "THO",
+          "name": "THOR Industries, Inc.",
+          "cik": 730263,
+          "quarter_income": 266568000.0,
+          "year_ago": 132524000.0,
+          "market_cap": 5089653537.804039,
+          "earnings_yield": 0.209498,
+          "dollar_vol_20d": 61067718.493652,
+          "in_universe": true,
+          "3m": -0.237325,
+          "6m": -0.043626,
+          "12m": 0.032856
+        },
+        {
+          "ticker": "CMC",
+          "name": "COMMERCIAL METALS COMPANY",
+          "cik": 22444,
+          "quarter_income": 232889000.0,
+          "year_ago": 63911000.0,
+          "market_cap": 4464435349.5,
+          "earnings_yield": 0.208662,
+          "dollar_vol_20d": 32651815.452385,
+          "in_universe": true,
+          "3m": -8e-06,
+          "6m": 0.141193,
+          "12m": 0.533425
+        },
+        {
+          "ticker": "UTI",
+          "name": "UNIVERSAL TECHNICAL INSTITUTE, INC",
+          "cik": 1261654,
+          "quarter_income": 14822000.0,
+          "year_ago": 1083000.0,
+          "market_cap": 284531388.563121,
+          "earnings_yield": 0.208371,
+          "dollar_vol_20d": 1253374.524736,
+          "in_universe": true,
+          "3m": -0.035921,
+          "6m": -0.170336,
+          "12m": -0.121669
+        },
+        {
+          "ticker": "BUKS",
+          "name": "BUTLER NATIONAL CORP",
+          "cik": 15847,
+          "quarter_income": 2684000.0,
+          "year_ago": 503000.0,
+          "market_cap": 51998716.530327,
+          "earnings_yield": 0.206467,
+          "dollar_vol_20d": 6368.499982,
+          "in_universe": false,
+          "3m": 0.275362,
+          "6m": 0.202899,
+          "12m": -0.043478
+        },
+        {
+          "ticker": "ANDE",
+          "name": "THE ANDERSONS, INC.",
+          "cik": 821026,
+          "quarter_income": 65473000.0,
+          "year_ago": 15917000.0,
+          "market_cap": 1318440394.801884,
+          "earnings_yield": 0.198638,
+          "dollar_vol_20d": 6513827.051544,
+          "in_universe": true,
+          "3m": -0.102163,
+          "6m": -0.001773,
+          "12m": 0.151789
+        },
+        {
+          "ticker": "IONS",
+          "name": "Ionis Pharmaceuticals, Inc",
+          "cik": 874015,
+          "quarter_income": 224613000.0,
+          "year_ago": -354532000.0,
+          "market_cap": 4556847248.690815,
+          "earnings_yield": 0.197165,
+          "dollar_vol_20d": 33284075.294495,
+          "in_universe": true,
+          "3m": 0.223737,
+          "6m": 0.364115,
+          "12m": 0.140378
+        },
+        {
+          "ticker": "AOXY",
+          "name": "ADVANCED OXYGEN TECHNOLOGIES, INC.",
+          "cik": 352991,
+          "quarter_income": 56755.0,
+          "year_ago": 4204.0,
+          "market_cap": 1152530.730373,
+          "earnings_yield": 0.196975,
+          "dollar_vol_20d": 0.0,
+          "in_universe": false,
+          "3m": -0.285714,
+          "6m": 0.165714,
+          "12m": -0.531429
+        },
+        {
+          "ticker": "ARQ",
+          "name": "Advanced Emissions Solutions, Inc.",
+          "cik": 1515156,
+          "quarter_income": 5821000.0,
+          "year_ago": 430000.0,
+          "market_cap": 119458701.315071,
+          "earnings_yield": 0.194913,
+          "dollar_vol_20d": 446094.996285,
+          "in_universe": false,
+          "3m": -0.192429,
+          "6m": -0.391167,
+          "12m": -0.503155
+        },
+        {
+          "ticker": "OPBK",
+          "name": "OP BANCORP",
+          "cik": 1722010,
+          "quarter_income": 9134000.0,
+          "year_ago": 3817000.0,
+          "market_cap": 201181467.742538,
+          "earnings_yield": 0.181607,
+          "dollar_vol_20d": 650974.99094,
+          "in_universe": true,
+          "3m": -0.125619,
+          "6m": -0.024875,
+          "12m": -0.107543
+        },
+        {
+          "ticker": "REPX",
+          "name": "Riley Exploration Permian, Inc.",
+          "cik": 1001614,
+          "quarter_income": 21398000.0,
+          "year_ago": -7941000.0,
+          "market_cap": 472734187.049061,
+          "earnings_yield": 0.181057,
+          "dollar_vol_20d": 1192558.020115,
+          "in_universe": true,
+          "3m": -0.027789,
+          "6m": 0.193735,
+          "12m": 0.263707
+        },
+        {
+          "ticker": "WDC",
+          "name": "WESTERN DIGITAL CORPORATION",
+          "cik": 106040,
+          "quarter_income": 564000000.0,
+          "year_ago": 62000000.0,
+          "market_cap": 13134028290.014668,
+          "earnings_yield": 0.171768,
+          "dollar_vol_20d": 231002427.337208,
+          "in_universe": true,
+          "3m": 0.023051,
+          "6m": -0.170538,
+          "12m": -0.287412
+        },
+        {
+          "ticker": "BAR",
+          "name": "GRANITESHARES GOLD TRUST",
+          "cik": 1690437,
+          "quarter_income": 41097000.0,
+          "year_ago": -659000.0,
+          "market_cap": 957428972.816467,
+          "earnings_yield": 0.171697,
+          "dollar_vol_20d": 4969062.553978,
+          "in_universe": true,
+          "3m": -0.027645,
+          "6m": -0.085859,
+          "12m": -0.039607
+        },
+        {
+          "ticker": "ALCO",
+          "name": "ALICO, INC.",
+          "cik": 3545,
+          "quarter_income": 10131000.0,
+          "year_ago": 3845000.0,
+          "market_cap": 244917790.0,
+          "earnings_yield": 0.16546,
+          "dollar_vol_20d": 1591891.450691,
+          "in_universe": true,
+          "3m": 0.268847,
+          "6m": 0.05928,
+          "12m": -0.148874
+        },
+        {
+          "ticker": "GLDM",
+          "name": "WORLD GOLD TRUST",
+          "cik": 1618181,
+          "quarter_income": 185831000.0,
+          "year_ago": 5287000.0,
+          "market_cap": 4514064036.560059,
+          "earnings_yield": 0.164668,
+          "dollar_vol_20d": 90173452.711964,
+          "in_universe": true,
+          "3m": -0.027866,
+          "6m": -0.085457,
+          "12m": -0.038747
+        },
+        {
+          "ticker": "KLIC",
+          "name": "KULICKE AND SOFFA INDUSTRIES, INC.",
+          "cik": 56978,
+          "quarter_income": 133606000.0,
+          "year_ago": 48363000.0,
+          "market_cap": 3267034358.763382,
+          "earnings_yield": 0.163581,
+          "dollar_vol_20d": 46799869.939995,
+          "in_universe": true,
+          "3m": -0.048206,
+          "6m": -0.140943,
+          "12m": 0.020442
+        }
+      ],
+      "text": "On 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 46 with a current price also met the earnings-yield bar (33 inside the size/liquidity universe). Survivorship gap: 82 filers have no current ticker (outcomes of up to 30 checked below) and 126 had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 46 | -5% | 39% | 48% | -4% | 43% | 54% |\n| In universe | 33 | -4% | 39% | 48% | 3% | 55% | 64% |\n| SPY | | -4% | | | -7% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| GTX | Garrett Motion Inc. | $452.3M | 113% | 9% | 13% | yes |\n| AOSL | Alpha and Omega Semiconductor Limited | $1.4B | 109% | -25% | -49% | yes |\n| FREVS | FIRST REAL ESTATE INVESTMENT TRUST OF NE | $171.1M | 107% | 5% | -2% | no |\n| BNET | Bion Environmental Technologies, Inc | $36.7M | 103% | 79% | 96% | no |\n| PIPR | PIPER SANDLER COMPANIES | $532.6M | 85% | -15% | 6% | yes |\n| HYSR | SUNHYDROGEN, INC. | $148.1M | 66% | -6% | -29% | no |\n| MLI | MUELLER INDUSTRIES, INC. | $838.0M | 60% | 16% | 26% | yes |\n| SNEX | StoneX Group Inc. | $305.4M | 55% | 23% | 31% | yes |\n| MOD | MODINE MANUFACTURING CO | $543.0M | 55% | 54% | 139% | yes |\n| KOAN | Resonate Blends, Inc. | $5.0M | 50% | -55% | -77% | no |\n| BLIN | Bridgeline Digital, Inc. | $18.7M | 40% | -23% | -46% | no |\n| BATL | Battalion Oil Corp | $292.6M | 35% | -32% | -47% | no |\n| REX | REX AMERICAN RESOURCES CORPORATION | $252.5M | 34% | 12% | 14% | yes |\n| PDLB | Ponce Financial Group, Inc. | $185.4M | 32% | -10% | -13% | yes |\n| ZD | ZIFF DAVIS, INC. | $5.1B | 30% | -23% | -23% | yes |\n| EACO | EACO CORP | $92.4M | 29% | 0% | 61% | no |\n| FF | FUTUREFUEL CORP. | $320.6M | 28% | -1% | 24% | yes |\n| PANL | PANGAEA LOGISTICS SOLUTIONS, LTD. | $219.4M | 28% | 8% | 39% | yes |\n| TRT | TRIO-TECH INTERNATIONAL | $13.3M | 26% | -28% | -34% | no |\n| LXU | LSB INDUSTRIES, INC. | $657.7M | 26% | 17% | 6% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- KANSAS CITY SOUTHERN (CIK 54480): deregistered 2023-04-24\n- TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)\n- GRAYBAR ELECTRIC COMPANY, INC. (CIK 205402): still filing (last 2026-10-30); ticker changed or not on Yahoo\n- PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)\n- NEXTGEN HEALTHCARE, INC. (CIK 708818): delisted 2023-11-09 after a completed deal (8-K 2.01)\n- BIOSYNERGY INC (CIK 715812): deregistered 2022-04-20\n- INVACARE CORPORATION (CIK 742112): bankruptcy filing (8-K 1.03)\n- ALLEGHANY CORP /DE (CIK 775368): delisted 2022-10-19 after a completed deal (8-K 2.01)\n- Sanderson Farms, Inc (CIK 812128): delisted 2022-07-22 after a completed deal (8-K 2.01)\n- ZYNEX, INC. (CIK 846475): bankruptcy filing (8-K 1.03)\n- ENCORE WIRE CORPORATION (CIK 850460): delisted 2024-07-02 after a completed deal (8-K 2.01)\n- HAYNES INTERNATIONAL, INC. (CIK 858655): delisted 2024-11-21 after a completed deal (8-K 2.01)\n- Avid Technology, Inc. (CIK 896841): delisted 2023-11-07 after a completed deal (8-K 2.01)\n- Chico’s FAS, Inc. (CIK 897429): delisted 2024-01-05 after a completed deal (8-K 2.01)\n- SCHNITZER STEEL INDUSTRIES, INC. (CIK 912603): delisted 2025-07-10 after a completed deal (8-K 2.01)\n- BEAZER HOMES USA, INC. (CIK 915840): delisted 2026-10-20 after a completed deal (8-K 2.01)\n- SCHMITT INDUSTRIES, INC. (CIK 922612): delisted 2023-01-25 after a completed deal (8-K 2.01)\n- TESSCO Technologies Incorporated (CIK 927355): delisted 2023-07-17 after a completed deal (8-K 2.01)\n- GLOBAL TECHNOLOGIES, LTD (CIK 932021): still filing (last 2026-09-29); ticker changed or not on Yahoo\n- TRIUMPH GROUP, INC. (CIK 1021162): delisted 2022-03-14 after a completed deal (8-K 2.01)\n- Guaranty Federal Bancshares Inc (CIK 1046203): delisted 2022-03-31 after a completed deal (8-K 2.01)\n- STEELCASE INC (CIK 1050825): delisted 2025-12-10 after a completed deal (8-K 2.01)\n- MASTERMIND, INC. (CIK 1088638): still filing (last 2025-03-31); ticker changed or not on Yahoo\n- VERADIGM INC. (CIK 1124804): delisted 2024-04-25 after a completed deal (8-K 2.01)\n- LZG INTERNATIONAL, INC. (CIK 1126115): still filing (last 2026-11-10); ticker changed or not on Yahoo\n- Cross Country Healthcare, Inc (CIK 1141103): delisted 2026-07-21 after a completed deal (8-K 2.01)\n- LAKE AREA CORN PROCESSORS, LLC (CIK 1156174): deregistered 2024-10-23\n- Duck Creek Technologies, Inc. (CIK 1160951): delisted 2023-03-30 after a completed deal (8-K 2.01)"
+    }
+  }
+}
