@@ -32,12 +32,61 @@ def build_context(cfg: Config, asof: dt.date | None = None, update: bool = True)
         log.info("prices: %s", st)
     stats = store.snapshot_stats((asof - dt.timedelta(days=5 * 365 + 10)).isoformat())
     fund = sec.fundamentals(asof)
+    fund = yahoo_shares(store, listed, stats, fund, cfg)
     uni = universe.build(tick, stats, fund, cfg, asof)
     r = prices.risk_free_rate(float(cfg.get_path("valuation.risk_free", 0.04)))
     ctx = base.Context(cfg=cfg, http=http, sec=sec, store=store, asof=asof, r=r, tickers=tick,
                        stats=stats, fundamentals=fund, universe=uni)
     ctx.shared["insider_scores"] = insider_scores(http, asof)
     return ctx
+
+
+def yahoo_shares(store: Store, listed: pd.DataFrame, stats: pd.DataFrame, fund: pd.DataFrame,
+                 cfg: Config) -> pd.DataFrame:
+    """Last-resort share counts from Yahoo for liquid listed names that SEC data can't size:
+    multi-class filers (V, BRK-B, HSY tag shares per class) and IFRS foreign filers (TSM, ASML).
+    Cached 30 days; a nightly budget fills the backlog over a few nights."""
+    budget = int(cfg.get_path("universe.yahoo_shares_budget", 300))
+    if budget <= 0 or fund.empty:
+        return fund
+    dv_min = float(cfg.get_path("universe.min_dollar_volume", 5e5))
+    have = set(fund.loc[fund["shares"].notna(), "cik"]) if "shares" in fund else set()
+    liq = listed.merge(stats[["dollar_vol_20d"]], left_on="ticker", right_index=True, how="inner")
+    liq = liq[(liq["dollar_vol_20d"] >= dv_min) & ~liq["cik"].isin(have)]
+    if "name" in liq:   # funds and ETFs (SPY, DIA, commodity trusts) are not companies to screen
+        liq = liq[~liq["name"].astype(str).str.contains(r"\bETF\b|\bFUND\b|\bTRUST\b|SPDR|ISHARES|INDEX|PROSHARES",
+                                                         case=False, regex=True)]
+    liq = liq.sort_values("dollar_vol_20d", ascending=False).drop_duplicates("cik")
+    fills: dict[int, float] = {}
+    fetched = 0
+    for _, r in liq.iterrows():
+        key = f"yahoo_shares:{r['ticker']}"
+        v = store.kv_get(key, max_age_days=30)
+        if v is None:
+            if fetched >= budget:
+                continue
+            fetched += 1
+            try:
+                import yfinance as yf
+                v = float(yf.Ticker(r["ticker"]).fast_info.get("shares") or 0)
+            except Exception:
+                v = 0.0
+            store.kv_set(key, v)
+        if v and v > 0:
+            fills[int(r["cik"])] = float(v)
+    if fills:
+        fund = fund.copy()
+        if "shares" not in fund:
+            fund["shares"] = float("nan")
+        m = fund["shares"].isna() & fund["cik"].isin(fills)
+        fund.loc[m, "shares"] = fund.loc[m, "cik"].map(fills)
+        missing = [c for c in fills if c not in set(fund["cik"])]
+        if missing:   # filers with no SEC fundamentals row at all (foreign IFRS filers)
+            fund = pd.concat([fund, pd.DataFrame({"cik": missing, "shares": [fills[c] for c in missing]})],
+                             ignore_index=True)
+    log.info("shares: %d filled from Yahoo (%d fetched tonight, %d still to fetch)", len(fills), fetched,
+             max(len(liq) - len(fills) - fetched, 0))
+    return fund
 
 
 def insider_scores(http: Http, asof: dt.date, days: int = 45) -> dict[str, float]:

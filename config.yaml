@@ -5,6 +5,7 @@ universe:
   min_market_cap: 100_000_000        # USD
   min_dollar_volume: 500_000         # 20-day median of close * volume, USD
   exchanges: [NYSE, Nasdaq, CBOE, TXSE]   # SEC company_tickers_exchange.json values ("OTC" excluded)
+  yahoo_shares_budget: 300           # nightly Yahoo share-count lookups for liquid names SEC can't size (cached 30 days)
 
 shortlist:
   max_packs: 12                      # research packs handed to the Claude task per night
