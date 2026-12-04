@@ -5,14 +5,13 @@ Prices: yahoo. Window return 1472%; low $1.00 on 2022-12-01; peak $17.38 on 2026
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| proposed:simplification_event | proposed | 2023-04-26 | $1.88 | $2.04 | 812% | 101% | 219% | 10-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223013663/form10-k.htm |
-| info:13D_filed | info | 2023-06-28 | $3.13 | $3.12 | 448% | 56% | 115% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm |
-| universe:in_universe | live | 2023-06-30 | $3.02 | $2.99 | 468% | 63% | 126% |  |
+| proposed:simplification_event | proposed | 2023-04-26 | $1.88 | $2.04 | 740% | 85% | 194% | 10-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223013663/form10-k.htm |
+| info:13D_filed | info | 2023-06-28 | $3.13 | $3.12 | 449% | 56% | 116% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm |
+| universe:in_universe | live | 2023-06-30 | $3.02 | $2.99 | 473% | 64% | 129% |  |
 | value:turnaround_inflection | live | 2025-02-24 | $5.93 | $5.94 | 189% | 42% | 192% | turnaround inflection: op margin 3% -> 9%, 41% below 5y high |
-| growth:acceleration | live | 2025-06-03 | $8.30 | $8.78 | 107% | 43% | 84% | revenue y/y 18% (accel +8%) |
-| events:liquidation | live | 2025-09-02 | $9.13 | $9.12 | 88% | 79% | 71% | 8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex2-1.htm |
+| growth:acceleration | live | 2025-06-03 | $8.30 | $8.78 | 95% | 35% | 74% | revenue y/y 18% (accel +8%) |
 
 ## Episodes
 
@@ -21,7 +20,6 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **universe:in_universe** (664 days): 2023-06-30 to 2026-02-27
 - **value:turnaround_inflection** (7 days): 2025-02-24 to 2025-03-10
 - **growth:acceleration** (122 days): 2025-06-03 to 2025-09-05, 2025-12-08 to 2026-02-27
-- **events:liquidation** (1 days): 2025-09-02
 
 ## Monthly state
 

@@ -30,11 +30,11 @@
         ],
         "close_at_first": 1.88,
         "next_open": 2.04,
-        "return_to_window_end": 8.117021,
+        "return_to_window_end": 7.401961,
         "forward": {
-          "3m": 0.93617,
-          "6m": 1.010638,
-          "12m": 2.191489
+          "3m": 0.784314,
+          "6m": 0.852941,
+          "12m": 1.941177
         },
         "note": "10-K https://www.sec.gov/Archives/edgar/data/1520358/000149315223013663/form10-k.htm"
       },
@@ -50,11 +50,11 @@
         ],
         "close_at_first": 3.13,
         "next_open": 3.12,
-        "return_to_window_end": 4.476038,
+        "return_to_window_end": 4.49359,
         "forward": {
-          "3m": 0.405751,
-          "6m": 0.55591,
-          "12m": 1.153354
+          "3m": 0.410256,
+          "6m": 0.560897,
+          "12m": 1.160256
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm"
       },
@@ -70,11 +70,11 @@
         ],
         "close_at_first": 3.02,
         "next_open": 2.99,
-        "return_to_window_end": 4.675497,
+        "return_to_window_end": 4.732441,
         "forward": {
-          "3m": 0.44702,
-          "6m": 0.625828,
-          "12m": 1.264901
+          "3m": 0.461538,
+          "6m": 0.64214,
+          "12m": 1.287625
         },
         "note": ""
       },
@@ -90,11 +90,11 @@
         ],
         "close_at_first": 5.93,
         "next_open": 5.94,
-        "return_to_window_end": 1.890388,
+        "return_to_window_end": 1.885522,
         "forward": {
-          "3m": 0.200675,
-          "6m": 0.423271,
-          "12m": 1.920742
+          "3m": 0.198653,
+          "6m": 0.420875,
+          "12m": 1.915825
         },
         "note": "turnaround inflection: op margin 3% -> 9%, 41% below 5y high"
       },
@@ -114,33 +114,13 @@
         ],
         "close_at_first": 8.3,
         "next_open": 8.78,
-        "return_to_window_end": 1.06506,
+        "return_to_window_end": 0.952164,
         "forward": {
-          "3m": 0.125301,
-          "6m": 0.431325,
-          "12m": 0.839759
+          "3m": 0.063781,
+          "6m": 0.353075,
+          "12m": 0.73918
         },
         "note": "revenue y/y 18% (accel +8%)"
-      },
-      "events:liquidation": {
-        "kind": "live",
-        "first": "2025-09-02",
-        "days_on": 1,
-        "episodes": [
-          [
-            "2025-09-02",
-            "2025-09-02"
-          ]
-        ],
-        "close_at_first": 9.13,
-        "next_open": 9.12,
-        "return_to_window_end": 0.877327,
-        "forward": {
-          "3m": 0.289157,
-          "6m": 0.786418,
-          "12m": 0.711939
-        },
-        "note": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex2-1.htm"
       }
     }
   },
@@ -1114,17 +1094,6 @@
       "notes": {
         "2023-06-28": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm"
       }
-    },
-    "events:liquidation": {
-      "key": "events:liquidation",
-      "kind": "live",
-      "description": "EDGAR filing matched \"plan of liquidation\"",
-      "days": [
-        "2025-09-02"
-      ],
-      "notes": {
-        "2025-09-02": "8-K https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex2-1.htm"
-      }
     }
   },
   "monthly": [
@@ -1591,14 +1560,6 @@
       "form": "SC 13D/A",
       "query": "",
       "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315223022747/formsc13da.htm"
-    },
-    {
-      "signal": "events:liquidation",
-      "kind": "live",
-      "date": "2025-09-02",
-      "form": "8-K",
-      "query": "\"plan of liquidation\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1520358/000149315225012528/ex2-1.htm"
     }
   ],
   "not_replayable": {
