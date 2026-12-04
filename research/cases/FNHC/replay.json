@@ -81,6 +81,26 @@
           "12m": -0.999256
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm"
+      },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2022-05-24",
+        "days_on": 1,
+        "episodes": [
+          [
+            "2022-05-24",
+            "2022-05-24"
+          ]
+        ],
+        "close_at_first": 0.3516,
+        "next_open": 0.36,
+        "return_to_window_end": -0.972222,
+        "forward": {
+          "3m": 0.024722,
+          "6m": -0.95,
+          "12m": -0.999167
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000063/stockinvestmentsubscript.htm"
       }
     }
   },
@@ -132,6 +152,17 @@
       "notes": {
         "2022-04-06": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm",
         "2022-05-25": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000116169722000265/sc13d.htm"
+      }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"final judgment\"",
+      "days": [
+        "2022-05-24"
+      ],
+      "notes": {
+        "2022-05-24": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000063/stockinvestmentsubscript.htm"
       }
     }
   },
@@ -515,6 +546,14 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1016xq321.htm"
     },
     {
@@ -524,14 +563,6 @@
       "form": "10-Q",
       "query": "\"receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1028xq321.htm"
-    },
-    {
-      "signal": "proposed:simplification_event",
-      "kind": "proposed",
-      "date": "2021-11-09",
-      "form": "10-Q",
-      "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -676,6 +707,14 @@
       "form": "10-Q",
       "query": "\"placed into receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000058/fnhc-20220331.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2022-05-24",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999622000063/stockinvestmentsubscript.htm"
     },
     {
       "signal": "proposed:simplification_event",

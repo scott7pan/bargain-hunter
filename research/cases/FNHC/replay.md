@@ -9,11 +9,13 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 |---|---|---|---|---|---|---|---|---|
 | proposed:simplification_event | proposed | 2022-03-03 | $1.06 | $1.18 | -99% | -75% | -100% | 8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm |
 | info:13D_filed | info | 2022-04-06 | $1.21 | $1.21 | -99% | -83% | -100% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm |
+| events:litigation | live | 2022-05-24 | $0.35 | $0.36 | -97% | -95% | -100% | 8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000063/stockinvestmentsubscript.htm |
 
 ## Episodes
 
 - **proposed:simplification_event** (10 days): 2022-03-03, 2022-04-21 to 2022-05-09, 2022-05-18 to 2022-05-24, 2022-07-06, 2022-09-23, 2022-12-12
 - **info:13D_filed** (2 days): 2022-04-06, 2022-05-25
+- **events:litigation** (1 days): 2022-05-24
 
 ## Monthly state
 
