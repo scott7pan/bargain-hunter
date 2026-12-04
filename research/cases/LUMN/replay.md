@@ -5,15 +5,14 @@ Prices: yahoo. Window return 697%; low $0.99 on 2024-06-25; peak $11.00 on 2025-
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
 | universe:in_universe | live | 2024-06-03 | $1.29 | $1.29 | 697% | 442% | 207% |  |
 | proposed:insider_buying | proposed | 2024-06-03 | $1.29 | $1.29 | 697% | 442% | 207% | Johnson Kathleen E: $959.9k |
-| forced_selling:post_earnings_drop | live | 2024-08-05 | $2.59 | $3.98 | 297% | 92% | 43% | -16% on 2024-08-05 |
-| proposed:simplification_event | proposed | 2024-08-06 | $5.00 | $7.22 | 106% | 0% | -25% | 10-Q https://www.sec.gov/Archives/edgar/data/18926/000001892624000094/lumn-20240630.htm |
-| proposed:earnings_reversal | proposed | 2024-08-07 | $6.63 | $6.37 | 55% | -25% | -44% | 156% around the 2024-08-06 release, from 81% below the high |
-| forced_selling:sharp_drop | live | 2024-08-08 | $5.38 | $5.25 | 91% | -7% | -27% | -19% on 2024-08-08 |
-| events:liquidation | live | 2024-09-24 | $7.19 | $7.09 | 43% | -43% | -18% | 8-K https://www.sec.gov/Archives/edgar/data/18926/000119312524224881/d898101dex42.htm |
+| forced_selling:post_earnings_drop | live | 2024-08-05 | $2.59 | $3.98 | 158% | 25% | -7% | -16% on 2024-08-05 |
+| proposed:simplification_event | proposed | 2024-08-06 | $5.00 | $7.22 | 42% | -31% | -48% | 10-Q https://www.sec.gov/Archives/edgar/data/18926/000001892624000094/lumn-20240630.htm |
+| proposed:earnings_reversal | proposed | 2024-08-07 | $6.63 | $6.37 | 61% | -22% | -41% | 156% around the 2024-08-06 release, from 81% below the high |
+| forced_selling:sharp_drop | live | 2024-08-08 | $5.38 | $5.25 | 96% | -5% | -25% | -19% on 2024-08-08 |
 
 ## Episodes
 
@@ -23,7 +22,6 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **proposed:simplification_event** (9 days): 2024-08-06, 2024-09-24, 2024-11-05, 2025-02-20, 2025-04-02, 2025-05-01, 2025-06-30, 2025-08-18
 - **proposed:earnings_reversal** (1 days): 2024-08-07
 - **forced_selling:sharp_drop** (8 days): 2024-08-08 to 2024-08-14, 2025-01-27 to 2025-01-29
-- **events:liquidation** (5 days): 2024-09-24, 2025-04-02, 2025-06-30, 2025-08-18, 2025-09-29
 
 ## Monthly state
 
