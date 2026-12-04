@@ -45,8 +45,30 @@ def is_trading_day(d: dt.date) -> bool:
     return d.weekday() < 5 and d.isoformat() not in NYSE_HOLIDAYS
 
 
+CLOSE_SETTLED_ET = dt.time(16, 30)    # treat a session as complete 30 min after the 16:00 ET close
+
+
+def last_close(now: dt.datetime | None = None) -> dt.date:
+    """Last US session that has closed. A run before 16:30 New York time uses the previous session,
+    so a morning (European) run never labels today's not-yet-traded session as the as-of day."""
+    from zoneinfo import ZoneInfo
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=dt.timezone.utc)
+    ny = now.astimezone(ZoneInfo("America/New_York"))
+    d = ny.date()
+    if not (is_trading_day(d) and ny.time() >= CLOSE_SETTLED_ET):
+        d -= dt.timedelta(days=1)
+    while not is_trading_day(d):
+        d -= dt.timedelta(days=1)
+    return d
+
+
 def last_trading_day(on_or_before: dt.date | None = None) -> dt.date:
-    d = on_or_before or dt.datetime.now(dt.timezone.utc).date()
+    """Trading day on or before a given date; with no date, the last session that has closed."""
+    if on_or_before is None:
+        return last_close()
+    d = on_or_before
     while not is_trading_day(d):
         d -= dt.timedelta(days=1)
     return d

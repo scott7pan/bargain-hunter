@@ -1,8 +1,13 @@
 name: nightly-screens
 
 on:
+  # GitHub delays or drops cron runs (badly for new repos), so there are three slots; a slot skips
+  # itself when the scan for the last close is already committed. The research task is the last
+  # fallback: it starts this workflow itself if the scan is still missing.
   schedule:
     - cron: "35 22 * * 1-5"     # 22:35 UTC Mon-Fri: after the US close (delayed data settled)
+    - cron: "5 1 * * 2-6"       # 01:05 UTC backup
+    - cron: "35 3 * * 2-6"      # 03:35 UTC backup
   workflow_dispatch:
     inputs:
       only:
@@ -30,9 +35,19 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
 
+      - name: Already scanned?
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          python -m bargain_hunter status > /tmp/status.json
+          cat /tmp/status.json
+          python -c "import json,sys; sys.exit(0 if json.load(open('/tmp/status.json'))['scan_done'] else 1)" \
+            && echo "skip=true" >> "$GITHUB_OUTPUT" || echo "skip=false" >> "$GITHUB_OUTPUT"
+
       # Price history, IV history and HTTP cache live in the Actions cache (free).
       # If evicted, the next run re-seeds 5 years of prices (slower, still free).
       - name: Restore state
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/cache/restore@v4
         with:
           path: |
@@ -42,6 +57,7 @@ jobs:
           restore-keys: bh-state-
 
       - name: Screens and research packs
+        if: steps.guard.outputs.skip != 'true'
         run: |
           ARGS=""
           if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="$ARGS --only ${{ github.event.inputs.only }}"; fi
@@ -49,7 +65,7 @@ jobs:
           python -m bargain_hunter run $ARGS
 
       - name: Save state
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         uses: actions/cache/save@v4
         with:
           path: |
@@ -58,6 +74,7 @@ jobs:
           key: bh-state-${{ github.run_id }}
 
       - name: Commit packs
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "bargain-hunter-bot"
           git config user.email "actions@users.noreply.github.com"

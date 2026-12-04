@@ -7,6 +7,8 @@
   python -m bargain_hunter alerts [--watchdog] [--dry-run]             send Telegram alerts
   python -m bargain_hunter track [--dry-run]                           weekly scorecard
   python -m bargain_hunter smoke                                       probe all data sources
+  python -m bargain_hunter status [--date YYYY-MM-DD]                  scan/research state as JSON
+  python -m bargain_hunter replay TICKER --start D --end D [--out DIR] point-in-time case replay
 """
 from __future__ import annotations
 
@@ -43,6 +45,15 @@ def main(argv: list[str] | None = None) -> int:
     t = sub.add_parser("track")
     t.add_argument("--dry-run", action="store_true")
     sub.add_parser("smoke")
+    st = sub.add_parser("status")
+    st.add_argument("--date")
+    rp = sub.add_parser("replay")
+    rp.add_argument("ticker")
+    rp.add_argument("--start", required=True)
+    rp.add_argument("--end", required=True)
+    rp.add_argument("--out")
+    rp.add_argument("--cik", type=int)
+    rp.add_argument("--no-lookalikes", action="store_true")
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -94,6 +105,15 @@ def main(argv: list[str] | None = None) -> int:
             from .pipeline.tracker import run as track
             print(json.dumps(track(cfg, tg)))
         return 0
+    if args.cmd == "status":
+        print(json.dumps(scan_status(dt.date.fromisoformat(args.date) if args.date else None), indent=2))
+        return 0
+    if args.cmd == "replay":
+        from .replay.case import run_case
+        res = run_case(args.ticker, dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end),
+                       out=args.out, cik=args.cik, lookalikes=not args.no_lookalikes)
+        print(json.dumps(res["summary"], indent=2))
+        return 0
     if args.cmd == "smoke":
         from .pipeline.smoke import run as smoke
         res = smoke(cfg)
@@ -101,6 +121,28 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps({"failed": bad}, indent=2))
         return 0
     return 1
+
+
+def scan_status(asof: dt.date | None = None) -> dict:
+    """Where the pipeline stands: which close the scan should cover and what research is pending."""
+    from .util import VERDICTS, last_trading_day, load_json
+    day = last_trading_day(asof).isoformat()
+    qdir = QUEUE / day
+    idx = load_json(qdir / "index.json", None)
+    pending = []
+    for d in sorted(p for p in QUEUE.glob("*") if p.is_dir()):
+        i = load_json(d / "index.json", None)
+        if not i:
+            continue
+        if d.name.startswith("adhoc-"):
+            n = sum(1 for it in i.get("items", []) if it.get("status") == "pending")
+            if n:
+                pending.append({"queue": d.name, "items": n})
+        elif not (VERDICTS / d.name / "_done.json").exists():
+            pending.append({"queue": d.name, "items": len(i.get("items", []))})
+    return {"expected_scan": day, "scan_done": idx is not None,
+            "scan_items": len(idx.get("items", [])) if idx else 0,
+            "research_done": (VERDICTS / day / "_done.json").exists(), "pending": pending}
 
 
 if __name__ == "__main__":

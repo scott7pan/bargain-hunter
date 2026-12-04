@@ -6,6 +6,7 @@ on:
     paths: ["research/verdicts/**"]
   schedule:
     - cron: "10 7 * * 2-6"      # watchdog: quant-only digest if research didn't finish
+    - cron: "40 8 * * 2-6"      # backup slot (GitHub drops cron runs); sent.json keeps it idempotent
   workflow_dispatch:
 
 permissions:
