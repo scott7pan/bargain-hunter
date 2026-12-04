@@ -90,7 +90,13 @@ def run(ctx: Context) -> list[Candidate]:
                 except Exception as e:  # filing fetch is best effort
                     log.debug("filing text %s: %s", h.url, e)
                     px = None
-                if px and close:
+                if px and close and not (0.7 <= px / close <= 2.0):
+                    # an offer 30% below or 2x above the price is usually the other party's price
+                    # (an acquirer's 8-K quoting the target's deal price): don't call it a spread
+                    metrics.update({"offer_price_found": px, "spread_suspect": True})
+                    headline += f"; ${px:g}/sh in the filing vs ${close:.2f} (likely the other party's price)"
+                    hard = False
+                elif px and close:
                     spread = px / close - 1
                     metrics.update({"offer_price": px, "spread": spread})
                     headline += f"; ${px:g}/sh vs ${close:.2f} ({pct(spread, 1)} spread)"

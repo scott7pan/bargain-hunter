@@ -144,7 +144,7 @@ build each scenario from earnings power x exit multiple, e.g.
    {"name": "bull: share gains, FY3 EPS 7.5 at 28x",      "prob": 0.25, "value": 210, "sigma": 0.3}]}
 ```
 Before writing it, run `python -m bargain_hunter rdcf --price P --shares N --fcf F
---net-cash C` to see the growth already priced in, and state your variant perception
+--net-cash=C` (the `=` matters when C is negative, i.e. net debt) to see the growth already priced in, and state your variant perception
 (what consensus misses) in one sentence. Apply RUBRIC section 4, including the
 peak-cycle trap. Cross-check consensus with IBKR (`get_earnings_insight` /
 `search_earnings_insights` if available) or company guidance; the pack's estimates come

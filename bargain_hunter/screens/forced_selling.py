@@ -68,13 +68,15 @@ def run(ctx: Context) -> list[Candidate]:
             ok = u.set_index("ticker")
             ok = ok.assign(ytd=ytd.reindex(ok.index))
             # FCF yields above 60% are data errors or lenders' cash flows (mortgage REITs), not cash generation
-            ok = ok[~ok["data_suspect"].fillna(False) & (ok["fcf_yield"] <= 0.6)]
+            # and the business must earn an operating profit: brokers, lenders and mortgage REITs
+            # (no operating-income tag) report client and loan flows as operating cash flow
+            ok = ok[~ok["data_suspect"].fillna(False) & (ok["fcf_yield"] <= 0.6) & (ok["op_income"] > 0)]
             sel = ok[(ok["ytd"] <= -float(p.get("taxloss_min_ytd_drop", 0.4))) & (ok["fcf"] > 0) &
                      (ok["fcf_prev"] > 0) & (ok["interest_cover"].fillna(99) >= 2)]
             for t, r in sel.iterrows():
                 out.append(Candidate(
                     module="forced_selling", key=f"taxloss-{t}-{year}", tickers=[t], name=str(r["name"]),
-                    cik=int(r["cik"]), subtype="tax_loss", score=clip01(-r["ytd"] * 0.8 + r["fcf_yield"] * 2),
+                    cik=int(r["cik"]), subtype="tax_loss", score=clip01(-r["ytd"] * 0.8 + min(r["fcf_yield"], 0.2) * 2),
                     headline=f"{pct(r['ytd'])} YTD with positive FCF (yield {pct(r['fcf_yield'])}) - tax-loss candidate",
                     metrics={"ytd": float(r["ytd"]), "fcf_yield": float(r["fcf_yield"]),
                              "market_cap": float(r["market_cap"])},

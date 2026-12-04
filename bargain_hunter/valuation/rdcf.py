@@ -42,7 +42,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--price", type=float, required=True)
     ap.add_argument("--shares", type=float, required=True)
     ap.add_argument("--fcf", type=float, required=True, help="normalised annual free cash flow (after SBC if material)")
-    ap.add_argument("--net-cash", type=float, default=0.0)
+    ap.add_argument("--net-cash", type=float, default=0.0,
+                    help="cash minus debt; for net debt write it with '=' (--net-cash=-6.5e9)")
     ap.add_argument("--rate", type=float, default=0.09, help="discount rate")
     ap.add_argument("--terminal", type=float, default=0.03)
     ap.add_argument("--years", type=int, default=10)
