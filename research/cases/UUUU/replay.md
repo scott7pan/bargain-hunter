@@ -5,13 +5,13 @@ Prices: yahoo. Window return 491%; low $3.44 on 2025-04-08; peak $27.72 on 2026-
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
 | universe:in_universe | live | 2025-03-03 | $3.80 | $3.80 | 491% | 199% | 474% |  |
 | growth:acceleration | live | 2025-03-03 | $3.80 | $3.80 | 491% | 199% | 474% | revenue y/y 8485% (accel +8458%) |
-| proposed:insider_buying | proposed | 2025-03-07 | $4.07 | $4.00 | 451% | 192% | 399% | SHUMWAY LOGAN: $30.7k; BENNETHUM DEBRA: $15.1k |
-| proposed:simplification_event | proposed | 2025-06-13 | $5.62 | $5.90 | 299% | 159% | 173% | 8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm |
-| forced_selling:sharp_drop | live | 2025-08-19 | $8.47 | $8.43 | 165% | 159% | 64% | -18% on 2025-08-19 |
+| proposed:insider_buying | proposed | 2025-03-07 | $4.07 | $4.00 | 461% | 197% | 408% | SHUMWAY LOGAN: $30.7k; BENNETHUM DEBRA: $15.1k |
+| proposed:simplification_event | proposed | 2025-06-13 | $5.62 | $5.90 | 280% | 147% | 160% | 8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm |
+| forced_selling:sharp_drop | live | 2025-08-19 | $8.47 | $8.43 | 166% | 161% | 65% | -18% on 2025-08-19 |
 
 ## Episodes
 

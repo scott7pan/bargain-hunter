@@ -74,11 +74,11 @@
         ],
         "close_at_first": 4.07,
         "next_open": 4.0,
-        "return_to_window_end": 4.513513,
+        "return_to_window_end": 4.61,
         "forward": {
-          "3m": 0.34398,
-          "6m": 1.923833,
-          "12m": 3.990172
+          "3m": 0.3675,
+          "6m": 1.975,
+          "12m": 4.0775
         },
         "note": "SHUMWAY LOGAN: $30.7k; BENNETHUM DEBRA: $15.1k"
       },
@@ -106,11 +106,11 @@
         ],
         "close_at_first": 5.62,
         "next_open": 5.9,
-        "return_to_window_end": 2.992883,
+        "return_to_window_end": 2.80339,
         "forward": {
-          "3m": 1.459075,
-          "6m": 1.592527,
-          "12m": 1.729537
+          "3m": 1.342373,
+          "6m": 1.469491,
+          "12m": 1.6
         },
         "note": "8-K https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/exhibit1-1.htm"
       },
@@ -126,11 +126,11 @@
         ],
         "close_at_first": 8.47,
         "next_open": 8.43,
-        "return_to_window_end": 1.649351,
+        "return_to_window_end": 1.661922,
         "forward": {
-          "3m": 0.766234,
-          "6m": 1.593861,
-          "12m": 0.641086
+          "3m": 0.774614,
+          "6m": 1.606168,
+          "12m": 0.648873
         },
         "note": "-18% on 2025-08-19"
       }
