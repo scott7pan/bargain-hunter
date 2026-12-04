@@ -231,11 +231,16 @@ def run_case(ticker: str, start: dt.date, end: dt.date, out: str | Path | None =
                     ya["val"] <= 0 or cur["val"] >= p["inflection_multiple"] * ya["val"]):
                 ey = 4 * cur["val"] / mc
                 if ey >= p["inflection_min_ey"]:
+                    caveat = ""
+                    if cur["tag"].split(" ")[0] in ("NetIncomeLoss", "ProfitLoss") and "less discontinued" not in cur["tag"]:
+                        caveat = " - net income: the filing has no standard continuing-ops tag, may include one-offs"
+                        if ey > 1:
+                            caveat += " (P/E under 1: likely a gain)"
                     S("proposed:quarterly_inflection", PROPOSED,
                       "Latest quarter's continuing-ops profit turned positive or doubled y/y, and "
                       "annualised it is >= {:.0%} of market cap".format(p["inflection_min_ey"])).fire(
                         dd, f"Q ending {q0}: {money(cur['val'])} vs {money(ya['val'])} a year earlier "
-                            f"({cur['tag']}); annualised P/E {mc / (4 * cur['val']):.1f}")
+                            f"({cur['tag']}); annualised P/E {mc / (4 * cur['val']):.1f}{caveat}")
 
         # --- proposed: first big up-move on earnings after a collapse ---------------------------
         for e in cd.earnings:
