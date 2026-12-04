@@ -1,0 +1,47 @@
+name: dev-data
+
+# Developer helper: run a read-only bargain_hunter command and upload its output file as an
+# artifact (nothing is committed). Example: deal-samples --start 2026-10-01 --end 2026-12-04
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        description: "bargain_hunter arguments"
+        required: true
+      out:
+        description: "output file to upload"
+        default: "deal_samples.jsonl.gz"
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      TIINGO_API_KEY: ${{ secrets.TIINGO_API_KEY }}
+      MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            state
+            !state/http_cache
+          key: bh-state-${{ github.run_id }}
+          restore-keys: bh-state-
+      - run: python -m bargain_hunter $ARGS
+        env:
+          ARGS: ${{ github.event.inputs.args }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dev-output
+          path: ${{ github.event.inputs.out }}
+          if-no-files-found: warn
+          retention-days: 7

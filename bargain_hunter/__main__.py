@@ -61,6 +61,11 @@ def main(argv: list[str] | None = None) -> int:
     cs.add_argument("--only")
     cs.add_argument("--scoreboard", action="store_true", help="only rebuild SCOREBOARD.md")
     cs.add_argument("--ids", action="store_true", help="print the case ids that would be replayed")
+    sm = sub.add_parser("deal-samples", help="dump raw deal filings for parser development")
+    sm.add_argument("--start", required=True)
+    sm.add_argument("--end", required=True)
+    sm.add_argument("--out", default="deal_samples.jsonl.gz")
+    sm.add_argument("--limit", type=int, default=200)
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -132,6 +137,14 @@ def main(argv: list[str] | None = None) -> int:
             print(cases.write_scoreboard())
         else:
             print(json.dumps(cases.run_pending(args.force, only, cfg), indent=2))
+        return 0
+    if args.cmd == "deal-samples":
+        from pathlib import Path
+        from .data.http import Http
+        from .data.sec import SEC
+        from .deals.samples import collect
+        collect(SEC(Http(cfg.sec_user_agent)), dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end),
+                Path(args.out), args.limit)
         return 0
     if args.cmd == "smoke":
         from .pipeline.smoke import run as smoke

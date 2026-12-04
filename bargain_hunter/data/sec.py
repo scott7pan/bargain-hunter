@@ -431,6 +431,27 @@ class SEC:
         return (f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/"
                 f"{accession.replace('-', '')}/{doc}")
 
+    def filing_documents(self, cik: int | str, accession: str) -> list[dict]:
+        """Documents of one filing from its EDGAR index page: seq, description, document, type, url."""
+        nodash = accession.replace("-", "")
+        url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{nodash}/{accession}-index.htm"
+        try:
+            body = self.http.get(url, ttl=30 * DAY)
+        except HttpError as e:
+            log.debug("filing index %s: %s", url, e)
+            return []
+        html = body.decode("utf-8", "ignore") if body else ""
+        table = html.split("Document Format Files", 1)[-1].split("Data Files", 1)[0]
+        out = []
+        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", table, flags=re.S | re.I):
+            cells = [re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)]
+            href = re.search(r'href="([^"]+)"', row)
+            if len(cells) >= 4 and href:
+                doc = href.group(1).split("/")[-1].replace("ix?doc=", "")
+                out.append({"seq": cells[0], "description": cells[1], "document": doc, "type": cells[3],
+                            "url": self.filing_url(cik, accession, doc)})
+        return out
+
     def filing_text(self, url: str, max_chars: int = 60_000) -> str:
         body = self.http.get(url, ttl=30 * DAY)
         return html_to_text(body.decode("utf-8", "ignore") if body else "")[:max_chars]
