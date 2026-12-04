@@ -102,6 +102,26 @@
         },
         "note": "10-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000011/anf-20230128.htm"
       },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2023-06-14",
+        "days_on": 1,
+        "episodes": [
+          [
+            "2023-06-14",
+            "2023-06-14"
+          ]
+        ],
+        "close_at_first": 35.59,
+        "next_open": 35.099998,
+        "return_to_window_end": 4.066667,
+        "forward": {
+          "3m": 0.460399,
+          "6m": 1.38604,
+          "12m": 4.300855
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000071/a06-14x2023exhibit101.htm"
+      },
       "growth:acceleration": {
         "kind": "live",
         "first": "2023-09-01",
@@ -1230,6 +1250,17 @@
         "2023-03-27": "10-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000011/anf-20230128.htm",
         "2024-03-13": "8-K https://www.sec.gov/Archives/edgar/data/1018840/000101884024000015/a03-13x2024form8xkxex101.htm"
       }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"specific performance\"",
+      "days": [
+        "2023-06-14"
+      ],
+      "notes": {
+        "2023-06-14": "8-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000071/a06-14x2023exhibit101.htm"
+      }
     }
   },
   "monthly": [
@@ -1518,12 +1549,28 @@
   "insider_buys": [],
   "event_hits": [
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2022-03-03",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884022000005/anf-usq_transcriptx2022x.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2022-03-03",
       "form": "8-K",
       "query": "\"run-off\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884022000005/anf-usq_transcriptx2022x.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2022-06-09",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884022000033/a06-09x2022exhibit101.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -1540,6 +1587,14 @@
       "form": "10-K",
       "query": "\"receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884023000011/exhibit1012q42022.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2023-06-14",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018840/000101884023000071/a06-14x2023exhibit101.htm"
     },
     {
       "signal": "proposed:simplification_event",

@@ -11,6 +11,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | value:cheap_cash_generator | live | 2022-09-01 | $15.44 | $15.67 | 1035% | 77% | 250% | cheap cash generator: FCF yield 23%, EV/EBIT 1.8 |
 | forced_selling:tax_loss | live | 2022-11-01 | $17.74 | $17.59 | 911% | 24% | 260% | -49% YTD |
 | proposed:simplification_event | proposed | 2023-03-27 | $25.20 | $25.33 | 602% | 109% | 379% | 10-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000011/anf-20230128.htm |
+| events:litigation | live | 2023-06-14 | $35.59 | $35.10 | 407% | 139% | 430% | 8-K https://www.sec.gov/Archives/edgar/data/1018840/000101884023000071/a06-14x2023exhibit101.htm |
 | growth:acceleration | live | 2023-09-01 | $54.50 | $54.14 | 228% | 158% | 158% | revenue y/y 16% (accel +13%) |
 
 ## Episodes
@@ -19,6 +20,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **value:cheap_cash_generator** (141 days): 2022-09-01 to 2023-03-24
 - **forced_selling:tax_loss** (15 days): 2022-11-01 to 2022-11-21
 - **proposed:simplification_event** (2 days): 2023-03-27, 2024-03-13
+- **events:litigation** (1 days): 2023-06-14
 - **growth:acceleration** (144 days): 2023-09-01 to 2024-03-28
 
 ## Monthly state
