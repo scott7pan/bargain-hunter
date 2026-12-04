@@ -79,9 +79,7 @@ def test_expected_candidates(nightly_result):
     merger = next(c for c in cands if c["module"] == "events")
     assert merger["metrics"]["offer_price"] == 52.0
     assert merger["metrics"]["spread"] == pytest.approx(52 / 47 - 1, rel=1e-3)
-    assert ("funds", "nav-BDCX") in by
-    assert ("funds", "spac-SPAK") in by
-    assert ("funds", "cef-CEFX") in by
+    assert not any(m == "funds" for m, _ in by)          # fund discounts out of scope since 4 Dec 2026
     assert ("dual_class", "GOOGL-GOOG") in by
     assert ("futures", "CL") in by
     assert ("vol", "GROW") in by                       # IV 90% vs ~35% realised
@@ -147,7 +145,7 @@ def test_requests_file_feeds_idea_flow(nightly_result):
     (ROOT / "research" / "requests.yaml").unlink()
 
 
-def _verdict(day, slug, verdict, conv, er, asym, memo=True):
+def _verdict(day, slug, verdict, conv, er, asym, memo=True, trigger="buy below $18 or on the Q4 print"):
     v = {"id": f"value:{slug}", "slug": slug, "date": day, "tickers": [slug.split("-")[-1]], "name": "X Corp",
          "module": "value", "subtype": "cheap_cash_generator", "verdict": verdict, "conviction": conv,
          "one_liner": "Cheap cash generator with a buyback", "spot": 20.0,
@@ -155,7 +153,8 @@ def _verdict(day, slug, verdict, conv, er, asym, memo=True):
          "best_structure": {"structure": "leaps", "note": "buy 2028-01 20C", "expected_return": er,
                             "annualized_return": 0.5, "prob_loss": 0.4, "capital_at_risk": 4.0,
                             "max_loss_return": -1.0, "undefined_risk": False},
-         "catalysts": ["buyback"], "key_risks": ["refinancing"], "kill_criteria": ["FCF < $50M"]}
+         "catalysts": ["buyback"], "key_risks": ["refinancing"], "kill_criteria": ["FCF < $50M"],
+         "watch_trigger": trigger if verdict == "WATCH" else None, "screen_artifact": False}
     if memo:
         mp = f"research/memos/{day}/{slug}.md"
         (ROOT / mp).parent.mkdir(parents=True, exist_ok=True)
@@ -171,6 +170,7 @@ def test_alerts_instant_digest_and_idempotency():
     _verdict(day, "value-AAA", "BARGAIN", 4, 0.8, 4.0)
     _verdict(day, "value-BBB", "WATCH", 3, 0.3, 2.0)
     _verdict(day, "value-CCC", "PASS", 2, -0.1, 0.5, memo=False)
+    _verdict(day, "value-DDD", "WATCH", 3, 0.2, 2.0, memo=False, trigger="")   # no trigger -> PASS
     tg = Telegram(None, None, dry_run=True)
     s1 = alerts.send(cfg, tg)
     assert s1["instant"] == 1 and s1["digest"] == 0          # no _done yet
@@ -180,8 +180,9 @@ def test_alerts_instant_digest_and_idempotency():
     s3 = alerts.send(cfg, tg)
     assert s3 == {"instant": 0, "digest": 0, "watchdog": 0}  # nothing re-sent
     texts = [m["data"]["text"] for m in tg.sent if m["method"] == "sendMessage"]
-    assert "BARGAIN" in texts[0] and "AAA" in texts[0]
+    assert "BARGAIN" in texts[0] and "needs your review" in texts[0] and "AAA" in texts[0]
     assert "Passed" in texts[1] and "CCC" in texts[1]
+    assert "DDD (WATCH without a trigger)" in texts[1] and "Trigger: buy below" in texts[1]
     led = pd.read_csv(LEDGER / "alerts.csv")
     assert set(led["ticker"]) == {"AAA", "BBB"}
 
@@ -195,16 +196,36 @@ def test_watchdog_when_research_missing(nightly_result):
     assert "didn't finish" in tg.sent[0]["data"]["text"]
 
 
-def test_tracker_scorecard():
+def test_tracker_scorecard(tmp_path, monkeypatch):
+    from bargain_hunter.pipeline import tracker as tr
     cfg = load_config()
-    idx = pd.bdate_range("2026-12-01", periods=80)
-    closes = pd.DataFrame({"AAA": [20 * (1.004 ** i) for i in range(80)],
-                           "BBB": [10.0] * 80, "SPY": [600 * (1.001 ** i) for i in range(80)]}, index=idx)
-    perf = tracker.performance(cfg, closes=closes)
-    assert set(perf["ticker"]) == {"AAA", "BBB"}
-    a = perf[perf["ticker"] == "AAA"].iloc[0]
-    assert a["excess_21d"] > 0 and a["excess_63d"] > 0
-    assert "Weekly scorecard" in tracker.scorecard(perf)
+    q, v = tmp_path / "queue", tmp_path / "verdicts"
+    for day in ("2026-12-01", "2026-12-10"):
+        (q / day).mkdir(parents=True)
+        cands = [{"id": f"value:{t}", "module": "value", "tickers": [t], "score": s, "cik": 1}
+                 for t, s in (("AAA", 0.9), ("BBB", 0.4))] + [{"id": "vol:CCC", "module": "vol", "tickers": ["CCC"], "score": 1}]
+        (q / day / "candidates.json").write_text(json.dumps({"candidates": cands}))
+        (q / day / "index.json").write_text(json.dumps({"items": [{"id": "value:AAA"}]}))
+    (v / "2026-12-01").mkdir(parents=True)
+    for t, verdict in (("AAA", "WATCH"), ("BBB", "PASS")):
+        (v / "2026-12-01" / f"value-{t}.json").write_text(json.dumps(
+            {"id": f"value:{t}", "module": "value", "tickers": [t], "verdict": verdict, "conviction": 3,
+             "watch_trigger": "below $18",
+             "screen_artifact": t == "BBB", "spot": 20.0, "fair_value": {"horizon_months": 12, "scenarios": [
+                 {"name": "a", "prob": 0.5, "value": 15}, {"name": "b", "prob": 0.5, "value": 30}]}}))
+    obs = tr.observations(q, v)
+    assert len(obs[obs["level"] == "candidate"]) == 3              # 2nd scan within 60 days not re-counted
+    assert obs[obs["level"] == "verdict"]["cik"].notna().all()       # inherited from the candidate
+    idx = pd.bdate_range("2026-11-30", periods=90)
+    mk = lambda g: pd.DataFrame({"Open": [10 * g ** i for i in range(90)], "Close": [10 * g ** i for i in range(90)]}, index=idx)
+    prices = {"AAA": mk(1.004), "BBB": mk(0.999), "CCC": mk(1.0), "XLI": mk(1.001), "SPY": mk(1.001)}
+    monkeypatch.setattr(tr, "_sic_map", lambda ciks, http=None: {1: 3500})   # machinery -> XLI
+    perf = tr.performance(cfg, prices=prices, obs=obs)
+    assert "CCC" not in set(perf["ticker"])                           # vol ideas are not scored by price
+    a = perf[(perf["ticker"] == "AAA") & (perf["level"] == "verdict")].iloc[0]
+    assert a["sector_etf"] == "XLI" and a["xs_63d"] > 0
+    card = tr.scorecard(perf, obs)
+    assert "Research discrimination" in card and "pooled spread" in card and "artifacts" in card
 
 
 def test_telegram_split():
@@ -235,3 +256,25 @@ def test_sharp_drops_tolerates_all_na_columns():
     finally:
         em._earnings_dates = orig
     assert [c.tickers[0] for c in out] == ["AAA"]
+
+
+def test_shortlist_reserves_hard_fv_and_shares_low_edge_slot(monkeypatch):
+    import datetime as dt
+
+    from bargain_hunter.config import load_config
+    from bargain_hunter.pipeline import run as r
+    from bargain_hunter.screens.base import Candidate
+    monkeypatch.setattr(r, "load_json", lambda p, d=None: {})
+    C = lambda m, k, s, **kw: Candidate(module=m, key=k, tickers=[k], name=k, headline=k, score=s, **kw)
+    cands = ([C("growth", f"G{i}", 1.0, metrics={"dollar_vol_20d": 1e9 - i}) for i in range(10)]
+             + [C("vol", f"V{i}", 0.9) for i in range(3)] + [C("futures", "CL", 0.95)]
+             + [C("smart_money", "META", 0.7, subtype="fund_new_position")]
+             + [C("events", "T1", 0.5, hard_fv=True, subtype="dutch_tender", metrics={"spread": 0.2}),
+                C("events", "T2", 0.5, hard_fv=True, subtype="merger_agreement", metrics={"spread": -0.01})])
+    pk = r.shortlist(cands, load_config(), dt.date(2026, 12, 4))
+    ids = [c.key for c in pk]
+    assert ids[0] == "T1"                                     # reserved hard-FV slot goes first
+    low_edge = [c for c in pk if c.module in ("vol", "futures") or c.subtype == "fund_new_position"]
+    assert len(low_edge) == 1                                 # one shared slot
+    growth = [c.key for c in pk if c.module == "growth"]
+    assert len(growth) == 4 and growth[0] == "G9"             # cap 4; saturated ties go to the most neglected

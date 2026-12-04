@@ -75,13 +75,15 @@ def forward_metrics(price: float, est: dict) -> dict:
         m["fwd_pe1"] = price / e1
     if e2 and e2 > 0:
         m["fwd_pe2"] = price / e2
+    # Growth from a tiny base is an artifact (EPS 0.05 -> 0.50 is "900%"): the base must be at least
+    # 1% of the price, else FY1 -> FY2 growth is used, and PEG uses growth capped at 50%.
     if e2 and e2 > 0:
-        if e0 and e0 > 0:
+        if e0 and e0 > 0 and e0 >= 0.01 * price:
             m["eps_cagr"] = math.sqrt(e2 / e0) - 1
-        elif e1 and e1 > 0:
+        elif e1 and e1 > 0 and e1 >= 0.01 * price:
             m["eps_cagr"] = e2 / e1 - 1
     if m["fwd_pe2"] and m["eps_cagr"] and m["eps_cagr"] > 0:
-        m["peg2"] = m["fwd_pe2"] / (m["eps_cagr"] * 100)
+        m["peg2"] = m["fwd_pe2"] / (min(m["eps_cagr"], 0.5) * 100)
     r1, r2 = est.get("rev90_fy1"), est.get("rev90_fy2")
     m["eps_revision_90d"] = r2 if r2 is not None else r1
     if est.get("rev_fy2") and est.get("rev_fy0") and est["rev_fy0"] > 0:

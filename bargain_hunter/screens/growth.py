@@ -62,6 +62,7 @@ def quarterly_metrics(ctx: Context) -> pd.DataFrame:
         return pd.DataFrame(columns=["cik"])
     rev = q[q["concept"] == "revenue"].pivot_table(index="cik", columns="period", values="val", aggfunc="first")
     gp = q[q["concept"] == "gross_profit"].pivot_table(index="cik", columns="period", values="val", aggfunc="first")
+    op = q[q["concept"] == "op_income"].pivot_table(index="cik", columns="period", values="val", aggfunc="first")
     periods = sorted(rev.columns, key=_pkey, reverse=True)
     prior = {p: f"CY{_pkey(p)[0] - 1}Q{_pkey(p)[1]}" for p in periods}
     rows = []
@@ -69,7 +70,7 @@ def quarterly_metrics(ctx: Context) -> pd.DataFrame:
         yoys, p0 = [], None
         for p in periods:
             a, b = r.get(p), r.get(prior[p])
-            if pd.notna(a) and pd.notna(b) and b > 0:
+            if pd.notna(a) and pd.notna(b) and a > 0 and b > 0:     # both positive: no negative-base artifacts
                 yoys.append(a / b - 1)
                 p0 = p0 or p
             if len(yoys) == 3:
@@ -83,7 +84,16 @@ def quarterly_metrics(ctx: Context) -> pd.DataFrame:
                 gm0 = g.get(p0) / r.get(p0)
             if pd.notna(g.get(prior[p0])) and r.get(prior[p0]):
                 gm_prev = g.get(prior[p0]) / r.get(prior[p0])
-        rows.append({"cik": cik, "q_period": p0, "q_yoy0": yoys[0],
+        # operating margin now vs the median of the quarters a year or more earlier (peak-cycle check)
+        om0 = om_base = None
+        if cik in op.index and p0:
+            o = op.loc[cik]
+            if pd.notna(o.get(p0)) and r.get(p0):
+                om0 = o.get(p0) / r.get(p0)
+            older = [o.get(p) / r.get(p) for p in periods[4:] if pd.notna(o.get(p)) and pd.notna(r.get(p)) and r.get(p) > 0]
+            if older:
+                om_base = float(np.median(older))
+        rows.append({"cik": cik, "q_period": p0, "q_yoy0": yoys[0], "om0": om0, "om_base": om_base,
                      "q_yoy1": yoys[1] if len(yoys) > 1 else None, "q_yoy2": yoys[2] if len(yoys) > 2 else None,
                      "accel": yoys[0] - yoys[-1] if len(yoys) > 1 else None,
                      "gm0": gm0, "gm_change": (gm0 - gm_prev) if gm0 is not None and gm_prev is not None else None})
@@ -115,7 +125,7 @@ def run(ctx: Context) -> list[Candidate]:
     qm = quarterly_metrics(ctx)
     if not qm.empty:
         u = u.merge(qm, on="cik", how="left")
-    for c in ("q_yoy0", "accel", "gm_change", "rpo_growth"):
+    for c in ("q_yoy0", "accel", "gm_change", "rpo_growth", "om0", "om_base"):
         if c not in u:
             u[c] = np.nan
     themes = load_themes()
@@ -143,17 +153,26 @@ def run(ctx: Context) -> list[Candidate]:
         trailing_pe = r["close"] / (r["net_income"] / r["shares"]) \
             if pd.notna(r.get("net_income")) and r.get("net_income", 0) > 0 and r.get("shares") else None
         flags = []
+        e = est.get(t, {})
+        analysts = e.get("analysts")
+        covered = analysts is None or analysts >= int(p.get("min_analysts", 5))
+        profitable_next = (e.get("eps_fy1") or 0) > 0
         if (fm.get("eps_cagr") or 0) >= float(p.get("min_eps_cagr", 0.2)) and fm.get("peg2") is not None \
-                and fm["peg2"] <= float(p.get("max_peg", 1.0)) and (fm.get("fwd_pe2") or 99) <= float(p.get("max_fwd_pe2", 30)):
+                and fm["peg2"] <= float(p.get("max_peg", 1.0)) and (fm.get("fwd_pe2") or 99) <= float(p.get("max_fwd_pe2", 30)) \
+                and profitable_next and covered:
             flags.append("forward_cheap")
-        if rev is not None and rev >= float(p.get("min_revision", 0.1)) and gap is not None \
-                and gap >= float(p.get("min_revision_gap", 0.05)) and ((fm.get("fwd_pe2") or 99) <= 45 or (fm.get("peg2") or 9) <= 1.5):
+        if rev is not None and rev >= float(p.get("min_revision", 0.1)) and gap is not None and covered \
+                and profitable_next and gap >= float(p.get("min_revision_gap", 0.05)) \
+                and ((fm.get("fwd_pe2") or 99) <= 45 or (fm.get("peg2") or 9) <= 1.5):
             flags.append("revision_momentum")
         if pd.notna(r.get("q_yoy0")) and r["q_yoy0"] >= min_g and pd.notna(r.get("accel")) \
                 and r["accel"] >= float(p.get("min_accel", 0.08)) and (pd.isna(r.get("gm_change")) or r["gm_change"] >= -0.01):
             flags.append("acceleration")
         if not flags:
             continue
+        # peak-cycle guard: margins far above their own history make a low forward P/E suspect
+        peak = (pd.notna(r.get("om0")) and r["om0"] >= 0.25 and pd.notna(r.get("om_base"))
+                and (r["om_base"] <= 0 or r["om0"] >= float(p.get("peak_margin_ratio", 1.8)) * r["om_base"]))
         peg = fm.get("peg2")
         score = clip01(
             0.30 * (clip01(1 - min(peg, 2) / 2) if peg is not None else 0.3)
@@ -162,6 +181,8 @@ def run(ctx: Context) -> list[Candidate]:
             + 0.15 * clip01((fm.get("eps_cagr") or 0) * 2)
             + 0.10 * (1.0 if pd.notna(r.get("theme")) else 0.0)
             + 0.05 * (len(flags) - 1))
+        if peak:
+            score *= 0.6
         bits = []
         if fm.get("fwd_pe2"):
             bits.append(f"P/E {'%.0f' % trailing_pe if trailing_pe else 'n/m'} trailing → {fm['fwd_pe2']:.0f} on FY2 "
@@ -174,6 +195,10 @@ def run(ctx: Context) -> list[Candidate]:
             bits.append("revenue y/y " + " → ".join(pct(x) for x in yo if pd.notna(x)))
         if pd.notna(r.get("rpo_growth")):
             bits.append(f"backlog {pct(r['rpo_growth'])} y/y")
+        if peak:
+            bits.append(f"PEAK-CYCLE RISK: op margin {pct(r['om0'])} vs {pct(r['om_base'])} a year+ earlier")
+        if analysts is not None and analysts < int(p.get("min_analysts", 5)):
+            bits.append(f"thin coverage ({analysts} analysts)")
         if pd.notna(r.get("theme")):
             bits.append(f"theme: {r['theme']}")
         metrics = {**{k: (None if v is None or (isinstance(v, float) and math.isnan(v)) else v) for k, v in fm.items()},
@@ -182,11 +207,24 @@ def run(ctx: Context) -> list[Candidate]:
                    **{k: (None if pd.isna(r.get(k)) else float(r.get(k))) for k in
                       ("q_yoy0", "q_yoy1", "q_yoy2", "accel", "gm0", "gm_change", "rpo_growth", "rev_growth",
                        "op_margin", "fcf_yield", "market_cap")},
-                   "q_period": r.get("q_period"), "flags": flags}
+                   "q_period": r.get("q_period"), "flags": flags, "peak_cycle": bool(peak),
+                   "op_margin_q": None if pd.isna(r.get("om0")) else float(r["om0"]),
+                   "op_margin_base": None if pd.isna(r.get("om_base")) else float(r["om_base"]),
+                   "analysts": analysts}
         out.append(Candidate(
             module="growth", key=t, tickers=[t], name=str(r["name"]), cik=int(r["cik"]),
             subtype="+".join(flags), headline="; ".join(bits), score=score, metrics=metrics,
             questions=QUESTIONS, instruments=["stock", "leaps", "call_vertical", "cash_secured_put"]))
     log.info("growth: %d pre-filtered, %d with estimates, %d flagged", len(pre), len(est), len(out))
     out.sort(key=lambda c: c.score, reverse=True)
-    return out[: int(p.get("top_n", 15))]
+    # at most N names per theme layer, so one hot theme can't fill the module
+    per_layer, kept = int(p.get("max_per_theme_layer", 2)), []
+    seen: dict[str, int] = {}
+    for c in out:
+        th = c.metrics.get("theme")
+        if th:
+            if seen.get(th, 0) >= per_layer:
+                continue
+            seen[th] = seen.get(th, 0) + 1
+        kept.append(c)
+    return kept[: int(p.get("top_n", 15))]

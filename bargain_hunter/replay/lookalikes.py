@@ -84,8 +84,9 @@ def _download(tickers: list[str], start: dt.date, end: dt.date) -> dict[str, pd.
             splits = sub.get("Stock Splits", pd.Series(0.0, index=sub.index)).fillna(0.0)
             ratio = splits.where(splits > 0, 1.0)
             later = ratio[::-1].cumprod()[::-1].shift(-1).fillna(1.0)
-            out[t] = pd.DataFrame({"close": sub["Close"] * later, "adj_close": sub.get("Adj Close", sub["Close"]),
-                                   "volume": sub["Volume"] / later})
+            adj = sub.get("Adj Close", sub["Close"])
+            out[t] = pd.DataFrame({"close": sub["Close"] * later, "adj_close": adj,
+                                   "adj_open": sub["Open"] * adj / sub["Close"], "volume": sub["Volume"] / later})
         time.sleep(1.0)
     return out
 
@@ -135,7 +136,7 @@ def inflection_lookalikes(cd, d: dt.date, p: dict, max_outcomes: int = 30) -> di
     df["any_ticker"] = df["cik"].map(all_t.drop_duplicates("cik").set_index("cik")["ticker"])
     df["ticker"] = df["cik"].map(listed.drop_duplicates("cik").set_index("cik")["ticker"])
     priced = df.dropna(subset=["ticker", "shares"])
-    px = _download(sorted(set(priced["ticker"]) | {"SPY"}), d - dt.timedelta(days=40), d + dt.timedelta(days=400))
+    px = _download(sorted(set(priced["ticker"]) | {"SPY"}), d - dt.timedelta(days=40), dt.date.today())
     rows = []
     for _, r in priced.iterrows():
         h = px.get(r["ticker"])
@@ -150,9 +151,13 @@ def inflection_lookalikes(cd, d: dt.date, p: dict, max_outcomes: int = 30) -> di
         ey = 4 * r["val"] / mc
         if ey < p["inflection_min_ey"] or ey > 5:          # > 500% usually means a units error
             continue
-        after = h["adj_close"].loc[pd.Timestamp(d):]
-        base = upto["adj_close"].iloc[-1]
-        fwd = {k: (float(after.iloc[n] / base - 1) if len(after) > n else None) for k, n in HORIZONS.items()}
+        nxt = h[h.index > pd.Timestamp(d)]
+        if nxt.empty:
+            continue
+        base = float(nxt["adj_open"].iloc[0]) if "adj_open" in nxt and pd.notna(nxt["adj_open"].iloc[0]) \
+            else float(nxt["adj_close"].iloc[0])
+        after = nxt["adj_close"]
+        fwd = {k: (float(after.iloc[n - 1] / base - 1) if len(after) >= n else None) for k, n in HORIZONS.items()}
         dv = float((upto["close"] * upto["volume"]).tail(20).median())
         rows.append({"ticker": r["ticker"], "name": r["entityName"], "cik": int(r["cik"]), "quarter_income": float(r["val"]),
                      "year_ago": float(r["ya"]), "market_cap": float(mc), "earnings_yield": float(ey),
@@ -161,9 +166,11 @@ def inflection_lookalikes(cd, d: dt.date, p: dict, max_outcomes: int = 30) -> di
     spy = px.get("SPY")
     spy_fwd = {}
     if spy is not None:
-        s_after = spy["adj_close"].loc[pd.Timestamp(d):]
-        s_base = spy["adj_close"].loc[:pd.Timestamp(d)].iloc[-1]
-        spy_fwd = {k: (float(s_after.iloc[n] / s_base - 1) if len(s_after) > n else None) for k, n in HORIZONS.items()}
+        snx = spy[spy.index > pd.Timestamp(d)]
+        if len(snx):
+            s_base = float(snx["adj_open"].iloc[0]) if "adj_open" in snx else float(snx["adj_close"].iloc[0])
+            spy_fwd = {k: (float(snx["adj_close"].iloc[n - 1] / s_base - 1) if len(snx) >= n else None)
+                       for k, n in HORIZONS.items()}
 
     def stats(x: pd.DataFrame) -> dict:
         o = {"n": int(len(x))}
@@ -198,7 +205,10 @@ def _text(o: dict) -> str:
     a, u = o["flagged_priced"], o["flagged_in_universe"]
     if not a.get("n"):
         return f"On {o['date']} no other priced company met the rule for {o['quarter']}."
-    lines = [f"On {o['date']} ({o['quarter']} results), {o['turned_or_doubled']} filers had quarterly profit "
+    lines = ["**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, "
+             "and filers who reported after this day), and only names that still trade can be priced. "
+             "Entry is the next session's open.", "",
+             f"On {o['date']} ({o['quarter']} results), {o['turned_or_doubled']} filers had quarterly profit "
              f"that turned positive or doubled; {a['n']} with a current price also met the earnings-yield bar "
              f"({u['n']} inside the size/liquidity universe). Not assessable: {o['no_current_ticker']} filers "
              f"have no current ticker (the survivorship gap; outcomes of up to 30 below), "

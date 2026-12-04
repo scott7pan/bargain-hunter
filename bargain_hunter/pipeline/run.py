@@ -57,46 +57,107 @@ def insider_scores(http: Http, asof: dt.date, days: int = 45) -> dict[str, float
     return best
 
 
+def _neglect(c: base.Candidate) -> float:
+    """Lower traded value = more neglected. Unknown sorts last."""
+    v = (c.metrics or {}).get("dollar_vol_20d") or (c.metrics or {}).get("market_cap")
+    try:
+        return float(v) if v is not None else float("inf")
+    except (TypeError, ValueError):
+        return float("inf")
+
+
+def percentiles(cands: list[base.Candidate]) -> dict[str, float]:
+    """Within-module percentile of each candidate's raw score (1.0 = the module's best)."""
+    out: dict[str, float] = {}
+    by_mod: dict[str, list[base.Candidate]] = {}
+    for c in cands:
+        by_mod.setdefault(c.module, []).append(c)
+    for mod, cs in by_mod.items():
+        # rank by score, ties to the more neglected name, so saturated modules still get an order
+        ranked = sorted(cs, key=lambda c: (-c.score, _neglect(c)))
+        n = len(ranked)
+        for i, c in enumerate(ranked):
+            out[c.id] = 1.0 - i / n
+    return out
+
+
 def shortlist(cands: list[base.Candidate], cfg: Config, asof: dt.date) -> list[base.Candidate]:
-    """Diverse, de-duplicated shortlist with cooldown for recently researched ideas."""
+    """Diverse, de-duplicated shortlist with cooldown for recently researched ideas.
+
+    Ranking: within-module percentile x module prior (+ confluence and hard-FV bonuses), ties broken
+    toward neglected names. A few slots are reserved for hard-fair-value events with a positive
+    spread, and the low-edge modules share a single slot."""
     sl = cfg.get_path("shortlist", {})
     hist = load_json(LEDGER / "researched.json", {})
     cooldown = int(sl.get("cooldown_days", 20))
     jump = float(sl.get("rescore_jump", 0.2))
     min_score = float(sl.get("min_score", 0.35))
-    picked: list[base.Candidate] = []
-    per_mod: dict[str, int] = {}
-    seen_tickers: set[str] = set()
-    # confluence: a ticker flagged by several independent modules gets a boost
+    priors = sl.get("module_priors", {}) or {}
+    max_packs = int(sl.get("max_packs", 12))
+    cap = int(sl.get("per_module_cap", 4))
+    shared = sl.get("shared_slot", {}) or {}
+    shared_members = set(shared.get("members", []))
+    shared_cap = int(shared.get("cap", 1))
+    reserved = int(sl.get("reserved_hard_fv", 0))
+
     mods_by_ticker: dict[str, set[str]] = {}
     for c in cands:
         if c.tickers:
             mods_by_ticker.setdefault(c.tickers[0], set()).add(c.module)
     boost = float(sl.get("confluence_boost", 0.07))
+    pct = percentiles(cands)
 
     def eff(c: base.Candidate) -> float:
         n = len(mods_by_ticker.get(c.tickers[0], ())) if c.tickers else 1
-        return c.score + min(boost * (n - 1), 0.2) + (0.05 if c.hard_fv else 0)
+        return (float(priors.get(c.module, 0.8)) * pct.get(c.id, 0.5) + min(boost * (n - 1), 0.2)
+                + (0.05 if c.hard_fv else 0))
 
-    # hard-fair-value ideas first at equal score: they are the most reliable bargains
-    for c in sorted(cands, key=eff, reverse=True):
-        if eff(c) < min_score:
-            continue
+    def in_shared(c: base.Candidate) -> bool:
+        return c.module in shared_members or f"{c.module}:{c.subtype}" in shared_members
+
+    def eligible(c: base.Candidate) -> bool:
+        if c.score < min_score:
+            return False
         prev = hist.get(c.id)
         if prev:
             age = (asof - dt.date.fromisoformat(prev["date"])).days
             if age < cooldown and c.score < prev.get("score", 0) + jump:
-                continue
-        if per_mod.get(c.module, 0) >= int(sl.get("per_module_cap", 4)):
-            continue
+                return False
+        return True
+
+    order = sorted((c for c in cands if eligible(c)), key=lambda c: (-eff(c), _neglect(c)))
+    picked: list[base.Candidate] = []
+    per_mod: dict[str, int] = {}
+    seen: set[str] = set()
+    n_shared = 0
+
+    def take(c: base.Candidate) -> bool:
+        nonlocal n_shared
         tk = c.tickers[0] if c.tickers else c.key
-        if tk in seen_tickers:   # same ticker from two modules: keep the stronger, merge notes later
-            continue
+        if tk in seen or per_mod.get(c.module, 0) >= cap:
+            return False
+        if in_shared(c) and n_shared >= shared_cap:
+            return False
         picked.append(c)
         per_mod[c.module] = per_mod.get(c.module, 0) + 1
-        seen_tickers.add(tk)
-        if len(picked) >= int(sl.get("max_packs", 12)):
+        seen.add(tk)
+        n_shared += in_shared(c)
+        return True
+
+    # 1. reserved slots: hard-fair-value events whose spread to fair value is positive
+    hard = [c for c in order if c.hard_fv and c.module == "events"
+            and float((c.metrics or {}).get("spread") or 0) > 0]
+    for c in hard:
+        if sum(1 for p in picked if p.hard_fv) >= reserved:
             break
+        take(c)
+    # 2. everything else on the blended rank
+    for c in order:
+        if len(picked) >= max_packs:
+            break
+        if c in picked:
+            continue
+        take(c)
     return picked
 
 

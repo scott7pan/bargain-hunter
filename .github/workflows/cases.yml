@@ -10,6 +10,8 @@ on:
       - "research/cases/inbox.yaml"
       - "research/cases/expectations.yaml"
       - "bargain_hunter/replay/**"
+      - "bargain_hunter/screens/**"
+      - "bargain_hunter/data/sec.py"
       - "config.yaml"
   workflow_dispatch:
     inputs:
@@ -50,7 +52,7 @@ jobs:
           if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
           if [ "${{ github.event_name }}" = "push" ] && \
              git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null \
-               | grep -qE '^(bargain_hunter/replay/|config.yaml)'; then
+               | grep -qE '^(bargain_hunter/replay/|bargain_hunter/screens/|bargain_hunter/data/sec.py|config.yaml)'; then
             ARGS="$ARGS --force"
           fi
           FORCE=""; case "$ARGS" in *--force*) FORCE="--force";; esac

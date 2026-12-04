@@ -110,3 +110,75 @@ def test_earnings_reactions_window():
     df = pd.DataFrame({"close": c})
     moves = volmodel.earnings_reactions(df, [idx[10].date()])
     assert moves[0] == pytest.approx(math.log(1.1), rel=1e-6)
+
+
+def test_dispersion_floor_widens_narrow_scenarios_but_keeps_the_mean():
+    d = {"spot": 76.1, "horizon_months": 30, "market_vol": 0.75, "scenarios": [
+        {"name": "bear", "prob": 0.3, "value": 52, "sigma": 0.3},
+        {"name": "base", "prob": 0.45, "value": 112, "sigma": 0.25},
+        {"name": "bull", "prob": 0.25, "value": 178, "sigma": 0.3}]}
+    raw, fl = D.from_dict(d, floor=0.0), D.from_dict(d, floor=0.8)
+    assert raw.effective_log_sd() == pytest.approx(0.544, abs=0.01)
+    assert fl.effective_log_sd() == pytest.approx(0.8 * 0.75 * math.sqrt(2.5), rel=1e-6)
+    assert fl.expected() == pytest.approx(raw.expected(), rel=0.01)
+    v, w = fl.nodes(2.5)
+    assert w[v < 76.1].sum() > 0.45                    # was ~0.31 before the floor
+    # option IV above market_vol raises the floor further
+    assert D.from_dict(d, floor=0.8, floor_vol=0.9).effective_log_sd() == pytest.approx(0.8 * 0.9 * math.sqrt(2.5))
+
+
+def test_dividends_shrink_in_bad_scenarios_and_kelly_is_capped():
+    psec = D.from_dict({"spot": 1.30, "horizon_months": 18, "div_yield": 0.25, "market_vol": 0.35, "scenarios": [
+        {"name": "bear", "prob": 0.4, "value": 0.85, "sigma": 0.3},
+        {"name": "base", "prob": 0.45, "value": 1.4, "sigma": 0.25},
+        {"name": "bull", "prob": 0.15, "value": 2.2, "sigma": 0.25}]})
+    res = I.evaluate(I.Structure("long_stock", [I.Leg("stock", 1, 1.30)]), psec, R, 1.30)
+    assert res["prob_loss"] > 0.35                     # the reviewer saw 27% with a fixed dividend
+    assert 0 <= res["quarter_kelly"] <= 1
+    assert "kelly_fraction" not in res
+
+
+def test_ranking_does_not_reward_leverage():
+    """With no edge (the market's own distribution), neither stock nor levered spreads may look
+    attractive; with a bullish view, the floored distribution reports a realistic loss rate for
+    long-dated spreads (the reviewer's FLEX check showed 46% before the floor)."""
+    rows = []
+    for days in [30, 90, 180, 365, 730]:
+        e = ASOF + dt.timedelta(days=days)
+        for k in np.arange(40, 160, 5.0):
+            for cp in "CP":
+                p = bs.price(76.1, k, days / 365, R, 0.75, cp)
+                if p >= 0.05:
+                    rows.append(dict(expiry=e.isoformat(), cp=cp, strike=k, bid=round(p * 0.98, 2),
+                                     ask=round(p * 1.02 + 0.02, 2), oi=100, volume=10, iv=0.75))
+    chain = pd.DataFrame(rows)
+    fair = D.LognormalDistribution(spot=76.1, vol=0.75, drift=R, horizon_years=2.0)
+    res = structurer.rank(fair, chain, 76.1, ASOF, R, top=10)
+    assert max(I.score(r) for r in res["top"]) < 0.06
+    flex = D.from_dict({"spot": 76.1, "horizon_months": 30, "market_vol": 0.75, "scenarios": [
+        {"name": "bear", "prob": 0.3, "value": 52, "sigma": 0.3},
+        {"name": "base", "prob": 0.45, "value": 112, "sigma": 0.25},
+        {"name": "bull", "prob": 0.25, "value": 178, "sigma": 0.3}]}, floor_vol=0.75)
+    res = structurer.rank(flex, chain, 76.1, ASOF, R, top=10)
+    spreads = [r for r in res["top"] if r["structure"] == "call_vertical" and r["eval_years"] > 1.5]
+    assert spreads and all(r["prob_loss"] > 0.5 for r in spreads)
+
+
+def test_cli_rejects_chain_inconsistent_with_spot(tmp_path):
+    import json
+    from bargain_hunter.valuation import cli
+    rows = []
+    for k in (70.0, 75.0, 80.0, 85.0):
+        for cp in "CP":
+            p = bs.price(66.5, k, 0.12, R, 0.6, cp)           # priced off 66.5, not the 80 spot
+            rows.append(dict(expiry=(ASOF + dt.timedelta(days=44)).isoformat(), cp=cp, strike=k,
+                             bid=round(p * 0.98, 2), ask=round(p * 1.02 + 0.02, 2), oi=100, volume=10))
+    pd.DataFrame(rows).to_csv(tmp_path / "chain.csv", index=False)
+    (tmp_path / "pack.json").write_text(json.dumps({"price": {"close": 80.0}}))
+    (tmp_path / "dist.json").write_text(json.dumps({"spot": 76.0, "horizon_months": 12, "scenarios": [
+        {"name": "a", "prob": 0.5, "value": 60}, {"name": "b", "prob": 0.5, "value": 110}]}))
+    out = tmp_path / "val.json"
+    cli.main(["--dist", str(tmp_path / "dist.json"), "--asof", ASOF.isoformat(), "--out", str(out)])
+    res = json.loads(out.read_text())
+    assert res["chain_source"] is None
+    assert "payout before expiry" in res["warning"] and "pack's last close" in res["warning"]

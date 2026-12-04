@@ -77,7 +77,9 @@ def evaluate(st: Structure, dist, r: float, spot: float, t_eval: float | None = 
     q = getattr(dist, "div_yield", 0.0)
     S, w = dist.nodes(t)
     value = sum(l.value_at(S, t, r, q) for l in st.legs)
-    divs = sum(l.qty for l in st.legs if l.kind == "stock") * spot * q * t
+    # Dividends shrink with the share price: in a scenario where the price falls, the payout is
+    # assumed cut in proportion (a 25% yield on a value trap is not paid in the bad cases).
+    divs = sum(l.qty for l in st.legs if l.kind == "stock") * np.minimum(S, spot) * q * t
     fut_basis = sum(l.qty * l.price for l in st.legs if l.kind == "future")
     cost = st.entry_cost
     # Cash outlays earn/forgo the risk-free rate.
@@ -116,19 +118,26 @@ def evaluate(st: Structure, dist, r: float, spot: float, t_eval: float | None = 
         "cvar5_return": round(cvar5 / capital, 4),
         "max_loss_return": None if undefined else round(-grid_max_loss / capital, 4),
         "undefined_risk": undefined,
-        "kelly_fraction": round(exp_pnl / var * capital, 4) if var > 0 else None,
+        # quarter-Kelly, capped at 1: full Kelly on research-written distributions overbets badly
+        "quarter_kelly": (round(min(max(0.25 * exp_pnl / var * capital, 0.0), 1.0), 4) if var > 0 else None),
         "legs": [asdict(l) for l in st.legs],
     }
 
 
 def score(res: dict) -> float:
-    """Ranking metric: expected return per unit of tail risk (CVaR 5%), scaled
-    down for structures that win less than 35% of the time so long-shot
-    lottery tickets don't crowd out sound positions. Negative edge < 0."""
+    """Ranking metric: expected return per year (simple, horizon floored at 6 months so short-dated
+    trades can't win by annualising) per unit of tail risk (CVaR 5% of capital at risk), scaled down
+    for structures that win less than 35% of the time and for those that lose more often than they
+    win. Leverage gets no free pass: an option's capital at risk is its premium, and its CVaR is
+    usually close to -100%. Negative edge scores below zero."""
     er = res["expected_return"]
+    per_year = er / max(res.get("eval_years") or 1.0, 0.5)
     tail = max(0.15, -res["cvar5_return"])
+    if er <= 0:
+        return per_year / tail
     hit = min(1.0, res["prob_profit"] / 0.35)
-    return er / tail * (hit if er > 0 else 1.0)
+    loss_penalty = 1.0 - max(0.0, res.get("prob_loss", 0.0) - 0.5)
+    return per_year / tail * hit * loss_penalty
 
 
 def years_to(expiry: dt.date, asof: dt.date) -> float:

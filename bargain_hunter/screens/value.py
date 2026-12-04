@@ -35,7 +35,9 @@ def run(ctx: Context) -> list[Candidate]:
     cheap_cash = (u["fcf_yield"] >= min_fcfy) & (u["fcf_prev"] > 0) & (u["ev_ebit"] <= max_eve) & \
         (u["ev_ebit"] > 0) & (u["interest_cover"].fillna(0) >= min_ic)
     burn = (-u["fcf"]).clip(lower=0)
-    net_net = ((u["ncav_ratio"] >= 1.0) | (u["net_cash"] >= 0.6 * u["market_cap"])) & \
+    # net cash only counts with positive NCAV: otherwise debt is probably hiding in untagged
+    # converts or notes (TDOC), or the balance sheet is unclassified (insurers' "cash" is float)
+    net_net = ((u["ncav_ratio"] >= 1.0) | ((u["net_cash"] >= 0.6 * u["market_cap"]) & (u["ncav"] > 0))) & \
         (burn < 0.15 * u["net_cash"].clip(lower=1))
     inflection = (u["drawdown_5y"] >= 0.4) & (u["op_income"] > 0) & \
         ((u["op_income_prev"] < 0) | (u["op_margin"] - u["op_margin_prev"] >= 0.05)) & \

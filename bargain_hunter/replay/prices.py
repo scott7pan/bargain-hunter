@@ -22,7 +22,9 @@ def yahoo(ticker: str, start: dt.date, end: dt.date) -> pd.DataFrame:
     import yfinance as yf
     try:
         t = yf.Ticker(ticker)
-        df = t.history(start=start.isoformat(), end=(end + dt.timedelta(days=1)).isoformat(),
+        # always fetch to today: Yahoo's prices are adjusted for every later split, so the split
+        # history after the window is needed to recover the prices that actually traded
+        df = t.history(start=start.isoformat(), end=(dt.date.today() + dt.timedelta(days=1)).isoformat(),
                        interval="1d", auto_adjust=False, actions=True)
     except Exception as e:  # yfinance raises many exception types
         log.warning("yahoo %s: %s", ticker, e)
@@ -38,7 +40,8 @@ def yahoo(ticker: str, start: dt.date, end: dt.date) -> pd.DataFrame:
         "open": df["Open"] * later, "high": df["High"] * later, "low": df["Low"] * later,
         "close": df["Close"] * later, "adj_close": df.get("Adj Close", df["Close"]),
         "volume": df["Volume"] / later})
-    return out.dropna(subset=["close"])
+    out = out.dropna(subset=["close"])
+    return out[out.index <= pd.Timestamp(end)]
 
 
 def massive(http: Http, key: str, ticker: str, start: dt.date, end: dt.date) -> pd.DataFrame:

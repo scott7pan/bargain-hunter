@@ -73,3 +73,28 @@ def test_cot_and_roll_yield():
 def test_cef_parsing():
     df = markets.cef_discounts(FakeHttp())
     assert df.loc[0, "discount_calc"] == pytest.approx(-0.2)
+
+
+def test_fiscal_q4_derived_and_ttm():
+    import pandas as pd
+    from bargain_hunter.data.sec import SEC
+
+    class S(SEC):
+        def __init__(self):
+            pass
+
+        def frame(self, tag, period, unit="USD", taxonomy="us-gaap", ttl=0):
+            if tag == "Revenues" and period == "CY2025":     # fiscal year Aug-30-2024 .. Aug-28-2025
+                return pd.DataFrame([{"cik": 1, "start": "2024-08-30", "end": "2025-08-28", "val": 100.0}])
+            return pd.DataFrame()
+
+    q = pd.DataFrame([
+        {"cik": 1, "concept": "revenue", "period": "CY2024Q4", "start": "2024-08-30", "end": "2024-11-28", "val": 20.0},
+        {"cik": 1, "concept": "revenue", "period": "CY2025Q1", "start": "2024-11-29", "end": "2025-02-27", "val": 23.0},
+        {"cik": 1, "concept": "revenue", "period": "CY2025Q2", "start": "2025-02-28", "end": "2025-05-29", "val": 25.0},
+    ])
+    out = S()._with_q4(q, [2025])
+    q4 = out[out["end"] == "2025-08-28"].iloc[0]
+    assert q4["val"] == 32.0 and q4["period"] == "CY2025Q3"
+    ttm = SEC.ttm(out)
+    assert ttm.iloc[0]["ttm_revenue"] == 100.0 and ttm.iloc[0]["ttm_revenue_end"] == "2025-08-28"

@@ -17,8 +17,13 @@ SEARCHES = [
     ("dutch_tender", '"modified Dutch auction"', ["SC TO-I"], 0.50, True),
     ("third_party_tender", '"offer to purchase"', ["SC TO-T"], 0.60, True),
     ("merger_agreement", '"Agreement and Plan of Merger"', ["8-K"], 0.55, True),
-    ("liquidation", '"plan of liquidation"', ["8-K", "PRE 14A", "DEF 14A"], 0.70, True),
-    ("liquidation", '"plan of dissolution"', ["8-K", "PRE 14A", "DEF 14A"], 0.70, True),
+    # 8-Ks only with the full phrase: "plan of liquidation" alone matches debt indentures and
+    # subsidiaries' wind-downs (a false MARA hit on 3 Dec 2026); proxies asking holders to approve
+    # a liquidation are specific enough with the short phrase.
+    ("liquidation", '"plan of complete liquidation"', ["8-K", "PRE 14A", "DEF 14A"], 0.70, True),
+    ("liquidation", '"plan of liquidation and dissolution"', ["8-K", "PRE 14A", "DEF 14A"], 0.70, True),
+    ("liquidation", '"plan of liquidation"', ["PRE 14A", "DEF 14A"], 0.70, True),
+    ("liquidation", '"plan of dissolution"', ["PRE 14A", "DEF 14A"], 0.70, True),
     ("spinoff", '"spin-off"', ["10-12B", "10-12B/A"], 0.60, False),
     ("reorg_emergence", '"emerged from chapter 11"', ["8-K"], 0.60, False),
     ("activist_13d", '"strategic alternatives"', ["SCHEDULE 13D", "SC 13D"], 0.50, False),

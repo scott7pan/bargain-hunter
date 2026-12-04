@@ -109,12 +109,15 @@ class CaseData:
 
 
 def _fwd(px: pd.DataFrame, d: pd.Timestamp) -> dict[str, float | None]:
-    s = px["adj_close"]
-    after = s.loc[d:]
-    if after.empty:
+    """Forward returns entering at the next session's open (a signal known after the close of d
+    can't be bought at d's close), on dividend-adjusted prices."""
+    nxt = px[px.index > d]
+    if nxt.empty:
         return {k: None for k in HORIZONS}
-    base = after.iloc[0]
-    return {k: (float(after.iloc[n] / base - 1) if len(after) > n else None) for k, n in HORIZONS.items()}
+    adj_open = nxt["open"] * nxt["adj_close"] / nxt["close"]
+    base = float(adj_open.iloc[0]) if pd.notna(adj_open.iloc[0]) and adj_open.iloc[0] > 0 else float(nxt["adj_close"].iloc[0])
+    after = nxt["adj_close"]
+    return {k: (float(after.iloc[n - 1] / base - 1) if len(after) >= n else None) for k, n in HORIZONS.items()}
 
 
 def run_case(ticker: str, start: dt.date, end: dt.date, out: str | Path | None = None,
@@ -316,6 +319,7 @@ def run_case(ticker: str, start: dt.date, end: dt.date, out: str | Path | None =
 def summarize(cd: CaseData, sig: dict[str, Signal], start: dt.date, end: dt.date) -> dict:
     adj = cd.px["adj_close"]
     win = adj[(adj.index >= pd.Timestamp(start)) & (adj.index <= pd.Timestamp(end))]
+    win = win[cd.px.loc[win.index, "close"] >= 0.01]       # sub-penny prints are not tradeable prices
     peak_day = win.idxmax() if not win.empty else None
     out = {"ticker": cd.ticker, "cik": cd.cik, "name": cd.name, "window": [start.isoformat(), end.isoformat()],
            "price_source": cd.px_source,
@@ -329,7 +333,10 @@ def summarize(cd: CaseData, sig: dict[str, Signal], start: dt.date, end: dt.date
         first = pd.Timestamp(s.days[0])
         pos = cd.px.index.searchsorted(first)
         nxt = cd.px.index[pos + 1] if pos + 1 < len(cd.px.index) else None
-        to_end = win.iloc[-1] / adj.loc[first] - 1 if first in adj.index and len(win) else None
+        entry = None
+        if nxt is not None and pd.notna(cd.px.loc[nxt, "open"]) and cd.px.loc[nxt, "close"] > 0:
+            entry = cd.px.loc[nxt, "open"] * cd.px.loc[nxt, "adj_close"] / cd.px.loc[nxt, "close"]
+        to_end = win.iloc[-1] / entry - 1 if entry and len(win) else None
         out["signals"][k] = {
             "kind": s.kind, "first": s.days[0], "days_on": len(s.days),
             "episodes": episodes(s.days),
@@ -350,7 +357,7 @@ def render_md(cd: CaseData, res: dict) -> str:
              f"{s['window_peak'][0]}." if s.get("window_low") else "", "",
              "Only facts filed by each day are used. 'live' = what the nightly scan does today; "
              "'proposed' = candidate rules not yet in the scan.", "",
-             "| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |",
+             "| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |",
              "|---|---|---|---|---|---|---|---|---|"]
     for k, v in s["signals"].items():
         lines.append(f"| {k} | {v['kind']} | {v['first']} | "

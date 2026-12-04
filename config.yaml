@@ -13,6 +13,25 @@ shortlist:
   cooldown_days: 20                  # don't re-research the same idea within N days unless score jumps
   rescore_jump: 0.2
   confluence_boost: 0.07             # per extra module flagging the same ticker (max +0.2)
+  # Ranking: each module's scores are turned into within-module percentiles (raw scores are on
+  # different scales and saturate), weighted by the module's prior below. Ties go to the more
+  # neglected name (lower traded value). Priors are judgement for now; update them from tracking.
+  module_priors:
+    events: 1.0
+    forced_selling: 0.9
+    value: 0.9
+    growth: 0.85
+    smart_money: 0.85
+    dual_class: 0.85
+    idea_flow: 0.8
+    earnings_move: 0.7
+    vol: 0.6
+    futures: 0.6
+    kalshi: 0.6
+  reserved_hard_fv: 3                # nightly slots kept for hard-fair-value events with a positive spread
+  shared_slot:                       # these share ONE research slot between them (Keji, 4 Dec 2026)
+    cap: 1
+    members: [kalshi, futures, vol, "smart_money:fund_new_position"]   # last = 13F positions
 
 modules:
   growth:                            # growth at a fair price: cheap on FORWARD numbers, not trailing ones
@@ -28,6 +47,9 @@ modules:
     estimates_budget: 250            # max estimate refreshes per night (Yahoo rate limits)
     estimates_ttl_days: 3
     keyword_days: 30                 # theme keywords (research/themes.yaml) searched in filings
+    min_analysts: 5                  # forward-estimate flags need this many analysts (when Yahoo reports it)
+    peak_margin_ratio: 1.8           # op margin >= 25% and >= 1.8x its level a year+ earlier: score x0.6
+    max_per_theme_layer: 2           # one hot theme layer can't fill the module
     top_n: 15
   value:
     enabled: true
@@ -55,7 +77,7 @@ modules:
     lookback_days: 4                 # EDGAR full-text search window (covers weekends)
     top_n: 15
   funds:
-    enabled: true
+    enabled: false                   # out of scope (Keji, 4 Dec 2026): mostly ETF/SPAC-rights noise
     nav_min_discount: 0.15           # price at least 15% below reported NAV/share (BDCs, CEFs via SEC XBRL)
     nav_max_age_days: 200            # ignore NAVs older than this (CEFs report semi-annually)
     cef_min_discount: 0.12           # CEFConnect path (used only when its feed is reachable)
@@ -110,6 +132,7 @@ modules:
 valuation:
   risk_free: 0.04                    # fallback annual rate; overwritten by 13-week T-bill when available
   slippage_fraction: 0.25            # fill = mid +/- 25% of half-spread
+  dispersion_floor: 0.8              # outcome spread at least 80% of what the option market implies
   allowed_structures: [long_stock, long_call, leaps, cash_secured_put, covered_call,
                        call_vertical, put_vertical, collar, risk_reversal, long_straddle,
                        iron_fly, future]

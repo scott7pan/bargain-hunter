@@ -34,7 +34,34 @@ def build(tickers: pd.DataFrame, stats: pd.DataFrame, fundamentals: pd.DataFrame
     dv_min = float(cfg.get_path("universe.min_dollar_volume", 5e5))
     df["in_universe"] = (df["market_cap"] >= mc_min) & (df["dollar_vol_20d"] >= dv_min)
     log.info("universe: %d listed with prices, %d pass size/liquidity", len(df), int(df["in_universe"].sum()))
+    exclusion_log(listed, stats, df, mc_min, dv_min, asof)
     return df.reset_index(drop=True)
+
+
+def exclusion_log(listed: pd.DataFrame, stats: pd.DataFrame, df: pd.DataFrame, mc_min: float,
+                  dv_min: float, asof: dt.date) -> None:
+    """ledger/universe.json: how many listed companies were dropped and why, plus the most liquid
+    names dropped for missing data (a silent data gap shows up here, not as a missed idea)."""
+    from ..util import LEDGER, dump_json
+    try:
+        liquid = df["dollar_vol_20d"] >= dv_min
+        no_shares = df["market_cap"].isna() & liquid
+        reasons = {
+            "listed_common": int(listed["cik"].nunique()),
+            "no_recent_price": int(listed["cik"].nunique() - df["cik"].nunique()),
+            "no_share_count": int(df["market_cap"].isna().sum()),
+            "below_market_cap": int((df["market_cap"] < mc_min).sum()),
+            "below_dollar_volume": int((df["market_cap"] >= mc_min).sum() - df["in_universe"].sum()),
+            "in_universe": int(df["in_universe"].sum()),
+            "no_revenue_tag_in_universe": int((df["in_universe"] & _col(df, "revenue").isna()).sum()),
+        }
+        top = df[no_shares].sort_values("dollar_vol_20d", ascending=False).head(25)
+        dump_json({"date": asof.isoformat(), "counts": reasons,
+                   "liquid_without_share_count": [
+                       {"ticker": r["ticker"], "cik": int(r["cik"]), "dollar_vol_20d": float(r["dollar_vol_20d"])}
+                       for _, r in top.iterrows()]}, LEDGER / "universe.json")
+    except Exception as e:  # diagnostics must never break the scan
+        log.warning("exclusion log skipped: %s", e)
 
 
 def _col(df: pd.DataFrame, c: str) -> pd.Series:
@@ -49,7 +76,10 @@ def add_metrics(df: pd.DataFrame, asof: dt.date) -> pd.DataFrame:
     debt = _col(df, "debt").fillna(0)
     df["net_cash"] = cash - debt
     df["ev"] = df["market_cap"] - df["net_cash"]
-    ebit = _col(df, "op_income")
+    # operating income and revenue: trailing twelve months when fresher than the last fiscal year
+    ttm_fresh = pd.to_datetime(_col(df, "ttm_op_income_end"), errors="coerce") > \
+        pd.to_datetime(_col(df, "op_income_end"), errors="coerce").fillna(pd.Timestamp("1900-01-01"))
+    ebit = _col(df, "ttm_op_income").where(ttm_fresh & _col(df, "ttm_op_income").notna(), _col(df, "op_income"))
     fcf = _col(df, "cfo") - _col(df, "capex").fillna(0)
     fcf_prev = _col(df, "cfo_prev") - _col(df, "capex_prev").fillna(0)
     df["fcf"] = fcf
@@ -59,7 +89,9 @@ def add_metrics(df: pd.DataFrame, asof: dt.date) -> pd.DataFrame:
     df["earnings_yield"] = _col(df, "net_income") / df["market_cap"]
     rev, rev_prev = _col(df, "revenue"), _col(df, "revenue_prev")
     df["rev_growth"] = np.where(rev_prev > 0, rev / rev_prev - 1, np.nan)
-    df["op_margin"] = np.where(rev > 0, ebit / rev, np.nan)
+    rev_m = _col(df, "ttm_revenue").where(ttm_fresh & _col(df, "ttm_revenue").notna(), rev)
+    df["op_margin"] = np.where(rev_m > 0, ebit / rev_m, np.nan)
+    df["ebit_source"] = np.where(ttm_fresh & _col(df, "ttm_op_income").notna(), "ttm", "annual")
     df["op_margin_prev"] = np.where(rev_prev > 0, _col(df, "op_income_prev") / rev_prev, np.nan)
     interest = _col(df, "interest").abs()
     df["interest_cover"] = np.where(interest > 0, ebit / interest, np.where(debt <= 0, 99.0, np.nan))

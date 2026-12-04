@@ -116,7 +116,7 @@ class Facts:
         best = None
         for taxonomy, tag in SHARES:
             for p in self._known(self.points(tag, "shares", taxonomy), d):
-                if (d - _d(p["end"])).days > 280:
+                if (d - _d(p["end"])).days > 280 or not p.get("val") or p["val"] <= 0:
                     continue
                 key = (p["filed"], p["end"])
                 if best is None or key > best[0]:

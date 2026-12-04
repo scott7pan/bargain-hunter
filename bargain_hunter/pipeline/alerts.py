@@ -23,6 +23,17 @@ LEDGER_FIELDS = ["date", "id", "ticker", "module", "subtype", "verdict", "convic
                  "fair_value", "upside_pct", "structure", "structure_note", "expected_return", "kind"]
 
 
+def normalise(v: dict) -> dict:
+    """Verdict discipline (review of 4 Dec 2026): conviction 2 or below is a PASS, and a WATCH must
+    name what would make it actionable. The research's own label is kept in `verdict_raw`."""
+    raw = v.get("verdict")
+    if raw in ("WATCH", "BARGAIN") and (v.get("conviction") or 0) <= 2:
+        v["verdict_raw"], v["verdict"], v["downgrade"] = raw, "PASS", "conviction 2 or below"
+    elif raw == "WATCH" and not str(v.get("watch_trigger") or "").strip():
+        v["verdict_raw"], v["verdict"], v["downgrade"] = raw, "PASS", "WATCH without a trigger"
+    return v
+
+
 def load_verdicts(day_dir: Path) -> list[dict]:
     out = []
     for p in sorted(day_dir.glob("*.json")):
@@ -32,7 +43,7 @@ def load_verdicts(day_dir: Path) -> list[dict]:
         if isinstance(v, dict) and v.get("verdict") in VERDICT_RANK:
             v.setdefault("slug", p.stem)
             v.setdefault("date", day_dir.name)
-            out.append(v)
+            out.append(normalise(v))
     return out
 
 
@@ -74,7 +85,7 @@ def format_instant(v: dict) -> str:
     tick = ", ".join(v.get("tickers", []))
     asym = fv.get("asymmetry")
     asym_txt = "∞" if asym is None and fv.get("prob_below_spot") == 0 else (f"{asym:.1f}x" if asym else "n/a")
-    lines = [f"🚨 <b>{v['verdict']}</b> · <b>{esc(tick)}</b> — {esc(v.get('name', ''))}",
+    lines = [f"🚨 <b>{v['verdict']}</b> (needs your review) · <b>{esc(tick)}</b> — {esc(v.get('name', ''))}",
              f"<i>{esc(v.get('one_liner', ''))}</i>",
              f"Price ${v.get('spot') or 0:,.2f} → fair value ${fv.get('expected_value') or 0:,.2f} "
              f"({pct(fv.get('upside_pct'))}) · asymmetry {asym_txt} · "
@@ -100,12 +111,18 @@ def format_digest(day: str, verdicts: list[dict], size: int, done_note: str = ""
     for i, v in enumerate(keep, 1):
         fv = v.get("fair_value") or {}
         b = v.get("best_structure") or {}
+        label = "BARGAIN (needs your review)" if v["verdict"] == "BARGAIN" else v["verdict"]
+        trigger = f"\n    Trigger: {esc(str(v['watch_trigger'])[:160])}" if v.get("watch_trigger") else ""
         lines.append(f"{i}. {ICON[v['verdict']]} <b>{esc(', '.join(v.get('tickers', [])))}</b> "
-                     f"{v['verdict']} {v.get('conviction')}/5 — {esc(v.get('one_liner', ''))}"
+                     f"{label} {v.get('conviction')}/5 — {esc(v.get('one_liner', ''))}"
                      f"\n    FV {pct(fv.get('upside_pct'))} vs price · {esc(b.get('note') or b.get('structure', '-'))}"
-                     f" · E[ret] {pct(b.get('expected_return'))}, P(loss) {pct(b.get('prob_loss'))}")
+                     f" · E[ret] {pct(b.get('expected_return'))}, P(loss) {pct(b.get('prob_loss'))}{trigger}")
     if passed:
         lines.append("⚪ Passed: " + esc(", ".join(", ".join(v.get("tickers", [])[:1]) for v in passed)))
+        down = [v for v in passed if v.get("downgrade")]
+        if down:
+            lines.append("<i>Counted as PASS: " + esc(", ".join(
+                f"{(v.get('tickers') or ['?'])[0]} ({v['downgrade']})" for v in down)) + "</i>")
     if done_note:
         lines.append(f"<i>{esc(done_note[:300])}</i>")
     return "\n".join(lines)

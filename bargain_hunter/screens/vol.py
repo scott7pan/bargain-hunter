@@ -3,6 +3,8 @@ term-structure inversions and skew extremes. Scans a rotating slice of the
 optionable universe each night to stay within free-data and runtime limits."""
 from __future__ import annotations
 
+import datetime as dt
+
 import hashlib
 
 import numpy as np
@@ -36,7 +38,21 @@ def run(ctx: Context) -> list[Candidate]:
     u = u[u["in_universe"] & (u["dollar_vol_20d"] >= 5e6)]
     day_index = ctx.asof.toordinal()
     names = [t for t in u["ticker"] if _slice_member(t, day_index, n)]
-    log.info("vol: scanning %d optionable names (slice %d/%d)", len(names), day_index % n + 1, n)
+    # Event exclusion: an earnings release inside the IV30 window (expected ~91 days after the last
+    # one) or inside the RV20 window makes "rich" or "cheap" an event, not a mispricing.
+    from .earnings_move import _earnings_dates
+    cik_of = dict(zip(u["ticker"], u["cik"]))
+    clean = []
+    for t in names:
+        ds = _earnings_dates(ctx, int(cik_of[t])) if pd.notna(cik_of.get(t)) else []
+        last = max((d for d in ds if d <= ctx.asof), default=None)
+        if last is not None and ((ctx.asof - last).days <= 30
+                                 or -7 <= (last + dt.timedelta(days=91) - ctx.asof).days <= 35):
+            continue
+        clean.append(t)
+    log.info("vol: scanning %d optionable names (slice %d/%d; %d skipped near earnings)",
+             len(clean), day_index % n + 1, n, len(names) - len(clean))
+    names = clean
     rows, iv_rows = [], []
     for t in names:
         s = ctx.chain_summary(t)
