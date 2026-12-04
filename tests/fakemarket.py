@@ -275,8 +275,12 @@ class FakeHttp:
             from bargain_hunter.data.http import HttpError
             raise HttpError(f"404 {url}")
         if url.endswith("merger.htm"):
-            return (b"<html><body><p>Each share will be converted into the right to receive $52.00 in cash"
-                    b" per share, without interest.</p><p>$52.00 per share</p></body></html>")
+            return (b"<html><body><p>Item 1.01 Entry into a Material Definitive Agreement.</p><p>On November 30, 2026,"
+                    b" Target Corp Plc (the &quot;Company&quot;) entered into an Agreement and Plan of Merger with Buyer Inc."
+                    b" (&quot;Parent&quot;) and Buyer Merger Sub. Merger Sub will merge with and into the Company, with the"
+                    b" Company surviving as a wholly owned subsidiary of Parent. Each share of Company common stock, par"
+                    b" value $0.01 per share, will be converted into the right to receive $52.00 in cash, without interest."
+                    b" The transaction is expected to close in the first quarter of 2027.</p></body></html>")
         if url.endswith("q.htm"):
             return (b"<html><p>Table of contents Item 2. Management's Discussion</p>" + b"x" * 200 +
                     b"<p>Item 2. Management's Discussion and Analysis</p><p>Revenue grew on pricing.</p></html>")

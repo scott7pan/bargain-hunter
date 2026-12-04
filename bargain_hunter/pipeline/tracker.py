@@ -258,10 +258,27 @@ def scorecard(perf: pd.DataFrame, obs: pd.DataFrame | None = None) -> str:
     return "\n".join(lines)
 
 
+def deal_lines(bk: dict) -> list[str]:
+    """Hard-fair-value deals from the deal book: realised returns of resolved deals, breaks
+    included, against T-bills over the same days (the review's keep/stop test)."""
+    from ..deals import book as B
+    r = B.realised(bk)
+    if not bk:
+        return []
+    if r["n"] == 0:
+        return [f"<b>5. Hard-FV deals</b>: {r['open']} open in the deal book, none resolved yet."]
+    return [f"<b>5. Hard-FV deals</b> (mergers and tenders, entry next open): {r['n']} resolved, "
+            f"{r['breaks']} broke, {r['losses']} lost money; mean {pct(r['mean_ret'], 1)} per deal; "
+            f"time-weighted {pct(r['ann_time_weighted'], 1)}/yr vs T-bills {pct(r['tbill_ann'], 1)}/yr; {r['open']} open."]
+
+
 def run(cfg: Config, tg: Telegram) -> dict:
     from ..data.http import Http
+    from ..deals import book as B
     obs = observations()
     perf = performance(cfg, http=Http(cfg.sec_user_agent), obs=obs)
-    tg.message(scorecard(perf, obs))
+    msg = scorecard(perf, obs)
+    extra = deal_lines(B.load())
+    tg.message("\n".join([msg] + extra))
     log.info("tracked %d observations (%d scored)", len(obs), len(perf))
     return {"observations": len(obs), "scored": len(perf)}

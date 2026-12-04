@@ -5,7 +5,7 @@ import pytest
 
 from bargain_hunter.data import markets, options as opt
 from bargain_hunter.data.sec import SEC, _tickers_from_display, extract_section, html_to_text, quarter_end_frames
-from bargain_hunter.screens.events import _offer_price
+from bargain_hunter.deals.terms import _cash_prices, _mode
 
 from fakemarket import ASOF, FakeHttp
 
@@ -25,8 +25,9 @@ def test_display_parsing_and_text():
 
 
 def test_offer_price_regex():
-    assert _offer_price("receive $52.00 in cash per share ... $52.00 per share") == 52.0
-    assert _offer_price("no price here") is None
+    assert _mode(_cash_prices("right to receive $52.00 in cash per share ... $52.00 per share in cash")) == 52.0
+    assert _mode(_cash_prices("Common Stock, par value $0.10 per share, in cash")) is None
+    assert _mode(_cash_prices("no price here")) is None
 
 
 def test_fundamentals_from_frames():

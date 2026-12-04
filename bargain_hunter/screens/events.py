@@ -5,9 +5,9 @@ filing, the screen computes the spread to the current price."""
 from __future__ import annotations
 
 import datetime as dt
-import re
-from collections import Counter
 
+from ..deals import book
+from ..deals import terms as dt_terms
 from ..util import log, pct
 from .base import Candidate, Context, screen
 
@@ -46,15 +46,132 @@ QUESTIONS = {
     "activist_13d": ["Who is the activist, track record, stake size, demands; likelihood of a sale or breakup."],
 }
 
-PRICE_RE = re.compile(r"\$\s?(\d{1,4}(?:,\d{3})*(?:\.\d{1,4})?)\s+(?:in cash\s+)?per\s+(?:share|Share)")
+DEAL_SUBS = {"odd_lot_tender", "dutch_tender", "third_party_tender", "merger_agreement", "liquidation"}
 
 
-def _offer_price(text: str) -> float | None:
-    vals = [float(v.replace(",", "")) for v in PRICE_RE.findall(text[:120_000])]
-    vals = [v for v in vals if 0.05 <= v <= 5000]
-    if not vals:
+def deal_texts(sec, h, max_docs: int = 5) -> tuple[list[str], int]:
+    """Main document and press releases first (their count is returned), then the merger
+    agreement or offer document, then the matching document itself if not already read."""
+    docs = sec.filing_documents(h.cik, h.adsh) if h.cik and h.adsh else []
+    base = h.form.split("/")[0].upper()
+    main = [d for d in docs if d["type"].upper().split("/")[0] == base][:1]
+    press = [d for d in docs if d["type"].upper().startswith("EX-99") and "(A)(1)" not in d["type"].upper()][:2]
+    other = [d for d in docs if d["type"].upper().startswith(("EX-2.1", "EX-99.(A)(1)(A)", "EX-99.(A)(1)(I)"))][:1]
+    chosen = [d for d in main + press + other if d["document"].lower().endswith((".htm", ".html", ".txt"))]
+    texts = []
+    for d in chosen[:max_docs]:
+        cap = 150_000 if d in other else 60_000
+        try:
+            texts.append(sec.filing_text(d["url"], cap))
+        except Exception as e:  # best effort
+            log.debug("doc %s: %s", d["url"], e)
+    n_main = min(len(texts), len(main) + len(press))
+    if h.url and h.url not in {d["url"] for d in chosen}:
+        try:
+            texts.append(sec.filing_text(h.url, 150_000))
+        except Exception as e:
+            log.debug("hit doc %s: %s", h.url, e)
+    if not chosen and texts:
+        n_main = 1
+    return texts, max(n_main, 1)
+
+
+def _unaffected(ctx: Context, ticker: str, file_date: str, sessions_before: int = 5) -> float | None:
+    """Close a week before the filing: announcements precede the 8-K by up to four business days."""
+    store = getattr(ctx, "store", None)
+    if store is None:
         return None
-    return Counter(vals).most_common(1)[0][0]
+    try:
+        start = (dt.date.fromisoformat(file_date) - dt.timedelta(days=30)).isoformat()
+        hist = store.history(ticker, start=start)
+    except Exception:
+        return None
+    if hist is None or hist.empty:
+        return None
+    before = hist[hist.index.strftime("%Y-%m-%d") < file_date]
+    if len(before) < sessions_before:
+        return None
+    return float(before["close"].iloc[-sessions_before])
+
+
+def _next_open(ctx: Context, ticker: str, after: str) -> tuple[str, float] | None:
+    store = getattr(ctx, "store", None)
+    if store is None:
+        return None
+    try:
+        hist = store.history(ticker, start=after)
+    except Exception:
+        return None
+    if hist is None or hist.empty:
+        return None
+    later = hist[hist.index.strftime("%Y-%m-%d") > after]
+    if later.empty:
+        return None
+    o = later["open"].iloc[0] if "open" in later and later["open"].iloc[0] == later["open"].iloc[0] else later["close"].iloc[0]
+    return later.index[0].strftime("%Y-%m-%d"), float(o)
+
+
+def _target_ticker(ctx: Context, sub: str, h, tm: dt_terms.Terms) -> tuple[str | None, str | None]:
+    """(ticker of the security to own, acquirer ticker for stock deals)."""
+    own = h.tickers[0] if h.tickers else (ctx.ticker_for(h.cik) or (tm.trading_symbols[0] if tm.trading_symbols else None))
+    listed_others = [t for t in tm.counter_tickers if t != own and ctx.close(t) is not None]
+    if sub == "merger_agreement":
+        if tm.role == "acquirer":
+            return (listed_others[0] if listed_others else None), own
+        return own, (listed_others[0] if listed_others else None)
+    if sub == "third_party_tender" and ctx.close(own or "") is None:
+        for c in h.all_ciks or []:
+            t = ctx.ticker_for(c)
+            if t and ctx.close(t) is not None:
+                return t, None
+    return own, None
+
+
+def _deal_score(prior: float, econ: dict, tm: dt_terms.Terms, mcap: float | None) -> float:
+    sp, xs = econ.get("spread"), econ.get("excess_vs_tbill")
+    if sp is None:
+        return prior * 0.8
+    s = prior
+    if sp < 0.005:
+        s *= 0.4                                   # nothing left to earn
+    elif xs is not None and 0.02 <= xs <= 0.6:
+        s = s + 0.2 + min(xs, 0.3)                 # annualised excess over T-bills
+    elif xs is not None and xs > 0.6:
+        s = s + 0.1                                # the market doubts the deal: research the risk
+    if tm.kind == "tender" and tm.odd_lot and econ.get("spread_high", 0) > 0.01:
+        s += 0.15                                  # odd-lot holders are not prorated
+    if mcap and mcap < 1e9:
+        s += 0.05                                  # small deals: less arbitrage capital
+    return min(1.0, s)
+
+
+def _deal_headline(d: dict, tm: dt_terms.Terms, econ: dict) -> str:
+    bits = []
+    if tm.kind == "tender" and tm.price_low:
+        bits.append(f"${tm.price_low:g}-{tm.price_high:g} range" + (", odd-lot priority" if tm.odd_lot else ""))
+    elif tm.kind == "liquidation" and tm.dist_low:
+        bits.append(f"distributions ${tm.dist_low:g}" + (f"-{tm.dist_high:g}" if tm.dist_high and tm.dist_high != tm.dist_low else "") + "/sh")
+    else:
+        terms = []
+        if tm.cash:
+            terms.append(f"${tm.cash:g} cash")
+        if tm.ratio:
+            terms.append(f"{tm.ratio:g}x {d.get('acq_ticker') or 'acquirer'}")
+        if tm.cvr:
+            terms.append("CVR")
+        if terms:
+            bits.append(" + ".join(terms))
+    if d.get("last_close"):
+        bits.append(f"vs ${d['last_close']:.2f}")
+    if econ.get("spread") is not None:
+        bits.append(f"spread {pct(econ['spread'], 1)}")
+        if econ.get("ann_return") is not None:
+            bits.append(f"{pct(econ['ann_return'], 0)}/yr over {econ['days']}d" + (" (timing assumed)" if econ.get("days_assumed") else ""))
+    if econ.get("downside") is not None:
+        bits.append(f"downside to pre-deal price {pct(econ['downside'], 0)}")
+    if econ.get("implied_p_complete") is not None:
+        bits.append(f"market-implied completion {pct(econ['implied_p_complete'], 0)}")
+    return "; ".join(bits)
 
 
 @screen("events")
@@ -62,57 +179,109 @@ def run(ctx: Context) -> list[Candidate]:
     p = ctx.cfg.module("events")
     end = ctx.asof + dt.timedelta(days=1)
     start = ctx.asof - dt.timedelta(days=int(p.get("lookback_days", 4)))
-    seen: set[tuple[str, str]] = set()
     out: list[Candidate] = []
+    use_book = bool(p.get("deal_book", True)) and getattr(ctx, "store", None) is not None
+    bk = book.load() if use_book else {}
+    pages = 2
+    if use_book and not bk:   # first run: seed the book with deals announced over the last few months
+        start = ctx.asof - dt.timedelta(days=int(p.get("seed_lookback_days", 90)))
+        pages = 4
+        log.info("events: seeding the deal book from %s", start)
+    hits = []
     for sub, query, forms, prior, hard_search in SEARCHES:
-        hits = ctx.sec.search(query, forms, start, end, max_pages=2)
-        for h in hits:
-            hard = hard_search  # per filing: the price guard below can turn it off for this hit only
-            if (sub, h.adsh) in seen or (sub, h.cik) in seen:
+        for h in ctx.sec.search(query, forms, start, end, max_pages=pages):
+            hits.append((sub, prior, hard_search, h))
+    hits.sort(key=lambda x: x[3].file_date, reverse=True)       # newest first: a completion beats the announcement
+    seen: set[tuple[str, str]] = set()
+    decided: set[str] = set()
+    fresh: dict[str, dict] = {}
+    priors = {sub: prior for sub, _, _, prior, _ in SEARCHES}
+    for sub, prior, hard_search, h in hits:
+        if (sub, h.adsh) in seen or (sub, h.cik) in seen:
+            continue
+        seen.update({(sub, h.adsh), (sub, h.cik)})
+        if sub in DEAL_SUBS:
+            try:
+                texts, n_main = deal_texts(ctx.sec, h)
+            except Exception as e:
+                log.debug("deal texts %s: %s", h.url, e)
+                texts, n_main = [], 1
+            tm = dt_terms.parse(sub, texts, h.name, n_main) if texts else dt_terms.Terms(kind=book.KIND[sub], status="unverified")
+            ticker, acq = _target_ticker(ctx, sub, h, tm)
+            if not ticker:
+                log.info("events: %s %s skipped (%s, role %s, no listed target)", sub, h.name, tm.status, tm.role)
                 continue
-            seen.update({(sub, h.adsh), (sub, h.cik)})
-            ticker = h.tickers[0] if h.tickers else ctx.ticker_for(h.cik)
-            if sub == "activist_13d":
-                # ciks holds both filer and subject company; keep the listed one
-                listed = [c for c in (h.all_ciks or []) if ctx.ticker_for(c)]
-                if listed:
-                    ticker = ctx.ticker_for(listed[0])
-            close = ctx.close(ticker) if ticker else None
-            if ticker is None or close is None:
-                if sub != "spinoff":  # spin-cos are often not trading yet
-                    continue
-            metrics = {"form": h.form, "file_date": h.file_date, "close": close, "filing": h.url}
-            headline = f"{h.form} filed {h.file_date}"
-            score = prior
-            quick_fv = None
-            if hard and h.url and sub != "liquidation":
-                try:
-                    px = _offer_price(ctx.sec.filing_text(h.url, 150_000))
-                except Exception as e:  # filing fetch is best effort
-                    log.debug("filing text %s: %s", h.url, e)
-                    px = None
-                if px and close and not (0.7 <= px / close <= 2.0):
-                    # an offer 30% below or 2x above the price is usually the other party's price
-                    # (an acquirer's 8-K quoting the target's deal price): don't call it a spread
-                    metrics.update({"offer_price_found": px, "spread_suspect": True})
-                    headline += f"; ${px:g}/sh in the filing vs ${close:.2f} (likely the other party's price)"
-                    hard = False
-                elif px and close:
-                    spread = px / close - 1
-                    metrics.update({"offer_price": px, "spread": spread})
-                    headline += f"; ${px:g}/sh vs ${close:.2f} ({pct(spread, 1)} spread)"
-                    quick_fv = px
-                    if sub in ("odd_lot_tender", "third_party_tender", "merger_agreement", "dutch_tender"):
-                        if spread < 0.005:
-                            score *= 0.4   # no spread left (or price is a premium already captured)
-                        elif spread > 0.04:
-                            score = min(1.0, score + 0.2)
-            out.append(Candidate(
-                module="events", key=f"{sub}-{ticker or h.cik}", tickers=[ticker] if ticker else [],
-                name=h.name, cik=int(h.cik) if h.cik else None, subtype=sub,
-                headline=f"{sub.replace('_', ' ')}: {headline}", score=score, metrics=metrics,
-                hard_fv=hard, quick_fv=quick_fv, links=[h.url] if h.url else [],
-                questions=QUESTIONS.get(sub, []),
-                instruments=["stock"] if hard else ["stock", "leaps", "cash_secured_put"]))
+            if tm.status in ("completed", "terminated"):
+                book.signal(bk, sub, ticker, tm.status, h.file_date)
+                decided.add(ticker)
+                continue
+            if not tm.live or ticker in decided or ctx.close(ticker) is None:
+                log.info("events: %s %s skipped (%s)", sub, ticker, tm.status)
+                continue
+            filing = {"form": h.form, "file_date": h.file_date, "adsh": h.adsh, "url": h.url}
+            d = book.upsert(bk, sub=sub, ticker=ticker, cik=int(h.cik) if h.cik else None, name=h.name, tm=tm,
+                            filing=filing, asof=ctx.asof, acq_ticker=acq,
+                            unaffected=_unaffected(ctx, ticker, h.file_date), r=ctx.r)
+            fresh[book.key(sub, ticker)] = d
+            continue
+        # soft events: spin-offs, emergences, activist 13Ds
+        ticker = h.tickers[0] if h.tickers else ctx.ticker_for(h.cik)
+        if sub == "activist_13d":
+            listed = [c for c in (h.all_ciks or []) if ctx.ticker_for(c)]
+            if listed:
+                ticker = ctx.ticker_for(listed[0])
+        close = ctx.close(ticker) if ticker else None
+        if (ticker is None or close is None) and sub != "spinoff":   # spin-cos are often not trading yet
+            continue
+        out.append(Candidate(
+            module="events", key=f"{sub}-{ticker or h.cik}", tickers=[ticker] if ticker else [],
+            name=h.name, cik=int(h.cik) if h.cik else None, subtype=sub,
+            headline=f"{sub.replace('_', ' ')}: {h.form} filed {h.file_date}", score=prior,
+            metrics={"form": h.form, "file_date": h.file_date, "close": close, "filing": h.url},
+            hard_fv=False, links=[h.url] if h.url else [], questions=QUESTIONS.get(sub, []),
+            instruments=["stock", "leaps", "cash_secured_put"]))
+
+    # every open deal in the book (new tonight or carried from earlier nights), priced tonight
+    if use_book:
+        book.reprice(bk, ctx.asof, ctx.close, lambda t, after: _next_open(ctx, t, after), ctx.r)
+        book.save(bk)
+        deals = [d for d in bk.values() if d.get("status") == "open"]
+    else:
+        for d in fresh.values():
+            tm = book.terms_of(d)
+            px = ctx.close(d["ticker"])
+            if px:
+                d["last_close"] = px
+                d["econ"] = {k: v for k, v in dt_terms.economics(
+                    tm, px, ctx.asof, d.get("unaffected"), ctx.close(d["acq_ticker"]) if d.get("acq_ticker") else None,
+                    ctx.r).items() if v is not None}
+        deals = list(fresh.values())
+    for d in deals:
+        tm, econ = book.terms_of(d), d.get("econ", {})
+        if not tm.live or not d.get("last_close"):
+            continue
+        sub = d["sub"]
+        v, px = econ.get("deal_value"), d["last_close"]
+        hard = bool(v) and 0.7 <= v / px <= 2.0 and (tm.kind != "liquidation" or tm.dist_low is not None)
+        metrics = {"close": px, **{k: v_ for k, v_ in econ.items()}, "terms": tm.to_dict(),
+                   "first_seen": d["first_seen"], "filings": d["filings"][-3:], "book_key": book.key(sub, d["ticker"])}
+        if v:
+            metrics["offer_price"] = v
+        if v and not hard:
+            metrics["spread_suspect"] = True        # e.g. an acquirer's 8-K quoting another price
+        new = book.key(sub, d["ticker"]) in fresh
+        last = d["filings"][-1] if d["filings"] else {}
+        head = _deal_headline(d, tm, econ)
+        score = _deal_score(priors.get(sub, 0.55), econ, tm, None) if hard else priors.get(sub, 0.55) * 0.8
+        if not new:
+            score *= 0.9                            # carried deals already had their first look
+        out.append(Candidate(
+            module="events", key=f"{sub}-{d['ticker']}", tickers=[d["ticker"]], name=d["name"],
+            cik=d.get("cik"), subtype=sub,
+            headline=f"{sub.replace('_', ' ')}: {last.get('form', '')} {last.get('file_date', '')}"
+                     + ("" if new else f" (in book since {d['first_seen']})") + (f"; {head}" if head else ""),
+            score=score, metrics=metrics, hard_fv=hard, quick_fv=v if hard else None,
+            links=[f["url"] for f in d["filings"][-3:] if f.get("url")], questions=QUESTIONS.get(sub, []),
+            instruments=["stock"] if hard else ["stock", "leaps", "cash_secured_put"]))
     out.sort(key=lambda c: c.score, reverse=True)
     return out[: int(p.get("top_n", 15))]

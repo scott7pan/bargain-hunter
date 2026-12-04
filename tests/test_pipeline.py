@@ -280,21 +280,94 @@ def test_shortlist_reserves_hard_fv_and_shares_low_edge_slot(monkeypatch):
     assert len(growth) == 4 and growth[0] == "G9"             # cap 4; saturated ties go to the most neglected
 
 
-def test_events_acquirer_price_guard_is_per_filing():
-    """An acquirer's 8-K quoting the target's price is flagged, and the next merger still gets its spread."""
+def _fake_events_ctx(hits, texts, closes):
     import types
+    sec = types.SimpleNamespace(
+        search=lambda q, forms, s, e, max_pages=2: [h for h in hits if h.form.split("/")[0] in forms or h.form in forms]
+        if ("Plan of Merger" in q or "odd lot" in q) else [],
+        filing_documents=lambda cik, adsh: [], filing_text=lambda url, n: texts[url])
+    return types.SimpleNamespace(cfg=types.SimpleNamespace(module=lambda m: {}), asof=dt.date(2026, 12, 3), sec=sec,
+                                 r=0.04, ticker_for=lambda cik: None, close=lambda t: closes.get(t))
+
+
+def test_events_deal_terms_roles_and_completions():
+    """An acquirer's 8-K is re-pointed to the listed target; a completion notice newer than the
+    announcement means no spread; par values are never read as prices."""
     from bargain_hunter.data.sec import Hit
     from bargain_hunter.screens import events
 
-    hits = [Hit("a1", "1", "Buyer Inc", ["BUYR"], "8-K", "2026-12-01", "8-K", "u1"),
-            Hit("a2", "2", "Target Inc", ["TGT"], "8-K", "2026-12-01", "8-K", "u2")]
-    texts = {"u1": "will pay $6.00 per share in cash", "u2": "receive $16.25 in cash per share"}
-    sec = types.SimpleNamespace(
-        search=lambda q, forms, s, e, max_pages=2: hits if "Plan of Merger" in q else [],
-        filing_text=lambda url, n: texts[url])
-    ctx = types.SimpleNamespace(cfg=types.SimpleNamespace(module=lambda m: {}), asof=dt.date(2026, 12, 3), sec=sec,
-                                ticker_for=lambda cik: None, close=lambda t: {"BUYR": 120.0, "TGT": 15.27}[t])
-    out = {c.tickers[0]: c for c in events.run.__wrapped__(ctx)} if hasattr(events.run, "__wrapped__") \
-        else {c.tickers[0]: c for c in events.run(ctx)}
-    assert out["BUYR"].metrics.get("spread_suspect") and not out["BUYR"].hard_fv
-    assert out["TGT"].hard_fv and abs(out["TGT"].metrics["spread"] - (16.25 / 15.27 - 1)) < 1e-9
+    ann = ("Item 1.01 Entry into a Material Definitive Agreement. On November 30, 2026, Buyer Corp. (\"Buyer\" or the "
+           "\"Company\") entered into an Agreement and Plan of Merger with Target Inc. (\"Target\"). Merger Sub, a wholly "
+           "owned subsidiary of the Company, will merge with and into Target, with Target surviving. Each share of Target "
+           "common stock, par value $0.10 per share, will be converted into the right to receive $16.25 in cash. "
+           "Buyer (NYSE: BUYR) to acquire Target (Nasdaq: TGT). The transaction is expected to close in the second "
+           "quarter of 2027.")
+    done = ("Item 2.01 Completion of Acquisition or Disposition of Assets. On December 1, 2026, Other Co. completed the "
+            "previously announced merger. Each share of common stock was converted into the right to receive $9.00 in cash.")
+    old = ("Item 1.01 Entry into a Material Definitive Agreement. Other Co. (the \"Company\") entered into an Agreement and "
+           "Plan of Merger. Merger Sub will merge with and into the Company. Each share of Company common stock will be "
+           "converted into the right to receive $9.00 in cash.")
+    hits = [Hit("a1", "1", "Buyer Corp", ["BUYR"], "8-K", "2026-12-01", "8-K", "u1"),
+            Hit("a2", "2", "Other Co", ["OTH"], "8-K", "2026-12-01", "8-K", "u2"),
+            Hit("a3", "2", "Other Co", ["OTH"], "8-K", "2026-10-01", "8-K", "u3")]
+    ctx = _fake_events_ctx(hits, {"u1": ann, "u2": done, "u3": old}, {"BUYR": 120.0, "TGT": 15.27, "OTH": 8.99})
+    out = {c.tickers[0]: c for c in events.run(ctx)}
+    assert "BUYR" not in out and "OTH" not in out
+    c = out["TGT"]
+    assert c.hard_fv and c.metrics["offer_price"] == 16.25
+    assert c.metrics["spread"] == pytest.approx(16.25 / 15.27 - 1)
+    assert c.metrics["terms"]["expected_close"] == "2027-06-30"
+
+
+def test_deal_terms_parsers():
+    from bargain_hunter.deals import terms as T
+    dutch = ("The Company is offering to purchase shares having an aggregate purchase price of up to $40 million at a price "
+             "not greater than $2.35 nor less than $2.05 per share. Holders of fewer than 100 shares (odd lots) will have "
+             "priority. The Offer will expire at one minute after 11:59 p.m., New York City time, on December 29, 2026, "
+             "unless extended. We will announce the final results of the Offer promptly.")
+    tm = T.parse("dutch_tender", [dutch])
+    assert (tm.price_low, tm.price_high, tm.odd_lot, tm.expires, tm.status) == (2.05, 2.35, True, "2026-12-29", "announced")
+    assert tm.tender_size_usd == 40e6
+    e = T.economics(tm, 1.84, dt.date(2026, 12, 3))
+    assert e["spread"] == pytest.approx(2.05 / 1.84 - 1) and e["days"] == 26 + 5
+    liq = T.parse("liquidation", ["Section 6. If the stockholders approve a plan of complete liquidation or dissolution of "
+                                  "the Company, a Change in Control occurs."])
+    assert liq.status != "announced"
+    liq = T.parse("liquidation", ["At the Special Meeting, the Company's stockholders approved the dissolution of the "
+                                  "Company in accordance with the Plan of Complete Liquidation and Dissolution (the "
+                                  "\"Dissolution Proposal\"). The Company estimates aggregate liquidating distributions of "
+                                  "between $12.50 and $14.00 per share."])
+    assert (liq.status, liq.dist_low, liq.dist_high) == ("announced", 12.5, 14.0)
+    spac = T.parse("merger_agreement", ["Item 1.01. Quasar Acquisition Corp entered into an Agreement and Plan of Merger."],
+                   "Quasar Acquisition Corp")
+    assert spac.status == "spac"
+
+
+def test_deal_book_resolution():
+    from bargain_hunter.deals import book as B
+    from bargain_hunter.deals.terms import Terms
+    bk: dict = {}
+    tm = Terms(kind="merger", role="target", cash=10.0, expected_close="2027-03-31")
+    B.upsert(bk, sub="merger_agreement", ticker="TGT", cik=1, name="Target", tm=tm,
+             filing={"adsh": "x1", "file_date": "2026-12-01"}, asof=dt.date(2026, 12, 1), unaffected=7.0, r=0.04)
+    px = {"TGT": 9.5}
+    B.reprice(bk, dt.date(2026, 12, 2), px.get, lambda t, a: ("2026-12-02", 9.4), 0.04)
+    d = bk["merger-TGT"]
+    assert d["entry"] == 9.4 and d["econ"]["implied_p_complete"] == pytest.approx((9.5 - 7) / 3)
+    B.signal(bk, "merger_agreement", "TGT", "completed", "2027-02-01")
+    B.reprice(bk, dt.date(2027, 2, 1), px.get, lambda t, a: None, 0.04)
+    res = bk["merger-TGT"]["resolved"]
+    assert res["outcome"] == "completed" and res["ret"] == pytest.approx(10 / 9.4 - 1) and res["days"] == 61
+    r = B.realised(bk)
+    assert r["n"] == 1 and r["breaks"] == 0 and r["ann_time_weighted"] == pytest.approx((10 / 9.4 - 1) / 61 * 365)
+
+
+def test_scorecard_deal_lines():
+    from bargain_hunter.pipeline import tracker as tr
+    bk = {"merger-A": {"kind": "merger", "status": "resolved",
+                       "resolved": {"ret": 0.03, "days": 90, "tbill": 0.01, "outcome": "completed"}},
+          "merger-B": {"kind": "merger", "status": "resolved",
+                       "resolved": {"ret": -0.2, "days": 30, "tbill": 0.003, "outcome": "broken"}},
+          "tender-C": {"kind": "tender", "status": "open"}}
+    line = tr.deal_lines(bk)[0]
+    assert "2 resolved, 1 broke, 1 lost money" in line and "1 open" in line

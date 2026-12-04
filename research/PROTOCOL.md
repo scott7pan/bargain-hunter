@@ -27,6 +27,18 @@ Read `config.yaml` (sections `valuation`, `alerts`), `research/RUBRIC.md` and
   spread) — full steps 2–6. For the rest, do a quick triage (10 minutes of reading,
   verdict PASS or WATCH with a 2–3 sentence reason, no valuation run) unless something
   looks exceptional.
+- **Hard-FV deals come from the deal book** (`ledger/deals.json`), which the events screen
+  keeps from the filings and re-prices nightly. The pack's `metrics.terms` hold what the
+  parser read: status, role, cash per share, exchange ratio and acquirer ticker, CVR,
+  Dutch range, odd-lot priority, expiry or expected close. `metrics` hold the spread,
+  annualised return over the stated (or assumed) timing, downside to the pre-deal price
+  and the completion probability the market implies. **Verify every term against the
+  filing before using it** (parsers miss collars, elections, proration, CVR terms and
+  amended prices), check the deal is still live (no completion or termination since),
+  and judge the break risk: regulatory reviews, financing, the vote, the acquirer's own
+  stock, and how far the price would fall on a break. A deal is a BARGAIN only if your
+  completion probability clearly beats the market-implied one, or the annualised spread
+  is well above T-bills for a risk you can name and size.
 - Before anything else on an item, ask: **is the pack's headline a screen artifact**
   (a data or logic error: wrong units, stale NAV, a negative-base growth rate, a
   one-off gain, a ticker mismatch)? If so, verdict PASS with `"screen_artifact": true`
