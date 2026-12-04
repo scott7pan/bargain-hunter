@@ -15,7 +15,7 @@ A live signal means the nightly scan would have listed the stock as a candidate 
 | CVNA-2023 | replayed | $4.41 → $472.73 (107.2x) | 2023-01-03 | post_earnings_drop 2023-02-24 @ $8.01, 59.0x left to peak | insider_buying 2023-01-03 @ $4.63, 102.1x left to peak |
 | ANF | replayed | $15.05 → $192.34 (12.8x) | 2022-09-01 | cheap_cash_generator 2022-09-01 @ $15.44, 12.5x left to peak | simplification_event 2023-03-27 @ $25.20, 7.6x left to peak |
 | BTU | replayed | $0.83 → $26.35 (31.7x) | 2020-11-02 | sharp_drop 2020-11-30 @ $1.35, 19.5x left to peak | simplification_event 2020-11-09 @ $1.08, 24.4x left to peak |
-| DAC | replayed | $3.38 → $85.57 (25.3x) | 2021-03-04 | acceleration 2021-08-03 @ $69.23, 1.2x left to peak | quarterly_inflection 2021-08-03 @ $69.23, 1.2x left to peak |
+| DAC | replayed | $3.38 → $85.57 (25.3x) | 2020-08-14 | cheap_cash_generator 2020-11-17 @ $15.00, 5.7x left to peak | quarterly_inflection 2021-08-03 @ $69.23, 1.2x left to peak |
 | LUMN | replayed | $0.99 → $11.00 (11.1x) | 2024-06-03 | post_earnings_drop 2024-08-05 @ $2.59, 4.2x left to peak | insider_buying 2024-06-03 @ $1.29, 8.5x left to peak |
 | UUUU | replayed | $3.44 → $27.72 (8.1x) | 2025-03-03 | acceleration 2025-03-03 @ $3.80, 7.3x left to peak | insider_buying 2025-03-07 @ $4.07, 6.8x left to peak |
 | APP | replayed | $21.54 → $733.60 (34.1x) | 2023-06-01 | acceleration 2024-02-26 @ $58.99, 12.4x left to peak | simplification_event 2023-06-12 @ $22.38, 32.8x left to peak |
@@ -32,7 +32,7 @@ The same rule applied to every SEC filer that day. Forward returns use current t
 | quarterly_inflection | ACIC | 2023-05-19 | 113 | 25% | 76% | 46% | 29% | 300 |
 | quarterly_inflection | CVNA-2023 | 2023-11-02 | 92 | 9% | 60% | 30% | 33% | 223 |
 | quarterly_inflection | BTU | 2022-02-18 | 35 | -4% | 46% | 54% | -6% | 82 |
-| quarterly_inflection | DAC | 2021-08-03 | 136 | 2% | 51% | 60% | -5% | 466 |
+| quarterly_inflection | DAC | 2021-08-03 | 138 | 1% | 51% | 56% | -4% | 466 |
 
 ## Regression expectations (research/cases/expectations.yaml)
 

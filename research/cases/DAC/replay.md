@@ -5,17 +5,23 @@ Prices: yahoo. Window return 2223%; low $3.38 on 2020-07-20; peak $85.57 on 2021
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| info:13D_filed | info | 2020-10-13 | $8.70 | $8.91 | 875% | 497% | 737% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm |
-| universe:in_universe | live | 2021-03-04 | $39.50 | $39.32 | 115% | 124% | 144% |  |
-| growth:acceleration | live | 2021-08-03 | $69.23 | $68.99 | 21% | 40% | 12% | revenue y/y 25% (accel +26%) |
-| proposed:quarterly_inflection | proposed | 2021-08-03 | $69.23 | $68.99 | 21% | 40% | 12% | Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuin |
+| universe:in_universe | live | 2020-08-14 | $5.51 | $5.60 | 1414% | 604% | 1239% |  |
+| info:13D_filed | info | 2020-10-13 | $8.70 | $8.91 | 852% | 483% | 718% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm |
+| value:cheap_cash_generator | live | 2020-11-17 | $15.00 | $15.50 | 447% | 300% | 373% | cheap cash generator: FCF yield 59%, EV/EBIT 8.2 |
+| forced_selling:sharp_drop | live | 2020-11-24 | $12.26 | $12.19 | 596% | 422% | 505% | -17% on 2020-11-24 |
+| value:turnaround_inflection | live | 2021-01-11 | $30.28 | $31.10 | 173% | 125% | 131% | turnaround inflection: op margin -3% -> 45%, 61% below 5y high |
+| growth:acceleration | live | 2021-08-03 | $69.23 | $68.99 | 22% | 41% | 12% | revenue y/y 25% (accel +26%) |
+| proposed:quarterly_inflection | proposed | 2021-08-03 | $69.23 | $68.99 | 22% | 41% | 12% | Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuin |
 
 ## Episodes
 
+- **universe:in_universe** (264 days): 2020-08-14 to 2021-08-31
 - **info:13D_filed** (3 days): 2020-10-13, 2020-11-10, 2020-11-24
-- **universe:in_universe** (126 days): 2021-03-04 to 2021-08-31
+- **value:cheap_cash_generator** (35 days): 2020-11-17 to 2020-11-23, 2020-12-10 to 2021-02-03
+- **forced_selling:sharp_drop** (3 days): 2020-11-24 to 2020-11-27
+- **value:turnaround_inflection** (21 days): 2021-01-11 to 2021-01-13, 2021-01-22, 2021-02-04 to 2021-03-02
 - **growth:acceleration** (21 days): 2021-08-03 to 2021-08-31
 - **proposed:quarterly_inflection** (21 days): 2021-08-03 to 2021-08-31
 
@@ -23,15 +29,15 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 | Month | Close | Market cap | $ vol 20d | In universe | Below 1y high | On |
 |---|---|---|---|---|---|---|
-| 2020-07 | $3.65 | $0.00 | $401.8k | no | 71% |  |
-| 2020-08 | $3.63 | $0.00 | $262.0k | no | 71% |  |
-| 2020-09 | $4.81 | $0.00 | $942.6k | no | 61% |  |
-| 2020-10 | $7.89 | $0.00 | $908.1k | no | 37% |  |
-| 2020-11 | $8.47 | $0.00 | $1.6M | no | 32% |  |
-| 2020-12 | $12.52 | $0.00 | $4.3M | no | 17% |  |
-| 2021-01 | $21.76 | $0.00 | $10.1M | no | 0% |  |
-| 2021-02 | $28.09 | $0.00 | $19.2M | no | 15% |  |
-| 2021-03 | $40.44 | $0.00 | $20.8M | no | 3% |  |
+| 2020-07 | $3.65 | $90.5M | $401.8k | no | 71% |  |
+| 2020-08 | $3.63 | $90.0M | $262.0k | no | 71% |  |
+| 2020-09 | $4.81 | $119.2M | $942.6k | yes | 61% | universe:in_universe |
+| 2020-10 | $7.89 | $195.6M | $908.1k | yes | 37% | universe:in_universe |
+| 2020-11 | $8.47 | $210.0M | $1.6M | yes | 32% | universe:in_universe |
+| 2020-12 | $12.52 | $310.4M | $4.3M | yes | 17% | universe:in_universe |
+| 2021-01 | $21.76 | $539.4M | $10.1M | yes | 0% | universe:in_universe, value:cheap_cash_generator |
+| 2021-02 | $28.09 | $696.3M | $19.2M | yes | 15% | universe:in_universe, value:cheap_cash_generator |
+| 2021-03 | $40.44 | $1.0B | $20.8M | yes | 3% | universe:in_universe, value:turnaround_inflection |
 | 2021-04 | $50.97 | $1.0B | $29.5M | yes | 7% | universe:in_universe |
 | 2021-05 | $61.62 | $1.3B | $21.0M | yes | 0% | universe:in_universe |
 | 2021-06 | $65.71 | $1.3B | $29.8M | yes | 0% | universe:in_universe |
@@ -40,38 +46,40 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 ## Lookalikes: everything the inflection rule flagged on the same day
 
-On 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 136 with a current price also met the earnings-yield bar (107 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 109 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.
+**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.
+
+On 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 138 with a current price also met the earnings-yield bar (102 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 109 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.
 
 | Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
 |---|---|---|---|---|---|---|---|
-| All flagged | 136 | 7% | 64% | 56% | 2% | 51% | 60% |
-| In universe | 107 | 6% | 64% | 55% | 3% | 52% | 59% |
-| SPY | | 3% | | | -5% | | |
+| All flagged | 138 | 6% | 62% | 53% | 1% | 51% | 56% |
+| In universe | 102 | 7% | 65% | 54% | 2% | 55% | 58% |
+| SPY | | 4% | | | -4% | | |
 
 Top flagged by earnings yield:
 
 | Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |
 |---|---|---|---|---|---|---|
 | SNDA | Sonida Senior Living, Inc. | $54.3M | 362% | 21% | -30% | no |
-| GTX | Garrett Motion Inc. | $469.1M | 349% | 0% | -6% | yes |
-| SMHI | SEACOR Marine Holdings Inc. | $95.1M | 205% | 8% | 67% | no |
+| GTX | Garrett Motion Inc. | $469.1M | 349% | 2% | -4% | yes |
+| SMHI | SEACOR Marine Holdings Inc. | $95.1M | 205% | 10% | 70% | no |
+| PWCM | LM FUNDING AMERICA, INC. | $23.7M | 190% | -17% | -73% | no |
+| SRXH | Better Choice Company Inc. | $63.3M | 157% | -45% | -45% | no |
+| GPUS | BITNILE HOLDINGS, INC. | $107.0M | 154% | -58% | -87% | yes |
+| GTBP | GT BIOPHARMA, INC | $12.1M | 145% | -71% | -74% | no |
 | ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 7% | no |
-| UHAL | AMERCO | $1.2B | 119% | 3% | -10% | yes |
-| BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 70% | 83% | yes |
-| DAC | DANAOS CORPORATION | $1.4B | 105% | 40% | 12% | yes |
-| GTIM | Good Times Restaurants Inc. | $53.9M | 101% | 6% | -17% | no |
-| HHS | HARTE HANKS INC | $42.3M | 100% | 6% | 89% | no |
-| USO | United States Oil Fund, LP | $3.0B | 87% | 28% | 51% | yes |
-| UNL | United States 12 Month Natural Gas Fund, | $11.2M | 78% | 36% | 116% | no |
-| NVDA | NVIDIA CORP | $12.3B | 77% | 24% | -5% | yes |
-| RYZ | RYERSON HOLDING CORPORATION | $605.6M | 75% | 35% | 72% | yes |
-| IRWD | IRONWOOD PHARMACEUTICALS, INC. | $2.1B | 74% | -14% | -14% | yes |
-| CMG | CHIPOTLE MEXICAN GRILL, INC. | $1.1B | 71% | -20% | -16% | yes |
-| MLI | MUELLER INDUSTRIES, INC. | $614.0M | 71% | 28% | 58% | yes |
-| OCC | OPTICAL CABLE CORP | $30.5M | 70% | 23% | -5% | no |
-| GPOR | Gulfport Energy Corp | $1.5B | 69% | -3% | 25% | yes |
-| DBE | INVESCO DB ENERGY FUND | $109.2M | 60% | 25% | 57% | yes |
-| GNW | GENWORTH FINANCIAL, INC. | $1.7B | 57% | 15% | 25% | yes |
+| BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 53% | 65% | yes |
+| DAC | DANAOS CORPORATION | $1.4B | 105% | 41% | 12% | yes |
+| UNG | United States Natural Gas Fund, LP | $291.9M | 104% | 19% | 98% | yes |
+| GTIM | Good Times Restaurants Inc. | $53.9M | 101% | 7% | -16% | no |
+| HHS | HARTE HANKS INC | $42.3M | 100% | 9% | 93% | no |
+| USO | United States Oil Fund, LP | $3.0B | 87% | 32% | 55% | yes |
+| YHGJ | YUNHONG CTI LTD. | $13.0M | 87% | -55% | -62% | no |
+| PRHI | Conifer Holdings, Inc. | $26.0M | 86% | -13% | -44% | no |
+| NIXX | RECRUITER.COM GROUP, INC. | $17.1M | 82% | -52% | -68% | no |
+| UNL | United States 12 Month Natural Gas Fund, | $11.2M | 78% | 33% | 113% | no |
+| RNAZ | TRANSCODE THERAPEUTICS, INC. | $14.7M | 75% | -21% | -59% | no |
+| RYZ | RYERSON HOLDING CORPORATION | $605.6M | 75% | 39% | 76% | yes |
 
 Filers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):
 
