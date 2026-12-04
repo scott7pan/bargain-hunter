@@ -1,14 +1,14 @@
 # Replay: FEDNAT HOLDING COMPANY (FNHC), 2022-01-03 to 2022-12-30
 
-No price history was available (Yahoo, Massive and Tiingo), so only filing-based signals are shown.
 
+Prices: tiingo (FNHCQ). Window return -100%; low $0.00 on 2022-12-14; peak $1.52 on 2022-01-04.
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
 | Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| proposed:simplification_event | proposed | 2022-03-03 |  |  | n/a | n/a | n/a | 8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm |
-| info:13D_filed | info | 2022-04-06 |  |  | n/a | n/a | n/a | SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm |
+| proposed:simplification_event | proposed | 2022-03-03 | $1.06 | $1.18 | -100% | -72% | -100% | 8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm |
+| info:13D_filed | info | 2022-04-06 | $1.21 | $1.21 | -100% | -83% | -100% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm |
 
 ## Episodes
 
@@ -19,6 +19,18 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 | Month | Close | Market cap | $ vol 20d | In universe | Below 1y high | On |
 |---|---|---|---|---|---|---|
+| 2022-01 | $1.51 | $26.3M | $185.8k | no | 83% |  |
+| 2022-02 | $1.44 | $25.1M | $103.5k | no | 83% |  |
+| 2022-03 | $1.18 | $20.6M | $66.4k | no | 83% |  |
+| 2022-04 | $1.33 | $23.2M | $49.9k | no | 75% |  |
+| 2022-05 | $0.43 | $7.5M | $71.2k | no | 92% |  |
+| 2022-06 | $0.42 | $7.4M | $58.6k | no | 91% |  |
+| 2022-07 | $0.36 | $6.3M | $72.6k | no | 91% |  |
+| 2022-08 | $0.35 | $6.1M | $42.4k | no | 89% |  |
+| 2022-09 | $0.30 | $5.2M | $48.0k | no | 89% |  |
+| 2022-10 | $0.47 | $8.2M | $29.7k | no | 83% |  |
+| 2022-11 | $0.31 | $5.5M | $1.8M | no | 89% |  |
+| 2022-12 | $0.01 | $192.7k | $1.2k | no | 99% |  |
 
 ## Not replayable
 

@@ -7,10 +7,16 @@
       "2022-01-03",
       "2022-12-30"
     ],
-    "price_source": "none",
-    "window_return": null,
-    "window_low": null,
-    "window_peak": null,
+    "price_source": "tiingo (FNHCQ)",
+    "window_return": -0.99894,
+    "window_low": [
+      "2022-12-14",
+      0.0002
+    ],
+    "window_peak": [
+      "2022-01-04",
+      1.52
+    ],
     "signals": {
       "proposed:simplification_event": {
         "kind": "proposed",
@@ -42,13 +48,13 @@
             "2022-12-12"
           ]
         ],
-        "close_at_first": null,
-        "next_open": null,
-        "return_to_window_end": null,
+        "close_at_first": 1.06,
+        "next_open": 1.18,
+        "return_to_window_end": -0.998491,
         "forward": {
-          "3m": null,
-          "6m": null,
-          "12m": null
+          "3m": -0.603774,
+          "6m": -0.717925,
+          "12m": -0.998585
         },
         "note": "8-K https://www.sec.gov/Archives/edgar/data/1069996/000106999622000006/fnhcq4-2021pressrelease.htm"
       },
@@ -66,13 +72,13 @@
             "2022-05-25"
           ]
         ],
-        "close_at_first": null,
-        "next_open": null,
-        "return_to_window_end": null,
+        "close_at_first": 1.21,
+        "next_open": 1.21,
+        "return_to_window_end": -0.998678,
         "forward": {
-          "3m": null,
-          "6m": null,
-          "12m": null
+          "3m": -0.698347,
+          "6m": -0.833719,
+          "12m": -0.999256
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1069996/000149315222009223/formsc13da.htm"
       }
@@ -129,7 +135,116 @@
       }
     }
   },
-  "monthly": [],
+  "monthly": [
+    {
+      "date": "2022-01-03",
+      "close": 1.51,
+      "market_cap": 26344864.3,
+      "dollar_vol_20d": 185814.97,
+      "in_universe": false,
+      "drawdown_1y": 0.825635,
+      "on": []
+    },
+    {
+      "date": "2022-02-01",
+      "close": 1.44,
+      "market_cap": 25123579.2,
+      "dollar_vol_20d": 103527.93,
+      "in_universe": false,
+      "drawdown_1y": 0.833718,
+      "on": []
+    },
+    {
+      "date": "2022-03-01",
+      "close": 1.18,
+      "market_cap": 20587377.4,
+      "dollar_vol_20d": 66422.92,
+      "in_universe": false,
+      "drawdown_1y": 0.83427,
+      "on": []
+    },
+    {
+      "date": "2022-04-01",
+      "close": 1.33,
+      "market_cap": 23204416.9,
+      "dollar_vol_20d": 49934.5813,
+      "in_universe": false,
+      "drawdown_1y": 0.746183,
+      "on": []
+    },
+    {
+      "date": "2022-05-02",
+      "close": 0.428,
+      "market_cap": 7498233.436,
+      "dollar_vol_20d": 71168.425,
+      "in_universe": false,
+      "drawdown_1y": 0.917215,
+      "on": []
+    },
+    {
+      "date": "2022-06-01",
+      "close": 0.4241,
+      "market_cap": 7429908.4117,
+      "dollar_vol_20d": 58638.6909,
+      "in_universe": false,
+      "drawdown_1y": 0.910527,
+      "on": []
+    },
+    {
+      "date": "2022-07-01",
+      "close": 0.36,
+      "market_cap": 6306925.32,
+      "dollar_vol_20d": 72576.632,
+      "in_universe": false,
+      "drawdown_1y": 0.910448,
+      "on": []
+    },
+    {
+      "date": "2022-08-01",
+      "close": 0.3501,
+      "market_cap": 6133484.8737,
+      "dollar_vol_20d": 42359.025,
+      "in_universe": false,
+      "drawdown_1y": 0.888857,
+      "on": []
+    },
+    {
+      "date": "2022-09-01",
+      "close": 0.299,
+      "market_cap": 5238251.863,
+      "dollar_vol_20d": 47998.9508,
+      "in_universe": false,
+      "drawdown_1y": 0.893594,
+      "on": []
+    },
+    {
+      "date": "2022-10-03",
+      "close": 0.47,
+      "market_cap": 8234041.39,
+      "dollar_vol_20d": 29719.545439,
+      "in_universe": false,
+      "drawdown_1y": 0.83274,
+      "on": []
+    },
+    {
+      "date": "2022-11-01",
+      "close": 0.312,
+      "market_cap": 5466001.944,
+      "dollar_vol_20d": 1781938.28915,
+      "in_universe": false,
+      "drawdown_1y": 0.888968,
+      "on": []
+    },
+    {
+      "date": "2022-12-01",
+      "close": 0.011,
+      "market_cap": 192711.607,
+      "dollar_vol_20d": 1244.7525,
+      "in_universe": false,
+      "drawdown_1y": 0.993373,
+      "on": []
+    }
+  ],
   "earnings_dates": [
     "2021-02-12",
     "2021-03-02",
@@ -408,7 +523,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1028xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -416,7 +531,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1028xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
