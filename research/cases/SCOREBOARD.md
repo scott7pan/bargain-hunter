@@ -11,7 +11,7 @@ A live signal means the nightly scan would have listed the stock as a candidate 
 | ACIC | replayed | $0.30 → $13.95 (46.5x) | 2023-03-03 | acceleration 2023-08-21 @ $7.60, 1.8x left to peak | insider_buying 2022-07-01 @ $1.46, 9.6x left to peak |
 | FNHC | replayed | $0.01 → $1.52 (152.0x) | never | none | simplification_event 2022-03-03 @ $1.06, 1.4x left to peak |
 | SNDK | replayed | $29.62 → $1096.51 (37.0x) | 2025-03-07 | spinoff_aftermath 2025-02-24 @ $48.60, 22.6x left to peak | simplification_event 2025-02-24 @ $48.60, 22.6x left to peak |
-| CVNA-2020 | replayed | $5.87 → $74.02 (12.6x) | never | none | insider_buying 2020-04-03 @ $9.18, 8.1x left to peak |
+| CVNA-2020 | replayed | $29.35 → $370.10 (12.6x) | never | none | insider_buying 2020-04-03 @ $45.91, 8.1x left to peak |
 | CVNA-2023 | replayed | $4.41 → $472.73 (107.2x) | 2023-01-03 | post_earnings_drop 2023-02-24 @ $8.01, 59.0x left to peak | insider_buying 2023-01-03 @ $4.63, 102.1x left to peak |
 | ANF | replayed | $15.05 → $192.34 (12.8x) | 2022-09-01 | cheap_cash_generator 2022-09-01 @ $15.44, 12.5x left to peak | simplification_event 2023-03-27 @ $25.20, 7.6x left to peak |
 | BTU | replayed | $0.83 → $26.35 (31.7x) | 2020-11-02 | sharp_drop 2020-11-30 @ $1.35, 19.5x left to peak | simplification_event 2020-11-09 @ $1.08, 24.4x left to peak |

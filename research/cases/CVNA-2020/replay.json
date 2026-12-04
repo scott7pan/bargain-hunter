@@ -11,11 +11,11 @@
     "window_return": 2.983244,
     "window_low": [
       "2020-03-20",
-      5.87
+      29.349999
     ],
     "window_peak": [
       "2021-08-10",
-      74.019997
+      370.099983
     ],
     "signals": {
       "proposed:insider_buying": {
@@ -28,13 +28,13 @@
             "2020-04-06"
           ]
         ],
-        "close_at_first": 9.182,
-        "next_open": 10.198,
-        "return_to_window_end": 6.14572,
+        "close_at_first": 45.910001,
+        "next_open": 50.99,
+        "return_to_window_end": 5.433811,
         "forward": {
-          "3m": 1.928338,
-          "6m": 3.850795,
-          "12m": 5.046613
+          "3m": 1.636595,
+          "6m": 3.367523,
+          "12m": 4.444205
         },
         "note": "GARCIA ERNEST C. II: $25.0M; CVAN Holdings LLC: $18.0M"
       },
@@ -104,13 +104,13 @@
             "2021-08-26"
           ]
         ],
-        "close_at_first": 9.182,
-        "next_open": 10.198,
-        "return_to_window_end": 6.14572,
+        "close_at_first": 45.910001,
+        "next_open": 50.99,
+        "return_to_window_end": 5.433811,
         "forward": {
-          "3m": 1.928338,
-          "6m": 3.850795,
-          "12m": 5.046613
+          "3m": 1.636595,
+          "6m": 3.367523,
+          "12m": 4.444205
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312520098311/d912834dsc13da.htm"
       },
@@ -144,13 +144,13 @@
             "2021-08-16"
           ]
         ],
-        "close_at_first": 18.23,
-        "next_open": 17.191999,
-        "return_to_window_end": 2.599122,
+        "close_at_first": 91.149998,
+        "next_open": 85.959997,
+        "return_to_window_end": 2.816426,
         "forward": {
-          "3m": 0.910258,
-          "6m": 1.095447,
-          "12m": 1.890291
+          "3m": 1.025593,
+          "6m": 1.221964,
+          "12m": 2.064798
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082020000139/exhibit104receivablest.htm"
       }
@@ -241,7 +241,7 @@
   "monthly": [
     {
       "date": "2020-03-02",
-      "close": 16.472,
+      "close": 82.36,
       "market_cap": null,
       "dollar_vol_20d": 177351274.180889,
       "in_universe": false,
@@ -250,7 +250,7 @@
     },
     {
       "date": "2020-04-01",
-      "close": 10.112,
+      "close": 50.56,
       "market_cap": null,
       "dollar_vol_20d": 237081701.10631,
       "in_universe": false,
@@ -259,7 +259,7 @@
     },
     {
       "date": "2020-05-01",
-      "close": 15.2,
+      "close": 76.0,
       "market_cap": null,
       "dollar_vol_20d": 233962988.369465,
       "in_universe": false,
@@ -268,7 +268,7 @@
     },
     {
       "date": "2020-06-01",
-      "close": 18.37,
+      "close": 91.85,
       "market_cap": null,
       "dollar_vol_20d": 201609161.711693,
       "in_universe": false,
@@ -277,7 +277,7 @@
     },
     {
       "date": "2020-07-01",
-      "close": 25.076,
+      "close": 125.38,
       "market_cap": null,
       "dollar_vol_20d": 205424748.510361,
       "in_universe": false,
@@ -286,7 +286,7 @@
     },
     {
       "date": "2020-08-03",
-      "close": 31.898,
+      "close": 159.49,
       "market_cap": null,
       "dollar_vol_20d": 168802576.963425,
       "in_universe": false,
@@ -295,7 +295,7 @@
     },
     {
       "date": "2020-09-01",
-      "close": 45.438,
+      "close": 227.19,
       "market_cap": null,
       "dollar_vol_20d": 230728903.816223,
       "in_universe": false,
@@ -304,7 +304,7 @@
     },
     {
       "date": "2020-10-01",
-      "close": 47.62,
+      "close": 238.1,
       "market_cap": null,
       "dollar_vol_20d": 327159543.009758,
       "in_universe": false,
@@ -313,7 +313,7 @@
     },
     {
       "date": "2020-11-02",
-      "close": 37.002,
+      "close": 185.01,
       "market_cap": null,
       "dollar_vol_20d": 293572320.724487,
       "in_universe": false,
@@ -322,7 +322,7 @@
     },
     {
       "date": "2020-12-01",
-      "close": 50.226,
+      "close": 251.13,
       "market_cap": null,
       "dollar_vol_20d": 338360115.643501,
       "in_universe": false,
@@ -331,7 +331,7 @@
     },
     {
       "date": "2021-01-04",
-      "close": 47.254,
+      "close": 236.27,
       "market_cap": null,
       "dollar_vol_20d": 365634284.706116,
       "in_universe": false,
@@ -340,7 +340,7 @@
     },
     {
       "date": "2021-02-01",
-      "close": 52.848,
+      "close": 264.24,
       "market_cap": null,
       "dollar_vol_20d": 420726776.488304,
       "in_universe": false,
@@ -349,7 +349,7 @@
     },
     {
       "date": "2021-03-01",
-      "close": 62.384,
+      "close": 311.92,
       "market_cap": null,
       "dollar_vol_20d": 311193550.041199,
       "in_universe": false,
@@ -358,7 +358,7 @@
     },
     {
       "date": "2021-04-01",
-      "close": 53.064,
+      "close": 265.32,
       "market_cap": null,
       "dollar_vol_20d": 338026320.37735,
       "in_universe": false,
@@ -367,7 +367,7 @@
     },
     {
       "date": "2021-05-03",
-      "close": 58.0,
+      "close": 290.0,
       "market_cap": null,
       "dollar_vol_20d": 256331879.338264,
       "in_universe": false,
@@ -376,7 +376,7 @@
     },
     {
       "date": "2021-06-01",
-      "close": 54.628,
+      "close": 273.14,
       "market_cap": null,
       "dollar_vol_20d": 486945520.112991,
       "in_universe": false,
@@ -385,7 +385,7 @@
     },
     {
       "date": "2021-07-01",
-      "close": 61.602,
+      "close": 308.01,
       "market_cap": null,
       "dollar_vol_20d": 391552056.400299,
       "in_universe": false,
@@ -394,7 +394,7 @@
     },
     {
       "date": "2021-08-02",
-      "close": 66.79,
+      "close": 333.95,
       "market_cap": null,
       "dollar_vol_20d": 373575244.262695,
       "in_universe": false,
