@@ -1,0 +1,7 @@
+# Regression expectations: once a rule is accepted, each case it should catch gets a line here.
+# The case-replays workflow checks them after every replay; results are in SCOREBOARD.md.
+#
+# - case: ACIC
+#   signal: proposed:quarterly_inflection    # becomes e.g. value:quarterly_inflection once built
+#   by: 2023-05-16                           # must first fire on or before this day
+[]

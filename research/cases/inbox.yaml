@@ -1,0 +1,96 @@
+# Case-study inbox. Add one entry per situation you want examined; push (or edit on GitHub)
+# and the case-replays workflow replays it within the hour. The weekend case worker then writes
+# research/cases/<id>/case.md and updates FIXES.md.
+#
+#   id:     folder name under research/cases/ (defaults to the ticker)
+#   ticker: current ticker, or the last one it traded under
+#   cik:    only needed for delisted names or when the ticker was reused by another company
+#   start / end: the window to examine (YYYY-MM-DD); start a few months before the move
+#   note:   optional, why it interests you
+#
+# Losers are as useful as winners: a lookalike that went to zero tells us how noisy a rule is.
+
+- id: ACIC
+  ticker: ACIC
+  start: 2022-07-01
+  end: 2024-02-29
+  note: Founder-led Florida insurer; bad subsidiary into receivership; ~30x from Nov 2022
+
+- id: FNHC
+  ticker: FNHC
+  cik: 1069996
+  start: 2022-01-03
+  end: 2022-12-30
+  note: Control for ACIC - FedNat, same storms and state, Chapter 11 in Dec 2022 (delisted; prices may be missing)
+
+- id: SNDK
+  ticker: SNDK
+  start: 2025-02-24
+  end: 2026-04-30
+  note: Post-spinoff orphan from WDC + NAND cycle (scout case 1)
+
+- id: CVNA-2020
+  ticker: CVNA
+  start: 2020-03-02
+  end: 2021-08-31
+  note: Scout case 2a
+
+- id: CVNA-2023
+  ticker: CVNA
+  start: 2023-01-03
+  end: 2025-12-31
+  note: Survival, debt exchange, turnaround (scout case 2b)
+
+- id: ANF
+  ticker: ANF
+  start: 2022-09-01
+  end: 2024-06-28
+  note: Operator-led brand turnaround (scout case 3)
+
+- id: BTU
+  ticker: BTU
+  start: 2020-11-02
+  end: 2022-03-31
+  note: Post-bankruptcy coal producer + commodity spike (scout case 4)
+
+- id: DAC
+  ticker: DAC
+  start: 2020-07-01
+  end: 2021-08-31
+  note: Foreign filer (20-F, IFRS) - fundamentals and Form 4s will be missing; prices only (scout case 5)
+
+- id: LUMN
+  ticker: LUMN
+  start: 2024-06-03
+  end: 2025-10-31
+  note: Debt restructuring + AI fiber contracts (scout case 7)
+
+- id: UUUU
+  ticker: UUUU
+  start: 2025-03-03
+  end: 2026-01-30
+  note: Critical-minerals catalyst (scout case 8)
+
+- id: APP
+  ticker: APP
+  start: 2023-06-01
+  end: 2025-12-31
+  note: Product breakthrough + earnings cascade (scout case 9)
+
+- id: CELH
+  ticker: CELH
+  start: 2020-03-02
+  end: 2024-03-28
+  note: PepsiCo distribution deal + beat streak (scout case 10)
+
+- id: MAMA
+  ticker: MAMA
+  start: 2022-11-01
+  end: 2026-02-27
+  note: Operator-CEO microcap turnaround (scout case 11)
+
+- id: INTC
+  ticker: INTC
+  start: 2025-07-01
+  end: 2026-05-29
+  note: Mega-cap turnaround with strategic capital (scout case 12)

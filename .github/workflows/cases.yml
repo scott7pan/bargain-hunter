@@ -1,0 +1,64 @@
+name: case-replays
+
+# Point-in-time replays of the situations in research/cases/inbox.yaml.
+# New inbox entries are replayed on push; a change to the replay code or config re-runs every case
+# so the scoreboard stays comparable.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "research/cases/inbox.yaml"
+      - "research/cases/expectations.yaml"
+      - "bargain_hunter/replay/**"
+      - "config.yaml"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma list of case ids (blank = all pending)"
+        default: ""
+      force:
+        description: "Re-run cases that already have a replay"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: { group: cases, cancel-in-progress: false }
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+      TIINGO_API_KEY: ${{ secrets.TIINGO_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+
+      - name: Replay
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="$ARGS --only ${{ github.event.inputs.only }}"; fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ "${{ github.event_name }}" = "push" ] && \
+             git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" 2>/dev/null \
+               | grep -qE '^(bargain_hunter/replay/|config.yaml)'; then
+            ARGS="$ARGS --force"
+          fi
+          python -m bargain_hunter cases $ARGS
+
+      - name: Commit replays
+        if: always()
+        run: |
+          git config user.name "bargain-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add research/cases
+          git diff --cached --quiet && exit 0
+          git commit -qm "case replays: $(date -u +%FT%H%M)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

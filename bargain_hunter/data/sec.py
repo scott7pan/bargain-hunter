@@ -148,6 +148,17 @@ class SEC:
             out = block if out is None else out.merge(block, on="cik", how="outer")
         if out is None:
             return pd.DataFrame()
+        # Shares: many filers tag the count only on the cover page (dei), not the balance sheet.
+        dei = pd.concat([f for p in qs for f in [self.frame("EntityCommonStockSharesOutstanding", p, "shares",
+                                                             taxonomy="dei")] if not f.empty] or [pd.DataFrame()])
+        if not dei.empty:
+            dei = dei.sort_values(["cik", "end"], ascending=[True, False]).drop_duplicates("cik")
+            if "shares" not in out:
+                out["shares"] = float("nan")
+            fill = out["cik"].map(dei.set_index("cik")["val"])
+            missing = out["shares"].isna()
+            out.loc[missing, "shares"] = fill[missing]
+            log.info("shares: %d filled from cover-page counts", int((missing & fill.notna()).sum()))
         # Derived balance-sheet items.
         if "liabilities" in out and "liab_and_equity" in out and "equity" in out:
             out["liabilities"] = out["liabilities"].fillna(out["liab_and_equity"] - out["equity"])
@@ -207,6 +218,27 @@ class SEC:
         df = pd.DataFrame(rec)
         df["url"] = [self.filing_url(cik, a, p) for a, p in zip(df["accessionNumber"], df["primaryDocument"])]
         return df
+
+    def all_filings(self, cik: int, since: dt.date | None = None) -> pd.DataFrame:
+        """Recent filings plus the older pages EDGAR splits off, back to `since`."""
+        sub = self.submissions(cik)
+        frames = []
+        rec = (sub.get("filings") or {}).get("recent") or {}
+        if rec:
+            frames.append(pd.DataFrame(rec))
+        for f in (sub.get("filings") or {}).get("files") or []:
+            if since and f.get("filingTo", "9999") < since.isoformat():
+                continue
+            j = self.http.get_json(f"https://data.sec.gov/submissions/{f['name']}", ttl=30 * DAY) or {}
+            if j:
+                frames.append(pd.DataFrame(j))
+        if not frames:
+            return pd.DataFrame()
+        df = pd.concat(frames, ignore_index=True).drop_duplicates("accessionNumber")
+        if since is not None:
+            df = df[df["filingDate"] >= since.isoformat()]
+        df["url"] = [self.filing_url(cik, a, p) for a, p in zip(df["accessionNumber"], df["primaryDocument"])]
+        return df.sort_values("filingDate").reset_index(drop=True)
 
     def earnings_dates(self, cik: int) -> list[dt.date]:
         """Dates of 8-K Item 2.02 (results of operations) filings = earnings releases."""
@@ -274,13 +306,15 @@ class SEC:
 
     # --- full-text search --------------------------------------------------------
     def search(self, query: str, forms: list[str] | None, start: dt.date, end: dt.date,
-               max_pages: int = 3) -> list[Hit]:
+               max_pages: int = 3, cik_filter: list[int] | None = None) -> list[Hit]:
         hits: list[Hit] = []
         for page in range(max_pages):
             params = {"q": query, "dateRange": "custom", "startdt": start.isoformat(),
                       "enddt": end.isoformat(), "from": page * 100}
             if forms:
                 params["forms"] = ",".join(forms)
+            if cik_filter:
+                params["ciks"] = ",".join(f"{int(c):010d}" for c in cik_filter)
             try:
                 j = self.http.get_json("https://efts.sec.gov/LATEST/search-index", params, ttl=6 * 3600)
             except HttpError as e:

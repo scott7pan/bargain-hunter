@@ -9,6 +9,7 @@
   python -m bargain_hunter smoke                                       probe all data sources
   python -m bargain_hunter status [--date YYYY-MM-DD]                  scan/research state as JSON
   python -m bargain_hunter replay TICKER --start D --end D [--out DIR] point-in-time case replay
+  python -m bargain_hunter cases [--list] [--force] [--only ID,ID]     replay pending case-inbox entries
 """
 from __future__ import annotations
 
@@ -54,6 +55,11 @@ def main(argv: list[str] | None = None) -> int:
     rp.add_argument("--out")
     rp.add_argument("--cik", type=int)
     rp.add_argument("--no-lookalikes", action="store_true")
+    cs = sub.add_parser("cases")
+    cs.add_argument("--list", action="store_true")
+    cs.add_argument("--force", action="store_true")
+    cs.add_argument("--only")
+    cs.add_argument("--scoreboard", action="store_true", help="only rebuild SCOREBOARD.md")
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -113,6 +119,16 @@ def main(argv: list[str] | None = None) -> int:
         res = run_case(args.ticker, dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end),
                        out=args.out, cik=args.cik, lookalikes=not args.no_lookalikes)
         print(json.dumps(res["summary"], indent=2))
+        return 0
+    if args.cmd == "cases":
+        from .replay import cases
+        if args.list:
+            print(json.dumps(cases.listing(), indent=2))
+        elif args.scoreboard:
+            print(cases.write_scoreboard())
+        else:
+            print(json.dumps(cases.run_pending(args.force, args.only.upper().split(",") if args.only else None,
+                                               cfg), indent=2))
         return 0
     if args.cmd == "smoke":
         from .pipeline.smoke import run as smoke

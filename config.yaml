@@ -125,3 +125,23 @@ alerts:
 tracking:
   horizons_days: [21, 63, 126, 252]
   benchmark: SPY
+
+# --- case-study replays (python -m bargain_hunter replay; research/cases/) ---------------------
+# Proposed rules are evaluated in replays only. They join the nightly scan once accepted in
+# research/cases/FIXES.md.
+replay:
+  proposed:
+    quarterly_inflection:
+      min_earnings_yield: 0.15     # latest quarter x4 / market cap (a P/E of 6.7 or lower)
+      min_growth_multiple: 2.0     # profit at least doubled y/y (or turned from a loss)
+      fresh_days: 120              # the quarter must have been filed within this many days
+    earnings_reversal:
+      min_jump: 0.15               # two-session move around an earnings release
+      min_drawdown: 0.5            # ... while at least this far below the high of the window
+      drawdown_window_days: 1260   # 5 years of trading days (a 1-year window misses recoveries under way)
+    insider_buying:
+      window_days: 90
+      min_insiders: 2              # distinct buyers in the window, or
+      min_single_usd: 100000       # one buyer spending at least this much
+      min_drawdown: 0.5
+      drawdown_window_days: 1260
