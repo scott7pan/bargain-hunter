@@ -13,6 +13,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | proposed:earnings_reversal | proposed | 2023-03-03 | $2.62 | $2.60 | 436% | 198% | 298% | 45% around the 2023-03-02 release, from 91% below the high |
 | proposed:quarterly_inflection | proposed | 2023-05-19 | $5.73 | $5.82 | 140% | 40% | 131% | Q ending 2023-03-31: $260.9M vs $-33.2M a year earlier (NetIncomeLoss); annualised P/E 0.2 - net income: the filing has no standard continui |
 | growth:acceleration | live | 2023-08-21 | $7.60 | $7.63 | 83% | 74% | 47% | revenue y/y 55% (accel +79%) |
+| events:litigation | live | 2023-09-27 | $8.94 | $8.77 | 59% | 22% | 30% | 8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152123000133/exhibit11acic-equitydist.htm |
 | forced_selling:sharp_drop | live | 2023-09-28 | $7.38 | $7.35 | 90% | 41% | 53% | -17% on 2023-09-28 |
 
 ## Episodes
@@ -23,6 +24,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **proposed:earnings_reversal** (3 days): 2023-03-03, 2023-05-16, 2023-11-14
 - **proposed:quarterly_inflection** (123 days): 2023-05-19 to 2023-11-13
 - **growth:acceleration** (133 days): 2023-08-21 to 2024-02-29
+- **events:litigation** (1 days): 2023-09-27
 - **forced_selling:sharp_drop** (3 days): 2023-09-28 to 2023-10-02
 
 ## Monthly state
