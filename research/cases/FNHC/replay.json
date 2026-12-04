@@ -506,6 +506,14 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1032xq321.htm"
+    },
+    {
+      "signal": "proposed:simplification_event",
+      "kind": "proposed",
+      "date": "2021-11-09",
+      "form": "10-Q",
+      "query": "\"receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit106xq321.htm"
     },
     {
@@ -515,14 +523,6 @@
       "form": "10-Q",
       "query": "\"receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit109xq321.htm"
-    },
-    {
-      "signal": "proposed:simplification_event",
-      "kind": "proposed",
-      "date": "2021-11-09",
-      "form": "10-Q",
-      "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1032xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
