@@ -1,0 +1,75 @@
+{
+  "spot": 76.1,
+  "asof": "2026-12-04",
+  "risk_free": 0.04,
+  "distribution": {
+    "expected_value": 110.5,
+    "upside_pct": 0.452037,
+    "prob_below_spot": 0.3,
+    "asymmetry": 5.757953,
+    "worst_case_pct": -0.316689
+  },
+  "n_evaluated": 1,
+  "top": [
+    {
+      "structure": "long_stock",
+      "note": "buy shares",
+      "tags": [],
+      "eval_years": 2.5,
+      "entry_cost": 76.1,
+      "capital_at_risk": 84.1035,
+      "expected_pnl": 26.3944,
+      "expected_return": 0.3138,
+      "annualized_return": 0.1154,
+      "prob_profit": 0.6405,
+      "prob_loss": 0.3595,
+      "cvar5_return": -0.6212,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "kelly_fraction": 0.663,
+      "legs": [
+        {
+          "kind": "stock",
+          "qty": 1,
+          "price": 76.1,
+          "strike": null,
+          "T": null,
+          "iv": null,
+          "expiry": null
+        }
+      ],
+      "score": 0.5052
+    }
+  ],
+  "best_by_type": {
+    "long_stock": {
+      "structure": "long_stock",
+      "note": "buy shares",
+      "tags": [],
+      "eval_years": 2.5,
+      "entry_cost": 76.1,
+      "capital_at_risk": 84.1035,
+      "expected_pnl": 26.3944,
+      "expected_return": 0.3138,
+      "annualized_return": 0.1154,
+      "prob_profit": 0.6405,
+      "prob_loss": 0.3595,
+      "cvar5_return": -0.6212,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "kelly_fraction": 0.663,
+      "legs": [
+        {
+          "kind": "stock",
+          "qty": 1,
+          "price": 76.1,
+          "strike": null,
+          "T": null,
+          "iv": null,
+          "expiry": null
+        }
+      ],
+      "score": 0.5052
+    }
+  }
+}

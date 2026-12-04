@@ -1,0 +1,5 @@
+{"spot": 76.1, "horizon_months": 30, "market_vol": 0.75, "div_yield": 0.0,
+ "scenarios": [
+  {"name": "bear: AI capex digestion, Axiom ramp slips, FY29 adj EPS 5.0 less SBC at 11x", "prob": 0.30, "value": 52, "sigma": 0.30},
+  {"name": "base: FY29 combined adj EPS ~8.0 (consensus FY28 7.9 + modest growth, haircut for SBC/pref) at 14x", "prob": 0.45, "value": 112, "sigma": 0.25},
+  {"name": "bull: Axiom hits CY27 $20B+ and scales, EPS 10.5 at 17x", "prob": 0.25, "value": 178, "sigma": 0.30}]}

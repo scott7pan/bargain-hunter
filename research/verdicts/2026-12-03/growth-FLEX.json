@@ -1,0 +1,92 @@
+{
+ "id": "growth:FLEX",
+ "slug": "growth-FLEX",
+ "date": "2026-12-03",
+ "tickers": [
+  "FLEX"
+ ],
+ "name": "FLEX LTD.",
+ "module": "growth",
+ "subtype": "forward_cheap+revision_momentum+acceleration",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 3,
+ "one_liner": "~9.6x FY28 EPS ahead of Q1-27 Axiom spin; EV $110 (+45%) but only ~11.5%/yr on stock, spin/leverage complexity; recheck LEAPS/spreads in RTH",
+ "spot": 76.1,
+ "memo": "research/memos/2026-12-03/growth-FLEX.md",
+ "fair_value": {
+  "method": "growth: earnings power x exit multiple, 30m",
+  "horizon_months": 30,
+  "scenarios": [
+   {
+    "name": "bear: AI capex digestion, Axiom ramp slips, FY29 adj EPS 5.0 less SBC at 11x",
+    "prob": 0.3,
+    "value": 52,
+    "sigma": 0.3
+   },
+   {
+    "name": "base: FY29 combined adj EPS ~8.0 (consensus FY28 7.9 + modest growth, haircut for SBC/pref) at 14x",
+    "prob": 0.45,
+    "value": 112,
+    "sigma": 0.25
+   },
+   {
+    "name": "bull: Axiom hits CY27 $20B+ and scales, EPS 10.5 at 17x",
+    "prob": 0.25,
+    "value": 178,
+    "sigma": 0.3
+   }
+  ],
+  "expected_value": 110.5,
+  "upside_pct": 0.452037,
+  "asymmetry": 5.757953,
+  "prob_below_spot": 0.3
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": 0.3138,
+  "annualized_return": 0.1154,
+  "prob_loss": 0.3595,
+  "capital_at_risk": 84.1035,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 76.1,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "catalysts": [
+  "Axiom Form 10 / distribution ratio (Q1 CY27)",
+  "Q3 FY27 results late Jan 2027",
+  "EPC 364-day loan repayment via Axiom dividend"
+ ],
+ "key_risks": [
+  "hyperscaler capex pause",
+  "spin delay triggers 115%/125% redemption guarantee",
+  "~$6.5B pro-forma net debt",
+  "customer concentration (Axiom top 2 = 64%)",
+  "adj vs GAAP EPS gap"
+ ],
+ "kill_criteria": [
+  "FY27 guide cut or Axiom CY27 framework < $18B",
+  "spin slips past mid-2027",
+  "inventory days up again with falling FCF"
+ ],
+ "sizing_note": "No position at WATCH; if taken <=2-3% of capital (beta ~3).",
+ "data_checked": "IBKR live pre-market quote 76.10; Jul-27/Jan-28 chain pulled but pre-market spreads/IV unusable -> stock only; 8-Ks, 10-Q, Q2 release read; Third Point stake & short interest from pack only",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/866374/000119312526413173/d123485d8k.htm",
+  "https://www.sec.gov/Archives/edgar/data/866374/000119312526421058/d147467d8k.htm",
+  "https://www.stocktitan.net/news/FLEX/flex-reports-second-quarter-fiscal-2027-ngq30szv12l7.html",
+  "https://seekingalpha.com/article/4969522-flex-the-market-is-pricing-axiom-below-its-power-business-alone-upgrade",
+  "https://spinoffanalysis.substack.com/p/flexaxiom-spin-off-key-takeways-from"
+ ]
+}
