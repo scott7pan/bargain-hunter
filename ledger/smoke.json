@@ -1,9 +1,9 @@
 {
   "asof": "2026-12-03",
-  "utc": "2026-12-04T16:24:42.786614+00:00",
+  "utc": "2026-12-04T18:23:27.121386+00:00",
   "sec_tickers": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.7,
     "rows": 10348,
     "exchanges": {
       "Nasdaq": 4341,
@@ -36,12 +36,12 @@
   },
   "sec_frame_nav": {
     "ok": true,
-    "seconds": 0.1,
-    "rows": 280
+    "seconds": 0.3,
+    "rows": 281
   },
   "sec_frame_trust": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.2,
     "rows": 302
   },
   "sec_submissions": {
@@ -62,7 +62,7 @@
   },
   "sec_search": {
     "ok": true,
-    "seconds": 0.7,
+    "seconds": 0.9,
     "hits": 22,
     "sample": {
       "adsh": "0001628280-26-065823",
@@ -82,43 +82,43 @@
   },
   "cboe_chain": {
     "ok": true,
-    "seconds": 2.0,
+    "seconds": 3.3,
     "contracts": 3612,
-    "spot": 347.2899,
-    "iv30": 0.226095,
-    "skew": 0.044926,
+    "spot": 346.3859,
+    "iv30": 0.227793,
+    "skew": 0.045824,
     "meta": {
-      "iv30": 22.315
+      "iv30": 22.429
     }
   },
   "cboe_spx": {
     "ok": true,
-    "seconds": 1.3,
+    "seconds": 1.5,
     "contracts": 30870
   },
   "yf_chain": {
     "ok": true,
-    "seconds": 1.3,
+    "seconds": 0.8,
     "contracts": 280
   },
   "yf_history": {
     "ok": true,
-    "seconds": 1.9,
+    "seconds": 1.7,
     "rows": 10
   },
   "risk_free": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.1,
     "rate": 0.04213
   },
   "massive_grouped": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 0.2,
     "rows": 12736
   },
   "cftc_cot": {
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 0.3,
     "rows": 8,
     "cols": [
       "report_date_as_yyyy_mm_dd",
@@ -137,37 +137,37 @@
   },
   "futures_term": {
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 0.3,
     "contracts": [
       {
         "contract": "CLF27.NYM",
         "approx_expiry": "2027-01-15",
-        "price": 82.360001
+        "price": 82.830002
       },
       {
         "contract": "CLG27.NYM",
         "approx_expiry": "2027-02-15",
-        "price": 81.32
+        "price": 81.769997
       },
       {
         "contract": "CLH27.NYM",
         "approx_expiry": "2027-03-15",
-        "price": 80.220001
+        "price": 80.629997
       },
       {
         "contract": "CLJ27.NYM",
         "approx_expiry": "2027-04-15",
-        "price": 79.099998
+        "price": 79.419998
       },
       {
         "contract": "CLK27.NYM",
         "approx_expiry": "2027-05-15",
-        "price": 77.989998
+        "price": 78.269997
       },
       {
         "contract": "CLM27.NYM",
         "approx_expiry": "2027-06-15",
-        "price": 76.839996
+        "price": 77.080002
       }
     ]
   },
@@ -184,7 +184,7 @@
         "floor": 7524.9999,
         "cap": null,
         "yes_bid": 0.0,
-        "yes_ask": 0.02,
+        "yes_ask": 0.01,
         "close_time": "2026-12-04T21:00:00Z",
         "volume": 5367.25,
         "open_interest": 4087.37
@@ -206,18 +206,18 @@
   },
   "cefconnect": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 0.3,
     "rows": 0,
     "cols": []
   },
   "insider_overlay": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.2,
     "tickers": 225
   },
   "substack_profile": {
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 1.0,
     "status": 403,
     "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
     "extra_feeds": {
@@ -230,7 +230,7 @@
   },
   "short_seller_feeds": {
     "ok": true,
-    "seconds": 1.3,
+    "seconds": 0.7,
     "feeds": {
       "Grizzly Research": {
         "items": 10,
@@ -252,7 +252,7 @@
   },
   "activist_13d_search": {
     "ok": true,
-    "seconds": 0.8,
+    "seconds": 0.6,
     "hits": 3,
     "sample": {
       "adsh": "0000921895-26-002741",
@@ -273,7 +273,7 @@
   },
   "fund_13f": {
     "ok": true,
-    "seconds": 0.8,
+    "seconds": 2.5,
     "cik": 1061768,
     "filings": [
       {
@@ -305,7 +305,7 @@
   },
   "openfigi": {
     "ok": true,
-    "seconds": 2.9,
+    "seconds": 2.8,
     "map": {
       "037833100": "AAPL"
     }
@@ -337,7 +337,7 @@
   },
   "yf_estimates": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 0.1,
     "NVDA": {
       "eps_fy0": 4.77,
       "eps_fy1": 9.65616,
@@ -354,8 +354,8 @@
   },
   "sec_quarterly": {
     "ok": true,
-    "seconds": 10.4,
-    "rows": 72864,
+    "seconds": 15.3,
+    "rows": 72869,
     "periods": [
       "CY2024Q4",
       "CY2025Q1",
@@ -369,7 +369,7 @@
   },
   "sec_rpo": {
     "ok": true,
-    "seconds": 0.9,
+    "seconds": 1.1,
     "rows": 763
   }
 }
