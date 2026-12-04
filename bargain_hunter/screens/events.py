@@ -117,14 +117,30 @@ def _target_ticker(ctx: Context, sub: str, h, tm: dt_terms.Terms) -> tuple[str |
     listed_others = [t for t in tm.counter_tickers if t != own and ctx.close(t) is not None]
     if sub == "merger_agreement":
         if tm.role == "acquirer":
-            return (listed_others[0] if listed_others else None), own
-        return own, (listed_others[0] if listed_others else None)
+            target, acq = (listed_others[0] if listed_others else None), own
+        else:
+            target, acq = own, (listed_others[0] if listed_others else None)
+        # stock deals: arbitrage pins the target near ratio x acquirer price, so prices tell
+        # which side is which when the text was ambiguous
+        if tm.ratio and target and acq:
+            pt, pa = ctx.close(target), ctx.close(acq)
+            if pt and pa:
+                fit = abs((tm.cash or 0) + tm.ratio * pa - pt) / pt
+                swapped = abs((tm.cash or 0) + tm.ratio * pt - pa) / pa
+                if swapped < fit and swapped < 0.25:
+                    target, acq = acq, target
+        return target, acq
     if sub == "third_party_tender" and ctx.close(own or "") is None:
         for c in h.all_ciks or []:
             t = ctx.ticker_for(c)
             if t and ctx.close(t) is not None:
                 return t, None
     return own, None
+
+
+# deal value / price inside these bands counts as a firm spread; outside, the research checks it
+HARD_BAND = {"merger": (0.8, 1.35), "tender": (0.8, 1.5), "liquidation": (0.5, 3.0)}
+TENDER_DEFAULT_DAYS = 35         # an offer runs at least 20 business days; most close within 5 weeks
 
 
 def _deal_score(prior: float, econ: dict, tm: dt_terms.Terms, mcap: float | None) -> float:
@@ -195,12 +211,14 @@ def run(ctx: Context) -> list[Candidate]:
     seen: set[tuple[str, str]] = set()
     decided: set[str] = set()
     fresh: dict[str, dict] = {}
+    per_ticker: dict[str, int] = {}
     priors = {sub: prior for sub, _, _, prior, _ in SEARCHES}
     for sub, prior, hard_search, h in hits:
-        if (sub, h.adsh) in seen or (sub, h.cik) in seen:
-            continue
-        seen.update({(sub, h.adsh), (sub, h.cik)})
         if sub in DEAL_SUBS:
+            if (sub, h.adsh) in seen or per_ticker.get(f"{sub}-{h.cik}", 0) >= 3:
+                continue
+            seen.add((sub, h.adsh))
+            per_ticker[f"{sub}-{h.cik}"] = per_ticker.get(f"{sub}-{h.cik}", 0) + 1
             try:
                 texts, n_main = deal_texts(ctx.sec, h)
             except Exception as e:
@@ -216,7 +234,8 @@ def run(ctx: Context) -> list[Candidate]:
                 decided.add(ticker)
                 continue
             if not tm.live or ticker in decided or ctx.close(ticker) is None:
-                log.info("events: %s %s skipped (%s)", sub, ticker, tm.status)
+                why = tm.status if not tm.live else "a newer filing completed or ended it" if ticker in decided else "no price"
+                log.info("events: %s %s skipped (%s)", sub, ticker, why)
                 continue
             filing = {"form": h.form, "file_date": h.file_date, "adsh": h.adsh, "url": h.url}
             d = book.upsert(bk, sub=sub, ticker=ticker, cik=int(h.cik) if h.cik else None, name=h.name, tm=tm,
@@ -225,6 +244,9 @@ def run(ctx: Context) -> list[Candidate]:
             fresh[book.key(sub, ticker)] = d
             continue
         # soft events: spin-offs, emergences, activist 13Ds
+        if (sub, h.adsh) in seen or (sub, h.cik) in seen:
+            continue
+        seen.update({(sub, h.adsh), (sub, h.cik)})
         ticker = h.tickers[0] if h.tickers else ctx.ticker_for(h.cik)
         if sub == "activist_13d":
             listed = [c for c in (h.all_ciks or []) if ctx.ticker_for(c)]
@@ -261,8 +283,12 @@ def run(ctx: Context) -> list[Candidate]:
         if not tm.live or not d.get("last_close"):
             continue
         sub = d["sub"]
+        launched = d["filings"][0].get("file_date", d["first_seen"]) if d.get("filings") else d["first_seen"]
+        if tm.kind == "tender" and not tm.expires and launched < (ctx.asof - dt.timedelta(days=TENDER_DEFAULT_DAYS)).isoformat():
+            continue                                # no stated expiry and older than a normal offer period
         v, px = econ.get("deal_value"), d["last_close"]
-        hard = bool(v) and 0.7 <= v / px <= 2.0 and (tm.kind != "liquidation" or tm.dist_low is not None)
+        lo, hi = HARD_BAND.get(tm.kind, (0.7, 2.0))
+        hard = bool(v) and lo <= v / px <= hi and (tm.kind != "liquidation" or tm.dist_low is not None)
         metrics = {"close": px, **{k: v_ for k, v_ in econ.items()}, "terms": tm.to_dict(),
                    "first_seen": d["first_seen"], "filings": d["filings"][-3:], "book_key": book.key(sub, d["ticker"])}
         if v:

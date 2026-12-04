@@ -82,6 +82,10 @@ def terms_of(d: dict) -> Terms:
     return Terms(**{k: v for k, v in t.items() if k in allowed})
 
 
+def _launched(d: dict) -> str:
+    return (d.get("filings") or [{}])[0].get("file_date") or d["first_seen"]
+
+
 def _resolve(d: dict, when: str, exit_px: float | None, outcome: str, note: str = "") -> None:
     d["status"] = "resolved"
     res = {"date": when, "exit": exit_px, "outcome": outcome}
@@ -126,7 +130,8 @@ def reprice(book: dict, asof: dt.date, close: Callable[[str], float | None],
         elif sig and sig["status"] == "terminated":
             if px and asof.isoformat() > sig["file_date"]:
                 _resolve(d, asof.isoformat(), px, "broken", "exit at the first close after the termination filing")
-        elif d["kind"] == "tender" and tm.expires and asof > dt.date.fromisoformat(tm.expires) + dt.timedelta(days=10):
+        elif d["kind"] == "tender" and asof > dt.date.fromisoformat(
+                tm.expires or (dt.date.fromisoformat(_launched(d)) + dt.timedelta(days=35)).isoformat()) + dt.timedelta(days=10):
             final = tm.cash if tm.status == "completed" else None
             if tm.odd_lot and final:
                 _resolve(d, asof.isoformat(), final, "tendered", "odd-lot holder paid the final price in full")

@@ -66,6 +66,10 @@ def main(argv: list[str] | None = None) -> int:
     sm.add_argument("--end", required=True)
     sm.add_argument("--out", default="deal_samples.jsonl.gz")
     sm.add_argument("--limit", type=int, default=200)
+    sd = sub.add_parser("deal-study", help="historical returns of hard-FV deals (mergers, odd-lot tenders)")
+    sd.add_argument("--start", required=True)
+    sd.add_argument("--end", required=True)
+    sd.add_argument("--out", default="deal_study.json")
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -137,6 +141,11 @@ def main(argv: list[str] | None = None) -> int:
             print(cases.write_scoreboard())
         else:
             print(json.dumps(cases.run_pending(args.force, only, cfg), indent=2))
+        return 0
+    if args.cmd == "deal-study":
+        from pathlib import Path
+        from .deals.study import run as study_run
+        study_run(dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end), Path(args.out), cfg.sec_user_agent)
         return 0
     if args.cmd == "deal-samples":
         from pathlib import Path

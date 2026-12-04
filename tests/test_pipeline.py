@@ -371,3 +371,24 @@ def test_scorecard_deal_lines():
           "tender-C": {"kind": "tender", "status": "open"}}
     line = tr.deal_lines(bk)[0]
     assert "2 resolved, 1 broke, 1 lost money" in line and "1 open" in line
+
+
+def test_study_cuts_reused_tickers():
+    from bargain_hunter.deals.study import _cut_at_gap
+    idx = pd.to_datetime(["2025-01-02", "2025-01-03", "2025-01-06", "2025-03-01", "2025-03-02"])
+    df = pd.DataFrame({"close": [1, 2, 3, 50, 51]}, index=idx)
+    assert list(_cut_at_gap(df, pd.Timestamp("2025-01-01"))["close"]) == [1, 2, 3]
+
+
+def test_events_orients_stock_deals_by_price():
+    """A bank deal whose 8-K the parser read from the wrong side: ratio x prices fix it."""
+    from bargain_hunter.data.sec import Hit
+    from bargain_hunter.screens import events
+    txt = ("Item 1.01 Entry into a Material Definitive Agreement. On September 29, 2026, Peoples Bancorp Inc. (the "
+           "\"Company\") entered into an Agreement and Plan of Merger with Capital Bancorp (Nasdaq: CBNK). Merger Sub will "
+           "merge with and into the Company. Each share of Company common stock will be converted into the right to "
+           "receive 1.11 shares of Peoples common stock. The merger is expected to close in the second quarter of 2027.")
+    hits = [Hit("b1", "5", "Peoples Bancorp", ["PEBO"], "8-K", "2026-09-30", "8-K", "u")]
+    ctx = _fake_events_ctx(hits, {"u": txt}, {"PEBO": 35.89, "CBNK": 39.2})
+    out = {c.tickers[0]: c for c in events.run(ctx)}
+    assert "PEBO" not in out and out["CBNK"].metrics["offer_price"] == pytest.approx(1.11 * 35.89)
