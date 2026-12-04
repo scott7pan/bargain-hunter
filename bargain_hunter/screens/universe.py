@@ -82,6 +82,7 @@ def add_metrics(df: pd.DataFrame, asof: dt.date) -> pd.DataFrame:
     ebit = _col(df, "ttm_op_income").where(ttm_fresh & _col(df, "ttm_op_income").notna(), _col(df, "op_income"))
     fcf = _col(df, "cfo") - _col(df, "capex").fillna(0)
     fcf_prev = _col(df, "cfo_prev") - _col(df, "capex_prev").fillna(0)
+    df["ebit"] = ebit
     df["fcf"] = fcf
     df["fcf_prev"] = fcf_prev
     df["fcf_yield"] = fcf / df["market_cap"]
