@@ -219,6 +219,29 @@ def _market_cap(ctx: Context, ticker: str) -> float | None:
     return float(m.iloc[0]) if len(m) and m.iloc[0] == m.iloc[0] else None
 
 
+def _original_deal_price(ctx: Context, ticker: str, cik, before: str, bk: dict | None = None) -> float | None:
+    """Cash price of the merger a target is suing to enforce: from the deal book, else from the
+    company's own earlier merger 8-Ks (enforcement filings rarely restate it)."""
+    for d in (bk or {}).values():
+        if d.get("ticker") == ticker and d.get("kind") == "merger" and d.get("terms", {}).get("cash"):
+            return float(d["terms"]["cash"])
+    if not cik:
+        return None
+    try:
+        end = dt.date.fromisoformat(before)
+        hits = ctx.sec.search('"Agreement and Plan of Merger"', ["8-K"], end - dt.timedelta(days=730), end,
+                              max_pages=1, cik_filter=[int(cik)])
+    except Exception as e:
+        log.debug("original deal %s: %s", ticker, e)
+        return None
+    for h in sorted(hits, key=lambda h: h.file_date)[:4]:
+        texts, n = deal_texts(ctx.sec, h)
+        tm = dt_terms.parse_merger(texts, h.name, n) if texts else None
+        if tm and tm.cash and tm.status in ("announced", "amended") and tm.role != "acquirer":
+            return tm.cash
+    return None
+
+
 def _universe_set(ctx: Context, p: dict) -> set | None:
     u = getattr(ctx, "universe", None)
     if not p.get("deal_universe", True) or u is None or "in_universe" not in u:
@@ -226,7 +249,8 @@ def _universe_set(ctx: Context, p: dict) -> set | None:
     return set(u.loc[u["in_universe"].fillna(False).astype(bool), "ticker"])
 
 
-def _litigation_candidate(ctx: Context, h, p: dict, prior: float, universe: set | None = None) -> Candidate | None:
+def _litigation_candidate(ctx: Context, h, p: dict, prior: float, universe: set | None = None,
+                          bk: dict | None = None) -> Candidate | None:
     ticker = h.tickers[0] if h.tickers else ctx.ticker_for(h.cik)
     close = ctx.close(ticker) if ticker else None
     if not ticker or close is None or (universe is not None and ticker not in universe):
@@ -241,6 +265,7 @@ def _litigation_candidate(ctx: Context, h, p: dict, prior: float, universe: set 
         return None
     mcap = _market_cap(ctx, ticker)
     if lit.event == "deal enforcement suit":
+        lit.deal_price = lit.deal_price or _original_deal_price(ctx, ticker, h.cik, h.file_date, bk)
         if not lit.deal_price or lit.deal_price / close - 1 < 0.15:
             return None
         ratio = lit.deal_price / close - 1           # upside if the deal is enforced at its price
@@ -327,7 +352,7 @@ def run(ctx: Context) -> list[Candidate]:
             if (sub, h.adsh) in seen or (sub, h.cik) in seen:
                 continue
             seen.update({(sub, h.adsh), (sub, h.cik)})
-            c = _litigation_candidate(ctx, h, p, prior, universe)
+            c = _litigation_candidate(ctx, h, p, prior, universe, bk)
             if c:
                 out.append(c)
             continue

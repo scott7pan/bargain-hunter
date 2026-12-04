@@ -414,3 +414,26 @@ def test_deal_enforcement_suit_parsed():
            "rejects Western Union's purported termination.")
     lit = parse_litigation([txt], "International Money Express, Inc.")
     assert lit.fresh and lit.event == "deal enforcement suit" and lit.deal_price == 16.0
+
+
+def test_enforcement_suit_takes_price_from_original_deal():
+    from bargain_hunter.data.sec import Hit
+    from bargain_hunter.screens import events
+    suit = ("Item 8.01 Other Events. Western Union delivered a notice purportedly terminating the Merger Agreement. The "
+            "Company responded to Western Union's purported termination of the Merger Agreement and reserves its rights "
+            "to seek specific performance and damages.")
+    original = ("Item 1.01 Entry into a Material Definitive Agreement. International Money Express, Inc. (the \"Company\") "
+                "entered into an Agreement and Plan of Merger with Western Union. Merger Sub will merge with and into the "
+                "Company. Each share of Company common stock will be converted into the right to receive $16.00 in cash.")
+    import types
+    hits = {"lit": [Hit("s1", "9", "International Money Express", ["IMXI"], "8-K", "2026-11-12", "8-K", "us")],
+            "orig": [Hit("o1", "9", "International Money Express", ["IMXI"], "8-K", "2025-08-11", "8-K", "uo")]}
+    sec = types.SimpleNamespace(
+        search=lambda q, forms, s, e, max_pages=2, cik_filter=None: hits["orig"] if cik_filter else
+        (hits["lit"] if "purported termination" in q else []),
+        filing_documents=lambda cik, adsh: [], filing_text=lambda url, n: {"us": suit, "uo": original}[url])
+    ctx = types.SimpleNamespace(cfg=types.SimpleNamespace(module=lambda m: {}), asof=dt.date(2026, 12, 3), sec=sec,
+                                r=0.04, ticker_for=lambda cik: None, close=lambda t: {"IMXI": 5.49}.get(t))
+    out = {c.tickers[0]: c for c in events.run(ctx)}
+    c = out["IMXI"]
+    assert c.subtype == "litigation" and c.metrics["deal_price"] == 16.0 and "upside if enforced" in c.headline
