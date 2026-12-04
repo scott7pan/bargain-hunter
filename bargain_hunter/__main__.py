@@ -66,6 +66,7 @@ def main(argv: list[str] | None = None) -> int:
     sm.add_argument("--end", required=True)
     sm.add_argument("--out", default="deal_samples.jsonl.gz")
     sm.add_argument("--limit", type=int, default=200)
+    sm.add_argument("--kind", default="deals", choices=["deals", "litigation"])
     sd = sub.add_parser("deal-study", help="historical returns of hard-FV deals (mergers, odd-lot tenders)")
     sd.add_argument("--start", required=True)
     sd.add_argument("--end", required=True)
@@ -153,7 +154,7 @@ def main(argv: list[str] | None = None) -> int:
         from .data.sec import SEC
         from .deals.samples import collect
         collect(SEC(Http(cfg.sec_user_agent)), dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end),
-                Path(args.out), args.limit)
+                Path(args.out), args.limit, args.kind)
         return 0
     if args.cmd == "smoke":
         from .pipeline.smoke import run as smoke

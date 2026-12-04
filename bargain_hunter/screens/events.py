@@ -183,6 +183,12 @@ def _deal_headline(d: dict, tm: dt_terms.Terms, econ: dict) -> str:
         bits.append(f"spread {pct(econ['spread'], 1)}")
         if econ.get("ann_return") is not None:
             bits.append(f"{pct(econ['ann_return'], 0)}/yr over {econ['days']}d" + (" (timing assumed)" if econ.get("days_assumed") else ""))
+    if tm.kind == "tender" and econ.get("deal_value") and d.get("last_close"):
+        gain = 99 * (econ["deal_value"] - d["last_close"])
+        if tm.odd_lot and gain > 0:
+            bits.append(f"odd lot: 99 shares accepted in full, about ${gain:,.0f} per account at the low end")
+        elif tm.price_low:
+            bits.append("larger holdings are prorated")
     if econ.get("downside") is not None:
         bits.append(f"downside to pre-deal price {pct(econ['downside'], 0)}")
     if econ.get("implied_p_complete") is not None:

@@ -21,6 +21,16 @@ DEAL_SEARCHES = [
     ("liquidation", '"plan of dissolution"', ["PRE 14A", "DEF 14A"]),
 ]
 
+LITIGATION_SEARCHES = [
+    ("litigation", '"jury verdict"', ["8-K"]),
+    ("litigation", '"jury returned a verdict"', ["8-K"]),
+    ("litigation", '"arbitration award"', ["8-K"]),
+    ("litigation", '"arbitral award"', ["8-K"]),
+    ("litigation", '"final written decision"', ["8-K"]),
+    ("litigation", '"entered final judgment"', ["8-K"]),
+    ("litigation", '"Court of Appeals for the Federal Circuit"', ["8-K"]),
+]
+
 
 def filing_bundle(sec: SEC, cik: str, adsh: str, form: str, max_chars: int = 60_000) -> dict:
     """Main document plus press-release and offer-document exhibits of one filing, as text."""
@@ -38,11 +48,13 @@ def filing_bundle(sec: SEC, cik: str, adsh: str, form: str, max_chars: int = 60_
     return {"documents": [{k: d[k] for k in ("type", "document", "description")} for d in docs], "texts": texts}
 
 
-def collect(sec: SEC, start: dt.date, end: dt.date, out: Path, limit_per_search: int = 200) -> int:
+def collect(sec: SEC, start: dt.date, end: dt.date, out: Path, limit_per_search: int = 200,
+            kind: str = "deals") -> int:
     seen: set[str] = set()
     n = 0
+    searches = LITIGATION_SEARCHES if kind == "litigation" else DEAL_SEARCHES
     with gzip.open(out, "wt") as f:
-        for sub, query, forms in DEAL_SEARCHES:
+        for sub, query, forms in searches:
             hits = sec.search(query, forms, start, end, max_pages=max(1, limit_per_search // 100))
             for h in hits[:limit_per_search]:
                 if h.adsh in seen or not h.cik:
