@@ -1,0 +1,22 @@
+{
+ "id": "growth:SMCI",
+ "slug": "growth-SMCI",
+ "date": "2026-12-03",
+ "tickers": [
+  "SMCI"
+ ],
+ "name": "Super Micro Computer, Inc.",
+ "module": "growth",
+ "subtype": "forward_cheap+revision_momentum+acceleration",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 3,
+ "one_liner": "Low P/E but -$434M OCF, inventory $15.1B, receivables $9.7B, preliminary unaudited Q1; co-founder indicted over alleged server smuggling - governance/accounting trap",
+ "spot": 25.93,
+ "memo": "research/memos/2026-12-03/growth-SMCI.md",
+ "data_checked": "quick triage: pack data (delayed) + web; not verified live, no valuation run",
+ "sources": [
+  "https://finviz.com/news/414772/supermicro-announces-first-quarter-of-fiscal-year-2027-financial-results",
+  "https://fortune.com/2026/05/05/supermicro-nvidia-china-smuggling-investigation/"
+ ]
+}
