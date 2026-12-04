@@ -67,7 +67,7 @@ Top flagged by earnings yield:
 | SRXH | Better Choice Company Inc. | $63.3M | 157% | -45% | -45% | no |
 | GPUS | BITNILE HOLDINGS, INC. | $107.0M | 154% | -58% | -87% | yes |
 | GTBP | GT BIOPHARMA, INC | $12.1M | 145% | -71% | -74% | no |
-| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 6% | no |
+| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 7% | no |
 | BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 53% | 65% | yes |
 | DAC | DANAOS CORPORATION | $1.4B | 105% | 41% | 12% | yes |
 | UNG | United States Natural Gas Fund, LP | $291.9M | 104% | 19% | 98% | yes |
