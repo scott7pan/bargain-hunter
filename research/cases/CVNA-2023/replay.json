@@ -194,34 +194,6 @@
         },
         "note": "-21% on 2023-06-09"
       },
-      "events:litigation": {
-        "kind": "live",
-        "first": "2023-07-19",
-        "days_on": 3,
-        "episodes": [
-          [
-            "2023-07-19",
-            "2023-07-19"
-          ],
-          [
-            "2023-09-01",
-            "2023-09-01"
-          ],
-          [
-            "2025-04-29",
-            "2025-04-29"
-          ]
-        ],
-        "close_at_first": 55.799999,
-        "next_open": 53.369999,
-        "return_to_window_end": 6.907439,
-        "forward": {
-          "3m": -0.353757,
-          "6m": -0.197302,
-          "12m": 1.43695
-        },
-        "note": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex102.htm"
-      },
       "info:13D_filed": {
         "kind": "info",
         "first": "2023-08-25",
@@ -301,6 +273,26 @@
           "12m": 6.877352
         },
         "note": "Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs"
+      },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2025-04-29",
+        "days_on": 1,
+        "episodes": [
+          [
+            "2025-04-29",
+            "2025-04-29"
+          ]
+        ],
+        "close_at_first": 243.589993,
+        "next_open": 234.200001,
+        "return_to_window_end": 0.801964,
+        "forward": {
+          "3m": 0.424381,
+          "6m": 0.546541,
+          "12m": 0.690009
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082025000134/secondamendedandrestatedif.htm"
       }
     }
   },
@@ -1090,21 +1082,6 @@
         "2025-04-29": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082025000134/secondamendedandrestatedif.htm"
       }
     },
-    "events:litigation": {
-      "key": "events:litigation",
-      "kind": "live",
-      "description": "EDGAR filing matched \"final judgment\"",
-      "days": [
-        "2023-07-19",
-        "2023-09-01",
-        "2025-04-29"
-      ],
-      "notes": {
-        "2023-07-19": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex102.htm",
-        "2023-09-01": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex101-cvnaxallyxfirstamend.htm",
-        "2025-04-29": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082025000134/secondamendedandrestatedif.htm"
-      }
-    },
     "info:13D_filed": {
       "key": "info:13D_filed",
       "kind": "info",
@@ -1134,6 +1111,17 @@
         "2025-02-28": "SCHEDULE 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000110465925019162/xslSCHEDULE_13D_X01/primary_doc.xml",
         "2025-05-13": "SCHEDULE 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000095017025070726/xslSCHEDULE_13D_X01/primary_doc.xml",
         "2025-08-01": "SCHEDULE 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000095017025101571/xslSCHEDULE_13D_X01/primary_doc.xml"
+      }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"arbitration award\"",
+      "days": [
+        "2025-04-29"
+      ],
+      "notes": {
+        "2025-04-29": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082025000134/secondamendedandrestatedif.htm"
       }
     }
   },
@@ -1699,22 +1687,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm"
     },
     {
-      "signal": "events:litigation",
-      "kind": "live",
-      "date": "2023-07-19",
-      "form": "8-K",
-      "query": "\"final judgment\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex102.htm"
-    },
-    {
-      "signal": "events:litigation",
-      "kind": "live",
-      "date": "2023-07-19",
-      "form": "8-K",
-      "query": "\"final judgment\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm"
-    },
-    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2023-07-19",
@@ -1737,38 +1709,6 @@
       "form": "SC 13D/A",
       "query": "",
       "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm"
-    },
-    {
-      "signal": "events:litigation",
-      "kind": "live",
-      "date": "2023-09-01",
-      "form": "8-K",
-      "query": "\"final judgment\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex101-cvnaxallyxfirstamend.htm"
-    },
-    {
-      "signal": "events:litigation",
-      "kind": "live",
-      "date": "2023-09-01",
-      "form": "8-K",
-      "query": "\"final judgment\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex48-cvnaxexchangeofferxin.htm"
-    },
-    {
-      "signal": "events:litigation",
-      "kind": "live",
-      "date": "2023-09-01",
-      "form": "8-K",
-      "query": "\"final judgment\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex46-cvnaxexchangeofferxin.htm"
-    },
-    {
-      "signal": "events:litigation",
-      "kind": "live",
-      "date": "2023-09-01",
-      "form": "8-K",
-      "query": "\"final judgment\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082023000273/ex47-cvnaxexchangeofferxin.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -2005,14 +1945,14 @@
         "n": 45,
         "3m": {
           "n": 45,
-          "median": 0.055241,
+          "median": 0.05524,
           "mean": 0.0985,
           "hit_rate": 0.666667,
           "beat_spy": 0.222222
         },
         "6m": {
           "n": 45,
-          "median": 0.1345,
+          "median": 0.134501,
           "mean": 0.170224,
           "hit_rate": 0.8,
           "beat_spy": 0.333333
@@ -2027,8 +1967,8 @@
       },
       "spy": {
         "3m": 0.141772,
-        "6m": 0.201172,
-        "12m": 0.333323
+        "6m": 0.201173,
+        "12m": 0.333322
       },
       "no_current_ticker": 223,
       "off_main_exchanges": 65,
@@ -2617,7 +2557,7 @@
           "earnings_yield": 0.3908,
           "dollar_vol_20d": 1469970.033789,
           "in_universe": true,
-          "3m": 0.055241,
+          "3m": 0.05524,
           "6m": 0.096361,
           "12m": 0.095617
         },
