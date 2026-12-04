@@ -11,7 +11,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | proposed:simplification_event | proposed | 2022-08-08 | $1.26 | $1.15 | 1006% | 99% | 472% | 10-Q https://www.sec.gov/Archives/edgar/data/1401521/000140152122000112/uihc-20220630.htm |
 | universe:in_universe | live | 2023-03-03 | $2.62 | $2.60 | 432% | 196% | 295% |  |
 | proposed:earnings_reversal | proposed | 2023-03-03 | $2.62 | $2.60 | 432% | 196% | 295% | 45% around the 2023-03-02 release, from 91% below the high |
-| proposed:quarterly_inflection | proposed | 2023-05-19 | $5.73 | $5.82 | 143% | 42% | 135% | Q ending 2023-03-31: $260.9M vs $-33.2M a year earlier (NetIncomeLoss); annualised P/E 0.2 |
+| proposed:quarterly_inflection | proposed | 2023-05-19 | $5.73 | $5.82 | 143% | 42% | 135% | Q ending 2023-03-31: $260.9M vs $-33.2M a year earlier (NetIncomeLoss); annualised P/E 0.2 - net income: the filing has no standard continui |
 | growth:acceleration | live | 2023-08-21 | $7.60 | $7.63 | 83% | 75% | 48% | revenue y/y 55% (accel +79%) |
 | forced_selling:sharp_drop | live | 2023-09-28 | $7.38 | $7.35 | 89% | 40% | 53% | -17% on 2023-09-28 |
 
