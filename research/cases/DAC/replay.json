@@ -8,7 +8,7 @@
       "2021-08-31"
     ],
     "price_source": "yahoo",
-    "window_return": 22.229639,
+    "window_return": 22.229641,
     "window_low": [
       "2020-07-20",
       3.38
@@ -30,10 +30,10 @@
         ],
         "close_at_first": 5.51,
         "next_open": 5.6,
-        "return_to_window_end": 14.140748,
+        "return_to_window_end": 14.140749,
         "forward": {
           "3m": 0.917857,
-          "6m": 6.041073,
+          "6m": 6.041072,
           "12m": 12.393184
         },
         "note": ""
@@ -61,8 +61,8 @@
         "return_to_window_end": 8.516071,
         "forward": {
           "3m": 2.364759,
-          "6m": 4.82716,
-          "12m": 7.176166
+          "6m": 4.827161,
+          "12m": 7.176167
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm"
       },
@@ -86,7 +86,7 @@
         "forward": {
           "3m": 1.523226,
           "6m": 2.996128,
-          "12m": 3.729449
+          "12m": 3.729447
         },
         "note": "cheap cash generator: FCF yield 59%, EV/EBIT 8.2"
       },
@@ -102,10 +102,10 @@
         ],
         "close_at_first": 12.26,
         "next_open": 12.19,
-        "return_to_window_end": 5.955554,
+        "return_to_window_end": 5.955553,
         "forward": {
           "3m": 2.407711,
-          "6m": 4.22123,
+          "6m": 4.221229,
           "12m": 5.046361
         },
         "note": "-17% on 2020-11-24"
@@ -130,7 +130,7 @@
         ],
         "close_at_first": 30.280001,
         "next_open": 31.1,
-        "return_to_window_end": 1.726308,
+        "return_to_window_end": 1.726309,
         "forward": {
           "3m": 0.663023,
           "6m": 1.250103,
@@ -854,7 +854,7 @@
       "market_cap": 1529609722.006393,
       "dollar_vol_20d": 31726623.256302,
       "in_universe": true,
-      "drawdown_1y": 0.050159,
+      "drawdown_1y": 0.050158,
       "on": [
         "universe:in_universe"
       ]
@@ -1054,7 +1054,7 @@
         "3m": {
           "n": 102,
           "median": 0.086407,
-          "mean": 0.140779,
+          "mean": 0.140778,
           "hit_rate": 0.72549,
           "beat_spy": 0.568627
         },
@@ -1513,7 +1513,7 @@
           "in_universe": true,
           "3m": 0.766338,
           "6m": 0.385132,
-          "12m": 0.757488
+          "12m": 0.757487
         },
         {
           "ticker": "IRWD",
@@ -1624,7 +1624,7 @@
           "dollar_vol_20d": 46339509.43203,
           "in_universe": true,
           "3m": 0.133896,
-          "6m": 0.186611,
+          "6m": 0.18661,
           "12m": 0.329995
         },
         {
@@ -1679,9 +1679,9 @@
           "earnings_yield": 0.453621,
           "dollar_vol_20d": 401718.008232,
           "in_universe": false,
-          "3m": 0.085483,
+          "3m": 0.085484,
           "6m": 0.08465,
-          "12m": 0.148299
+          "12m": 0.1483
         },
         {
           "ticker": "ARQ",
@@ -1721,7 +1721,7 @@
           "earnings_yield": 0.423058,
           "dollar_vol_20d": 84613575.981903,
           "in_universe": true,
-          "3m": -0.012723,
+          "3m": -0.012724,
           "6m": -0.046082,
           "12m": -0.062557
         },
@@ -1750,7 +1750,7 @@
           "dollar_vol_20d": 1068929.99649,
           "in_universe": true,
           "3m": -0.019863,
-          "6m": 0.001665,
+          "6m": 0.001666,
           "12m": 0.020991
         },
         {
@@ -1792,7 +1792,7 @@
           "dollar_vol_20d": 117356129.219055,
           "in_universe": true,
           "3m": 0.09142,
-          "6m": 0.24735,
+          "6m": 0.247349,
           "12m": 0.131855
         }
       ],
