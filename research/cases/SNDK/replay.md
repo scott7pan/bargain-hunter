@@ -5,13 +5,13 @@ Prices: yahoo. Window return 2156%; low $29.62 on 2025-04-22; peak $1096.51 on 2
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| forced_selling:spinoff_aftermath | live | 2025-02-24 | $48.60 | $48.30 | 2156% | -4% | 1201% | trading since 2025-02-13 |
-| proposed:simplification_event | proposed | 2025-02-24 | $48.60 | $48.30 | 2156% | -4% | 1201% | 8-K https://www.sec.gov/Archives/edgar/data/2023554/000119312525033433/d849281dex109.htm |
-| universe:in_universe | live | 2025-03-07 | $51.00 | $50.49 | 2050% | 38% | 1114% |  |
-| forced_selling:sharp_drop | live | 2025-04-03 | $38.26 | $35.72 | 2766% | 236% | 1758% | -20% on 2025-04-03 |
-| growth:acceleration | live | 2026-01-30 | $576.25 | $588.81 | 90% | 124% | n/a | revenue y/y 61% (accel +53%) |
+| forced_selling:spinoff_aftermath | live | 2025-02-24 | $48.60 | $48.30 | 2170% | -3% | 1209% | trading since 2025-02-13 |
+| proposed:simplification_event | proposed | 2025-02-24 | $48.60 | $48.30 | 2170% | -3% | 1209% | 8-K https://www.sec.gov/Archives/edgar/data/2023554/000119312525033433/d849281dex109.htm |
+| universe:in_universe | live | 2025-03-07 | $51.00 | $50.49 | 2072% | 40% | 1126% |  |
+| forced_selling:sharp_drop | live | 2025-04-03 | $38.26 | $35.72 | 2970% | 259% | 1890% | -20% on 2025-04-03 |
+| growth:acceleration | live | 2026-01-30 | $576.25 | $588.81 | 86% | 119% | n/a | revenue y/y 61% (accel +53%) |
 
 ## Episodes
 
