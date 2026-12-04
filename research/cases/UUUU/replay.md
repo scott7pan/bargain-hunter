@@ -19,7 +19,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **universe:in_universe** (231 days): 2025-03-03 to 2026-01-30
 - **growth:acceleration** (107 days): 2025-03-03 to 2025-05-06, 2025-11-03 to 2026-01-30
 - **proposed:insider_buying** (60 days): 2025-03-07 to 2025-06-02
-- **events:litigation** (2 days): 2025-06-13, 2025-10-06
+- **events:litigation** (5 days): 2025-06-13, 2025-07-22, 2025-08-04, 2025-10-06, 2026-01-26
 - **proposed:simplification_event** (4 days): 2025-06-13, 2025-10-06, 2026-01-13, 2026-01-26
 - **forced_selling:sharp_drop** (3 days): 2025-08-19 to 2025-08-21
 
