@@ -1,0 +1,21 @@
+{
+ "id": "funds:nav-NSLR",
+ "slug": "funds-nav-NSLR",
+ "date": "2026-12-03",
+ "tickers": [
+  "NSLR"
+ ],
+ "name": "Neostellar Capital Corp.",
+ "module": "funds",
+ "subtype": "nav_discount",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 2,
+ "one_liner": "Venture BDC (ex-SuRo): price -60% in 6m vs NAV -11%; WHOOP 38% of NAV; $35.8M notes due Dec 30 vs $42.2M liquid; candidate for full deep dive",
+ "spot": 5.61,
+ "memo": "research/memos/2026-12-03/funds-nav-NSLR.md",
+ "data_checked": "quick triage: pack data (delayed) + web; not verified live, no valuation run",
+ "sources": [
+  "https://finviz.com/news/415049/neostellar-capitals-nav-slides-again-on-whoop-markdown-and-realized-losses-while-a-deep-discount-and-december-note-maturity-shape-the-setup"
+ ]
+}
