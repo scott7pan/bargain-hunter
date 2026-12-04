@@ -30,11 +30,11 @@
         ],
         "close_at_first": 5.51,
         "next_open": 5.6,
-        "return_to_window_end": 14.140746,
+        "return_to_window_end": 14.140753,
         "forward": {
-          "3m": 0.917857,
+          "3m": 0.917858,
           "6m": 6.041072,
-          "12m": 12.393182
+          "12m": 12.393183
         },
         "note": ""
       },
@@ -61,8 +61,8 @@
         "return_to_window_end": 8.516071,
         "forward": {
           "3m": 2.364759,
-          "6m": 4.827161,
-          "12m": 7.176164
+          "6m": 4.82716,
+          "12m": 7.176165
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm"
       },
@@ -82,11 +82,11 @@
         ],
         "close_at_first": 15.0,
         "next_open": 15.5,
-        "return_to_window_end": 4.470205,
+        "return_to_window_end": 4.470207,
         "forward": {
-          "3m": 1.523225,
+          "3m": 1.523226,
           "6m": 2.996129,
-          "12m": 3.729449
+          "12m": 3.72945
         },
         "note": "cheap cash generator: FCF yield 59%, EV/EBIT 8.2"
       },
@@ -102,10 +102,10 @@
         ],
         "close_at_first": 12.26,
         "next_open": 12.19,
-        "return_to_window_end": 5.955553,
+        "return_to_window_end": 5.955555,
         "forward": {
           "3m": 2.407712,
-          "6m": 4.221229,
+          "6m": 4.22123,
           "12m": 5.046363
         },
         "note": "-17% on 2020-11-24"
@@ -153,7 +153,7 @@
         "return_to_window_end": 0.219014,
         "forward": {
           "3m": 0.108964,
-          "6m": 0.408878,
+          "6m": 0.408877,
           "12m": 0.11985
         },
         "note": "revenue y/y 25% (accel +26%)"
@@ -173,7 +173,7 @@
         "return_to_window_end": 0.219014,
         "forward": {
           "3m": 0.108964,
-          "6m": 0.408878,
+          "6m": 0.408877,
           "12m": 0.11985
         },
         "note": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)"
@@ -752,7 +752,7 @@
       "market_cap": 195587668.37027,
       "dollar_vol_20d": 908147.491813,
       "in_universe": true,
-      "drawdown_1y": 0.367788,
+      "drawdown_1y": 0.367789,
       "on": [
         "universe:in_universe"
       ]
@@ -809,7 +809,7 @@
       "market_cap": 1002479743.237061,
       "dollar_vol_20d": 20792603.14064,
       "in_universe": true,
-      "drawdown_1y": 0.026481,
+      "drawdown_1y": 0.02648,
       "on": [
         "universe:in_universe",
         "value:turnaround_inflection"
@@ -1054,7 +1054,7 @@
         "3m": {
           "n": 102,
           "median": 0.086407,
-          "mean": 0.140778,
+          "mean": 0.140779,
           "hit_rate": 0.72549,
           "beat_spy": 0.568627
         },
@@ -1372,7 +1372,7 @@
           "dollar_vol_20d": 25417857.308197,
           "in_universe": true,
           "3m": 0.108964,
-          "6m": 0.408878,
+          "6m": 0.408877,
           "12m": 0.11985
         },
         {
@@ -1513,7 +1513,7 @@
           "in_universe": true,
           "3m": 0.766338,
           "6m": 0.385132,
-          "12m": 0.757488
+          "12m": 0.757487
         },
         {
           "ticker": "IRWD",
@@ -1569,7 +1569,7 @@
           "in_universe": true,
           "3m": 0.199739,
           "6m": 0.272846,
-          "12m": 0.60248
+          "12m": 0.602481
         },
         {
           "ticker": "GNW",
@@ -1653,7 +1653,7 @@
           "in_universe": false,
           "3m": 0.109478,
           "6m": -0.219685,
-          "12m": -0.223025
+          "12m": -0.223026
         },
         {
           "ticker": "XTIA",
@@ -1679,7 +1679,7 @@
           "earnings_yield": 0.453621,
           "dollar_vol_20d": 401718.008232,
           "in_universe": false,
-          "3m": 0.085483,
+          "3m": 0.085484,
           "6m": 0.08465,
           "12m": 0.1483
         },
@@ -1751,7 +1751,7 @@
           "in_universe": true,
           "3m": -0.019863,
           "6m": 0.001665,
-          "12m": 0.020991
+          "12m": 0.02099
         },
         {
           "ticker": "LXU",
