@@ -8,7 +8,7 @@
       "2022-03-31"
     ],
     "price_source": "yahoo",
-    "window_return": 17.725188,
+    "window_return": 17.725198,
     "window_low": [
       "2020-11-10",
       0.831
@@ -30,11 +30,11 @@
         ],
         "close_at_first": 1.31,
         "next_open": 1.34,
-        "return_to_window_end": 17.305966,
+        "return_to_window_end": 17.305976,
         "forward": {
-          "3m": 2.246268,
-          "6m": 2.537312,
-          "12m": 7.589551
+          "3m": 2.246269,
+          "6m": 2.537313,
+          "12m": 7.589553
         },
         "note": ""
       },
@@ -98,11 +98,11 @@
         ],
         "close_at_first": 1.08,
         "next_open": 1.08,
-        "return_to_window_end": 21.712964,
+        "return_to_window_end": 21.712966,
         "forward": {
-          "3m": 2.361112,
-          "6m": 5.185187,
-          "12m": 9.935187
+          "3m": 2.361111,
+          "6m": 5.185185,
+          "12m": 9.935184
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm"
       },
@@ -130,11 +130,11 @@
         ],
         "close_at_first": 1.35,
         "next_open": 1.46,
-        "return_to_window_end": 15.801366,
+        "return_to_window_end": 15.801372,
         "forward": {
-          "3m": 1.856164,
-          "6m": 4.143834,
-          "12m": 5.821917
+          "3m": 1.856165,
+          "6m": 4.143835,
+          "12m": 5.821919
         },
         "note": "-17% on 2020-11-30"
       },
@@ -205,8 +205,8 @@
         "return_to_window_end": 0.559441,
         "forward": {
           "3m": -0.206612,
-          "6m": 0.983472,
-          "12m": 0.545455
+          "6m": 0.983471,
+          "12m": 0.545454
         },
         "note": "-19% on 2021-10-19"
       },
@@ -222,7 +222,7 @@
         ],
         "close_at_first": 17.02,
         "next_open": 16.9,
-        "return_to_window_end": 0.451479,
+        "return_to_window_end": 0.45148,
         "forward": {
           "3m": 0.266272,
           "6m": 0.370414,
@@ -244,8 +244,8 @@
         "next_open": 17.25,
         "return_to_window_end": 0.422029,
         "forward": {
-          "3m": 0.24058,
-          "6m": 0.579131,
+          "3m": 0.240579,
+          "6m": 0.57913,
           "12m": 0.518261
         },
         "note": "turnaround inflection: op margin -60% -> 13%, 61% below 5y high"
@@ -264,8 +264,8 @@
         "next_open": 17.25,
         "return_to_window_end": 0.422029,
         "forward": {
-          "3m": 0.24058,
-          "6m": 0.579131,
+          "3m": 0.240579,
+          "6m": 0.57913,
           "12m": 0.518261
         },
         "note": "Q ending 2021-12-31: $509.0M vs $-122.0M a year earlier (IncomeLossFromContinuingOperations (FY less 9M)); annualised P/E 1.1"
@@ -1192,7 +1192,7 @@
       "market_cap": 1150109981.250763,
       "dollar_vol_20d": 91165538.960266,
       "in_universe": true,
-      "drawdown_1y": 0.027431,
+      "drawdown_1y": 0.027432,
       "on": [
         "universe:in_universe"
       ]
@@ -1776,7 +1776,7 @@
         "6m": {
           "n": 35,
           "median": -0.054532,
-          "mean": -0.060942,
+          "mean": -0.060941,
           "hit_rate": 0.342857,
           "beat_spy": 0.457143
         },
@@ -1985,7 +1985,7 @@
           "dollar_vol_20d": 1161113.506198,
           "in_universe": true,
           "3m": -0.175714,
-          "6m": 0.088572,
+          "6m": 0.088571,
           "12m": 0.135714
         },
         {
@@ -2112,7 +2112,7 @@
           "in_universe": true,
           "3m": 0.25452,
           "6m": 0.079759,
-          "12m": 0.389011
+          "12m": 0.389012
         },
         {
           "ticker": "LXU",
@@ -2138,7 +2138,7 @@
           "earnings_yield": 0.235775,
           "dollar_vol_20d": 126453118.523026,
           "in_universe": true,
-          "3m": -0.23351,
+          "3m": -0.233509,
           "6m": -0.300583,
           "12m": -0.514005
         },
@@ -2250,8 +2250,8 @@
           "earnings_yield": 0.198638,
           "dollar_vol_20d": 6513827.051544,
           "in_universe": true,
-          "3m": -0.102622,
-          "6m": -0.002283,
+          "3m": -0.102621,
+          "6m": -0.002282,
           "12m": 0.151201
         },
         {
@@ -2294,7 +2294,7 @@
           "in_universe": true,
           "3m": -0.126276,
           "6m": -0.025608,
-          "12m": -0.108215
+          "12m": -0.108214
         },
         {
           "ticker": "REPX",
@@ -2348,7 +2348,7 @@
           "earnings_yield": 0.16546,
           "dollar_vol_20d": 1591891.450691,
           "in_universe": true,
-          "3m": 0.264955,
+          "3m": 0.264956,
           "6m": 0.056031,
           "12m": -0.151484
         },
@@ -2378,7 +2378,7 @@
           "in_universe": true,
           "3m": -0.034396,
           "6m": -0.128478,
-          "12m": 0.035248
+          "12m": 0.035249
         },
         {
           "ticker": "MUR",
@@ -2392,7 +2392,7 @@
           "in_universe": true,
           "3m": 0.041368,
           "6m": 0.092353,
-          "12m": 0.159152
+          "12m": 0.159151
         },
         {
           "ticker": "GOLD",
@@ -2404,7 +2404,7 @@
           "earnings_yield": 0.15806,
           "dollar_vol_20d": 5719041.438675,
           "in_universe": true,
-          "3m": -0.094632,
+          "3m": -0.094631,
           "6m": -0.042806,
           "12m": -0.064347
         },
