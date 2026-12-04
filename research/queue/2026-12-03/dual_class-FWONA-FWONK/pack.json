@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "module": "dual_class",
+    "key": "FWONA-FWONK",
+    "tickers": [
+      "FWONA",
+      "FWONK"
+    ],
+    "name": "FWONA/FWONK",
+    "headline": "FWONK cheap vs FWONA: ratio 5.0% from 1y median (z=3.7)",
+    "score": 0.987999,
+    "subtype": "share_class_spread",
+    "metrics": {
+      "z": 3.693771,
+      "gap_vs_median": 0.049849,
+      "ratio_now": 0.964387,
+      "ratio_median_1y": 0.918595,
+      "economic_ratio": 1.0,
+      "cheap": "FWONK",
+      "rich": "FWONA"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Differences in votes, dividends, conversion rights and index membership between the classes.",
+      "Is there a corporate action (collapse of classes, buyback of one class) that would close the gap?",
+      "Can the cheap class simply replace the rich one in an existing position?"
+    ],
+    "instruments": [
+      "stock",
+      "pair"
+    ],
+    "cik": null,
+    "id": "dual_class:FWONA-FWONK",
+    "slug": "dual_class-FWONA-FWONK"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": []
+}

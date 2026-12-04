@@ -1,0 +1,320 @@
+{
+  "candidate": {
+    "module": "funds",
+    "key": "nav-NSLR",
+    "tickers": [
+      "NSLR"
+    ],
+    "name": "Neostellar Capital Corp.",
+    "headline": "price $5.61 vs reported NAV $12.64 at 2026-09-30 (-55.6%; NAV 64d old - verify current NAV)",
+    "score": 1.0,
+    "subtype": "nav_discount",
+    "metrics": {
+      "nav": 12.64,
+      "nav_date": "2026-09-30",
+      "nav_age_days": 64,
+      "close": 5.61,
+      "discount": -0.556171
+    },
+    "hard_fv": true,
+    "quick_fv": 12.64,
+    "links": [],
+    "questions": [
+      "Current NAV (daily for CEFs: fund website / CEFConnect) vs the reported one.",
+      "NAV trend over 8 quarters and non-accruals; is NII covering the dividend?",
+      "Management fee structure, insider buying, buyback authorisation; catalyst to close the discount."
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put"
+    ],
+    "cik": 1509470,
+    "id": "funds:nav-NSLR",
+    "slug": "funds-nav-NSLR"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [],
+  "price": {
+    "close": 5.61,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.053963,
+    "ret_3m": -0.43956,
+    "ret_6m": -0.605762,
+    "ret_1y": -0.398714,
+    "ret_ytd": -0.419255,
+    "high_52w": 14.91,
+    "low_52w": 4.82,
+    "drawdown_5y": 0.625501,
+    "rv20_yz": 0.82103,
+    "vol_forecast_1m": 0.543773,
+    "beta_1y": 1.798635
+  },
+  "valuation_snapshot": {
+    "market_cap": 148514778.954556,
+    "ev": 107661288.954556,
+    "net_cash": 40853490.0,
+    "fcf": 34319580.0,
+    "fcf_prev": 2369639.0,
+    "fcf_yield": 0.231085,
+    "ev_ebit": null,
+    "earnings_yield": 0.328643,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": 0.443727,
+    "debt": 0.0,
+    "shares": 26473222.0
+  },
+  "company": {
+    "cik": 1509470,
+    "sic": "",
+    "industry": "",
+    "exchanges": [
+      "Nasdaq",
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "MD"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "net_income": 75337438,
+      "cfo": -23624159,
+      "interest": 2247817.0,
+      "buybacks": 10379995.0,
+      "cash": null,
+      "equity": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "net_income": 147071721,
+      "cfo": 183650326,
+      "interest": 693526.0,
+      "buybacks": null,
+      "cash": 198437078.0,
+      "equity": 364846624.0,
+      "shares": 31118556.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "net_income": -132177053,
+      "cfo": -110559593,
+      "interest": 4845549.0,
+      "buybacks": 21452541.0,
+      "cash": 40117598.0,
+      "equity": 210020702.0,
+      "shares": 28429499.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "net_income": 5066822,
+      "cfo": 2383096,
+      "interest": 4858049.0,
+      "buybacks": 14178685.0,
+      "cash": 28178352.0,
+      "equity": 203357646.0,
+      "shares": 25445805.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "net_income": -38124247,
+      "cfo": 2369639,
+      "interest": null,
+      "buybacks": 9400000.0,
+      "cash": 20035640.0,
+      "equity": 157572086.0,
+      "shares": 23601566.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "net_income": 48808336,
+      "cfo": 34319580,
+      "interest": null,
+      "buybacks": null,
+      "cash": 49034154.0,
+      "equity": 205316251.0,
+      "shares": 25377756.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226054227/form8-k.htm",
+      "items": "1.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226049893/form10-q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226049794/form8-k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226045747/form8-k.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226036285/form10-q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226036167/form8-k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226034015/form8-k.htm",
+      "items": "1.01,2.03,5.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226032550/form8-k.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226030285/form8-k.htm",
+      "items": "5.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226028371/form8-k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226021430/form10-q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226021301/form8-k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226019618/formdef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226019603/formdef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-04-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1509470/000149315226015442/formpre14a.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 502612,
+      "previousShortPositionQuantity": 406118,
+      "averageDailyVolumeQuantity": 319605,
+      "daysToCoverQuantity": 1.57,
+      "changePercent": 23.76
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 406118,
+      "previousShortPositionQuantity": 413435,
+      "averageDailyVolumeQuantity": 263834,
+      "daysToCoverQuantity": 1.54,
+      "changePercent": -1.77
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 413435,
+      "previousShortPositionQuantity": 480206,
+      "averageDailyVolumeQuantity": 309489,
+      "daysToCoverQuantity": 1.34,
+      "changePercent": -13.9
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 480206,
+      "previousShortPositionQuantity": 467795,
+      "averageDailyVolumeQuantity": 334350,
+      "daysToCoverQuantity": 1.44,
+      "changePercent": 2.65
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 467795,
+      "previousShortPositionQuantity": 725929,
+      "averageDailyVolumeQuantity": 623772,
+      "daysToCoverQuantity": 1,
+      "changePercent": -35.56
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 725929,
+      "previousShortPositionQuantity": 690135,
+      "averageDailyVolumeQuantity": 165912,
+      "daysToCoverQuantity": 4.38,
+      "changePercent": 5.19
+    }
+  ],
+  "options": {
+    "symbol": "NSLR",
+    "spot": 4.82,
+    "source": "cboe",
+    "n_contracts": 56,
+    "total_volume": 851.0,
+    "total_oi": 9296.0,
+    "iv30": 1.649653,
+    "iv90": 0.796732,
+    "skew25_30d": 0.697477,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 15,
+        "atm_iv": 1.4156
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 43,
+        "atm_iv": 1.7141
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 106,
+        "atm_iv": 0.5627
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 196,
+        "atm_iv": 0.4648
+      }
+    ],
+    "median_spread_pct_atm": 1.433803
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "candidate": {
+    "module": "futures",
+    "key": "NG",
+    "tickers": [
+      "NG=F"
+    ],
+    "name": "Natural gas (Henry Hub)",
+    "headline": "bullish: commercial net 16.2% of OI (100% percentile of 156w); roll yield 181%/yr (backwardation)",
+    "score": 0.9,
+    "subtype": "commercials_max_long",
+    "metrics": {
+      "cot_percentile": 1.0,
+      "roll_yield": 1.805994,
+      "bias": "bullish",
+      "term": [
+        {
+          "contract": "NGF27.NYM",
+          "approx_expiry": "2027-01-15",
+          "price": 3.662
+        },
+        {
+          "contract": "NGG27.NYM",
+          "approx_expiry": "2027-02-15",
+          "price": 3.175
+        },
+        {
+          "contract": "NGH27.NYM",
+          "approx_expiry": "2027-03-15",
+          "price": 2.421
+        },
+        {
+          "contract": "NGJ27.NYM",
+          "approx_expiry": "2027-04-15",
+          "price": 2.386
+        },
+        {
+          "contract": "NGK27.NYM",
+          "approx_expiry": "2027-05-15",
+          "price": 2.45
+        },
+        {
+          "contract": "NGM27.NYM",
+          "approx_expiry": "2027-06-15",
+          "price": 2.623
+        }
+      ],
+      "cot_last": {
+        "date": "2026-11-24",
+        "comm_net": 253974,
+        "spec_net": -257475,
+        "open_interest_all": 1570129
+      }
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Supply/demand drivers behind the positioning extreme (weather, inventories, policy, USD).",
+      "Term structure: carry earned or paid over the holding period; which contract month to use.",
+      "Size with defined risk: futures vs options on futures vs an ETF proxy; margin and stop level."
+    ],
+    "instruments": [
+      "future"
+    ],
+    "cik": null,
+    "id": "futures:NG",
+    "slug": "futures-NG"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": []
+}

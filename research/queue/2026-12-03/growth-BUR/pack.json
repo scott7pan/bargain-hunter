@@ -1,0 +1,367 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "BUR",
+    "tickers": [
+      "BUR"
+    ],
+    "name": "Burford Capital Ltd",
+    "headline": "P/E 13 trailing → 5 on FY2 (EPS CAGR 57%, PEG 0.09); FY2 EPS est. +28% in 90d vs price -17%; revenue y/y -1547% → -42% → 110%",
+    "score": 0.985809,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": null,
+      "fwd_pe2": 5.39107,
+      "eps_cagr": 0.569838,
+      "peg2": 0.094607,
+      "eps_revision_90d": 0.280727,
+      "rev_cagr": 0.104816,
+      "trailing_pe": 13.055291,
+      "price_90d": -0.167785,
+      "revision_gap": 0.448512,
+      "consensus": {
+        "eps_fy0": 0.28,
+        "eps_fy1": -6.0795,
+        "eps_fy2": 0.69003,
+        "analysts": 3.0,
+        "rev_fy0": 396049000.0,
+        "rev_fy1": -1286477800.0,
+        "rev_fy2": 483424290.0,
+        "eps_fy1_90d_ago": -6.5901,
+        "rev90_fy1": null,
+        "eps_fy2_90d_ago": 0.53878,
+        "rev90_fy2": 0.280727
+      },
+      "theme": null,
+      "q_yoy0": 1.104637,
+      "q_yoy1": -0.421374,
+      "q_yoy2": -15.474074,
+      "accel": 16.578712,
+      "gm0": null,
+      "gm_change": null,
+      "rpo_growth": null,
+      "rev_growth": -0.243051,
+      "op_margin": 0.561523,
+      "fcf_yield": -0.035865,
+      "market_cap": 816895642.002681,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ]
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 1714174,
+    "id": "growth:BUR",
+    "slug": "growth-BUR"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [
+    {
+      "module": "vol",
+      "subtype": "rich_premium",
+      "headline": "IV30 189% vs forecast RV 73% (x2.59); IV30/IV90 1.86",
+      "score": 0.876317
+    }
+  ],
+  "price": {
+    "close": 3.72,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.01847,
+    "ret_3m": -0.134884,
+    "ret_6m": -0.164045,
+    "ret_1y": -0.595435,
+    "ret_ytd": -0.569081,
+    "high_52w": 9.7377,
+    "low_52w": 3.0,
+    "drawdown_5y": 0.78294,
+    "rv20_yz": 0.712841,
+    "vol_forecast_1m": 0.72905,
+    "beta_1y": 1.95024
+  },
+  "valuation_snapshot": {
+    "market_cap": 816895642.00268,
+    "ev": 2653272642.002681,
+    "net_cash": -1836377000.0,
+    "fcf": -29298000.0,
+    "fcf_prev": 216064000.0,
+    "fcf_yield": -0.035865,
+    "ev_ebit": 11.431051,
+    "earnings_yield": 0.076597,
+    "rev_growth": -0.243051,
+    "op_margin": 0.561523,
+    "op_margin_prev": 0.715274,
+    "interest_cover": 1.588909,
+    "ncav_ratio": null,
+    "p_tbv": 1.144188,
+    "debt": 2300133000.0,
+    "shares": 219595601.0
+  },
+  "company": {
+    "cik": 1714174,
+    "sic": "6199",
+    "industry": "Finance Services",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "Y7"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 319227000,
+      "op_income": 194955000,
+      "net_income": 30506000,
+      "cfo": -466104000,
+      "capex": 407000,
+      "interest": 78264000,
+      "buybacks": 3749000,
+      "cash": null,
+      "debt_total": null,
+      "equity": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 1086902000,
+      "op_income": 815666000,
+      "net_income": 610522000,
+      "cfo": -274682000,
+      "capex": 3212000,
+      "interest": 99135000,
+      "buybacks": 3759000,
+      "cash": 220549000.0,
+      "debt_total": 1534730000.0,
+      "equity": 2290858000.0,
+      "shares": 218962441.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 546087000,
+      "op_income": 390602000,
+      "net_income": 146484000,
+      "cfo": 216725000,
+      "capex": 661000,
+      "interest": 135593000,
+      "buybacks": 5090000,
+      "cash": 469930000.0,
+      "debt_total": 1763612000.0,
+      "equity": 2419432000.0,
+      "shares": 219421904.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 413360000,
+      "op_income": 232111000,
+      "net_income": 62572000,
+      "cfo": -29014000,
+      "capex": 284000,
+      "interest": 151015000,
+      "buybacks": 15310000,
+      "cash": 566437000.0,
+      "debt_total": 2127829000.0,
+      "equity": 2448022000.0,
+      "shares": 218897440.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000116/bur-20261118.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000112/bur-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000111/bur-20261104.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000106/bur-20260928.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000101/bur-20260917.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000099/bur-20260914.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000097/bur-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000096/bur-20260806.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000071/bur-20260513.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000068/bur-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000067/bur-20260508.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000055/bur-20260324.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000040/bur-20260327.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000030/bur-20260311.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000010/bur-20260303.htm",
+      "items": "5.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 13561451,
+      "previousShortPositionQuantity": 14767022,
+      "averageDailyVolumeQuantity": 2461478,
+      "daysToCoverQuantity": 5.51,
+      "changePercent": -8.16
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 14767022,
+      "previousShortPositionQuantity": 15329344,
+      "averageDailyVolumeQuantity": 3037124,
+      "daysToCoverQuantity": 4.86,
+      "changePercent": -3.67
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 15329344,
+      "previousShortPositionQuantity": 15675029,
+      "averageDailyVolumeQuantity": 2041708,
+      "daysToCoverQuantity": 7.51,
+      "changePercent": -2.21
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 15675029,
+      "previousShortPositionQuantity": 14161352,
+      "averageDailyVolumeQuantity": 2419418,
+      "daysToCoverQuantity": 6.48,
+      "changePercent": 10.69
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 14161352,
+      "previousShortPositionQuantity": 14136101,
+      "averageDailyVolumeQuantity": 1796014,
+      "daysToCoverQuantity": 7.88,
+      "changePercent": 0.18
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 14136101,
+      "previousShortPositionQuantity": 14712795,
+      "averageDailyVolumeQuantity": 1110743,
+      "daysToCoverQuantity": 12.73,
+      "changePercent": -3.92
+    }
+  ],
+  "options": {
+    "symbol": "BUR",
+    "spot": 3.24,
+    "source": "cboe",
+    "n_contracts": 58,
+    "total_volume": 336.0,
+    "total_oi": 46596.0,
+    "iv30": 1.888535,
+    "iv90": 1.015133,
+    "skew25_30d": 0.202062,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 15,
+        "atm_iv": 2.9384
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 43,
+        "atm_iv": 1.4263
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 134,
+        "atm_iv": 0.8538
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 225,
+        "atm_iv": 0.8079
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 414,
+        "atm_iv": 0.5755
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

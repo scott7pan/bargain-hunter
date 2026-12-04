@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-03",
+  "modules": {
+    "dual_class": {
+      "status": "ok",
+      "candidates": 1,
+      "seconds": 0
+    },
+    "earnings_move": {
+      "status": "ok",
+      "candidates": 2,
+      "seconds": 234
+    },
+    "events": {
+      "status": "ok",
+      "candidates": 15,
+      "seconds": 13
+    },
+    "forced_selling": {
+      "status": "error",
+      "error": "ValueError: Encountered all NA values",
+      "trace": "tedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 15775, in idxmin\n    res = data._reduce(\n          ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 13635, in _reduce\n    res = df._mgr.reduce(blk_func)\n          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/internals/managers.py\", line 1694, in reduce\n    res_blocks = [blk.reduce(func) for blk in self.blocks]\n                  ^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/internals/blocks.py\", line 358, in reduce\n    result = func(self.values)\n             ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 13565, in blk_func\n    return op(values, axis=axis, skipna=skipna, **kwds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/nanops.py\", line 1216, in nanargmin\n    result = _maybe_arg_null_out(result, axis, mask, skipna)  # type: ignore[arg-type]\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/nanops.py\", line 1489, in _maybe_arg_null_out\n    raise ValueError(\"Encountered all NA values\")\nValueError: Encountered all NA values\n"
+    },
+    "funds": {
+      "status": "ok",
+      "candidates": 133,
+      "seconds": 0
+    },
+    "futures": {
+      "status": "ok",
+      "candidates": 4,
+      "seconds": 4
+    },
+    "growth": {
+      "status": "ok",
+      "candidates": 15,
+      "seconds": 105
+    },
+    "smart_money": {
+      "status": "ok",
+      "candidates": 15,
+      "seconds": 36
+    },
+    "idea_flow": {
+      "status": "ok",
+      "candidates": 0,
+      "seconds": 0
+    },
+    "kalshi": {
+      "status": "ok",
+      "candidates": 0,
+      "seconds": 46
+    },
+    "value": {
+      "status": "ok",
+      "candidates": 30,
+      "seconds": 0
+    },
+    "vol": {
+      "status": "ok",
+      "candidates": 10,
+      "seconds": 482
+    }
+  },
+  "n_candidates": 225,
+  "n_packs": 12,
+  "seconds": 1729
+}

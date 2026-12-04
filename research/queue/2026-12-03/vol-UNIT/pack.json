@@ -1,0 +1,316 @@
+{
+  "candidate": {
+    "module": "vol",
+    "key": "UNIT",
+    "tickers": [
+      "UNIT"
+    ],
+    "name": "Uniti Group Inc.",
+    "headline": "IV30 144% vs forecast RV 58% (x2.48); IV30/IV90 1.20",
+    "score": 0.897904,
+    "subtype": "rich_premium",
+    "metrics": {
+      "iv30": 1.439658,
+      "iv90": 1.204339,
+      "skew": 0.638757,
+      "fc": 0.580773,
+      "rv20": 1.158579,
+      "ratio": 2.478865,
+      "vol": 908.0,
+      "spread": null,
+      "term": 1.195392,
+      "iv_percentile": null,
+      "flags": [
+        "rich_premium",
+        "skew_extreme"
+      ]
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is there a known event inside the 30-day window (earnings, FDA, vote, deal close) that justifies the premium?",
+      "Would you be happy to own the stock at the put strike (cash-secured put) or sell it at the call strike?",
+      "Check borrow/hard-to-borrow status and any corporate action that distorts option prices."
+    ],
+    "instruments": [
+      "cash_secured_put",
+      "covered_call",
+      "iron_fly",
+      "put_vertical"
+    ],
+    "cik": 2020795,
+    "id": "vol:UNIT",
+    "slug": "vol-UNIT"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [],
+  "price": {
+    "close": 4.11,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.187747,
+    "ret_3m": -0.59587,
+    "ret_6m": -0.651399,
+    "ret_1y": -0.379154,
+    "ret_ytd": -0.398243,
+    "high_52w": 12.75,
+    "low_52w": 3.49,
+    "drawdown_5y": 0.772052,
+    "rv20_yz": 1.158579,
+    "vol_forecast_1m": 0.572078,
+    "beta_1y": 0.961428
+  },
+  "valuation_snapshot": {
+    "market_cap": 968727031.469345,
+    "ev": 11382227031.469345,
+    "net_cash": -10413500000.0,
+    "fcf": 350200000.0,
+    "fcf_prev": 366600000.0,
+    "fcf_yield": 0.361505,
+    "ev_ebit": 43.443615,
+    "earnings_yield": 1.346819,
+    "rev_growth": 0.914903,
+    "op_margin": 0.117252,
+    "op_margin_prev": 0.503042,
+    "interest_cover": null,
+    "ncav_ratio": -12.17536,
+    "p_tbv": null,
+    "debt": 11275000000.0,
+    "shares": 235700000.0
+  },
+  "company": {
+    "cik": 2020795,
+    "sic": "4813",
+    "industry": "Telephone Communications (No Radiotelephone)",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 1149800000,
+      "op_income": 377900000,
+      "net_income": -81700000,
+      "cfo": 353200000,
+      "interest": 481200000,
+      "cash": null,
+      "debt_total": null,
+      "equity": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 1166900000,
+      "op_income": 587000000,
+      "net_income": 93400000,
+      "cfo": 366600000,
+      "interest": 511400000,
+      "cash": 155600000.0,
+      "debt_total": 5783600000.0,
+      "equity": -2452400000.0,
+      "shares": 143200000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 2234500000,
+      "op_income": 262000000,
+      "net_income": 1304700000,
+      "cfo": 350200000,
+      "interest": 602800000,
+      "cash": 53500000.0,
+      "debt_total": 9529400000.0,
+      "equity": 380300000.0,
+      "shares": 234000000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326018539/dp257897_8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326017955/dp257207_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000162828026072168/unit-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000162828026071900/unit-20261109.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326012737/dp252143_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326011579/dp251029_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000162828026051048/unit-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000162828026050813/unit-20260730.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326011093/dp250560_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326010759/dp250187_8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326008608/dp248055_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000095010326008114/dp247603_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000110465926065706/tm2615361d2_8k.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000162828026033482/unit-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/2020795/000162828026033147/unit-20260511.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 23354283,
+      "previousShortPositionQuantity": 23945400,
+      "averageDailyVolumeQuantity": 7331043,
+      "daysToCoverQuantity": 3.19,
+      "changePercent": -2.47
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 23945400,
+      "previousShortPositionQuantity": 23274231,
+      "averageDailyVolumeQuantity": 4113395,
+      "daysToCoverQuantity": 5.82,
+      "changePercent": 2.88
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 23274231,
+      "previousShortPositionQuantity": 21275140,
+      "averageDailyVolumeQuantity": 4617981,
+      "daysToCoverQuantity": 5.04,
+      "changePercent": 9.4
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 21275140,
+      "previousShortPositionQuantity": 21878506,
+      "averageDailyVolumeQuantity": 2327850,
+      "daysToCoverQuantity": 9.14,
+      "changePercent": -2.76
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 21878506,
+      "previousShortPositionQuantity": 22729660,
+      "averageDailyVolumeQuantity": 1937853,
+      "daysToCoverQuantity": 11.29,
+      "changePercent": -3.74
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 22729660,
+      "previousShortPositionQuantity": 20208417,
+      "averageDailyVolumeQuantity": 1734188,
+      "daysToCoverQuantity": 13.11,
+      "changePercent": 12.48
+    }
+  ],
+  "options": {
+    "symbol": "UNIT",
+    "spot": 3.58,
+    "source": "cboe",
+    "n_contracts": 208,
+    "total_volume": 908.0,
+    "total_oi": 160094.0,
+    "iv30": 1.439658,
+    "iv90": 1.204339,
+    "skew25_30d": 0.638757,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 15,
+        "atm_iv": 1.3471
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 43,
+        "atm_iv": 1.4665
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 78,
+        "atm_iv": 1.2885
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 169,
+        "atm_iv": 0.9015
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 379,
+        "atm_iv": 1.4462
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 414,
+        "atm_iv": 0.9536
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

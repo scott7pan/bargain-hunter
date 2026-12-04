@@ -1,0 +1,328 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "CRMD",
+    "tickers": [
+      "CRMD"
+    ],
+    "name": "CorMedix Inc.",
+    "headline": "net cash or net net: net cash $355.1M vs mkt cap $438.7M, NCAV/mcap 0.11, insider-buy score 88",
+    "score": 1.0,
+    "subtype": "net_cash_or_net_net",
+    "metrics": {
+      "close": 5.52,
+      "market_cap": 438714087.284093,
+      "ev": 83564087.284093,
+      "net_cash": 355150000.0,
+      "fcf": 172786000.0,
+      "fcf_prev": -50731000.0,
+      "fcf_yield": 0.393846,
+      "ev_ebit": 0.556571,
+      "earnings_yield": 0.371666,
+      "rev_growth": 6.17034,
+      "op_margin": 0.48167,
+      "op_margin_prev": -0.514262,
+      "interest_cover": 99.0,
+      "ncav_ratio": 0.107024,
+      "p_tbv": 5.252048,
+      "drawdown_5y": 0.683305,
+      "dollar_vol_20d": 10670026.227188,
+      "insider": 88.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1410098,
+    "id": "value:CRMD",
+    "slug": "value-CRMD"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [],
+  "price": {
+    "close": 5.52,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.007194,
+    "ret_3m": -0.348288,
+    "ret_6m": -0.35363,
+    "ret_1y": -0.435583,
+    "ret_ytd": -0.546053,
+    "high_52w": 12.73,
+    "low_52w": 4.5,
+    "drawdown_5y": 0.683305,
+    "rv20_yz": 0.849706,
+    "vol_forecast_1m": 0.729686,
+    "beta_1y": 0.998198
+  },
+  "valuation_snapshot": {
+    "market_cap": 438714087.284093,
+    "ev": 83564087.284093,
+    "net_cash": 355150000.0,
+    "fcf": 172786000.0,
+    "fcf_prev": -50731000.0,
+    "fcf_yield": 0.393846,
+    "ev_ebit": 0.556571,
+    "earnings_yield": 0.371666,
+    "rev_growth": 6.17034,
+    "op_margin": 0.48167,
+    "op_margin_prev": -0.514262,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.107024,
+    "p_tbv": 5.252048,
+    "debt": 0.0,
+    "shares": 79477190.0
+  },
+  "company": {
+    "cik": 1410098,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 239231.0,
+      "op_income": -27220752.0,
+      "net_income": -22027683.0,
+      "cfo": -21967638.0,
+      "capex": 112638.0,
+      "interest": 33226.0,
+      "cash": 41905469.0,
+      "equity": 44223012.0,
+      "shares": 33558096.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 190936.0,
+      "op_income": -29437585.0,
+      "net_income": -28210226.0,
+      "cfo": -21155223.0,
+      "capex": 1425329.0,
+      "interest": 15943.0,
+      "cash": 53317405.0,
+      "equity": 62798067.0,
+      "shares": 38086437.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 65408.0,
+      "op_income": -30623968.0,
+      "net_income": -29701705.0,
+      "cfo": -24356732.0,
+      "capex": 219360.0,
+      "interest": 26515.0,
+      "cash": 43148323.0,
+      "equity": 55059736.0,
+      "shares": 42815196.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": -48957788.0,
+      "net_income": -46339227.0,
+      "cfo": -38409480.0,
+      "capex": 327300.0,
+      "interest": 34296.0,
+      "cash": 43642684.0,
+      "equity": 70142000.0,
+      "shares": 54938258.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 43472000.0,
+      "op_income": -22356000.0,
+      "net_income": -17930000.0,
+      "cfo": -50615000.0,
+      "capex": 116000.0,
+      "interest": null,
+      "cash": 40651000.0,
+      "equity": 84657000.0,
+      "shares": 64411295.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 311709000.0,
+      "op_income": 150141000.0,
+      "net_income": 163055000.0,
+      "cfo": 175046000.0,
+      "capex": 2260000.0,
+      "interest": null,
+      "cash": 144837000.0,
+      "equity": 405307000.0,
+      "shares": 79260667.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea0312211-8k_cormedix.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000067/crmd-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000063/crmd-20261112.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026118109/ea0311532-8k_cormedix.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026117213/ea0311423-8k_cormedix.htm",
+      "items": "1.01,2.03,3.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026114665/ea0310445-8k_cormedix.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026110477/ea0308957-8k_cormedix.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000056/crmd-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000054/crmd-20260813.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000044/crmd-20260807.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000040/crmd-20260629.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000037/crmd-20260625.htm",
+      "items": "4.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000028/crmd-20260623.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026066061/ea0293895-8k_cormedix.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1410098/000141009826000021/crmd-20260331.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 16692998,
+      "previousShortPositionQuantity": 14205973,
+      "averageDailyVolumeQuantity": 2283052,
+      "daysToCoverQuantity": 7.31,
+      "changePercent": 17.51
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 14205973,
+      "previousShortPositionQuantity": 14665697,
+      "averageDailyVolumeQuantity": 1683358,
+      "daysToCoverQuantity": 8.44,
+      "changePercent": -3.13
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 14665697,
+      "previousShortPositionQuantity": 15422728,
+      "averageDailyVolumeQuantity": 1157960,
+      "daysToCoverQuantity": 12.67,
+      "changePercent": -4.91
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 15422728,
+      "previousShortPositionQuantity": 16202272,
+      "averageDailyVolumeQuantity": 815972,
+      "daysToCoverQuantity": 18.9,
+      "changePercent": -4.81
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 16202272,
+      "previousShortPositionQuantity": 16032112,
+      "averageDailyVolumeQuantity": 876181,
+      "daysToCoverQuantity": 18.49,
+      "changePercent": 1.06
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 16032112,
+      "previousShortPositionQuantity": 17149908,
+      "averageDailyVolumeQuantity": 1235123,
+      "daysToCoverQuantity": 12.98,
+      "changePercent": -6.52
+    }
+  ],
+  "options": {
+    "symbol": "CRMD",
+    "spot": 5.52,
+    "source": "yfinance",
+    "n_contracts": 20,
+    "total_volume": 1247.0,
+    "total_oi": 1843.0,
+    "iv30": null,
+    "iv90": null,
+    "skew25_30d": null,
+    "term": [],
+    "median_spread_pct_atm": null
+  }
+}

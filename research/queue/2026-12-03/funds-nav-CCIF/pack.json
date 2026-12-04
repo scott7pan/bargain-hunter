@@ -1,0 +1,225 @@
+{
+  "candidate": {
+    "module": "funds",
+    "key": "nav-CCIF",
+    "tickers": [
+      "CCIF"
+    ],
+    "name": "Carlyle Credit Income Fund",
+    "headline": "price $1.35 vs reported NAV $3.05 at 2026-09-30 (-55.7%; NAV 64d old - verify current NAV)",
+    "score": 1.0,
+    "subtype": "nav_discount",
+    "metrics": {
+      "nav": 3.05,
+      "nav_date": "2026-09-30",
+      "nav_age_days": 64,
+      "close": 1.35,
+      "discount": -0.557377
+    },
+    "hard_fv": true,
+    "quick_fv": 3.05,
+    "links": [],
+    "questions": [
+      "Current NAV (daily for CEFs: fund website / CEFConnect) vs the reported one.",
+      "NAV trend over 8 quarters and non-accruals; is NII covering the dividend?",
+      "Management fee structure, insider buying, buyback authorisation; catalyst to close the discount."
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put"
+    ],
+    "cik": 1517767,
+    "id": "funds:nav-CCIF",
+    "slug": "funds-nav-CCIF"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [],
+  "price": {
+    "close": 1.35,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.266522,
+    "ret_3m": -0.454648,
+    "ret_6m": -0.48916,
+    "ret_1y": -0.659312,
+    "ret_ytd": -0.632165,
+    "high_52w": 3.962569,
+    "low_52w": 1.29,
+    "drawdown_5y": 0.744678,
+    "rv20_yz": 1.148336,
+    "vol_forecast_1m": 0.437429,
+    "beta_1y": 0.705269
+  },
+  "valuation_snapshot": {
+    "market_cap": null,
+    "ev": null,
+    "net_cash": 0.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": null
+  },
+  "company": {
+    "cik": 1517767,
+    "sic": "",
+    "industry": "",
+    "exchanges": [
+      "NYSE",
+      "NYSE"
+    ],
+    "fiscal_year_end": "0930",
+    "state": "DE"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "N-CSR",
+      "filingDate": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000151776726000046/ck0001517767-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000151776726000045/ccif-20261118.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026073840/ccif-20261113.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026066123/ccif-20261016.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026062035/ccif-20260915.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026057928/ccif-20260819.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026057088/ccif-20260814.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000119312526332918/d154521ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026048327/ccif-20260715.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000162828026042834/ccif-20260612.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000151776726000041/ccif-20260519.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2026-05-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000151776726000039/ck0001517767-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000151776726000032/ccif-20260515.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000151776726000028/ccif-20260415.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1517767/000151776726000023/ccif-20260313.htm",
+      "items": "8.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 55037,
+      "previousShortPositionQuantity": 34640,
+      "averageDailyVolumeQuantity": 147198,
+      "daysToCoverQuantity": 1,
+      "changePercent": 58.88
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 34640,
+      "previousShortPositionQuantity": 31279,
+      "averageDailyVolumeQuantity": 193086,
+      "daysToCoverQuantity": 1,
+      "changePercent": 10.75
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 31279,
+      "previousShortPositionQuantity": 48201,
+      "averageDailyVolumeQuantity": 157541,
+      "daysToCoverQuantity": 1,
+      "changePercent": -35.11
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 48201,
+      "previousShortPositionQuantity": 12972,
+      "averageDailyVolumeQuantity": 150066,
+      "daysToCoverQuantity": 1,
+      "changePercent": 271.58
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 12972,
+      "previousShortPositionQuantity": 32411,
+      "averageDailyVolumeQuantity": 105999,
+      "daysToCoverQuantity": 1,
+      "changePercent": -59.98
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 32411,
+      "previousShortPositionQuantity": 29220,
+      "averageDailyVolumeQuantity": 109381,
+      "daysToCoverQuantity": 1,
+      "changePercent": 10.92
+    }
+  ]
+}

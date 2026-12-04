@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-04T08:49:15.694567+00:00",
+  "risk_free": 0.04213,
+  "items": [
+    {
+      "id": "growth:FLEX",
+      "slug": "growth-FLEX",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "FLEX"
+      ],
+      "name": "FLEX LTD.",
+      "score": 1.0,
+      "headline": "P/E 34 trailing → 10 on FY2 (EPS CAGR 55%, PEG 0.18); FY2 EPS est. +11% in 90d vs price -27%; revenue y/y 8% → 21% → 25%; theme: AI compute and infrastructure (filings mention \"hyperscale\")",
+      "pack": "research/queue/2026-12-03/growth-FLEX/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:BUR",
+      "slug": "growth-BUR",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "BUR"
+      ],
+      "name": "Burford Capital Ltd",
+      "score": 0.985809,
+      "headline": "P/E 13 trailing → 5 on FY2 (EPS CAGR 57%, PEG 0.09); FY2 EPS est. +28% in 90d vs price -17%; revenue y/y -1547% → -42% → 110%",
+      "pack": "research/queue/2026-12-03/growth-BUR/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "funds:nav-PSEC",
+      "slug": "funds-nav-PSEC",
+      "module": "funds",
+      "subtype": "nav_discount",
+      "tickers": [
+        "PSEC"
+      ],
+      "name": "PROSPECT CAPITAL CORP",
+      "score": 1.0,
+      "headline": "price $1.28 vs reported NAV $5.36 at 2026-09-30 (-76.1%; NAV 64d old - verify current NAV)",
+      "pack": "research/queue/2026-12-03/funds-nav-PSEC/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "funds:nav-BCIC",
+      "slug": "funds-nav-BCIC",
+      "module": "funds",
+      "subtype": "nav_discount",
+      "tickers": [
+        "BCIC"
+      ],
+      "name": "BCP Investment Corporation",
+      "score": 1.0,
+      "headline": "price $5.59 vs reported NAV $13.13 at 2026-09-30 (-57.4%; NAV 64d old - verify current NAV)",
+      "pack": "research/queue/2026-12-03/funds-nav-BCIC/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "funds:nav-NSLR",
+      "slug": "funds-nav-NSLR",
+      "module": "funds",
+      "subtype": "nav_discount",
+      "tickers": [
+        "NSLR"
+      ],
+      "name": "Neostellar Capital Corp.",
+      "score": 1.0,
+      "headline": "price $5.61 vs reported NAV $12.64 at 2026-09-30 (-55.6%; NAV 64d old - verify current NAV)",
+      "pack": "research/queue/2026-12-03/funds-nav-NSLR/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "funds:nav-CCIF",
+      "slug": "funds-nav-CCIF",
+      "module": "funds",
+      "subtype": "nav_discount",
+      "tickers": [
+        "CCIF"
+      ],
+      "name": "Carlyle Credit Income Fund",
+      "score": 1.0,
+      "headline": "price $1.35 vs reported NAV $3.05 at 2026-09-30 (-55.7%; NAV 64d old - verify current NAV)",
+      "pack": "research/queue/2026-12-03/funds-nav-CCIF/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:MU",
+      "slug": "growth-MU",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "MU"
+      ],
+      "name": "MICRON TECHNOLOGY INC",
+      "score": 1.0,
+      "headline": "P/E 10 trailing → 4 on FY2 (EPS CAGR 64%, PEG 0.06); FY2 EPS est. +19% in 90d vs price -18%; revenue y/y 57% → 196% → 346%; theme: AI compute and infrastructure / memory_and_storage",
+      "pack": "research/queue/2026-12-03/growth-MU/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:SMCI",
+      "slug": "growth-SMCI",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "SMCI"
+      ],
+      "name": "Super Micro Computer, Inc.",
+      "score": 1.0,
+      "headline": "P/E 8 trailing → 4 on FY2 (EPS CAGR 38%, PEG 0.10); FY2 EPS est. +30% in 90d vs price -33%; revenue y/y 123% → 123% → 298%; backlog 451% y/y; theme: AI compute and infrastructure / servers_and_systems",
+      "pack": "research/queue/2026-12-03/growth-SMCI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:CRMD",
+      "slug": "value-CRMD",
+      "module": "value",
+      "subtype": "net_cash_or_net_net",
+      "tickers": [
+        "CRMD"
+      ],
+      "name": "CorMedix Inc.",
+      "score": 1.0,
+      "headline": "net cash or net net: net cash $355.1M vs mkt cap $438.7M, NCAV/mcap 0.11, insider-buy score 88",
+      "pack": "research/queue/2026-12-03/value-CRMD/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "dual_class:FWONA-FWONK",
+      "slug": "dual_class-FWONA-FWONK",
+      "module": "dual_class",
+      "subtype": "share_class_spread",
+      "tickers": [
+        "FWONA",
+        "FWONK"
+      ],
+      "name": "FWONA/FWONK",
+      "score": 0.987999,
+      "headline": "FWONK cheap vs FWONA: ratio 5.0% from 1y median (z=3.7)",
+      "pack": "research/queue/2026-12-03/dual_class-FWONA-FWONK/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "futures:NG",
+      "slug": "futures-NG",
+      "module": "futures",
+      "subtype": "commercials_max_long",
+      "tickers": [
+        "NG=F"
+      ],
+      "name": "Natural gas (Henry Hub)",
+      "score": 0.9,
+      "headline": "bullish: commercial net 16.2% of OI (100% percentile of 156w); roll yield 181%/yr (backwardation)",
+      "pack": "research/queue/2026-12-03/futures-NG/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "vol:UNIT",
+      "slug": "vol-UNIT",
+      "module": "vol",
+      "subtype": "rich_premium",
+      "tickers": [
+        "UNIT"
+      ],
+      "name": "Uniti Group Inc.",
+      "score": 0.897904,
+      "headline": "IV30 144% vs forecast RV 58% (x2.48); IV30/IV90 1.20",
+      "pack": "research/queue/2026-12-03/vol-UNIT/pack.md",
+      "status": "pending"
+    }
+  ]
+}

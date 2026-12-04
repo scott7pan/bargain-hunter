@@ -1,0 +1,325 @@
+{
+  "candidate": {
+    "module": "funds",
+    "key": "nav-PSEC",
+    "tickers": [
+      "PSEC"
+    ],
+    "name": "PROSPECT CAPITAL CORP",
+    "headline": "price $1.28 vs reported NAV $5.36 at 2026-09-30 (-76.1%; NAV 64d old - verify current NAV)",
+    "score": 1.0,
+    "subtype": "nav_discount",
+    "metrics": {
+      "nav": 5.36,
+      "nav_date": "2026-09-30",
+      "nav_age_days": 64,
+      "close": 1.28,
+      "discount": -0.761194
+    },
+    "hard_fv": true,
+    "quick_fv": 5.36,
+    "links": [],
+    "questions": [
+      "Current NAV (daily for CEFs: fund website / CEFConnect) vs the reported one.",
+      "NAV trend over 8 quarters and non-accruals; is NII covering the dividend?",
+      "Management fee structure, insider buying, buyback authorisation; catalyst to close the discount."
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put"
+    ],
+    "cik": 1287032,
+    "id": "funds:nav-PSEC",
+    "slug": "funds-nav-PSEC"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [],
+  "price": {
+    "close": 1.28,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.153325,
+    "ret_3m": -0.376954,
+    "ret_6m": -0.372984,
+    "ret_1y": -0.397413,
+    "ret_ytd": -0.405949,
+    "high_52w": 2.558048,
+    "low_52w": 1.228944,
+    "drawdown_5y": 0.713087,
+    "rv20_yz": 0.812851,
+    "vol_forecast_1m": 0.372949,
+    "beta_1y": 0.647984
+  },
+  "valuation_snapshot": {
+    "market_cap": 686458589.456454,
+    "ev": 2169967589.456454,
+    "net_cash": -1483509000.0,
+    "fcf": 516306000.0,
+    "fcf_prev": 523171000.0,
+    "fcf_yield": 0.75213,
+    "ev_ebit": null,
+    "earnings_yield": 0.192103,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": null,
+    "p_tbv": 0.238761,
+    "debt": 1521525000.0,
+    "shares": 536295785.0
+  },
+  "company": {
+    "cik": 1287032,
+    "sic": "",
+    "industry": "",
+    "exchanges": [
+      "Nasdaq",
+      "NYSE"
+    ],
+    "fiscal_year_end": "0630",
+    "state": "MD"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2023-08-31",
+      "net_income": -88043000.0,
+      "cfo": null,
+      "interest": null,
+      "equity": null,
+      "shares": null,
+      "cash": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-06-30",
+      "net_income": 262834000.0,
+      "cfo": 279983000.0,
+      "interest": 160246000.0,
+      "equity": 3711733000.0,
+      "shares": 424846963.0,
+      "cash": 85872000.0,
+      "debt_total": 2433911000.0
+    },
+    {
+      "fiscal_year_end": "2024-08-31",
+      "net_income": 234119000.0,
+      "cfo": null,
+      "interest": null,
+      "equity": null,
+      "shares": null,
+      "cash": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-06-30",
+      "net_income": -469924000.0,
+      "cfo": 523171000.0,
+      "interest": null,
+      "equity": 2988772000.0,
+      "shares": 455902826.0,
+      "cash": 50788000.0,
+      "debt_total": 2088311000.0
+    },
+    {
+      "fiscal_year_end": "2025-08-31",
+      "net_income": -490501000.0,
+      "cfo": null,
+      "interest": null,
+      "equity": null,
+      "shares": null,
+      "cash": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2026-06-30",
+      "net_income": 153662000.0,
+      "cfo": 516306000.0,
+      "interest": null,
+      "equity": 2928846000.0,
+      "shares": 512746556.0,
+      "cash": 43572000.0,
+      "debt_total": 1860649000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000340/a20261201-definitivepsecpr.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000331/psec-20261125.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000319/a20261113-preliminarypsecp.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000315/psec-20261105.htm",
+      "items": "1.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000312/psec-20261104.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000309/psec-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000300/ck0001287032-20261029.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000296/psec-20261027.htm",
+      "items": "2.02"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-09-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000288/a20260922-definitivepsec20.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000270/psec-20260820.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-08-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000269/psec-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000224/psec-20260707.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000174/psec-20260508.htm",
+      "items": "1.01,3.03,5.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000165/psec-20260507.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000164/psec-20260331.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 19718048,
+      "previousShortPositionQuantity": 19213088,
+      "averageDailyVolumeQuantity": 9091072,
+      "daysToCoverQuantity": 2.17,
+      "changePercent": 2.63
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 19213088,
+      "previousShortPositionQuantity": 17607914,
+      "averageDailyVolumeQuantity": 6465159,
+      "daysToCoverQuantity": 2.97,
+      "changePercent": 9.12
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 17607914,
+      "previousShortPositionQuantity": 18060478,
+      "averageDailyVolumeQuantity": 7112472,
+      "daysToCoverQuantity": 2.48,
+      "changePercent": -2.51
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 18060478,
+      "previousShortPositionQuantity": 20537044,
+      "averageDailyVolumeQuantity": 5554415,
+      "daysToCoverQuantity": 3.25,
+      "changePercent": -12.06
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 20537044,
+      "previousShortPositionQuantity": 19017788,
+      "averageDailyVolumeQuantity": 3364349,
+      "daysToCoverQuantity": 6.1,
+      "changePercent": 7.99
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 19017788,
+      "previousShortPositionQuantity": 20006241,
+      "averageDailyVolumeQuantity": 4093139,
+      "daysToCoverQuantity": 4.65,
+      "changePercent": -4.94
+    }
+  ],
+  "options": {
+    "symbol": "PSEC",
+    "spot": 1.29,
+    "source": "cboe",
+    "n_contracts": 82,
+    "total_volume": 321.0,
+    "total_oi": 121725.0,
+    "iv30": 0.952064,
+    "iv90": 0.858035,
+    "skew25_30d": 0.43097,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 15,
+        "atm_iv": 1.3523
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 43,
+        "atm_iv": 0.7922
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 78,
+        "atm_iv": 0.9146
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 169,
+        "atm_iv": 0.6571
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 414,
+        "atm_iv": 0.579
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

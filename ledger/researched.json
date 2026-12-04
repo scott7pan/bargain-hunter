@@ -1,0 +1,50 @@
+{
+  "growth:FLEX": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "growth:BUR": {
+    "date": "2026-12-03",
+    "score": 0.985809
+  },
+  "funds:nav-PSEC": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "funds:nav-BCIC": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "funds:nav-NSLR": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "funds:nav-CCIF": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "growth:MU": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "growth:SMCI": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "value:CRMD": {
+    "date": "2026-12-03",
+    "score": 1.0
+  },
+  "dual_class:FWONA-FWONK": {
+    "date": "2026-12-03",
+    "score": 0.987999
+  },
+  "futures:NG": {
+    "date": "2026-12-03",
+    "score": 0.9
+  },
+  "vol:UNIT": {
+    "date": "2026-12-03",
+    "score": 0.897904
+  }
+}

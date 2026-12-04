@@ -1,0 +1,325 @@
+{
+  "candidate": {
+    "module": "funds",
+    "key": "nav-BCIC",
+    "tickers": [
+      "BCIC"
+    ],
+    "name": "BCP Investment Corporation",
+    "headline": "price $5.59 vs reported NAV $13.13 at 2026-09-30 (-57.4%; NAV 64d old - verify current NAV)",
+    "score": 1.0,
+    "subtype": "nav_discount",
+    "metrics": {
+      "nav": 13.13,
+      "nav_date": "2026-09-30",
+      "nav_age_days": 64,
+      "close": 5.59,
+      "discount": -0.574257
+    },
+    "hard_fv": true,
+    "quick_fv": 13.13,
+    "links": [],
+    "questions": [
+      "Current NAV (daily for CEFs: fund website / CEFConnect) vs the reported one.",
+      "NAV trend over 8 quarters and non-accruals; is NII covering the dividend?",
+      "Management fee structure, insider buying, buyback authorisation; catalyst to close the discount."
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put"
+    ],
+    "cik": 1372807,
+    "id": "funds:nav-BCIC",
+    "slug": "funds-nav-BCIC"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [],
+  "price": {
+    "close": 5.59,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.048818,
+    "ret_3m": -0.200311,
+    "ret_6m": -0.185207,
+    "ret_1y": -0.502296,
+    "ret_ytd": -0.45762,
+    "high_52w": 11.499619,
+    "low_52w": 4.81,
+    "drawdown_5y": 0.597743,
+    "rv20_yz": 0.880402,
+    "vol_forecast_1m": 0.395992,
+    "beta_1y": 0.382152
+  },
+  "valuation_snapshot": {
+    "market_cap": 69245858.570175,
+    "ev": 343650858.570175,
+    "net_cash": -274405000.0,
+    "fcf": 66650000.0,
+    "fcf_prev": 56634000.0,
+    "fcf_yield": 0.962512,
+    "ev_ebit": null,
+    "earnings_yield": 0.165959,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": null,
+    "p_tbv": 0.425673,
+    "debt": 276752000.0,
+    "shares": 12387452.0
+  },
+  "company": {
+    "cik": 1372807,
+    "sic": "",
+    "industry": "",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2024-09-30",
+      "net_income": null,
+      "cfo": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": null,
+      "equity": 187982000,
+      "shares": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "net_income": -5935000.0,
+      "cfo": 56634000.0,
+      "interest": 20782000.0,
+      "buybacks": 3832000.0,
+      "cash": 17532000.0,
+      "equity": 178493000,
+      "shares": 9198175.0,
+      "debt_total": 265140000.0
+    },
+    {
+      "fiscal_year_end": "2025-03-31",
+      "net_income": null,
+      "cfo": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": null,
+      "equity": 173511000,
+      "shares": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-06-30",
+      "net_income": null,
+      "cfo": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": null,
+      "equity": 164729000,
+      "shares": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-09-30",
+      "net_income": null,
+      "cfo": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": null,
+      "equity": 231304000,
+      "shares": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "net_income": 11492000.0,
+      "cfo": 66650000.0,
+      "interest": 20602000.0,
+      "buybacks": 9256000.0,
+      "cash": 3721000.0,
+      "equity": 209156000,
+      "shares": 12541858.0,
+      "debt_total": 306881000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "425",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526461054/d520705d425.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526461047/d520705d8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526458875/d177623d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526458870/d177564d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526457116/d182548d425.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526457103/d182548d8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526456879/bcic-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526451956/d29337d8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526381876/d158000d8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526346267/d175478d8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526340277/d123152d8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526337959/bcic-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526285488/d70448d8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526215068/d150865d8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526211878/bcic-20260331.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 216252,
+      "previousShortPositionQuantity": 98822,
+      "averageDailyVolumeQuantity": 140006,
+      "daysToCoverQuantity": 1.54,
+      "changePercent": 118.83
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 98822,
+      "previousShortPositionQuantity": 70840,
+      "averageDailyVolumeQuantity": 53637,
+      "daysToCoverQuantity": 1.84,
+      "changePercent": 39.5
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 70840,
+      "previousShortPositionQuantity": 71231,
+      "averageDailyVolumeQuantity": 36355,
+      "daysToCoverQuantity": 1.95,
+      "changePercent": -0.55
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 71231,
+      "previousShortPositionQuantity": 62789,
+      "averageDailyVolumeQuantity": 35454,
+      "daysToCoverQuantity": 2.01,
+      "changePercent": 13.45
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 62789,
+      "previousShortPositionQuantity": 63038,
+      "averageDailyVolumeQuantity": 69339,
+      "daysToCoverQuantity": 1,
+      "changePercent": -0.39
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 63038,
+      "previousShortPositionQuantity": 94514,
+      "averageDailyVolumeQuantity": 52497,
+      "daysToCoverQuantity": 1.2,
+      "changePercent": -33.3
+    }
+  ],
+  "options": {
+    "symbol": "BCIC",
+    "spot": 5.16,
+    "source": "cboe",
+    "n_contracts": 42,
+    "total_volume": 30.0,
+    "total_oi": 1187.0,
+    "iv30": 0.872169,
+    "iv90": 0.900631,
+    "skew25_30d": 0.320266,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 15,
+        "atm_iv": 1.3369
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 43,
+        "atm_iv": 0.6711
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 134,
+        "atm_iv": 0.9589
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 225,
+        "atm_iv": 0.512
+      }
+    ],
+    "median_spread_pct_atm": 1.775
+  }
+}

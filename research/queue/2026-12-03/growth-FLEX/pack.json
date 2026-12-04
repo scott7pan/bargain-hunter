@@ -1,0 +1,405 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "FLEX",
+    "tickers": [
+      "FLEX"
+    ],
+    "name": "FLEX LTD.",
+    "headline": "P/E 34 trailing → 10 on FY2 (EPS CAGR 55%, PEG 0.18); FY2 EPS est. +11% in 90d vs price -27%; revenue y/y 8% → 21% → 25%; theme: AI compute and infrastructure (filings mention \"hyperscale\")",
+    "score": 1.0,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": 15.899784,
+      "fwd_pe2": 10.134516,
+      "eps_cagr": 0.547983,
+      "peg2": 0.184942,
+      "eps_revision_90d": 0.112011,
+      "rev_cagr": 0.291492,
+      "trailing_pe": 33.646091,
+      "price_90d": -0.266453,
+      "revision_gap": 0.378464,
+      "consensus": {
+        "eps_fy0": 3.3,
+        "eps_fy1": 5.04032,
+        "eps_fy2": 7.90763,
+        "analysts": 11.0,
+        "rev_fy0": 27914000000.0,
+        "rev_fy1": 35468094540.0,
+        "rev_fy2": 46559203730.0,
+        "eps_fy1_90d_ago": 4.72433,
+        "rev90_fy1": 0.066886,
+        "eps_fy2_90d_ago": 7.11111,
+        "rev90_fy2": 0.112011
+      },
+      "theme": "AI compute and infrastructure (filings mention \"hyperscale\")",
+      "q_yoy0": 0.247942,
+      "q_yoy1": 0.205779,
+      "q_yoy2": 0.076571,
+      "accel": 0.171371,
+      "gm0": 0.095631,
+      "gm_change": 0.00539,
+      "rpo_growth": null,
+      "rev_growth": 0.081393,
+      "op_margin": 0.049008,
+      "fcf_yield": 0.03553,
+      "market_cap": 29608559676.51924,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ]
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 866374,
+    "id": "growth:FLEX",
+    "slug": "growth-FLEX"
+  },
+  "asof": "2026-12-03",
+  "risk_free": 0.04213,
+  "also_flagged": [
+    {
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "headline": "Third Point added 94% (4.8% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "score": 0.495278
+    }
+  ],
+  "price": {
+    "close": 80.139999,
+    "as_of": "2026-12-03",
+    "ret_1m": -0.090352,
+    "ret_3m": -0.257206,
+    "ret_6m": -0.497586,
+    "ret_1y": 0.395681,
+    "ret_ytd": 0.25848,
+    "high_52w": 162.070007,
+    "low_52w": 58.77,
+    "drawdown_5y": 0.519717,
+    "rv20_yz": 1.097013,
+    "vol_forecast_1m": 0.781824,
+    "beta_1y": 2.956755
+  },
+  "valuation_snapshot": {
+    "market_cap": 29608559676.51924,
+    "ev": 31738559676.51924,
+    "net_cash": -2130000000.0,
+    "fcf": 1052000000.0,
+    "fcf_prev": 1067000000.0,
+    "fcf_yield": 0.03553,
+    "ev_ebit": 23.200702,
+    "earnings_yield": 0.029721,
+    "rev_growth": 0.081393,
+    "op_margin": 0.049008,
+    "op_margin_prev": 0.045287,
+    "interest_cover": 6.362791,
+    "ncav_ratio": -0.047149,
+    "p_tbv": 9.07403,
+    "debt": 5213000000.0,
+    "shares": 369460443.0
+  },
+  "company": {
+    "cik": 866374,
+    "sic": "3672",
+    "industry": "Printed Circuit Boards",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0331",
+    "state": "U0"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-03-31",
+      "revenue": null,
+      "cfo": 144000000.0,
+      "buybacks": 183000000.0,
+      "cash": 2637000000,
+      "interest": null,
+      "equity": null,
+      "shares": 492567845.0,
+      "net_income": 613000000.0,
+      "capex": 351000000.0,
+      "debt_total": 3804000000.0,
+      "op_income": 795000000.0
+    },
+    {
+      "fiscal_year_end": "2022-03-31",
+      "revenue": null,
+      "cfo": 1024000000.0,
+      "buybacks": 686000000.0,
+      "cash": 2964000000,
+      "interest": 166000000.0,
+      "equity": 4129000000.0,
+      "shares": 460560312.0,
+      "net_income": 936000000.0,
+      "capex": 443000000.0,
+      "debt_total": 4197000000.0,
+      "op_income": 890000000.0
+    },
+    {
+      "fiscal_year_end": "2023-03-31",
+      "revenue": null,
+      "cfo": 950000000.0,
+      "buybacks": 337000000.0,
+      "cash": 3164000000,
+      "interest": 230000000.0,
+      "equity": 5351000000.0,
+      "shares": 450122691.0,
+      "net_income": 793000000.0,
+      "capex": 635000000.0,
+      "debt_total": 3694000000.0,
+      "op_income": 1017000000.0
+    },
+    {
+      "fiscal_year_end": "2024-03-31",
+      "revenue": null,
+      "cfo": 1326000000.0,
+      "buybacks": 1298000000.0,
+      "cash": 2474000000,
+      "interest": 207000000.0,
+      "equity": 5325000000.0,
+      "shares": 408101772.0,
+      "net_income": 1006000000.0,
+      "capex": 530000000.0,
+      "debt_total": 3261000000.0,
+      "op_income": 853000000.0
+    },
+    {
+      "fiscal_year_end": "2025-03-31",
+      "revenue": null,
+      "cfo": 1505000000.0,
+      "buybacks": 1257000000.0,
+      "cash": 2289000000,
+      "interest": null,
+      "equity": 5002000000.0,
+      "shares": 377817433.0,
+      "net_income": 838000000.0,
+      "capex": 438000000.0,
+      "debt_total": 3692000000.0,
+      "op_income": 1169000000.0
+    },
+    {
+      "fiscal_year_end": "2026-03-31",
+      "revenue": null,
+      "cfo": 1685000000.0,
+      "buybacks": 944000000.0,
+      "cash": 2389000000,
+      "interest": null,
+      "equity": 5144000000.0,
+      "shares": 365690291.0,
+      "net_income": 880000000.0,
+      "capex": 633000000.0,
+      "debt_total": 3751000000.0,
+      "op_income": 1368000000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526465504/d356429d8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526454502/d150156d8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000045/flex-20261102.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000042/flex-20260925.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000039/flex-20261028.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526421058/d147467d8k.htm",
+      "items": "1.01,2.01,2.03,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465926115502/tm2627474d1_8k.htm",
+      "items": "3.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526413189/d79728ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526413173/d123485d8k.htm",
+      "items": "1.01,2.03,3.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000110465926113282/tm2626870d1_8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526393030/d79728dpre14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000036/flex-20260911.htm",
+      "items": "5.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000119312526382492/d108491d8k.htm",
+      "items": "1.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000033/flex-20260805.htm",
+      "items": "5.07,8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000030/flex-20260626.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 10879631,
+      "previousShortPositionQuantity": 9561616,
+      "averageDailyVolumeQuantity": 5809422,
+      "daysToCoverQuantity": 1.87,
+      "changePercent": 13.78
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 9561616,
+      "previousShortPositionQuantity": 7909634,
+      "averageDailyVolumeQuantity": 7673901,
+      "daysToCoverQuantity": 1.25,
+      "changePercent": 20.89
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 7909634,
+      "previousShortPositionQuantity": 8832762,
+      "averageDailyVolumeQuantity": 3543612,
+      "daysToCoverQuantity": 2.23,
+      "changePercent": -10.45
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 8832762,
+      "previousShortPositionQuantity": 8982357,
+      "averageDailyVolumeQuantity": 3499243,
+      "daysToCoverQuantity": 2.52,
+      "changePercent": -1.67
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 8982357,
+      "previousShortPositionQuantity": 9855898,
+      "averageDailyVolumeQuantity": 2980668,
+      "daysToCoverQuantity": 3.01,
+      "changePercent": -8.86
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 9855898,
+      "previousShortPositionQuantity": 9383882,
+      "averageDailyVolumeQuantity": 2728667,
+      "daysToCoverQuantity": 3.61,
+      "changePercent": 5.03
+    }
+  ],
+  "options": {
+    "symbol": "FLEX",
+    "spot": 68.8622,
+    "source": "cboe",
+    "n_contracts": 442,
+    "total_volume": 10112.0,
+    "total_oi": 61706.0,
+    "iv30": 1.065618,
+    "iv90": 0.87371,
+    "skew25_30d": 0.2935,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 15,
+        "atm_iv": 1.3065
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 43,
+        "atm_iv": 0.9812
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 78,
+        "atm_iv": 0.8939
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 134,
+        "atm_iv": 0.829
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 225,
+        "atm_iv": 0.7882
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 414,
+        "atm_iv": 0.7384
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 778,
+        "atm_iv": 0.7033
+      }
+    ],
+    "median_spread_pct_atm": 0.319799
+  }
+}
