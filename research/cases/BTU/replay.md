@@ -10,6 +10,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | universe:in_universe | live | 2020-11-02 | $1.31 | $1.34 | 1731% | 254% | 759% |  |
 | proposed:simplification_event | proposed | 2020-11-09 | $1.08 | $1.08 | 2171% | 519% | 994% | 10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm |
 | forced_selling:sharp_drop | live | 2020-11-30 | $1.35 | $1.46 | 1580% | 414% | 582% | -17% on 2020-11-30 |
+| events:litigation | live | 2020-12-28 | $2.40 | $2.45 | 901% | 182% | 336% | 8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312520326738/d81300dex992.htm |
 | growth:acceleration | live | 2021-08-06 | $12.35 | $11.95 | 105% | 9% | 61% | revenue y/y 15% (accel +49%) |
 | info:13D_filed | info | 2021-09-17 | $14.72 | $13.66 | 80% | 60% | 55% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1064728/000090266421004262/p21-2166sc13da.htm |
 | forced_selling:post_earnings_drop | live | 2021-10-19 | $15.90 | $15.73 | 56% | 98% | 55% | -19% on 2021-10-19 |
@@ -22,6 +23,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **universe:in_universe** (353 days): 2020-11-02 to 2022-03-31
 - **proposed:simplification_event** (17 days): 2020-11-09, 2020-12-28 to 2021-01-04, 2021-02-01 to 2021-02-05, 2021-02-23, 2021-04-29 to 2021-05-05, 2021-06-04, 2021-07-29, 2021-08-06
 - **forced_selling:sharp_drop** (15 days): 2020-11-30 to 2020-12-02, 2021-05-18 to 2021-05-20, 2021-07-16 to 2021-07-20, 2022-02-24 to 2022-03-09
+- **events:litigation** (5 days): 2020-12-28 to 2021-01-04, 2021-02-01 to 2021-02-05, 2022-03-07
 - **growth:acceleration** (93 days): 2021-08-06 to 2021-11-04, 2022-02-18 to 2022-03-31
 - **info:13D_filed** (3 days): 2021-09-17, 2021-10-18, 2021-11-10
 - **forced_selling:post_earnings_drop** (3 days): 2021-10-19 to 2021-10-21
