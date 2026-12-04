@@ -1,0 +1,22 @@
+{
+ "id": "value:CRMD",
+ "slug": "value-CRMD",
+ "date": "2026-12-03",
+ "tickers": [
+  "CRMD"
+ ],
+ "name": "CorMedix Inc.",
+ "module": "value",
+ "subtype": "net_cash_or_net_net",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 2,
+ "one_liner": "Not a net-net: $355M cash vs $456M liabilities incl. Melinta earn-out, plus $145M+shares Heron deal; DefenCath lost TDAPA and 2027 guidance suspended - revisit on 2027 guide",
+ "spot": 5.52,
+ "memo": "research/memos/2026-12-03/value-CRMD.md",
+ "data_checked": "quick triage: pack data (delayed) + web; not verified live, no valuation run",
+ "sources": [
+  "https://finviz.com/news/421568/cormedix-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-update",
+  "https://stocktwits.com/news-articles/markets/equity/crmd-stock-hits-fresh-52-week-low-on-da-vita-s-warning-of-sharp-2027-defen-cath-reimbursement-drop/cZULPb7R9cE"
+ ]
+}
