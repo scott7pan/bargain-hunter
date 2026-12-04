@@ -2573,7 +2573,7 @@
         },
         "12m": {
           "n": 113,
-          "median": 0.252618,
+          "median": 0.252619,
           "mean": 0.289294,
           "hit_rate": 0.761062,
           "beat_spy": 0.460177
@@ -2590,7 +2590,7 @@
         },
         "6m": {
           "n": 80,
-          "median": 0.155939,
+          "median": 0.155938,
           "mean": 0.134979,
           "hit_rate": 0.7375,
           "beat_spy": 0.625
@@ -2930,7 +2930,7 @@
           "dollar_vol_20d": 164043642.219026,
           "in_universe": true,
           "3m": 0.10875,
-          "6m": -0.127571,
+          "6m": -0.12757,
           "12m": -0.674208
         },
         {
@@ -3027,7 +3027,7 @@
           "earnings_yield": 0.537376,
           "dollar_vol_20d": 157780.003738,
           "in_universe": false,
-          "3m": 0.289673,
+          "3m": 0.289674,
           "6m": 0.364194,
           "12m": 0.481874
         },
@@ -3125,7 +3125,7 @@
           "earnings_yield": 0.472646,
           "dollar_vol_20d": 37562641.681671,
           "in_universe": true,
-          "3m": 0.469919,
+          "3m": 0.46992,
           "6m": 0.7688,
           "12m": 0.713711
         },
@@ -3141,7 +3141,7 @@
           "in_universe": false,
           "3m": 0.161388,
           "6m": 0.037075,
-          "12m": 0.430038
+          "12m": 0.430037
         },
         {
           "ticker": "HRTG",
@@ -3237,7 +3237,7 @@
           "earnings_yield": 0.369483,
           "dollar_vol_20d": 76641236.582088,
           "in_universe": true,
-          "3m": 0.096721,
+          "3m": 0.096722,
           "6m": 0.179184,
           "12m": 0.175389
         },
@@ -3251,7 +3251,7 @@
           "earnings_yield": 0.361326,
           "dollar_vol_20d": 22938497.950172,
           "in_universe": true,
-          "3m": 0.259803,
+          "3m": 0.259804,
           "6m": 0.300076,
           "12m": 0.912273
         },
@@ -3281,7 +3281,7 @@
           "in_universe": true,
           "3m": 0.13964,
           "6m": 0.339477,
-          "12m": 0.15798
+          "12m": 0.157979
         },
         {
           "ticker": "NCPL",
@@ -3323,7 +3323,7 @@
           "in_universe": true,
           "3m": 0.11313,
           "6m": 0.232579,
-          "12m": 0.397186
+          "12m": 0.397185
         }
       ],
       "text": "**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.\n\nOn 2023-05-19 (CY2023Q1 results), 843 filers had quarterly profit that turned positive or doubled; 113 with a current price also met the earnings-yield bar (80 inside the size/liquidity universe). Not assessable: 300 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 66 trade off the main exchanges (excluded, as in the live scan) and 12 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 113 | 12% | 65% | 55% | 25% | 76% | 46% |\n| In universe | 80 | 16% | 74% | 62% | 30% | 84% | 51% |\n| SPY | | 8% | | | 29% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| BITW | Bitwise 10 Crypto Index Fund | $208.9M | 376% | 105% | 262% | no |\n| SNDA | Sonida Senior Living, Inc. | $47.8M | 202% | 32% | 366% | no |\n| GYRE | Gyre Therapeutics, Inc. | $8.7M | 194% | 309% | 264% | no |\n| OMEX | ODYSSEY MARINE EXPLORATION, INC. | $60.3M | 148% | 23% | 32% | no |\n| FTK | FLOTEK INDUSTRIES INC/CN | $58.2M | 147% | -1% | -5% | no |\n| MYSE | DatChat, Inc. | $7.3M | 132% | -54% | -65% | no |\n| BFH | BREAD FINANCIAL HOLDINGS, INC. | $1.5B | 121% | -9% | 42% | yes |\n| BTCS | BTCS Inc. | $17.8M | 112% | -20% | 38% | no |\n| GPOR | Gulfport Energy Corp | $1.9B | 110% | 26% | 53% | yes |\n| CNX | CNX Resources Corporation | $2.6B | 108% | 36% | 57% | yes |\n| BATL | Battalion Oil Corp | $89.0M | 103% | 12% | 8% | no |\n| FLG | NEW YORK COMMUNITY BANCORP, INC. | $7.9B | 102% | -13% | -67% | yes |\n| VYGR | Voyager Therapeutics, Inc. | $570.2M | 87% | -48% | -36% | yes |\n| IMDX | Oncocyte Corporation | $27.4M | 87% | -11% | -39% | no |\n| PARR | PAR PACIFIC HOLDINGS, INC. | $1.3B | 73% | 57% | 31% | yes |\n| LNG | CHENIERE ENERGY, INC. | $34.3B | 63% | 23% | 14% | yes |\n| APVO | APTEVO THERAPEUTICS INC. | $12.3M | 59% | -89% | -99% | no |\n| PENN | PENN Entertainment, Inc. | $3.8B | 54% | -0% | -33% | yes |\n| GECC | Great Elm Capital Corp. | $60.7M | 54% | 36% | 48% | no |\n| KWY | KINGSWAY FINANCIAL SERVICES INC | $210.1M | 53% | -18% | -5% | no |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- Southwestern Energy Company (CIK 7332): delisted 2024-10-01 after a completed deal (8-K 2.01)\n- EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)\n- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)\n- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)\n- OVERSEAS SHIPHOLDING GROUP, INC. (CIK 75208): delisted 2024-07-10 after a completed deal (8-K 2.01)\n- P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)\n- RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)\n- PDC ENERGY, INC. (CIK 77877): delisted 2023-08-07 after a completed deal (8-K 2.01)\n- PUBLIX SUPER MARKETS, INC. (CIK 81061): still reporting (last 10-K/10-Q 2026-11-02); ticker changed, new holding company or never listed\n- TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)\n- THE DAVEY TREE EXPERT COMPANY (CIK 277638): still reporting (last 10-K/10-Q 2026-11-10); ticker changed, new holding company or never listed\n- PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)\n- SILVERBOW RESOURCES, INC. (CIK 351817): delisted 2024-07-30 after a completed deal (8-K 2.01)\n- MIDWEST HOLDING INC. (CIK 355379): delisted 2023-12-21 after a completed deal (8-K 2.01)\n- Star Equity Holdings, Inc. (CIK 707388): delisted 2025-08-22 after a completed deal (8-K 2.01)\n- INRAD OPTICS, INC. (CIK 719494): deregistered 2024-07-02 after a completed deal (8-K 2.01)\n- Selectis Health, Inc. (CIK 727346): deregistered 2026-10-09 after a completed deal (8-K 2.01)\n- SHYFT GROUP, INC. (CIK 743238): delisted 2025-07-01 after a completed deal (8-K 2.01)\n- PRUCO LIFE INSURANCE CO (CIK 777917): still reporting (last 10-K/10-Q 2026-03-06); ticker changed, new holding company or never listed\n- WEBSTER FINANCIAL CORPORATION (CIK 801337): delisted 2026-08-20 after a completed deal (8-K 2.01)\n- EQUITY COMMONWEALTH (CIK 803649): still reporting (last 10-K/10-Q 2025-10-21); ticker changed, new holding company or never listed\n- CODORUS VALLEY BANCORP, INC. (CIK 806279): delisted 2024-07-01 after a completed deal (8-K 2.01)\n- Baker Hughes Holdings LLC (CIK 808362): still reporting (last 10-K/10-Q 2023-10-26); ticker changed, new holding company or never listed\n- CARROLS RESTAURANT GROUP, INC. (CIK 809248): delisted 2024-05-16 after a completed deal (8-K 2.01)\n- AMERICAN NOBLE GAS INC (CIK 822746): still reporting (last 10-K/10-Q 2023-11-14); ticker changed, new holding company or never listed\n- DIVALL INSURED INCOME PROPERTIES 2 LIMITED PARTNERSHIP (CIK 825788): still reporting (last 10-K/10-Q 2025-11-14); ticker changed, new holding company or never listed\n- SLEEP NUMBER CORPORATION (CIK 827187): bankruptcy filing (8-K 1.03) 2026-06-12\n- EQUITABLE FINANCIAL LIFE INSURANCE COMPANY OF AMERICA (CIK 835357): still reporting (last 10-K/10-Q 2025-03-20); ticker changed, new holding company or never listed\n- Tingo Group, Inc. (CIK 854800): delisted 2024-03-01\n- China Green Agriculture, Inc. (CIK 857949): delisted 2025-10-27"
