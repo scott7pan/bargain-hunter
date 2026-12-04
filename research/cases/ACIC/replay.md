@@ -7,7 +7,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 | Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| proposed:insider_buying | proposed | 2022-07-01 | $1.46 | $1.47 | 855% | -27% | 190% | POITEVINT ALEC II: $262.5k; Hogan Michael: $156.9k; Whittemore Kent G: $36.4k; Maroney Patrick: $7.8k |
+| proposed:insider_buying | proposed | 2022-07-01 | $1.46 | $1.47 | 855% | -27% | 190% | POITEVINT ALEC II: $224.6k; Hogan Michael: $156.9k; Whittemore Kent G: $36.4k; Maroney Patrick: $7.8k |
 | proposed:simplification_event | proposed | 2022-08-08 | $1.26 | $1.15 | 1006% | 99% | 472% | 10-Q https://www.sec.gov/Archives/edgar/data/1401521/000140152122000112/uihc-20220630.htm |
 | universe:in_universe | live | 2023-03-03 | $2.62 | $2.60 | 432% | 196% | 295% |  |
 | proposed:earnings_reversal | proposed | 2023-03-03 | $2.62 | $2.60 | 432% | 196% | 295% | 45% around the 2023-03-02 release, from 91% below the high |
@@ -61,7 +61,6 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | 2022-05-11 | 2022-05-11 | Whittemore Kent G | director | 25,000 | $1.46 | $36.4k |
 | 2022-05-11 | 2022-05-12 | Maroney Patrick | director | 5,000 | $1.56 | $7.8k |
 | 2022-05-11 | 2022-05-12 | POITEVINT ALEC II | director | 25,000 | $1.52 | $37.9k |
-| 2022-05-11 | 2022-05-12 | POITEVINT ALEC II | director | 25,000 | $1.52 | $37.9k |
 | 2022-05-11 | 2022-06-01 | Hogan Michael | director | 100,000 | $1.57 | $156.9k |
 | 2022-05-12 | 2022-05-12 | POITEVINT ALEC II | director | 14,941 | $1.63 | $24.4k |
 | 2022-05-12 | 2022-05-12 | POITEVINT ALEC II | director | 5,075 | $1.63 | $8.3k |
@@ -71,30 +70,25 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | 2022-05-16 | 2022-05-16 | POITEVINT ALEC II | director | 8,250 | $1.62 | $13.4k |
 | 2022-05-19 | 2022-05-20 | POITEVINT ALEC II | director | 45,000 | $1.69 | $76.0k |
 | 2022-12-12 | 2022-12-14 | HOOD III WILLIAM H. | director | 10,396 | $0.44 | $4.5k |
-| 2022-12-12 | 2022-12-15 | HOOD III WILLIAM H. | director | 10,396 | $0.44 | $4.5k |
 | 2022-12-13 | 2022-12-14 | HOOD III WILLIAM H. | director | 24,202 | $0.52 | $12.6k |
 | 2022-12-13 | 2022-12-15 | MARTZ BRAD | President & CFO | 5,000 | $0.54 | $2.7k |
-| 2022-12-13 | 2022-12-15 | HOOD III WILLIAM H. | director | 24,202 | $0.52 | $12.6k |
 | 2022-12-14 | 2022-12-19 | HOOD III WILLIAM H. | director | 35,160 | $0.54 | $19.0k |
-| 2022-12-15 | 2022-12-19 | HOOD III WILLIAM H. | director | 35,167 | $0.53 | $18.7k |
-| 2022-12-15 | 2022-12-19 | POITEVINT ALEC II | director | 18,000 | $0.50 | $9.0k |
 | 2022-12-15 | 2022-12-19 | POITEVINT ALEC II | director | 32,000 | $0.49 | $15.7k |
-| 2022-12-15 | 2022-12-20 | POITEVINT ALEC II | director | 32,000 | $0.49 | $15.7k |
-| 2022-12-15 | 2022-12-20 | POITEVINT ALEC II | director | 18,000 | $0.50 | $9.0k |
-| 2022-12-16 | 2022-12-20 | POITEVINT ALEC II | director | 85,000 | $0.50 | $42.5k |
-| 2022-12-16 | 2022-12-20 | POITEVINT ALEC II | director | 38,000 | $0.50 | $19.0k |
-| 2022-12-16 | 2022-12-19 | Griffith Christopher | Chief Operating Officer | 20,000 | $0.57 | $11.3k |
+| 2022-12-15 | 2022-12-19 | POITEVINT ALEC II | director | 18,000 | $0.50 | $9.0k |
+| 2022-12-15 | 2022-12-19 | HOOD III WILLIAM H. | director | 35,167 | $0.53 | $18.7k |
 | 2022-12-16 | 2022-12-19 | HOOD III WILLIAM H. | director | 25,695 | $0.54 | $13.8k |
-| 2022-12-16 | 2022-12-19 | MARTZ BRAD | President & CFO | 20,000 | $0.52 | $10.4k |
-| 2022-12-16 | 2022-12-19 | POITEVINT ALEC II | director | 85,000 | $0.50 | $42.5k |
 | 2022-12-16 | 2022-12-19 | POITEVINT ALEC II | director | 6,000 | $0.50 | $3.0k |
-| 2022-12-19 | 2022-12-21 | HOOD III WILLIAM H. | director | 47,517 | $0.53 | $25.3k |
+| 2022-12-16 | 2022-12-19 | POITEVINT ALEC II | director | 85,000 | $0.50 | $42.5k |
+| 2022-12-16 | 2022-12-19 | MARTZ BRAD | President & CFO | 20,000 | $0.52 | $10.4k |
+| 2022-12-16 | 2022-12-19 | Griffith Christopher | Chief Operating Officer | 20,000 | $0.57 | $11.3k |
+| 2022-12-16 | 2022-12-20 | POITEVINT ALEC II | director | 38,000 | $0.50 | $19.0k |
 | 2022-12-19 | 2022-12-19 | MARTZ BRAD | President & CFO | 20,000 | $0.53 | $10.7k |
+| 2022-12-19 | 2022-12-21 | HOOD III WILLIAM H. | director | 47,517 | $0.53 | $25.3k |
 | 2022-12-21 | 2022-12-29 | Whittemore Kent G | director | 10,000 | $0.72 | $7.2k |
 | 2022-12-21 | 2022-12-29 | Whittemore Kent G | director | 10,000 | $0.72 | $7.2k |
 | 2022-12-22 | 2022-12-22 | Griffith Christopher | Chief Operating Officer | 25,000 | $0.97 | $24.2k |
-| 2022-12-28 | 2022-12-29 | POITEVINT ALEC II | director | 944 | $0.80 | $755.11 |
 | 2022-12-28 | 2022-12-29 | DAVIS KERN MICHAEL | director | 26 | $0.80 | $20.80 |
+| 2022-12-28 | 2022-12-29 | POITEVINT ALEC II | director | 944 | $0.80 | $755.11 |
 | 2023-08-25 | 2023-08-28 | Maroney Patrick | director | 5,250 | $7.31 | $38.4k |
 | 2023-08-25 | 2023-08-28 | HOOD III WILLIAM H. | director | 13,389 | $7.44 | $99.6k |
 | 2023-09-20 | 2023-09-21 | DAVIS KERN MICHAEL | director | 1,000 | $7.59 | $7.6k |
@@ -105,12 +99,12 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 ## Lookalikes: everything the inflection rule flagged on the same day
 
-On 2023-05-19 (CY2023Q1 results), 843 filers had quarterly profit that turned positive or doubled; 128 with a current price also met the earnings-yield bar (83 inside the size/liquidity universe). Survivorship gap: 300 filers have no current ticker (outcomes of up to 30 checked below) and 415 had no Yahoo prices.
+On 2023-05-19 (CY2023Q1 results), 843 filers had quarterly profit that turned positive or doubled; 111 with a current price also met the earnings-yield bar (81 inside the size/liquidity universe). Not assessable: 300 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 66 trade off the main exchanges (excluded, as in the live scan) and 12 listed names had no Yahoo prices.
 
 | Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
 |---|---|---|---|---|---|---|---|
-| All flagged | 128 | 14% | 70% | 59% | 29% | 80% | 50% |
-| In universe | 83 | 15% | 75% | 61% | 29% | 83% | 52% |
+| All flagged | 111 | 13% | 68% | 57% | 27% | 79% | 50% |
+| In universe | 81 | 15% | 75% | 62% | 30% | 84% | 53% |
 | SPY | | 8% | | | 29% | | |
 
 Top flagged by earnings yield:
@@ -118,39 +112,39 @@ Top flagged by earnings yield:
 | Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |
 |---|---|---|---|---|---|---|
 | BITW | Bitwise 10 Crypto Index Fund | $208.9M | 376% | 105% | 262% | no |
-| CVSI | CV Sciences, Inc. | $6.1M | 375% | -25% | 50% | no |
-| WHLT | Chase Packaging Corporation | $934.4k | 272% | 562% | 635% | no |
-| RWAX | HUMBL, Inc. | $12.0M | 230% | -80% | -85% | no |
 | SNDA | Sonida Senior Living, Inc. | $47.8M | 202% | 30% | 361% | no |
-| ESMC | Escalon Medical Corp. | $1.2M | 197% | 13% | 13% | no |
 | GYRE | Gyre Therapeutics, Inc. | $8.7M | 194% | 326% | 280% | no |
-| GXLM | Grayscale Stellar Lumens Trust (XLM) | $6.3M | 183% | 253% | 428% | no |
 | OMEX | ODYSSEY MARINE EXPLORATION, INC. | $60.3M | 148% | 22% | 30% | no |
 | FTK | FLOTEK INDUSTRIES INC/CN | $58.2M | 147% | 1% | -4% | no |
-| BDCO | BLUE DOLPHIN ENERGY CO | $47.9M | 140% | 46% | 82% | no |
 | MYSE | DatChat, Inc. | $7.3M | 132% | -52% | -64% | no |
 | BFH | BREAD FINANCIAL HOLDINGS, INC. | $1.5B | 121% | -7% | 45% | yes |
-| BCHG | Grayscale Bitcoin Cash Trust (BCH) | $27.0M | 118% | 158% | 1669% | no |
 | BTCS | BTCS Inc. | $17.8M | 112% | -21% | 36% | no |
 | GPOR | Gulfport Energy Corp | $1.9B | 110% | 26% | 53% | yes |
 | CNX | CNX Resources Corporation | $2.6B | 108% | 34% | 55% | yes |
 | BATL | Battalion Oil Corp | $89.0M | 103% | 12% | 8% | no |
-| MVCO | METAVESCO, INC. | $24.9k | 91% | 131% | 20% | no |
 | VYGR | Voyager Therapeutics, Inc. | $570.2M | 87% | -48% | -36% | yes |
+| IMDX | Oncocyte Corporation | $27.4M | 87% | -11% | -39% | no |
+| PARR | PAR PACIFIC HOLDINGS, INC. | $1.3B | 73% | 58% | 32% | yes |
+| LNG | CHENIERE ENERGY, INC. | $34.3B | 63% | 24% | 14% | yes |
+| PENN | PENN Entertainment, Inc. | $3.8B | 54% | 0% | -33% | yes |
+| GECC | Great Elm Capital Corp. | $60.7M | 54% | 38% | 49% | no |
+| KWY | KINGSWAY FINANCIAL SERVICES INC | $210.1M | 53% | -18% | -5% | no |
+| NOG | NORTHERN OIL AND GAS, INC. | $2.7B | 51% | 22% | 37% | yes |
+| EXE | EXPAND ENERGY CORPORATION | $10.9B | 51% | 2% | 15% | yes |
 
 Filers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):
 
 - Southwestern Energy Company (CIK 7332): delisted 2024-10-01 after a completed deal (8-K 2.01)
 - EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)
-- Exxon Mobil Corporation (CIK 34088): delisted 2024-06-26 after a completed deal (8-K 2.01)
+- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)
 - CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)
 - OVERSEAS SHIPHOLDING GROUP, INC. (CIK 75208): delisted 2024-07-10 after a completed deal (8-K 2.01)
 - P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)
 - RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)
 - PDC ENERGY, INC. (CIK 77877): delisted 2023-08-07 after a completed deal (8-K 2.01)
-- PUBLIX SUPER MARKETS, INC. (CIK 81061): still filing (last 2026-11-18); ticker changed or not on Yahoo
+- PUBLIX SUPER MARKETS, INC. (CIK 81061): still reporting (last 10-K/10-Q 2026-11-02); ticker changed, new holding company or never listed
 - TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)
-- THE DAVEY TREE EXPERT COMPANY (CIK 277638): still filing (last 2026-12-01); ticker changed or not on Yahoo
+- THE DAVEY TREE EXPERT COMPANY (CIK 277638): still reporting (last 10-K/10-Q 2026-11-10); ticker changed, new holding company or never listed
 - PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)
 - SILVERBOW RESOURCES, INC. (CIK 351817): delisted 2024-07-30 after a completed deal (8-K 2.01)
 - MIDWEST HOLDING INC. (CIK 355379): delisted 2023-12-21 after a completed deal (8-K 2.01)
@@ -158,16 +152,16 @@ Filers whose profit turned or doubled but have no current ticker (not priced, so
 - INRAD OPTICS, INC. (CIK 719494): deregistered 2024-07-02 after a completed deal (8-K 2.01)
 - Selectis Health, Inc. (CIK 727346): deregistered 2026-10-09 after a completed deal (8-K 2.01)
 - SHYFT GROUP, INC. (CIK 743238): delisted 2025-07-01 after a completed deal (8-K 2.01)
-- PRUCO LIFE INSURANCE CO (CIK 777917): still filing (last 2026-11-16); ticker changed or not on Yahoo
+- PRUCO LIFE INSURANCE CO (CIK 777917): still reporting (last 10-K/10-Q 2026-03-06); ticker changed, new holding company or never listed
 - WEBSTER FINANCIAL CORPORATION (CIK 801337): delisted 2026-08-20 after a completed deal (8-K 2.01)
-- EQUITY COMMONWEALTH (CIK 803649): delisted 2024-12-03
+- EQUITY COMMONWEALTH (CIK 803649): still reporting (last 10-K/10-Q 2025-10-21); ticker changed, new holding company or never listed
 - CODORUS VALLEY BANCORP, INC. (CIK 806279): delisted 2024-07-01 after a completed deal (8-K 2.01)
-- Baker Hughes Holdings LLC (CIK 808362): still filing (last 2026-11-30); ticker changed or not on Yahoo
+- Baker Hughes Holdings LLC (CIK 808362): still reporting (last 10-K/10-Q 2023-10-26); ticker changed, new holding company or never listed
 - CARROLS RESTAURANT GROUP, INC. (CIK 809248): delisted 2024-05-16 after a completed deal (8-K 2.01)
-- AMERICAN NOBLE GAS INC (CIK 822746): still filing (last 2026-06-25); ticker changed or not on Yahoo
-- DIVALL INSURED INCOME PROPERTIES 2 LIMITED PARTNERSHIP (CIK 825788): still filing (last 2025-11-14); ticker changed or not on Yahoo
-- SLEEP NUMBER CORPORATION (CIK 827187): bankruptcy filing (8-K 1.03)
-- EQUITABLE FINANCIAL LIFE INSURANCE COMPANY OF AMERICA (CIK 835357): still filing (last 2026-05-01); ticker changed or not on Yahoo
+- AMERICAN NOBLE GAS INC (CIK 822746): still reporting (last 10-K/10-Q 2023-11-14); ticker changed, new holding company or never listed
+- DIVALL INSURED INCOME PROPERTIES 2 LIMITED PARTNERSHIP (CIK 825788): still reporting (last 10-K/10-Q 2025-11-14); ticker changed, new holding company or never listed
+- SLEEP NUMBER CORPORATION (CIK 827187): bankruptcy filing (8-K 1.03) 2026-06-12
+- EQUITABLE FINANCIAL LIFE INSURANCE COMPANY OF AMERICA (CIK 835357): still reporting (last 10-K/10-Q 2025-03-20); ticker changed, new holding company or never listed
 - Tingo Group, Inc. (CIK 854800): delisted 2024-03-01
 - China Green Agriculture, Inc. (CIK 857949): delisted 2025-10-27
 
