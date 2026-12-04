@@ -15,7 +15,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | forced_selling:sharp_drop | live | 2023-06-09 | $19.07 | $18.50 | 2113% | 111% | 446% | -21% on 2023-06-09 |
 | events:liquidation | live | 2023-07-19 | $55.80 | $53.37 | 656% | -23% | 133% | 8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm |
 | info:13D_filed | info | 2023-08-25 | $41.20 | $41.79 | 924% | 95% | 285% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm |
-| proposed:quarterly_inflection | proposed | 2023-11-02 | $29.92 | $28.70 | 1310% | 311% | 656% | Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 |
+| proposed:quarterly_inflection | proposed | 2023-11-02 | $29.92 | $28.70 | 1310% | 311% | 656% | Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continu |
 
 ## Episodes
 
