@@ -9,6 +9,7 @@ import time
 import numpy as np
 import pandas as pd
 
+from ..config import load_config
 from ..util import log, money, pct
 from .pit import INCOME_Q, Facts
 
@@ -90,6 +91,8 @@ def _download(tickers: list[str], start: dt.date, end: dt.date) -> dict[str, pd.
 
 
 def _outcome(sec, cik: int, after: dt.date) -> str:
+    """What happened to a filer that no longer has a ticker: bankruptcy, delisting after a deal,
+    deregistration, or still reporting (ticker changed, new holding company, or never listed)."""
     try:
         f = sec.all_filings(cik, since=after)
     except Exception:
@@ -97,14 +100,20 @@ def _outcome(sec, cik: int, after: dt.date) -> str:
     if f.empty:
         return "no filings since"
     items = f.get("items", pd.Series("", index=f.index)).fillna("").astype(str)
+    periodic = f.loc[f["form"].isin(["10-K", "10-Q"]), "filingDate"]
+    last_periodic = periodic.iloc[-1] if len(periodic) else None
     if ((f["form"] == "8-K") & items.str.contains("1.03", regex=False)).any():
-        return "bankruptcy filing (8-K 1.03)"
+        when = f.loc[(f["form"] == "8-K") & items.str.contains("1.03", regex=False), "filingDate"].iloc[0]
+        return f"bankruptcy filing (8-K 1.03) {when}"
     for form, label in OUTCOME_FORMS.items():
         if (f["form"] == form).any():
-            when = f.loc[f["form"] == form, "filingDate"].iloc[0]
+            when = f.loc[f["form"] == form, "filingDate"].iloc[-1]
+            if last_periodic and last_periodic > (dt.date.fromisoformat(when) + dt.timedelta(days=120)).isoformat():
+                continue   # a Form 25 for notes or another class; the company kept reporting
             merger = ((f["form"] == "8-K") & items.str.contains("2.01", regex=False)).any()
             return f"{label} {when}" + (" after a completed deal (8-K 2.01)" if merger else "")
-    return f"still filing (last {f['filingDate'].iloc[-1]}); ticker changed or not on Yahoo"
+    return (f"still reporting (last 10-K/10-Q {last_periodic}); ticker changed, new holding company or "
+            f"never listed" if last_periodic else f"no periodic reports since; last filing {f['filingDate'].iloc[-1]}")
 
 
 def inflection_lookalikes(cd, d: dt.date, p: dict, max_outcomes: int = 30) -> dict:
@@ -118,9 +127,13 @@ def inflection_lookalikes(cd, d: dt.date, p: dict, max_outcomes: int = 30) -> di
         old[["cik", "val"]].rename(columns={"val": "ya"}), on="cik", how="inner")
     df = df[(df["val"] > 0) & ((df["ya"] <= 0) | (df["val"] >= p["inflection_multiple"] * df["ya"]))].copy()
     df["shares"] = df["cik"].map(_shares(sec, label, d))
-    t = sec.tickers()
-    t = t.drop_duplicates("cik").set_index("cik")["ticker"]
-    df["ticker"] = df["cik"].map(t)
+    all_t = sec.tickers()
+    listed = all_t
+    if "exchange" in all_t:
+        from ..screens.universe import listed_tickers
+        listed = listed_tickers(all_t, getattr(cd, "cfg", None) or load_config())
+    df["any_ticker"] = df["cik"].map(all_t.drop_duplicates("cik").set_index("cik")["ticker"])
+    df["ticker"] = df["cik"].map(listed.drop_duplicates("cik").set_index("cik")["ticker"])
     priced = df.dropna(subset=["ticker", "shares"])
     px = _download(sorted(set(priced["ticker"]) | {"SPY"}), d - dt.timedelta(days=40), d + dt.timedelta(days=400))
     rows = []
@@ -162,8 +175,10 @@ def inflection_lookalikes(cd, d: dt.date, p: dict, max_outcomes: int = 30) -> di
                     "beat_spy": float((v > (spy_fwd.get(k) or 0)).mean()) if len(v) and spy_fwd.get(k) is not None else None}
         return o
 
-    unpriced = df[~df["cik"].isin(res["cik"] if not res.empty else [])]
-    no_ticker = unpriced[unpriced["ticker"].isna()]
+    no_ticker = df[df["any_ticker"].isna()]
+    off_exchange = df[df["any_ticker"].notna() & df["ticker"].isna()]
+    got_price = set(t for t in priced["ticker"] if t in px and not px[t].loc[:pd.Timestamp(d)].empty)
+    no_price = priced[~priced["ticker"].isin(got_price)]
     outcomes = [{"cik": int(r["cik"]), "name": r["entityName"], "outcome": _outcome(sec, int(r["cik"]), d)}
                 for _, r in no_ticker.head(max_outcomes).iterrows()]
     case_row = res[res["cik"] == cd.cik] if not res.empty else pd.DataFrame()
@@ -171,7 +186,8 @@ def inflection_lookalikes(cd, d: dt.date, p: dict, max_outcomes: int = 30) -> di
            "turned_or_doubled": int(len(df)), "flagged_priced": stats(res) if not res.empty else {"n": 0},
            "flagged_in_universe": stats(res[res["in_universe"]]) if not res.empty else {"n": 0},
            "spy": spy_fwd, "no_current_ticker": int(no_ticker.shape[0]),
-           "no_price_but_ticker": int(len(unpriced) - len(no_ticker)), "no_ticker_outcomes": outcomes,
+           "off_main_exchanges": int(off_exchange.shape[0]), "no_price_but_ticker": int(no_price.shape[0]),
+           "no_ticker_outcomes": outcomes,
            "case_included": not case_row.empty,
            "top": res.sort_values("earnings_yield", ascending=False).head(40).to_dict("records") if not res.empty else []}
     out["text"] = _text(out)
@@ -184,9 +200,10 @@ def _text(o: dict) -> str:
         return f"On {o['date']} no other priced company met the rule for {o['quarter']}."
     lines = [f"On {o['date']} ({o['quarter']} results), {o['turned_or_doubled']} filers had quarterly profit "
              f"that turned positive or doubled; {a['n']} with a current price also met the earnings-yield bar "
-             f"({u['n']} inside the size/liquidity universe). Survivorship gap: {o['no_current_ticker']} filers "
-             f"have no current ticker (outcomes of up to 30 checked below) and {o['no_price_but_ticker']} had no "
-             f"Yahoo prices.", "",
+             f"({u['n']} inside the size/liquidity universe). Not assessable: {o['no_current_ticker']} filers "
+             f"have no current ticker (the survivorship gap; outcomes of up to 30 below), "
+             f"{o.get('off_main_exchanges', 0)} trade off the main exchanges (excluded, as in the live scan) and "
+             f"{o['no_price_but_ticker']} listed names had no Yahoo prices.", "",
              "| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |",
              "|---|---|---|---|---|---|---|---|"]
     for name, s in (("All flagged", a), ("In universe", u)):

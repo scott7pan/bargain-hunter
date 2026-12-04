@@ -78,4 +78,6 @@ def form4_purchases(sec: SEC, cik: int, filings: pd.DataFrame, start: dt.date, e
     df = pd.DataFrame(rows)
     if df.empty:
         return df
+    # amendments and joint filings repeat the same trade; keep the first filing of each
+    df = df.sort_values(["filed", "date"]).drop_duplicates(["insider", "date", "shares", "price"], keep="first")
     return df[(df["date"] >= start.isoformat()) & (df["date"] <= end.isoformat())].sort_values("date")

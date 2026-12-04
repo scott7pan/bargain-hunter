@@ -12,6 +12,11 @@ from ..data.sec import ANNUAL, INSTANT, UNITS
 INCOME_Q = ["IncomeLossFromContinuingOperations",
             "IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
             "NetIncomeLoss", "ProfitLoss"]
+# When a period only has a net figure, discontinued operations are subtracted from it.
+DISC_Q = ["IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity",
+          "IncomeLossFromDiscontinuedOperationsNetOfTax",
+          "DiscontinuedOperationIncomeLossFromDiscontinuedOperationNetOfTax"]
+NET_TAGS = {"NetIncomeLoss", "ProfitLoss"}
 REVENUE_Q = ANNUAL["revenue"]
 GROSS_Q = ["GrossProfit"]
 SHARES = [("dei", "EntityCommonStockSharesOutstanding"), ("us-gaap", "CommonStockSharesOutstanding")]
@@ -123,7 +128,20 @@ class Facts:
     def quarters(self, tags: list[str], d: dt.date) -> dict[str, dict]:
         """3-month values known on day d keyed by quarter end (ISO). Q4 is derived as the fiscal
         year less the nine-month year-to-date when only the 10-K reports it. Tag priority is per
-        quarter, so a recast continuing-operations figure beats net income for the same period."""
+        quarter, so a recast continuing-operations figure beats net income for the same period.
+        For profit tags, net income has discontinued operations taken out when the filing reports
+        them, so a disposal or deconsolidation gain never counts as profit."""
+        out = self._quarters_raw(tags, d)
+        if any(t in NET_TAGS for t in tags):
+            disc = self._quarters_raw(DISC_Q, d)
+            for end, v in out.items():
+                base = v["tag"].split(" ")[0]
+                if base in NET_TAGS and end in disc and disc[end]["val"]:
+                    v["val"] -= disc[end]["val"]
+                    v["tag"] = f"{v['tag']} less discontinued ops"
+        return out
+
+    def _quarters_raw(self, tags: list[str], d: dt.date) -> dict[str, dict]:
         out: dict[str, dict] = {}
         for rank, tag in enumerate(tags):
             pts = self._latest_per_period(self._known(self.points(tag), d))

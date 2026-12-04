@@ -163,3 +163,24 @@ def test_lookalikes_precision_table(monkeypatch):
     assert out["no_current_ticker"] == 1
     assert out["no_ticker_outcomes"][0]["outcome"].startswith("bankruptcy")
     assert "Top flagged" in out["text"]
+
+
+def test_net_income_excludes_discontinued_operations():
+    f = Facts({"facts": {"us-gaap": {
+        "NetIncomeLoss": {"units": {"USD": [q("2022-01-01", "2022-03-31", -33.2e6, "2023-05-19"),
+                                            q("2023-01-01", "2023-03-31", 260.9e6, "2023-05-19")]}},
+        "IncomeLossFromDiscontinuedOperationsNetOfTax": {"units": {"USD": [
+            q("2022-01-01", "2022-03-31", -37.9e6, "2023-05-19"),
+            q("2023-01-01", "2023-03-31", 230.3e6, "2023-05-19")]}}}}})
+    qs = f.quarters(INCOME_Q, dt.date(2023, 5, 19))
+    assert abs(qs["2023-03-31"]["val"] - 30.6e6) < 1 and "less discontinued" in qs["2023-03-31"]["tag"]
+    assert abs(Facts.year_ago(qs, "2023-03-31")["val"] - 4.7e6) < 1
+
+
+def test_form4_amendments_not_double_counted(monkeypatch):
+    from bargain_hunter.replay import insiders as ins
+    filings = pd.DataFrame({"form": ["4", "4/A"], "filingDate": ["2022-12-19", "2022-12-20"],
+                            "accessionNumber": ["a-1", "a-2"], "primaryDocument": ["xslF345X03/f.xml", "f.xml"]})
+    sec = SimpleNamespace(filing_url=lambda c, a, d: f"u/{a}/{d}", http=SimpleNamespace(get=lambda u, ttl=0: FORM4))
+    out = ins.form4_purchases(sec, 1, filings, dt.date(2022, 12, 1), dt.date(2022, 12, 31))
+    assert len(out) == 1 and out.iloc[0]["filed"] == "2022-12-19"
