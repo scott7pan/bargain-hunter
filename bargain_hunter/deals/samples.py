@@ -29,6 +29,8 @@ LITIGATION_SEARCHES = [
     ("litigation", '"final written decision"', ["8-K"]),
     ("litigation", '"entered final judgment"', ["8-K"]),
     ("litigation", '"Court of Appeals for the Federal Circuit"', ["8-K"]),
+    ("litigation", '"specific performance"', ["8-K"]),
+    ("litigation", '"purported termination"', ["8-K"]),
 ]
 
 
