@@ -30,11 +30,11 @@
         ],
         "close_at_first": 24.83,
         "next_open": 25.040001,
-        "return_to_window_end": 26.137334,
+        "return_to_window_end": 25.909744,
         "forward": {
-          "3m": 0.740636,
-          "6m": 0.509464,
-          "12m": 2.330648
+          "3m": 0.726038,
+          "6m": 0.496805,
+          "12m": 2.302715
         },
         "note": ""
       },
@@ -74,11 +74,11 @@
         ],
         "close_at_first": 22.379999,
         "next_open": 22.709999,
-        "return_to_window_end": 29.108134,
+        "return_to_window_end": 28.670631,
         "forward": {
-          "3m": 0.863271,
-          "6m": 0.641644,
-          "12m": 2.420018
+          "3m": 0.836196,
+          "6m": 0.61779,
+          "12m": 2.370322
         },
         "note": "8-K https://www.sec.gov/Archives/edgar/data/1751008/000175100823000054/app-20230612x8kxexhibit101.htm"
       },
@@ -134,11 +134,11 @@
         ],
         "close_at_first": 58.990002,
         "next_open": 59.91,
-        "return_to_window_end": 10.422614,
+        "return_to_window_end": 10.247204,
         "forward": {
-          "3m": 0.392609,
-          "6m": 0.523818,
-          "12m": 4.432954
+          "3m": 0.371224,
+          "6m": 0.500417,
+          "12m": 4.349524
         },
         "note": "turnaround inflection: op margin -2% -> 20%, 49% below 5y high"
       },
@@ -158,11 +158,11 @@
         ],
         "close_at_first": 58.990002,
         "next_open": 59.91,
-        "return_to_window_end": 10.422614,
+        "return_to_window_end": 10.247204,
         "forward": {
-          "3m": 0.392609,
-          "6m": 0.523818,
-          "12m": 4.432954
+          "3m": 0.371224,
+          "6m": 0.500417,
+          "12m": 4.349524
         },
         "note": "revenue y/y 36% (accel +39%)"
       },
@@ -182,11 +182,11 @@
         ],
         "close_at_first": 259.630005,
         "next_open": 256.144989,
-        "return_to_window_end": 1.595309,
+        "return_to_window_end": 1.63062,
         "forward": {
-          "3m": 0.595116,
-          "6m": 0.888225,
-          "12m": 0.992181
+          "3m": 0.616819,
+          "6m": 0.913916,
+          "12m": 1.019286
         },
         "note": "-18% on 2025-03-06"
       }

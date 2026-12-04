@@ -5,14 +5,14 @@ Prices: yahoo. Window return 2614%; low $21.53 on 2023-06-07; peak $733.60 on 20
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| universe:in_universe | live | 2023-06-01 | $24.83 | $25.04 | 2614% | 51% | 233% |  |
-| proposed:simplification_event | proposed | 2023-06-12 | $22.38 | $22.71 | 2911% | 64% | 242% | 8-K https://www.sec.gov/Archives/edgar/data/1751008/000175100823000054/app-20230612x8kxexhibit101.htm |
+| universe:in_universe | live | 2023-06-01 | $24.83 | $25.04 | 2591% | 50% | 230% |  |
+| proposed:simplification_event | proposed | 2023-06-12 | $22.38 | $22.71 | 2867% | 62% | 237% | 8-K https://www.sec.gov/Archives/edgar/data/1751008/000175100823000054/app-20230612x8kxexhibit101.htm |
 | proposed:earnings_reversal | proposed | 2023-08-10 | $37.20 | $37.20 | 1711% | 25% | 101% | 24% around the 2023-08-09 release, from 74% below the high |
-| value:turnaround_inflection | live | 2024-02-26 | $58.99 | $59.91 | 1042% | 52% | 443% | turnaround inflection: op margin -2% -> 20%, 49% below 5y high |
-| growth:acceleration | live | 2024-02-26 | $58.99 | $59.91 | 1042% | 52% | 443% | revenue y/y 36% (accel +39%) |
-| forced_selling:sharp_drop | live | 2025-03-06 | $259.63 | $256.14 | 160% | 89% | 99% | -18% on 2025-03-06 |
+| value:turnaround_inflection | live | 2024-02-26 | $58.99 | $59.91 | 1025% | 50% | 435% | turnaround inflection: op margin -2% -> 20%, 49% below 5y high |
+| growth:acceleration | live | 2024-02-26 | $58.99 | $59.91 | 1025% | 50% | 435% | revenue y/y 36% (accel +39%) |
+| forced_selling:sharp_drop | live | 2025-03-06 | $259.63 | $256.14 | 163% | 91% | 102% | -18% on 2025-03-06 |
 
 ## Episodes
 
