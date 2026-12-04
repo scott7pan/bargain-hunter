@@ -10,12 +10,14 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | proposed:insider_buying | proposed | 2020-04-03 | $45.91 | $50.99 | 543% | 337% | 444% | GARCIA ERNEST C. II: $25.0M; CVAN Holdings LLC: $18.0M |
 | info:13D_filed | info | 2020-04-03 | $45.91 | $50.99 | 543% | 337% | 444% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312520098311/d912834dsc13da.htm |
 | proposed:simplification_event | proposed | 2020-05-06 | $91.15 | $85.96 | 282% | 122% | 206% | 10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082020000139/exhibit104receivablest.htm |
+| events:litigation | live | 2020-10-05 | $225.01 | $229.00 | 43% | 17% | 25% | 8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex101.htm |
 
 ## Episodes
 
 - **proposed:insider_buying** (2 days): 2020-04-03 to 2020-04-06
 - **info:13D_filed** (15 days): 2020-04-03, 2020-06-16, 2020-11-06, 2020-12-09, 2021-01-07, 2021-01-28, 2021-02-24, 2021-03-16
 - **proposed:simplification_event** (6 days): 2020-05-06, 2020-10-05, 2020-10-29, 2021-02-25, 2021-03-30, 2021-08-16
+- **events:litigation** (3 days): 2020-10-05, 2021-03-30, 2021-08-16
 
 ## Monthly state
 

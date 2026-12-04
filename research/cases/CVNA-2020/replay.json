@@ -153,6 +153,34 @@
           "12m": 2.064798
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082020000139/exhibit104receivablest.htm"
+      },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2020-10-05",
+        "days_on": 3,
+        "episodes": [
+          [
+            "2020-10-05",
+            "2020-10-05"
+          ],
+          [
+            "2021-03-30",
+            "2021-03-30"
+          ],
+          [
+            "2021-08-16",
+            "2021-08-16"
+          ]
+        ],
+        "close_at_first": 225.009995,
+        "next_open": 228.999996,
+        "return_to_window_end": 0.432576,
+        "forward": {
+          "3m": 0.11607,
+          "6m": 0.167249,
+          "12m": 0.252314
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex101.htm"
       }
     }
   },
@@ -233,6 +261,21 @@
         "2020-10-05": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex42.htm",
         "2020-10-29": "10-Q https://www.sec.gov/Archives/edgar/data/1690820/000169082020000265/exhibit103secondamendm.htm",
         "2021-02-25": "10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082021000069/cvna-20201231.htm",
+        "2021-03-30": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312521100307/d151490dex41.htm",
+        "2021-08-16": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312521247745/d216606dex41.htm"
+      }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"final judgment\"",
+      "days": [
+        "2020-10-05",
+        "2021-03-30",
+        "2021-08-16"
+      ],
+      "notes": {
+        "2020-10-05": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex101.htm",
         "2021-03-30": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312521100307/d151490dex41.htm",
         "2021-08-16": "8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312521247745/d216606dex41.htm"
       }
@@ -556,6 +599,30 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520170259/d947228dsc13da.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2020-10-05",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex101.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2020-10-05",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex42.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2020-10-05",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312520263341/d42993dex41.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2020-10-05",
@@ -636,6 +703,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521081696/d145600dsc13da.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2021-03-30",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521100307/d151490dex41.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2021-03-30",
@@ -690,6 +765,14 @@
       "form": "SC 13D/A",
       "query": "",
       "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521233392/d207166dsc13da.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2021-08-16",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690820/000119312521247745/d216606dex41.htm"
     },
     {
       "signal": "proposed:simplification_event",
