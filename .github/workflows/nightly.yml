@@ -16,6 +16,10 @@ on:
       date:
         description: "As-of date YYYY-MM-DD (blank = last trading day)"
         default: ""
+      dry_run:
+        description: "Run everything but commit and cache nothing (test new code on real data)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -63,9 +67,15 @@ jobs:
           if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="$ARGS --only ${{ github.event.inputs.only }}"; fi
           if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
           python -m bargain_hunter run $ARGS
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            echo "::group::last_run.json"; cat ledger/last_run.json; echo "::endgroup::"
+            echo "::group::universe.json"; cat ledger/universe.json || true; echo "::endgroup::"
+            D=$(python -c "import json;print(json.load(open('ledger/last_run.json'))['date'])")
+            echo "::group::shortlist"; python -c "import json;[print(i['module'],i.get('subtype',''),round(i['score'],2),i['tickers'],i['headline'][:110]) for i in json.load(open('research/queue/$D/index.json'))['items']]"; echo "::endgroup::"
+          fi
 
       - name: Save state
-        if: always() && steps.guard.outputs.skip != 'true'
+        if: always() && steps.guard.outputs.skip != 'true' && github.event.inputs.dry_run != 'true'
         uses: actions/cache/save@v4
         with:
           path: |
@@ -74,7 +84,7 @@ jobs:
           key: bh-state-${{ github.run_id }}
 
       - name: Commit packs
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.skip != 'true' && github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "bargain-hunter-bot"
           git config user.email "actions@users.noreply.github.com"
