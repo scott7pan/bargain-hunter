@@ -8,7 +8,7 @@ A live signal means the nightly scan would have listed the stock as a candidate 
 
 | Case | Status | Window low → peak | Enters universe | First live signal | First proposed signal |
 |---|---|---|---|---|---|
-| ACIC | replayed | $0.30 → $13.95 (46.5x) | 2023-03-03 | acceleration 2023-08-21 @ $7.60, 1.8x left to peak | insider_buying 2022-07-01 @ $1.46, 9.6x left to peak |
+| ACIC | replayed | $0.30 → $13.95 (46.5x) | 2023-03-03 | litigation 2022-07-07 @ $1.49, 9.4x left to peak | insider_buying 2022-07-01 @ $1.46, 9.6x left to peak |
 | FNHC | replayed | $0.01 → $1.52 (152.0x) | never | litigation 2022-05-24 @ $0.35, 4.3x left to peak | simplification_event 2022-03-03 @ $1.06, 1.4x left to peak |
 | SNDK | replayed | $29.62 → $1096.51 (37.0x) | 2025-03-07 | litigation 2025-02-24 @ $48.60, 22.6x left to peak | simplification_event 2025-02-24 @ $48.60, 22.6x left to peak |
 | CVNA-2020 | replayed | $29.35 → $370.10 (12.6x) | never | litigation 2020-10-05 @ $225.01, 1.6x left to peak | insider_buying 2020-04-03 @ $45.91, 8.1x left to peak |

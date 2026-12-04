@@ -8,7 +8,7 @@
       "2024-02-29"
     ],
     "price_source": "yahoo",
-    "window_return": 8.547944,
+    "window_return": 8.547945,
     "window_low": [
       "2022-11-25",
       0.3
@@ -45,6 +45,30 @@
           "12m": 1.877551
         },
         "note": "POITEVINT ALEC II: $224.6k; Hogan Michael: $156.9k; Whittemore Kent G: $36.4k; Maroney Patrick: $7.8k"
+      },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2022-07-07",
+        "days_on": 2,
+        "episodes": [
+          [
+            "2022-07-07",
+            "2022-07-07"
+          ],
+          [
+            "2023-09-27",
+            "2023-09-27"
+          ]
+        ],
+        "close_at_first": 1.49,
+        "next_open": 1.5,
+        "return_to_window_end": 8.293333,
+        "forward": {
+          "3m": -0.593333,
+          "6m": -0.326667,
+          "12m": 1.88
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152122000103/terminationagreement.htm"
       },
       "proposed:simplification_event": {
         "kind": "proposed",
@@ -138,7 +162,7 @@
         "forward": {
           "3m": 1.019231,
           "6m": 1.98077,
-          "12m": 2.980769
+          "12m": 2.98077
         },
         "note": ""
       },
@@ -166,7 +190,7 @@
         "forward": {
           "3m": 1.019231,
           "6m": 1.98077,
-          "12m": 2.980769
+          "12m": 2.98077
         },
         "note": "45% around the 2023-03-02 release, from 91% below the high"
       },
@@ -205,30 +229,10 @@
         "return_to_window_end": 0.826999,
         "forward": {
           "3m": 0.06422,
-          "6m": 0.739188,
+          "6m": 0.739187,
           "12m": 0.471822
         },
         "note": "revenue y/y 55% (accel +79%)"
-      },
-      "events:litigation": {
-        "kind": "live",
-        "first": "2023-09-27",
-        "days_on": 1,
-        "episodes": [
-          [
-            "2023-09-27",
-            "2023-09-27"
-          ]
-        ],
-        "close_at_first": 8.94,
-        "next_open": 8.77,
-        "return_to_window_end": 0.589509,
-        "forward": {
-          "3m": 0.158495,
-          "6m": 0.218928,
-          "12m": 0.297605
-        },
-        "note": "8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152123000133/exhibit11acic-equitydist.htm"
       },
       "forced_selling:sharp_drop": {
         "kind": "live",
@@ -1357,6 +1361,19 @@
         "2023-10-02": "-17% on 2023-09-28"
       }
     },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"specific performance\"",
+      "days": [
+        "2022-07-07",
+        "2023-09-27"
+      ],
+      "notes": {
+        "2022-07-07": "8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152122000103/terminationagreement.htm",
+        "2023-09-27": "8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152123000133/exhibit11acic-equitydist.htm"
+      }
+    },
     "proposed:simplification_event": {
       "key": "proposed:simplification_event",
       "kind": "proposed",
@@ -1398,17 +1415,6 @@
         "2023-11-13": "8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152123000137/exh991er30sep23.htm",
         "2023-11-14": "10-Q https://www.sec.gov/Archives/edgar/data/1401521/000140152123000139/acic-20230930.htm",
         "2024-02-29": "8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152124000021/acicinvestorpresentation.htm"
-      }
-    },
-    "events:litigation": {
-      "key": "events:litigation",
-      "kind": "live",
-      "description": "EDGAR filing matched \"final judgment\"",
-      "days": [
-        "2023-09-27"
-      ],
-      "notes": {
-        "2023-09-27": "8-K https://www.sec.gov/Archives/edgar/data/1401521/000140152123000133/exhibit11acic-equitydist.htm"
       }
     }
   },
@@ -2180,6 +2186,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152121000214/upctransactionsestatespr.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2022-01-04",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152122000003/se-renewalrightsagreemen.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2022-01-04",
@@ -2266,6 +2280,14 @@
       "form": "8-K",
       "query": "\"renewal rights\"",
       "url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152122000099/uihc-20220601.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2022-07-07",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401521/000140152122000103/terminationagreement.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -2629,7 +2651,7 @@
         },
         "6m": {
           "n": 80,
-          "median": 0.155938,
+          "median": 0.155939,
           "mean": 0.134979,
           "hit_rate": 0.7375,
           "beat_spy": 0.625
@@ -2644,7 +2666,7 @@
       },
       "spy": {
         "3m": 0.053344,
-        "6m": 0.084609,
+        "6m": 0.084608,
         "12m": 0.287633
       },
       "no_current_ticker": 300,
@@ -2969,7 +2991,7 @@
           "dollar_vol_20d": 164043642.219026,
           "in_universe": true,
           "3m": 0.10875,
-          "6m": -0.12757,
+          "6m": -0.127571,
           "12m": -0.674208
         },
         {
@@ -3025,7 +3047,7 @@
           "dollar_vol_20d": 194337289.393616,
           "in_universe": true,
           "3m": 0.160794,
-          "6m": 0.230231,
+          "6m": 0.23023,
           "12m": 0.139653
         },
         {
@@ -3164,7 +3186,7 @@
           "earnings_yield": 0.472646,
           "dollar_vol_20d": 37562641.681671,
           "in_universe": true,
-          "3m": 0.46992,
+          "3m": 0.469919,
           "6m": 0.7688,
           "12m": 0.713711
         },
@@ -3178,9 +3200,9 @@
           "earnings_yield": 0.452902,
           "dollar_vol_20d": 422956.010008,
           "in_universe": false,
-          "3m": 0.161388,
+          "3m": 0.161387,
           "6m": 0.037075,
-          "12m": 0.430038
+          "12m": 0.430037
         },
         {
           "ticker": "HRTG",
@@ -3206,7 +3228,7 @@
           "earnings_yield": 0.434916,
           "dollar_vol_20d": 20604404.920197,
           "in_universe": true,
-          "3m": 0.42961,
+          "3m": 0.429609,
           "6m": 0.34931,
           "12m": 0.248217
         },
@@ -3264,7 +3286,7 @@
           "in_universe": true,
           "3m": 0.261398,
           "6m": 0.146794,
-          "12m": 0.180016
+          "12m": 0.180015
         },
         {
           "ticker": "BTU",
@@ -3276,9 +3298,9 @@
           "earnings_yield": 0.369483,
           "dollar_vol_20d": 76641236.582088,
           "in_universe": true,
-          "3m": 0.096722,
+          "3m": 0.096721,
           "6m": 0.179184,
-          "12m": 0.175389
+          "12m": 0.175388
         },
         {
           "ticker": "INSW",
@@ -3292,7 +3314,7 @@
           "in_universe": true,
           "3m": 0.259803,
           "6m": 0.300076,
-          "12m": 0.912273
+          "12m": 0.912272
         },
         {
           "ticker": "SPNT",
@@ -3318,9 +3340,9 @@
           "earnings_yield": 0.345744,
           "dollar_vol_20d": 6026454.479599,
           "in_universe": true,
-          "3m": 0.13964,
+          "3m": 0.139639,
           "6m": 0.339477,
-          "12m": 0.15798
+          "12m": 0.157979
         },
         {
           "ticker": "NCPL",
