@@ -1,0 +1,88 @@
+{
+ "id": "funds:nav-PSEC",
+ "slug": "funds-nav-PSEC",
+ "date": "2026-12-03",
+ "tickers": [
+  "PSEC"
+ ],
+ "name": "PROSPECT CAPITAL CORP",
+ "module": "funds",
+ "subtype": "nav_discount",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 2,
+ "one_liner": "76% NAV discount and $17M CEO buying, but NAV falls every quarter, 83% in 3 self-marked control cos, preferred overhang; return is all dividend, asymmetry 1.0",
+ "spot": 1.3,
+ "memo": "research/memos/2026-12-03/funds-nav-PSEC.md",
+ "fair_value": {
+  "method": "NAV x discount scenarios + dividend, 18m",
+  "horizon_months": 18,
+  "scenarios": [
+   {
+    "name": "bear: NAV keeps falling ~10%/yr (NPRC/First Tower marks, preferred conversions), discount stays ~80%",
+    "prob": 0.4,
+    "value": 0.85,
+    "sigma": 0.3
+   },
+   {
+    "name": "base: NAV ~4.8, discount ~71% persists",
+    "prob": 0.45,
+    "value": 1.4,
+    "sigma": 0.25
+   },
+   {
+    "name": "bull: buyback + insider buying narrow discount to ~55% of NAV 4.9",
+    "prob": 0.15,
+    "value": 2.2,
+    "sigma": 0.25
+   }
+  ],
+  "expected_value": 1.3,
+  "upside_pct": 0.0,
+  "asymmetry": 1.0,
+  "prob_below_spot": 0.4
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": 0.2949,
+  "annualized_return": 0.188,
+  "prob_loss": 0.2703,
+  "capital_at_risk": 1.3804,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 1.3,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "catalysts": [
+  "$200M buyback execution",
+  "Dec-qtr NAV (Feb 2027)",
+  "preferred vote Feb 9 2027 / possible reverse split"
+ ],
+ "key_risks": [
+  "NAV marks on NPRC/First Tower/InterDent",
+  "preferred conversions dilute common",
+  "dividend cut (coverage ~1.0x)"
+ ],
+ "kill_criteria": [
+  "Dec-qtr NAV down >5%",
+  "another dividend cut",
+  "no buybacks by Mar-2027 qtr"
+ ],
+ "sizing_note": "No position at WATCH; if taken <=1-2%.",
+ "data_checked": "IBKR live pre-market 1.30; DEF 14A, 10-Q (partial), Q3 release, Form 4s read; preferred liquidation preference and InterNotes maturities not verified",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000340/a20261201-definitivepsecpr.htm",
+  "https://www.sec.gov/Archives/edgar/data/1287032/000128703226000309/psec-20260930.htm",
+  "https://finviz.com/news/417404/prospect-capital-beats-on-nii-but-shrinking-income-shareholder-dilution-and-another-nav-drop-overshadow-cleaner-credit"
+ ]
+}

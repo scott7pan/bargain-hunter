@@ -1,0 +1,5 @@
+{"spot": 1.30, "horizon_months": 18, "market_vol": 0.75, "div_yield": 0.25,
+ "scenarios": [
+  {"name": "bear: NAV keeps falling ~10%/yr (NPRC/First Tower marks, preferred conversions), discount stays ~80%", "prob": 0.40, "value": 0.85, "sigma": 0.30},
+  {"name": "base: NAV ~4.8, discount ~71% persists", "prob": 0.45, "value": 1.40, "sigma": 0.25},
+  {"name": "bull: buyback + insider buying narrow discount to ~55% of NAV 4.9", "prob": 0.15, "value": 2.20, "sigma": 0.25}]}
