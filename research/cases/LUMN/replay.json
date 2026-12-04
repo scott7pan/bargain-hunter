@@ -1215,6 +1215,22 @@
   ],
   "event_hits": [
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2023-11-20",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312523280748/d580069dex41.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-01-25",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524014926/d717359dex101.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2024-01-25",
@@ -1485,6 +1501,14 @@
       "form": "8-K",
       "query": "\"arbitral award\"",
       "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525124002/d913721dex21.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-05-21",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525124002/d913721d8k.htm"
     },
     {
       "signal": "proposed:simplification_event",
