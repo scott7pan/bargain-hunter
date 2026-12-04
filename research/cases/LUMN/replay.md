@@ -13,6 +13,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | proposed:simplification_event | proposed | 2024-08-06 | $5.00 | $7.22 | 42% | -31% | -48% | 10-Q https://www.sec.gov/Archives/edgar/data/18926/000001892624000094/lumn-20240630.htm |
 | proposed:earnings_reversal | proposed | 2024-08-07 | $6.63 | $6.37 | 61% | -22% | -41% | 156% around the 2024-08-06 release, from 81% below the high |
 | forced_selling:sharp_drop | live | 2024-08-08 | $5.38 | $5.25 | 96% | -5% | -25% | -19% on 2024-08-08 |
+| events:litigation | live | 2025-04-02 | $4.02 | $3.79 | 171% | 68% | 75% | 8-K https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm |
 
 ## Episodes
 
@@ -22,6 +23,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 - **proposed:simplification_event** (9 days): 2024-08-06, 2024-09-24, 2024-11-05, 2025-02-20, 2025-04-02, 2025-05-01, 2025-06-30, 2025-08-18
 - **proposed:earnings_reversal** (1 days): 2024-08-07
 - **forced_selling:sharp_drop** (8 days): 2024-08-08 to 2024-08-14, 2025-01-27 to 2025-01-29
+- **events:litigation** (3 days): 2025-04-02, 2025-05-21, 2025-09-29
 
 ## Monthly state
 

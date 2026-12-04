@@ -181,6 +181,34 @@
           "12m": -0.247619
         },
         "note": "-19% on 2024-08-08"
+      },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2025-04-02",
+        "days_on": 3,
+        "episodes": [
+          [
+            "2025-04-02",
+            "2025-04-02"
+          ],
+          [
+            "2025-05-21",
+            "2025-05-21"
+          ],
+          [
+            "2025-09-29",
+            "2025-09-29"
+          ]
+        ],
+        "close_at_first": 4.02,
+        "next_open": 3.79,
+        "return_to_window_end": 1.712401,
+        "forward": {
+          "3m": 0.21372,
+          "6m": 0.683377,
+          "12m": 0.74934
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm"
       }
     }
   },
@@ -811,6 +839,21 @@
         "2025-08-18": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525182730/d905181dex41.htm",
         "2025-09-29": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525223206/d47306dex101.htm"
       }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"final judgment\"",
+      "days": [
+        "2025-04-02",
+        "2025-05-21",
+        "2025-09-29"
+      ],
+      "notes": {
+        "2025-04-02": "8-K https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm",
+        "2025-05-21": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525124002/d913721dex21.htm",
+        "2025-09-29": "8-K https://www.sec.gov/Archives/edgar/data/18926/000119312525223206/d47306dex101.htm"
+      }
     }
   },
   "monthly": [
@@ -1196,6 +1239,46 @@
       "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex104.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex105.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex103.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex104.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex101.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2024-03-28",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312524080820/d784318dex102.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2024-03-28",
@@ -1372,6 +1455,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000010/lumn202410-kexhibit1012.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-04-02",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000039/exhibit101.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2025-04-02",
@@ -1388,6 +1479,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892625000049/exhibit101level3-firstam.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-05-21",
+      "form": "8-K",
+      "query": "\"arbitral award\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525124002/d913721dex21.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2025-06-30",
@@ -1402,6 +1501,14 @@
       "form": "8-K",
       "query": "\"receivership\"",
       "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525182730/d905181dex41.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-09-29",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000119312525223206/d47306dex101.htm"
     },
     {
       "signal": "proposed:simplification_event",
