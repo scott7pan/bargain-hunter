@@ -55,11 +55,11 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 ## Lookalikes: everything the inflection rule flagged on the same day
 
-On 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 46 with a current price also met the earnings-yield bar (33 inside the size/liquidity universe). Survivorship gap: 82 filers have no current ticker (outcomes of up to 30 checked below) and 126 had no Yahoo prices.
+On 2022-02-18 (CY2021Q4 results), 254 filers had quarterly profit that turned positive or doubled; 38 with a current price also met the earnings-yield bar (33 inside the size/liquidity universe). Not assessable: 82 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 24 trade off the main exchanges (excluded, as in the live scan) and 2 listed names had no Yahoo prices.
 
 | Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
 |---|---|---|---|---|---|---|---|
-| All flagged | 46 | -5% | 39% | 48% | -4% | 43% | 54% |
+| All flagged | 38 | -6% | 34% | 42% | -4% | 47% | 55% |
 | In universe | 33 | -4% | 39% | 48% | 3% | 55% | 64% |
 | SPY | | -4% | | | -7% | | |
 
@@ -69,24 +69,24 @@ Top flagged by earnings yield:
 |---|---|---|---|---|---|---|
 | GTX | Garrett Motion Inc. | $452.3M | 113% | 9% | 13% | yes |
 | AOSL | Alpha and Omega Semiconductor Limited | $1.4B | 109% | -25% | -49% | yes |
-| FREVS | FIRST REAL ESTATE INVESTMENT TRUST OF NE | $171.1M | 107% | 5% | -2% | no |
-| BNET | Bion Environmental Technologies, Inc | $36.7M | 103% | 79% | 96% | no |
 | PIPR | PIPER SANDLER COMPANIES | $532.6M | 85% | -15% | 6% | yes |
-| HYSR | SUNHYDROGEN, INC. | $148.1M | 66% | -6% | -29% | no |
 | MLI | MUELLER INDUSTRIES, INC. | $838.0M | 60% | 16% | 26% | yes |
 | SNEX | StoneX Group Inc. | $305.4M | 55% | 23% | 31% | yes |
 | MOD | MODINE MANUFACTURING CO | $543.0M | 55% | 54% | 139% | yes |
-| KOAN | Resonate Blends, Inc. | $5.0M | 50% | -55% | -77% | no |
 | BLIN | Bridgeline Digital, Inc. | $18.7M | 40% | -23% | -46% | no |
 | BATL | Battalion Oil Corp | $292.6M | 35% | -32% | -47% | no |
 | REX | REX AMERICAN RESOURCES CORPORATION | $252.5M | 34% | 12% | 14% | yes |
 | PDLB | Ponce Financial Group, Inc. | $185.4M | 32% | -10% | -13% | yes |
 | ZD | ZIFF DAVIS, INC. | $5.1B | 30% | -23% | -23% | yes |
-| EACO | EACO CORP | $92.4M | 29% | 0% | 61% | no |
 | FF | FUTUREFUEL CORP. | $320.6M | 28% | -1% | 24% | yes |
 | PANL | PANGAEA LOGISTICS SOLUTIONS, LTD. | $219.4M | 28% | 8% | 39% | yes |
 | TRT | TRIO-TECH INTERNATIONAL | $13.3M | 26% | -28% | -34% | no |
 | LXU | LSB INDUSTRIES, INC. | $657.7M | 26% | 17% | 6% | yes |
+| WOR | WORTHINGTON INDUSTRIES, INC | $1.8B | 25% | -6% | 6% | yes |
+| LNC | LINCOLN NATIONAL CORPORATION | $12.0B | 24% | -30% | -52% | yes |
+| MATV | SCHWEITZER-MAUDUIT INTERNATIONAL, INC. | $978.4M | 22% | -18% | -12% | yes |
+| TG | TREDEGAR CORPORATION | $397.1M | 22% | -7% | 4% | yes |
+| ITP | IT Tech Packaging, Inc. | $79.3M | 21% | -50% | -72% | no |
 
 Filers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):
 
@@ -94,14 +94,14 @@ Filers whose profit turned or doubled but have no current ticker (not priced, so
 - COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)
 - KANSAS CITY SOUTHERN (CIK 54480): deregistered 2023-04-24
 - TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)
-- GRAYBAR ELECTRIC COMPANY, INC. (CIK 205402): still filing (last 2026-10-30); ticker changed or not on Yahoo
+- GRAYBAR ELECTRIC COMPANY, INC. (CIK 205402): still reporting (last 10-K/10-Q 2026-10-26); ticker changed, new holding company or never listed
 - PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)
 - NEXTGEN HEALTHCARE, INC. (CIK 708818): delisted 2023-11-09 after a completed deal (8-K 2.01)
 - BIOSYNERGY INC (CIK 715812): deregistered 2022-04-20
-- INVACARE CORPORATION (CIK 742112): bankruptcy filing (8-K 1.03)
+- INVACARE CORPORATION (CIK 742112): bankruptcy filing (8-K 1.03) 2023-02-01
 - ALLEGHANY CORP /DE (CIK 775368): delisted 2022-10-19 after a completed deal (8-K 2.01)
 - Sanderson Farms, Inc (CIK 812128): delisted 2022-07-22 after a completed deal (8-K 2.01)
-- ZYNEX, INC. (CIK 846475): bankruptcy filing (8-K 1.03)
+- ZYNEX, INC. (CIK 846475): bankruptcy filing (8-K 1.03) 2025-12-16
 - ENCORE WIRE CORPORATION (CIK 850460): delisted 2024-07-02 after a completed deal (8-K 2.01)
 - HAYNES INTERNATIONAL, INC. (CIK 858655): delisted 2024-11-21 after a completed deal (8-K 2.01)
 - Avid Technology, Inc. (CIK 896841): delisted 2023-11-07 after a completed deal (8-K 2.01)
@@ -110,13 +110,13 @@ Filers whose profit turned or doubled but have no current ticker (not priced, so
 - BEAZER HOMES USA, INC. (CIK 915840): delisted 2026-10-20 after a completed deal (8-K 2.01)
 - SCHMITT INDUSTRIES, INC. (CIK 922612): delisted 2023-01-25 after a completed deal (8-K 2.01)
 - TESSCO Technologies Incorporated (CIK 927355): delisted 2023-07-17 after a completed deal (8-K 2.01)
-- GLOBAL TECHNOLOGIES, LTD (CIK 932021): still filing (last 2026-09-29); ticker changed or not on Yahoo
-- TRIUMPH GROUP, INC. (CIK 1021162): delisted 2022-03-14 after a completed deal (8-K 2.01)
+- GLOBAL TECHNOLOGIES, LTD (CIK 932021): still reporting (last 10-K/10-Q 2026-06-03); ticker changed, new holding company or never listed
+- TRIUMPH GROUP, INC. (CIK 1021162): delisted 2025-07-25 after a completed deal (8-K 2.01)
 - Guaranty Federal Bancshares Inc (CIK 1046203): delisted 2022-03-31 after a completed deal (8-K 2.01)
 - STEELCASE INC (CIK 1050825): delisted 2025-12-10 after a completed deal (8-K 2.01)
-- MASTERMIND, INC. (CIK 1088638): still filing (last 2025-03-31); ticker changed or not on Yahoo
-- VERADIGM INC. (CIK 1124804): delisted 2024-04-25 after a completed deal (8-K 2.01)
-- LZG INTERNATIONAL, INC. (CIK 1126115): still filing (last 2026-11-10); ticker changed or not on Yahoo
+- MASTERMIND, INC. (CIK 1088638): still reporting (last 10-K/10-Q 2024-11-08); ticker changed, new holding company or never listed
+- VERADIGM INC. (CIK 1124804): still reporting (last 10-K/10-Q 2026-05-26); ticker changed, new holding company or never listed
+- LZG INTERNATIONAL, INC. (CIK 1126115): still reporting (last 10-K/10-Q 2023-04-14); ticker changed, new holding company or never listed
 - Cross Country Healthcare, Inc (CIK 1141103): delisted 2026-07-21 after a completed deal (8-K 2.01)
 - LAKE AREA CORN PROCESSORS, LLC (CIK 1156174): deregistered 2024-10-23
 - Duck Creek Technologies, Inc. (CIK 1160951): delisted 2023-03-30 after a completed deal (8-K 2.01)

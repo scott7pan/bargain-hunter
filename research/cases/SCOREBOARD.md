@@ -29,7 +29,7 @@ The same rule applied to every SEC filer that day. Forward returns use current t
 |---|---|---|---|---|---|---|---|---|
 | quarterly_inflection | ACIC | 2023-05-19 | 111 | 27% | 79% | 50% | 29% | 300 |
 | quarterly_inflection | CVNA-2023 | 2023-11-02 | 87 | 13% | 64% | 31% | 34% | 223 |
-| quarterly_inflection | BTU | 2022-02-18 | 46 | -4% | 43% | 54% | -7% | 82 |
+| quarterly_inflection | BTU | 2022-02-18 | 38 | -4% | 47% | 55% | -7% | 82 |
 
 ## Regression expectations (research/cases/expectations.yaml)
 
