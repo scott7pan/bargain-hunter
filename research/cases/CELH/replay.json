@@ -2869,6 +2869,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1341766/000121390019017754/f8k0919ex10-2_celsiushold.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2019-09-11",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341766/000121390019017754/f8k0919ex10-1_celsiushold.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2020-01-08",
