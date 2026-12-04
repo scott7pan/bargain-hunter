@@ -9,12 +9,14 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 |---|---|---|---|---|---|---|---|---|
 | universe:in_universe | live | 2025-07-01 | $22.85 | $22.53 | 409% | 66% | 434% |  |
 | proposed:simplification_event | proposed | 2025-07-24 | $22.63 | $20.68 | 455% | 118% | 343% | 10-Q https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm |
+| events:litigation | live | 2025-08-25 | $24.55 | $24.58 | 367% | 91% | 259% | 8-K https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025formex101stockand.htm |
 | forced_selling:post_earnings_drop | live | 2026-01-23 | $45.07 | $44.28 | 159% | 107% | n/a | -17% on 2026-01-23 |
 
 ## Episodes
 
 - **universe:in_universe** (230 days): 2025-07-01 to 2026-05-29
 - **proposed:simplification_event** (7 days): 2025-07-24, 2025-08-25, 2025-09-15, 2026-01-22 to 2026-01-23, 2026-04-23 to 2026-04-24
+- **events:litigation** (2 days): 2025-08-25, 2026-04-30
 - **forced_selling:post_earnings_drop** (3 days): 2026-01-23 to 2026-01-27
 
 ## Monthly state

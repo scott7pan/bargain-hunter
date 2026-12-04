@@ -74,6 +74,30 @@
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm"
       },
+      "events:litigation": {
+        "kind": "live",
+        "first": "2025-08-25",
+        "days_on": 2,
+        "episodes": [
+          [
+            "2025-08-25",
+            "2025-08-25"
+          ],
+          [
+            "2026-04-30",
+            "2026-04-30"
+          ]
+        ],
+        "close_at_first": 24.549999,
+        "next_open": 24.58,
+        "return_to_window_end": 3.665582,
+        "forward": {
+          "3m": 0.40358,
+          "6m": 0.907242,
+          "12m": 2.58991
+        },
+        "note": "8-K https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025formex101stockand.htm"
+      },
       "forced_selling:post_earnings_drop": {
         "kind": "live",
         "first": "2026-01-23",
@@ -372,6 +396,19 @@
         "2026-04-23": "8-K https://www.sec.gov/Archives/edgar/data/50863/000005086326000077/q126earningsrelease.htm",
         "2026-04-24": "10-Q https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm"
       }
+    },
+    "events:litigation": {
+      "key": "events:litigation",
+      "kind": "live",
+      "description": "EDGAR filing matched \"arbitral award\"",
+      "days": [
+        "2025-08-25",
+        "2026-04-30"
+      ],
+      "notes": {
+        "2025-08-25": "8-K https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025formex101stockand.htm",
+        "2026-04-30": "8-K https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex11.htm"
+      }
     }
   },
   "monthly": [
@@ -541,6 +578,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-08-25",
+      "form": "8-K",
+      "query": "\"arbitral award\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025formex101stockand.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2025-08-25",
@@ -587,6 +632,14 @@
       "form": "10-Q",
       "query": "\"deconsolidation\"",
       "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2026-04-30",
+      "form": "8-K",
+      "query": "\"final judgment\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex11.htm"
     }
   ],
   "not_replayable": {
