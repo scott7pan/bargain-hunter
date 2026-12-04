@@ -8,7 +8,7 @@
       "2021-08-31"
     ],
     "price_source": "yahoo",
-    "window_return": 22.22965,
+    "window_return": 22.229638,
     "window_low": [
       "2020-07-20",
       3.38
@@ -32,9 +32,9 @@
         "next_open": 5.6,
         "return_to_window_end": 14.140753,
         "forward": {
-          "3m": 0.917857,
-          "6m": 6.041071,
-          "12m": 12.393181
+          "3m": 0.917858,
+          "6m": 6.041073,
+          "12m": 12.393184
         },
         "note": ""
       },
@@ -58,11 +58,11 @@
         ],
         "close_at_first": 8.7,
         "next_open": 8.91,
-        "return_to_window_end": 8.516073,
+        "return_to_window_end": 8.516072,
         "forward": {
-          "3m": 2.364759,
-          "6m": 4.827159,
-          "12m": 7.176165
+          "3m": 2.364758,
+          "6m": 4.82716,
+          "12m": 7.176164
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm"
       },
@@ -82,10 +82,10 @@
         ],
         "close_at_first": 15.0,
         "next_open": 15.5,
-        "return_to_window_end": 4.470207,
+        "return_to_window_end": 4.470206,
         "forward": {
-          "3m": 1.523225,
-          "6m": 2.996128,
+          "3m": 1.523226,
+          "6m": 2.996129,
           "12m": 3.729449
         },
         "note": "cheap cash generator: FCF yield 59%, EV/EBIT 8.2"
@@ -104,9 +104,9 @@
         "next_open": 12.19,
         "return_to_window_end": 5.955554,
         "forward": {
-          "3m": 2.407711,
-          "6m": 4.221228,
-          "12m": 5.04636
+          "3m": 2.407712,
+          "6m": 4.22123,
+          "12m": 5.046362
         },
         "note": "-17% on 2020-11-24"
       },
@@ -132,9 +132,9 @@
         "next_open": 31.1,
         "return_to_window_end": 1.726309,
         "forward": {
-          "3m": 0.663023,
+          "3m": 0.663022,
           "6m": 1.250103,
-          "12m": 1.314061
+          "12m": 1.314062
         },
         "note": "turnaround inflection: op margin -3% -> 45%, 61% below 5y high"
       },
@@ -153,7 +153,7 @@
         "return_to_window_end": 0.219014,
         "forward": {
           "3m": 0.108964,
-          "6m": 0.408878,
+          "6m": 0.408877,
           "12m": 0.11985
         },
         "note": "revenue y/y 25% (accel +26%)"
@@ -173,7 +173,7 @@
         "return_to_window_end": 0.219014,
         "forward": {
           "3m": 0.108964,
-          "6m": 0.408878,
+          "6m": 0.408877,
           "12m": 0.11985
         },
         "note": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)"
@@ -797,7 +797,7 @@
       "market_cap": 696331777.862549,
       "dollar_vol_20d": 19214282.074451,
       "in_universe": true,
-      "drawdown_1y": 0.148271,
+      "drawdown_1y": 0.148272,
       "on": [
         "universe:in_universe",
         "value:cheap_cash_generator"
@@ -1054,7 +1054,7 @@
         "3m": {
           "n": 102,
           "median": 0.086407,
-          "mean": 0.140779,
+          "mean": 0.140778,
           "hit_rate": 0.72549,
           "beat_spy": 0.568627
         },
@@ -1624,7 +1624,7 @@
           "dollar_vol_20d": 46339509.43203,
           "in_universe": true,
           "3m": 0.133896,
-          "6m": 0.186611,
+          "6m": 0.18661,
           "12m": 0.329995
         },
         {
@@ -1653,7 +1653,7 @@
           "in_universe": false,
           "3m": 0.109478,
           "6m": -0.219685,
-          "12m": -0.223025
+          "12m": -0.223026
         },
         {
           "ticker": "XTIA",
@@ -1680,7 +1680,7 @@
           "dollar_vol_20d": 401718.008232,
           "in_universe": false,
           "3m": 0.085483,
-          "6m": 0.084649,
+          "6m": 0.08465,
           "12m": 0.148299
         },
         {
@@ -1778,7 +1778,7 @@
           "dollar_vol_20d": 6203703.962708,
           "in_universe": true,
           "3m": 0.047471,
-          "6m": 0.034047,
+          "6m": 0.034048,
           "12m": -0.300853
         },
         {
