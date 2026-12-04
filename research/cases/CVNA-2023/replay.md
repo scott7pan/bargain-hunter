@@ -9,25 +9,25 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 |---|---|---|---|---|---|---|---|---|
 | universe:in_universe | live | 2023-01-03 | $4.63 | $4.66 | 8956% | 422% | 900% |  |
 | proposed:insider_buying | proposed | 2023-01-03 | $4.63 | $4.66 | 8956% | 422% | 900% | GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k |
+| events:litigation | live | 2023-01-17 | $7.31 | $7.68 | 5395% | 627% | 458% | 8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523008978/d389539dex41.htm |
 | proposed:simplification_event | proposed | 2023-02-23 | $10.08 | $8.89 | 4647% | 325% | 686% | 10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm |
 | forced_selling:post_earnings_drop | live | 2023-02-24 | $8.01 | $8.13 | 5091% | 407% | 889% | -21% on 2023-02-24 |
 | proposed:earnings_reversal | proposed | 2023-05-05 | $8.96 | $9.11 | 4532% | 254% | 1181% | 27% around the 2023-05-04 release, from 98% below the high |
 | forced_selling:sharp_drop | live | 2023-06-09 | $19.07 | $18.50 | 2181% | 118% | 463% | -21% on 2023-06-09 |
 | info:13D_filed | info | 2023-08-25 | $41.20 | $41.79 | 910% | 92% | 280% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm |
 | proposed:quarterly_inflection | proposed | 2023-11-02 | $29.92 | $28.70 | 1370% | 328% | 688% | Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continu |
-| events:litigation | live | 2025-04-29 | $243.59 | $234.20 | 80% | 55% | 69% | 8-K https://www.sec.gov/Archives/edgar/data/1690820/000169082025000134/secondamendedandrestatedif.htm |
 
 ## Episodes
 
 - **universe:in_universe** (333 days): 2023-01-03 to 2024-04-30
 - **proposed:insider_buying** (95 days): 2023-01-03 to 2023-02-17, 2024-03-04 to 2024-05-30
+- **events:litigation** (5 days): 2023-01-17, 2023-07-19, 2023-08-21, 2023-09-01, 2025-04-29
 - **proposed:simplification_event** (7 days): 2023-02-23, 2023-07-19, 2023-09-01, 2023-11-02, 2024-02-22, 2025-02-19, 2025-04-29
 - **forced_selling:post_earnings_drop** (6 days): 2023-02-24 to 2023-02-28, 2023-07-20 to 2023-07-24
 - **proposed:earnings_reversal** (6 days): 2023-05-05, 2023-07-20, 2023-11-03, 2024-02-23, 2024-05-02, 2024-08-01
 - **forced_selling:sharp_drop** (6 days): 2023-06-09 to 2023-06-13, 2023-06-23 to 2023-06-27
 - **info:13D_filed** (11 days): 2023-08-25, 2023-11-13, 2024-05-14, 2024-07-01, 2024-08-01, 2024-09-09, 2024-10-25, 2024-12-16
 - **proposed:quarterly_inflection** (75 days): 2023-11-02 to 2024-02-21
-- **events:litigation** (1 days): 2025-04-29
 
 ## Monthly state
 
