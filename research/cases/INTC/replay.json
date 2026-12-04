@@ -570,6 +570,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/a12282024ex22.htm"
     },
     {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2025-04-17",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000063/intc-20250414.htm"
+    },
+    {
       "signal": "proposed:simplification_event",
       "kind": "proposed",
       "date": "2025-07-24",
@@ -640,6 +648,14 @@
       "form": "8-K",
       "query": "\"final judgment\"",
       "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex11.htm"
+    },
+    {
+      "signal": "events:litigation",
+      "kind": "live",
+      "date": "2026-04-30",
+      "form": "8-K",
+      "query": "\"specific performance\"",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex51.htm"
     }
   ],
   "not_replayable": {
