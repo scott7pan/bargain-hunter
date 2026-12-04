@@ -8,7 +8,7 @@
       "2024-02-29"
     ],
     "price_source": "yahoo",
-    "window_return": 8.547945,
+    "window_return": 8.547944,
     "window_low": [
       "2022-11-25",
       0.3
@@ -38,11 +38,11 @@
         ],
         "close_at_first": 1.46,
         "next_open": 1.47,
-        "return_to_window_end": 8.547945,
+        "return_to_window_end": 8.482993,
         "forward": {
-          "3m": -0.561644,
-          "6m": -0.273973,
-          "12m": 1.89726
+          "3m": -0.564626,
+          "6m": -0.278912,
+          "12m": 1.877551
         },
         "note": "POITEVINT ALEC II: $224.6k; Hogan Michael: $156.9k; Whittemore Kent G: $36.4k; Maroney Patrick: $7.8k"
       },
@@ -106,11 +106,11 @@
         ],
         "close_at_first": 1.26,
         "next_open": 1.15,
-        "return_to_window_end": 10.063491,
+        "return_to_window_end": 11.121739,
         "forward": {
-          "3m": -0.674603,
-          "6m": 0.992063,
-          "12m": 4.722222
+          "3m": -0.643478,
+          "6m": 1.182609,
+          "12m": 5.269565
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/1401521/000140152122000112/uihc-20220630.htm"
       },
@@ -134,11 +134,11 @@
         ],
         "close_at_first": 2.62,
         "next_open": 2.6,
-        "return_to_window_end": 4.320611,
+        "return_to_window_end": 4.361539,
         "forward": {
-          "3m": 1.003817,
-          "6m": 1.958016,
-          "12m": 2.950382
+          "3m": 1.019231,
+          "6m": 1.98077,
+          "12m": 2.980769
         },
         "note": ""
       },
@@ -162,11 +162,11 @@
         ],
         "close_at_first": 2.62,
         "next_open": 2.6,
-        "return_to_window_end": 4.320611,
+        "return_to_window_end": 4.361539,
         "forward": {
-          "3m": 1.003817,
-          "6m": 1.958016,
-          "12m": 2.950382
+          "3m": 1.019231,
+          "6m": 1.98077,
+          "12m": 2.980769
         },
         "note": "45% around the 2023-03-02 release, from 91% below the high"
       },
@@ -182,11 +182,11 @@
         ],
         "close_at_first": 5.73,
         "next_open": 5.82,
-        "return_to_window_end": 1.43281,
+        "return_to_window_end": 1.395189,
         "forward": {
-          "3m": 0.326352,
-          "6m": 0.417103,
-          "12m": 1.350785
+          "3m": 0.305842,
+          "6m": 0.395189,
+          "12m": 1.314433
         },
         "note": "Q ending 2023-03-31: $260.9M vs $-33.2M a year earlier (NetIncomeLoss); annualised P/E 0.2 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)"
       },
@@ -202,11 +202,11 @@
         ],
         "close_at_first": 7.6,
         "next_open": 7.63,
-        "return_to_window_end": 0.83421,
+        "return_to_window_end": 0.826999,
         "forward": {
-          "3m": 0.068421,
-          "6m": 0.746053,
-          "12m": 0.477632
+          "3m": 0.06422,
+          "6m": 0.739188,
+          "12m": 0.471822
         },
         "note": "revenue y/y 55% (accel +79%)"
       },
@@ -222,11 +222,11 @@
         ],
         "close_at_first": 7.38,
         "next_open": 7.35,
-        "return_to_window_end": 0.888889,
+        "return_to_window_end": 0.896599,
         "forward": {
-          "3m": 0.319783,
-          "6m": 0.403794,
-          "12m": 0.5271
+          "3m": 0.32517,
+          "6m": 0.409524,
+          "12m": 0.533333
         },
         "note": "-17% on 2023-09-28"
       }
@@ -2556,57 +2556,57 @@
       },
       "turned_or_doubled": 843,
       "flagged_priced": {
-        "n": 111,
+        "n": 113,
         "3m": {
-          "n": 111,
-          "median": 0.129922,
-          "mean": 0.142722,
-          "hit_rate": 0.774775,
-          "beat_spy": 0.684685
+          "n": 113,
+          "median": 0.11313,
+          "mean": 0.119108,
+          "hit_rate": 0.743363,
+          "beat_spy": 0.654867
         },
         "6m": {
-          "n": 111,
-          "median": 0.133327,
-          "mean": 0.133942,
-          "hit_rate": 0.684685,
-          "beat_spy": 0.567568
+          "n": 113,
+          "median": 0.122105,
+          "mean": 0.099978,
+          "hit_rate": 0.646018,
+          "beat_spy": 0.548673
         },
         "12m": {
-          "n": 111,
-          "median": 0.266551,
-          "mean": 0.346447,
-          "hit_rate": 0.792793,
-          "beat_spy": 0.495495
+          "n": 113,
+          "median": 0.252618,
+          "mean": 0.289294,
+          "hit_rate": 0.761062,
+          "beat_spy": 0.460177
         }
       },
       "flagged_in_universe": {
-        "n": 81,
+        "n": 80,
         "3m": {
-          "n": 81,
-          "median": 0.16402,
-          "mean": 0.159085,
-          "hit_rate": 0.814815,
-          "beat_spy": 0.765432
+          "n": 80,
+          "median": 0.151744,
+          "mean": 0.154456,
+          "hit_rate": 0.8125,
+          "beat_spy": 0.75
         },
         "6m": {
-          "n": 81,
-          "median": 0.153201,
-          "mean": 0.138521,
-          "hit_rate": 0.753086,
-          "beat_spy": 0.617284
+          "n": 80,
+          "median": 0.155939,
+          "mean": 0.134979,
+          "hit_rate": 0.7375,
+          "beat_spy": 0.625
         },
         "12m": {
-          "n": 81,
-          "median": 0.303866,
-          "mean": 0.341784,
-          "hit_rate": 0.839506,
-          "beat_spy": 0.530864
+          "n": 80,
+          "median": 0.297946,
+          "mean": 0.317025,
+          "hit_rate": 0.8375,
+          "beat_spy": 0.5125
         }
       },
       "spy": {
-        "3m": 0.053395,
-        "6m": 0.08466,
-        "12m": 0.287695
+        "3m": 0.053344,
+        "6m": 0.084608,
+        "12m": 0.287633
       },
       "no_current_ticker": 300,
       "off_main_exchanges": 66,
@@ -2789,9 +2789,9 @@
           "earnings_yield": 2.021724,
           "dollar_vol_20d": 18535.99968,
           "in_universe": false,
-          "3m": 0.350725,
-          "6m": 0.304348,
-          "12m": 3.610145
+          "3m": 0.366569,
+          "6m": 0.319648,
+          "12m": 3.664223
         },
         {
           "ticker": "GYRE",
@@ -2803,9 +2803,9 @@
           "earnings_yield": 1.942253,
           "dollar_vol_20d": 27051.000407,
           "in_universe": false,
-          "3m": 1.347826,
-          "6m": 3.263768,
-          "12m": 2.797102
+          "3m": 1.25,
+          "6m": 3.086111,
+          "12m": 2.638889
         },
         {
           "ticker": "OMEX",
@@ -2817,9 +2817,9 @@
           "earnings_yield": 1.480341,
           "dollar_vol_20d": 121445.997763,
           "in_universe": false,
-          "3m": 0.264026,
-          "6m": 0.217822,
-          "12m": 0.30363
+          "3m": 0.276667,
+          "6m": 0.23,
+          "12m": 0.316667
         },
         {
           "ticker": "FTK",
@@ -2831,9 +2831,9 @@
           "earnings_yield": 1.467054,
           "dollar_vol_20d": 109057.380839,
           "in_universe": false,
-          "3m": 0.090909,
-          "6m": 0.007576,
-          "12m": -0.040404
+          "3m": 0.074627,
+          "6m": -0.007463,
+          "12m": -0.054726
         },
         {
           "ticker": "MYSE",
@@ -2845,9 +2845,9 @@
           "earnings_yield": 1.321148,
           "dollar_vol_20d": 23681.600153,
           "in_universe": false,
-          "3m": 0.359332,
-          "6m": -0.520891,
-          "12m": -0.643454
+          "3m": 0.318919,
+          "6m": -0.535135,
+          "12m": -0.654054
         },
         {
           "ticker": "BFH",
@@ -2859,9 +2859,9 @@
           "earnings_yield": 1.208824,
           "dollar_vol_20d": 18643451.572418,
           "in_universe": true,
-          "3m": 0.252806,
-          "6m": -0.073698,
-          "12m": 0.450502
+          "3m": 0.225872,
+          "6m": -0.093612,
+          "12m": 0.419318
         },
         {
           "ticker": "BTCS",
@@ -2873,9 +2873,9 @@
           "earnings_yield": 1.11844,
           "dollar_vol_20d": 63338.998127,
           "in_universe": false,
-          "3m": -0.209302,
-          "6m": -0.209302,
-          "12m": 0.356589
+          "3m": -0.19685,
+          "6m": -0.19685,
+          "12m": 0.377953
         },
         {
           "ticker": "GPOR",
@@ -2887,9 +2887,9 @@
           "earnings_yield": 1.099204,
           "dollar_vol_20d": 11788653.059006,
           "in_universe": true,
-          "3m": 0.083439,
-          "6m": 0.25684,
-          "12m": 0.529062
+          "3m": 0.082385,
+          "6m": 0.255617,
+          "12m": 0.527575
         },
         {
           "ticker": "CNX",
@@ -2901,9 +2901,9 @@
           "earnings_yield": 1.078005,
           "dollar_vol_20d": 44071048.485994,
           "in_universe": true,
-          "3m": 0.398869,
-          "6m": 0.343593,
-          "12m": 0.548995
+          "3m": 0.413968,
+          "6m": 0.358095,
+          "12m": 0.565714
         },
         {
           "ticker": "BATL",
@@ -2920,6 +2920,20 @@
           "12m": 0.077634
         },
         {
+          "ticker": "FLG",
+          "name": "NEW YORK COMMUNITY BANCORP, INC.",
+          "cik": 910073,
+          "quarter_income": 2006000000.0,
+          "year_ago": 155000000.0,
+          "market_cap": 7885612272.738661,
+          "earnings_yield": 1.017549,
+          "dollar_vol_20d": 164043642.219026,
+          "in_universe": true,
+          "3m": 0.10875,
+          "6m": -0.127571,
+          "12m": -0.674208
+        },
+        {
           "ticker": "VYGR",
           "name": "Voyager Therapeutics, Inc.",
           "cik": 1640266,
@@ -2929,9 +2943,9 @@
           "earnings_yield": 0.870219,
           "dollar_vol_20d": 3915938.997555,
           "in_universe": true,
-          "3m": -0.286257,
-          "6m": -0.482156,
-          "12m": -0.35915
+          "3m": -0.284082,
+          "6m": -0.480579,
+          "12m": -0.357197
         },
         {
           "ticker": "IMDX",
@@ -2957,9 +2971,9 @@
           "earnings_yield": 0.728141,
           "dollar_vol_20d": 19852606.365681,
           "in_universe": true,
-          "3m": 0.629612,
-          "6m": 0.580103,
-          "12m": 0.316674
+          "3m": 0.622791,
+          "6m": 0.573488,
+          "12m": 0.311163
         },
         {
           "ticker": "LNG",
@@ -2971,9 +2985,23 @@
           "earnings_yield": 0.633687,
           "dollar_vol_20d": 194337289.393616,
           "in_universe": true,
-          "3m": 0.165399,
-          "6m": 0.23511,
-          "12m": 0.144174
+          "3m": 0.160794,
+          "6m": 0.23023,
+          "12m": 0.139653
+        },
+        {
+          "ticker": "APVO",
+          "name": "APTEVO THERAPEUTICS INC.",
+          "cik": 1671584,
+          "quarter_income": 1827000.0,
+          "year_ago": -7875000.0,
+          "market_cap": 12307100.7,
+          "earnings_yield": 0.593804,
+          "dollar_vol_20d": 0.0,
+          "in_universe": false,
+          "3m": -0.754386,
+          "6m": -0.888889,
+          "12m": -0.989633
         },
         {
           "ticker": "PENN",
@@ -2985,9 +3013,9 @@
           "earnings_yield": 0.544379,
           "dollar_vol_20d": 83893661.070538,
           "in_universe": true,
-          "3m": -0.067265,
-          "6m": 0.001631,
-          "12m": -0.331023
+          "3m": -0.072558,
+          "6m": -0.004054,
+          "12m": -0.33482
         },
         {
           "ticker": "GECC",
@@ -2999,9 +3027,9 @@
           "earnings_yield": 0.537376,
           "dollar_vol_20d": 157780.003738,
           "in_universe": false,
-          "3m": 0.300973,
-          "6m": 0.376146,
-          "12m": 0.494857
+          "3m": 0.289673,
+          "6m": 0.364194,
+          "12m": 0.481874
         },
         {
           "ticker": "KWY",
@@ -3013,9 +3041,9 @@
           "earnings_yield": 0.527907,
           "dollar_vol_20d": 326025.50993,
           "in_universe": false,
-          "3m": 0.0441,
-          "6m": -0.178784,
-          "12m": -0.046484
+          "3m": 0.036686,
+          "6m": -0.184615,
+          "12m": -0.053254
         },
         {
           "ticker": "NOG",
@@ -3027,9 +3055,9 @@
           "earnings_yield": 0.51125,
           "dollar_vol_20d": 40795157.603264,
           "in_universe": true,
-          "3m": 0.33505,
-          "6m": 0.220839,
-          "12m": 0.369419
+          "3m": 0.338915,
+          "6m": 0.224373,
+          "12m": 0.373383
         },
         {
           "ticker": "EXE",
@@ -3041,9 +3069,9 @@
           "earnings_yield": 0.510998,
           "dollar_vol_20d": 115522867.78183,
           "in_universe": true,
-          "3m": 0.075921,
-          "6m": 0.018634,
-          "12m": 0.149847
+          "3m": 0.091374,
+          "6m": 0.033264,
+          "12m": 0.166362
         },
         {
           "ticker": "ACIC",
@@ -3055,9 +3083,9 @@
           "earnings_yield": 0.489876,
           "dollar_vol_20d": 1313119.961929,
           "in_universe": true,
-          "3m": 0.326352,
-          "6m": 0.417103,
-          "12m": 1.350785
+          "3m": 0.305842,
+          "6m": 0.395189,
+          "12m": 1.314433
         },
         {
           "ticker": "UUUU",
@@ -3069,9 +3097,9 @@
           "earnings_yield": 0.483817,
           "dollar_vol_20d": 9122154.634237,
           "in_universe": true,
-          "3m": 0.168614,
-          "6m": 0.409015,
-          "12m": 0.125209
+          "3m": 0.166667,
+          "6m": 0.406667,
+          "12m": 0.123333
         },
         {
           "ticker": "TXO",
@@ -3083,9 +3111,9 @@
           "earnings_yield": 0.47963,
           "dollar_vol_20d": 397104.512405,
           "in_universe": false,
-          "3m": -0.034678,
-          "6m": -0.138006,
-          "12m": 0.103063
+          "3m": -0.027835,
+          "6m": -0.131895,
+          "12m": 0.110883
         },
         {
           "ticker": "CNR",
@@ -3097,9 +3125,9 @@
           "earnings_yield": 0.472646,
           "dollar_vol_20d": 37562641.681671,
           "in_universe": true,
-          "3m": 0.462248,
-          "6m": 0.759569,
-          "12m": 0.704767
+          "3m": 0.469919,
+          "6m": 0.7688,
+          "12m": 0.713711
         },
         {
           "ticker": "MITT",
@@ -3111,9 +3139,9 @@
           "earnings_yield": 0.452902,
           "dollar_vol_20d": 422956.010008,
           "in_universe": false,
-          "3m": 0.159265,
-          "6m": 0.035179,
-          "12m": 0.427423
+          "3m": 0.161388,
+          "6m": 0.037075,
+          "12m": 0.430038
         },
         {
           "ticker": "HRTG",
@@ -3125,9 +3153,9 @@
           "earnings_yield": 0.438456,
           "dollar_vol_20d": 780379.485869,
           "in_universe": true,
-          "3m": 0.064,
-          "6m": 0.552,
-          "12m": 0.734
+          "3m": 0.061876,
+          "6m": 0.548902,
+          "12m": 0.730539
         },
         {
           "ticker": "CRC",
@@ -3139,9 +3167,9 @@
           "earnings_yield": 0.434916,
           "dollar_vol_20d": 20604404.920197,
           "in_universe": true,
-          "3m": 0.432888,
-          "6m": 0.352405,
-          "12m": 0.25108
+          "3m": 0.42961,
+          "6m": 0.34931,
+          "12m": 0.248217
         },
         {
           "ticker": "REI",
@@ -3153,9 +3181,9 @@
           "earnings_yield": 0.398072,
           "dollar_vol_20d": 3264853.523815,
           "in_universe": true,
-          "3m": 0.054945,
-          "6m": -0.054945,
-          "12m": 0.054945
+          "3m": 0.037838,
+          "6m": -0.07027,
+          "12m": 0.037838
         },
         {
           "ticker": "NTWK",
@@ -3167,9 +3195,9 @@
           "earnings_yield": 0.383332,
           "dollar_vol_20d": 15708.000755,
           "in_universe": false,
-          "3m": -0.004255,
-          "6m": -0.093617,
-          "12m": 0.157447
+          "3m": 0.044643,
+          "6m": -0.049107,
+          "12m": 0.214286
         },
         {
           "ticker": "KODK",
@@ -3181,9 +3209,9 @@
           "earnings_yield": 0.377358,
           "dollar_vol_20d": 1495041.503048,
           "in_universe": true,
-          "3m": 0.076923,
-          "6m": -0.167421,
-          "12m": 0.113122
+          "3m": 0.074492,
+          "6m": -0.1693,
+          "12m": 0.11061
         },
         {
           "ticker": "EQT",
@@ -3195,9 +3223,9 @@
           "earnings_yield": 0.37201,
           "dollar_vol_20d": 201704184.370041,
           "in_universe": true,
-          "3m": 0.23459,
-          "6m": 0.122421,
-          "12m": 0.154937
+          "3m": 0.261398,
+          "6m": 0.146794,
+          "12m": 0.180016
         },
         {
           "ticker": "BTU",
@@ -3209,9 +3237,9 @@
           "earnings_yield": 0.369483,
           "dollar_vol_20d": 76641236.582088,
           "in_universe": true,
-          "3m": 0.092954,
-          "6m": 0.175133,
-          "12m": 0.171351
+          "3m": 0.096721,
+          "6m": 0.179184,
+          "12m": 0.175389
         },
         {
           "ticker": "INSW",
@@ -3237,9 +3265,9 @@
           "earnings_yield": 0.353754,
           "dollar_vol_20d": 4905451.457548,
           "in_universe": true,
-          "3m": 0.112407,
-          "6m": 0.130435,
-          "12m": 0.384942
+          "3m": 0.104211,
+          "6m": 0.122105,
+          "12m": 0.374737
         },
         {
           "ticker": "CQP",
@@ -3251,23 +3279,23 @@
           "earnings_yield": 0.345744,
           "dollar_vol_20d": 6026454.479599,
           "in_universe": true,
-          "3m": 0.133479,
-          "6m": 0.332236,
-          "12m": 0.15172
+          "3m": 0.13964,
+          "6m": 0.339477,
+          "12m": 0.15798
         },
         {
-          "ticker": "FLG",
-          "name": "NEW YORK COMMUNITY BANCORP, INC.",
-          "cik": 910073,
-          "quarter_income": 2006000000.0,
-          "year_ago": 155000000.0,
-          "market_cap": 23656836818.215984,
-          "earnings_yield": 0.339183,
-          "dollar_vol_20d": 164043642.219026,
-          "in_universe": true,
-          "3m": 0.112811,
-          "6m": -0.124375,
-          "12m": -0.673015
+          "ticker": "NCPL",
+          "name": "NETCAPITAL     INC.",
+          "cik": 1414767,
+          "quarter_income": 1010858.0,
+          "year_ago": 499270.0,
+          "market_cap": 11900682.655292,
+          "earnings_yield": 0.339765,
+          "dollar_vol_20d": 352573.20034,
+          "in_universe": false,
+          "3m": -0.714027,
+          "6m": -0.880091,
+          "12m": -0.932579
         },
         {
           "ticker": "HNRG",
@@ -3279,9 +3307,9 @@
           "earnings_yield": 0.321039,
           "dollar_vol_20d": 1244454.01063,
           "in_universe": true,
-          "3m": 0.319328,
-          "6m": 0.52581,
-          "12m": -0.266507
+          "3m": 0.317746,
+          "6m": 0.523981,
+          "12m": -0.267386
         },
         {
           "ticker": "ARLP",
@@ -3293,40 +3321,12 @@
           "earnings_yield": 0.320137,
           "dollar_vol_20d": 11217857.814312,
           "in_universe": true,
-          "3m": 0.110166,
-          "6m": 0.229297,
-          "12m": 0.393466
-        },
-        {
-          "ticker": "SER",
-          "name": "Serina Therapeutics, Inc.",
-          "cik": 1708599,
-          "quarter_income": 1658000.0,
-          "year_ago": -2706000.0,
-          "market_cap": 21290656.262819,
-          "earnings_yield": 0.311498,
-          "dollar_vol_20d": 7330.071526,
-          "in_universe": false,
-          "3m": 0.372549,
-          "6m": -0.233512,
-          "12m": -0.506881
-        },
-        {
-          "ticker": "CVI",
-          "name": "CVR ENERGY, INC",
-          "cik": 1376139,
-          "quarter_income": 195000000.0,
-          "year_ago": 94000000.0,
-          "market_cap": 2505222534.749876,
-          "earnings_yield": 0.31135,
-          "dollar_vol_20d": 24850317.230415,
-          "in_universe": true,
-          "3m": 0.443015,
-          "6m": 0.401155,
-          "12m": 0.378615
+          "3m": 0.11313,
+          "6m": 0.232579,
+          "12m": 0.397186
         }
       ],
-      "text": "On 2023-05-19 (CY2023Q1 results), 843 filers had quarterly profit that turned positive or doubled; 111 with a current price also met the earnings-yield bar (81 inside the size/liquidity universe). Not assessable: 300 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 66 trade off the main exchanges (excluded, as in the live scan) and 12 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 111 | 13% | 68% | 57% | 27% | 79% | 50% |\n| In universe | 81 | 15% | 75% | 62% | 30% | 84% | 53% |\n| SPY | | 8% | | | 29% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| BITW | Bitwise 10 Crypto Index Fund | $208.9M | 376% | 105% | 262% | no |\n| SNDA | Sonida Senior Living, Inc. | $47.8M | 202% | 30% | 361% | no |\n| GYRE | Gyre Therapeutics, Inc. | $8.7M | 194% | 326% | 280% | no |\n| OMEX | ODYSSEY MARINE EXPLORATION, INC. | $60.3M | 148% | 22% | 30% | no |\n| FTK | FLOTEK INDUSTRIES INC/CN | $58.2M | 147% | 1% | -4% | no |\n| MYSE | DatChat, Inc. | $7.3M | 132% | -52% | -64% | no |\n| BFH | BREAD FINANCIAL HOLDINGS, INC. | $1.5B | 121% | -7% | 45% | yes |\n| BTCS | BTCS Inc. | $17.8M | 112% | -21% | 36% | no |\n| GPOR | Gulfport Energy Corp | $1.9B | 110% | 26% | 53% | yes |\n| CNX | CNX Resources Corporation | $2.6B | 108% | 34% | 55% | yes |\n| BATL | Battalion Oil Corp | $89.0M | 103% | 12% | 8% | no |\n| VYGR | Voyager Therapeutics, Inc. | $570.2M | 87% | -48% | -36% | yes |\n| IMDX | Oncocyte Corporation | $27.4M | 87% | -11% | -39% | no |\n| PARR | PAR PACIFIC HOLDINGS, INC. | $1.3B | 73% | 58% | 32% | yes |\n| LNG | CHENIERE ENERGY, INC. | $34.3B | 63% | 24% | 14% | yes |\n| PENN | PENN Entertainment, Inc. | $3.8B | 54% | 0% | -33% | yes |\n| GECC | Great Elm Capital Corp. | $60.7M | 54% | 38% | 49% | no |\n| KWY | KINGSWAY FINANCIAL SERVICES INC | $210.1M | 53% | -18% | -5% | no |\n| NOG | NORTHERN OIL AND GAS, INC. | $2.7B | 51% | 22% | 37% | yes |\n| EXE | EXPAND ENERGY CORPORATION | $10.9B | 51% | 2% | 15% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- Southwestern Energy Company (CIK 7332): delisted 2024-10-01 after a completed deal (8-K 2.01)\n- EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)\n- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)\n- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)\n- OVERSEAS SHIPHOLDING GROUP, INC. (CIK 75208): delisted 2024-07-10 after a completed deal (8-K 2.01)\n- P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)\n- RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)\n- PDC ENERGY, INC. (CIK 77877): delisted 2023-08-07 after a completed deal (8-K 2.01)\n- PUBLIX SUPER MARKETS, INC. (CIK 81061): still reporting (last 10-K/10-Q 2026-11-02); ticker changed, new holding company or never listed\n- TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)\n- THE DAVEY TREE EXPERT COMPANY (CIK 277638): still reporting (last 10-K/10-Q 2026-11-10); ticker changed, new holding company or never listed\n- PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)\n- SILVERBOW RESOURCES, INC. (CIK 351817): delisted 2024-07-30 after a completed deal (8-K 2.01)\n- MIDWEST HOLDING INC. (CIK 355379): delisted 2023-12-21 after a completed deal (8-K 2.01)\n- Star Equity Holdings, Inc. (CIK 707388): delisted 2025-08-22 after a completed deal (8-K 2.01)\n- INRAD OPTICS, INC. (CIK 719494): deregistered 2024-07-02 after a completed deal (8-K 2.01)\n- Selectis Health, Inc. (CIK 727346): deregistered 2026-10-09 after a completed deal (8-K 2.01)\n- SHYFT GROUP, INC. (CIK 743238): delisted 2025-07-01 after a completed deal (8-K 2.01)\n- PRUCO LIFE INSURANCE CO (CIK 777917): still reporting (last 10-K/10-Q 2026-03-06); ticker changed, new holding company or never listed\n- WEBSTER FINANCIAL CORPORATION (CIK 801337): delisted 2026-08-20 after a completed deal (8-K 2.01)\n- EQUITY COMMONWEALTH (CIK 803649): still reporting (last 10-K/10-Q 2025-10-21); ticker changed, new holding company or never listed\n- CODORUS VALLEY BANCORP, INC. (CIK 806279): delisted 2024-07-01 after a completed deal (8-K 2.01)\n- Baker Hughes Holdings LLC (CIK 808362): still reporting (last 10-K/10-Q 2023-10-26); ticker changed, new holding company or never listed\n- CARROLS RESTAURANT GROUP, INC. (CIK 809248): delisted 2024-05-16 after a completed deal (8-K 2.01)\n- AMERICAN NOBLE GAS INC (CIK 822746): still reporting (last 10-K/10-Q 2023-11-14); ticker changed, new holding company or never listed\n- DIVALL INSURED INCOME PROPERTIES 2 LIMITED PARTNERSHIP (CIK 825788): still reporting (last 10-K/10-Q 2025-11-14); ticker changed, new holding company or never listed\n- SLEEP NUMBER CORPORATION (CIK 827187): bankruptcy filing (8-K 1.03) 2026-06-12\n- EQUITABLE FINANCIAL LIFE INSURANCE COMPANY OF AMERICA (CIK 835357): still reporting (last 10-K/10-Q 2025-03-20); ticker changed, new holding company or never listed\n- Tingo Group, Inc. (CIK 854800): delisted 2024-03-01\n- China Green Agriculture, Inc. (CIK 857949): delisted 2025-10-27"
+      "text": "**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.\n\nOn 2023-05-19 (CY2023Q1 results), 843 filers had quarterly profit that turned positive or doubled; 113 with a current price also met the earnings-yield bar (80 inside the size/liquidity universe). Not assessable: 300 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 66 trade off the main exchanges (excluded, as in the live scan) and 12 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 113 | 12% | 65% | 55% | 25% | 76% | 46% |\n| In universe | 80 | 16% | 74% | 62% | 30% | 84% | 51% |\n| SPY | | 8% | | | 29% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| BITW | Bitwise 10 Crypto Index Fund | $208.9M | 376% | 105% | 262% | no |\n| SNDA | Sonida Senior Living, Inc. | $47.8M | 202% | 32% | 366% | no |\n| GYRE | Gyre Therapeutics, Inc. | $8.7M | 194% | 309% | 264% | no |\n| OMEX | ODYSSEY MARINE EXPLORATION, INC. | $60.3M | 148% | 23% | 32% | no |\n| FTK | FLOTEK INDUSTRIES INC/CN | $58.2M | 147% | -1% | -5% | no |\n| MYSE | DatChat, Inc. | $7.3M | 132% | -54% | -65% | no |\n| BFH | BREAD FINANCIAL HOLDINGS, INC. | $1.5B | 121% | -9% | 42% | yes |\n| BTCS | BTCS Inc. | $17.8M | 112% | -20% | 38% | no |\n| GPOR | Gulfport Energy Corp | $1.9B | 110% | 26% | 53% | yes |\n| CNX | CNX Resources Corporation | $2.6B | 108% | 36% | 57% | yes |\n| BATL | Battalion Oil Corp | $89.0M | 103% | 12% | 8% | no |\n| FLG | NEW YORK COMMUNITY BANCORP, INC. | $7.9B | 102% | -13% | -67% | yes |\n| VYGR | Voyager Therapeutics, Inc. | $570.2M | 87% | -48% | -36% | yes |\n| IMDX | Oncocyte Corporation | $27.4M | 87% | -11% | -39% | no |\n| PARR | PAR PACIFIC HOLDINGS, INC. | $1.3B | 73% | 57% | 31% | yes |\n| LNG | CHENIERE ENERGY, INC. | $34.3B | 63% | 23% | 14% | yes |\n| APVO | APTEVO THERAPEUTICS INC. | $12.3M | 59% | -89% | -99% | no |\n| PENN | PENN Entertainment, Inc. | $3.8B | 54% | -0% | -33% | yes |\n| GECC | Great Elm Capital Corp. | $60.7M | 54% | 36% | 48% | no |\n| KWY | KINGSWAY FINANCIAL SERVICES INC | $210.1M | 53% | -18% | -5% | no |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- Southwestern Energy Company (CIK 7332): delisted 2024-10-01 after a completed deal (8-K 2.01)\n- EARTHSTONE ENERGY, INC. (CIK 10254): delisted 2023-11-01 after a completed deal (8-K 2.01)\n- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)\n- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)\n- OVERSEAS SHIPHOLDING GROUP, INC. (CIK 75208): delisted 2024-07-10 after a completed deal (8-K 2.01)\n- P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)\n- RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)\n- PDC ENERGY, INC. (CIK 77877): delisted 2023-08-07 after a completed deal (8-K 2.01)\n- PUBLIX SUPER MARKETS, INC. (CIK 81061): still reporting (last 10-K/10-Q 2026-11-02); ticker changed, new holding company or never listed\n- TSR, Inc. (CIK 98338): delisted 2024-06-28 after a completed deal (8-K 2.01)\n- THE DAVEY TREE EXPERT COMPANY (CIK 277638): still reporting (last 10-K/10-Q 2026-11-10); ticker changed, new holding company or never listed\n- PHX MINERALS INC. (CIK 315131): delisted 2025-06-23 after a completed deal (8-K 2.01)\n- SILVERBOW RESOURCES, INC. (CIK 351817): delisted 2024-07-30 after a completed deal (8-K 2.01)\n- MIDWEST HOLDING INC. (CIK 355379): delisted 2023-12-21 after a completed deal (8-K 2.01)\n- Star Equity Holdings, Inc. (CIK 707388): delisted 2025-08-22 after a completed deal (8-K 2.01)\n- INRAD OPTICS, INC. (CIK 719494): deregistered 2024-07-02 after a completed deal (8-K 2.01)\n- Selectis Health, Inc. (CIK 727346): deregistered 2026-10-09 after a completed deal (8-K 2.01)\n- SHYFT GROUP, INC. (CIK 743238): delisted 2025-07-01 after a completed deal (8-K 2.01)\n- PRUCO LIFE INSURANCE CO (CIK 777917): still reporting (last 10-K/10-Q 2026-03-06); ticker changed, new holding company or never listed\n- WEBSTER FINANCIAL CORPORATION (CIK 801337): delisted 2026-08-20 after a completed deal (8-K 2.01)\n- EQUITY COMMONWEALTH (CIK 803649): still reporting (last 10-K/10-Q 2025-10-21); ticker changed, new holding company or never listed\n- CODORUS VALLEY BANCORP, INC. (CIK 806279): delisted 2024-07-01 after a completed deal (8-K 2.01)\n- Baker Hughes Holdings LLC (CIK 808362): still reporting (last 10-K/10-Q 2023-10-26); ticker changed, new holding company or never listed\n- CARROLS RESTAURANT GROUP, INC. (CIK 809248): delisted 2024-05-16 after a completed deal (8-K 2.01)\n- AMERICAN NOBLE GAS INC (CIK 822746): still reporting (last 10-K/10-Q 2023-11-14); ticker changed, new holding company or never listed\n- DIVALL INSURED INCOME PROPERTIES 2 LIMITED PARTNERSHIP (CIK 825788): still reporting (last 10-K/10-Q 2025-11-14); ticker changed, new holding company or never listed\n- SLEEP NUMBER CORPORATION (CIK 827187): bankruptcy filing (8-K 1.03) 2026-06-12\n- EQUITABLE FINANCIAL LIFE INSURANCE COMPANY OF AMERICA (CIK 835357): still reporting (last 10-K/10-Q 2025-03-20); ticker changed, new holding company or never listed\n- Tingo Group, Inc. (CIK 854800): delisted 2024-03-01\n- China Green Agriculture, Inc. (CIK 857949): delisted 2025-10-27"
     }
   }
 }

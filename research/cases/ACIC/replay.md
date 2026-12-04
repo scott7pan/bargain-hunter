@@ -5,15 +5,15 @@ Prices: yahoo. Window return 855%; low $0.30 on 2022-11-25; peak $13.95 on 2024-
 
 Only facts filed by each day are used. 'live' = what the nightly scan does today; 'proposed' = candidate rules not yet in the scan.
 
-| Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
+| Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
-| proposed:insider_buying | proposed | 2022-07-01 | $1.46 | $1.47 | 855% | -27% | 190% | POITEVINT ALEC II: $224.6k; Hogan Michael: $156.9k; Whittemore Kent G: $36.4k; Maroney Patrick: $7.8k |
-| proposed:simplification_event | proposed | 2022-08-08 | $1.26 | $1.15 | 1006% | 99% | 472% | 10-Q https://www.sec.gov/Archives/edgar/data/1401521/000140152122000112/uihc-20220630.htm |
-| universe:in_universe | live | 2023-03-03 | $2.62 | $2.60 | 432% | 196% | 295% |  |
-| proposed:earnings_reversal | proposed | 2023-03-03 | $2.62 | $2.60 | 432% | 196% | 295% | 45% around the 2023-03-02 release, from 91% below the high |
-| proposed:quarterly_inflection | proposed | 2023-05-19 | $5.73 | $5.82 | 143% | 42% | 135% | Q ending 2023-03-31: $260.9M vs $-33.2M a year earlier (NetIncomeLoss); annualised P/E 0.2 - net income: the filing has no standard continui |
-| growth:acceleration | live | 2023-08-21 | $7.60 | $7.63 | 83% | 75% | 48% | revenue y/y 55% (accel +79%) |
-| forced_selling:sharp_drop | live | 2023-09-28 | $7.38 | $7.35 | 89% | 40% | 53% | -17% on 2023-09-28 |
+| proposed:insider_buying | proposed | 2022-07-01 | $1.46 | $1.47 | 848% | -28% | 188% | POITEVINT ALEC II: $224.6k; Hogan Michael: $156.9k; Whittemore Kent G: $36.4k; Maroney Patrick: $7.8k |
+| proposed:simplification_event | proposed | 2022-08-08 | $1.26 | $1.15 | 1112% | 118% | 527% | 10-Q https://www.sec.gov/Archives/edgar/data/1401521/000140152122000112/uihc-20220630.htm |
+| universe:in_universe | live | 2023-03-03 | $2.62 | $2.60 | 436% | 198% | 298% |  |
+| proposed:earnings_reversal | proposed | 2023-03-03 | $2.62 | $2.60 | 436% | 198% | 298% | 45% around the 2023-03-02 release, from 91% below the high |
+| proposed:quarterly_inflection | proposed | 2023-05-19 | $5.73 | $5.82 | 140% | 40% | 131% | Q ending 2023-03-31: $260.9M vs $-33.2M a year earlier (NetIncomeLoss); annualised P/E 0.2 - net income: the filing has no standard continui |
+| growth:acceleration | live | 2023-08-21 | $7.60 | $7.63 | 83% | 74% | 47% | revenue y/y 55% (accel +79%) |
+| forced_selling:sharp_drop | live | 2023-09-28 | $7.38 | $7.35 | 90% | 41% | 53% | -17% on 2023-09-28 |
 
 ## Episodes
 
@@ -99,12 +99,14 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 ## Lookalikes: everything the inflection rule flagged on the same day
 
-On 2023-05-19 (CY2023Q1 results), 843 filers had quarterly profit that turned positive or doubled; 111 with a current price also met the earnings-yield bar (81 inside the size/liquidity universe). Not assessable: 300 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 66 trade off the main exchanges (excluded, as in the live scan) and 12 listed names had no Yahoo prices.
+**Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.
+
+On 2023-05-19 (CY2023Q1 results), 843 filers had quarterly profit that turned positive or doubled; 113 with a current price also met the earnings-yield bar (80 inside the size/liquidity universe). Not assessable: 300 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 66 trade off the main exchanges (excluded, as in the live scan) and 12 listed names had no Yahoo prices.
 
 | Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
 |---|---|---|---|---|---|---|---|
-| All flagged | 111 | 13% | 68% | 57% | 27% | 79% | 50% |
-| In universe | 81 | 15% | 75% | 62% | 30% | 84% | 53% |
+| All flagged | 113 | 12% | 65% | 55% | 25% | 76% | 46% |
+| In universe | 80 | 16% | 74% | 62% | 30% | 84% | 51% |
 | SPY | | 8% | | | 29% | | |
 
 Top flagged by earnings yield:
@@ -112,25 +114,25 @@ Top flagged by earnings yield:
 | Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |
 |---|---|---|---|---|---|---|
 | BITW | Bitwise 10 Crypto Index Fund | $208.9M | 376% | 105% | 262% | no |
-| SNDA | Sonida Senior Living, Inc. | $47.8M | 202% | 30% | 361% | no |
-| GYRE | Gyre Therapeutics, Inc. | $8.7M | 194% | 326% | 280% | no |
-| OMEX | ODYSSEY MARINE EXPLORATION, INC. | $60.3M | 148% | 22% | 30% | no |
-| FTK | FLOTEK INDUSTRIES INC/CN | $58.2M | 147% | 1% | -4% | no |
-| MYSE | DatChat, Inc. | $7.3M | 132% | -52% | -64% | no |
-| BFH | BREAD FINANCIAL HOLDINGS, INC. | $1.5B | 121% | -7% | 45% | yes |
-| BTCS | BTCS Inc. | $17.8M | 112% | -21% | 36% | no |
+| SNDA | Sonida Senior Living, Inc. | $47.8M | 202% | 32% | 366% | no |
+| GYRE | Gyre Therapeutics, Inc. | $8.7M | 194% | 309% | 264% | no |
+| OMEX | ODYSSEY MARINE EXPLORATION, INC. | $60.3M | 148% | 23% | 32% | no |
+| FTK | FLOTEK INDUSTRIES INC/CN | $58.2M | 147% | -1% | -5% | no |
+| MYSE | DatChat, Inc. | $7.3M | 132% | -54% | -65% | no |
+| BFH | BREAD FINANCIAL HOLDINGS, INC. | $1.5B | 121% | -9% | 42% | yes |
+| BTCS | BTCS Inc. | $17.8M | 112% | -20% | 38% | no |
 | GPOR | Gulfport Energy Corp | $1.9B | 110% | 26% | 53% | yes |
-| CNX | CNX Resources Corporation | $2.6B | 108% | 34% | 55% | yes |
+| CNX | CNX Resources Corporation | $2.6B | 108% | 36% | 57% | yes |
 | BATL | Battalion Oil Corp | $89.0M | 103% | 12% | 8% | no |
+| FLG | NEW YORK COMMUNITY BANCORP, INC. | $7.9B | 102% | -13% | -67% | yes |
 | VYGR | Voyager Therapeutics, Inc. | $570.2M | 87% | -48% | -36% | yes |
 | IMDX | Oncocyte Corporation | $27.4M | 87% | -11% | -39% | no |
-| PARR | PAR PACIFIC HOLDINGS, INC. | $1.3B | 73% | 58% | 32% | yes |
-| LNG | CHENIERE ENERGY, INC. | $34.3B | 63% | 24% | 14% | yes |
-| PENN | PENN Entertainment, Inc. | $3.8B | 54% | 0% | -33% | yes |
-| GECC | Great Elm Capital Corp. | $60.7M | 54% | 38% | 49% | no |
+| PARR | PAR PACIFIC HOLDINGS, INC. | $1.3B | 73% | 57% | 31% | yes |
+| LNG | CHENIERE ENERGY, INC. | $34.3B | 63% | 23% | 14% | yes |
+| APVO | APTEVO THERAPEUTICS INC. | $12.3M | 59% | -89% | -99% | no |
+| PENN | PENN Entertainment, Inc. | $3.8B | 54% | -0% | -33% | yes |
+| GECC | Great Elm Capital Corp. | $60.7M | 54% | 36% | 48% | no |
 | KWY | KINGSWAY FINANCIAL SERVICES INC | $210.1M | 53% | -18% | -5% | no |
-| NOG | NORTHERN OIL AND GAS, INC. | $2.7B | 51% | 22% | 37% | yes |
-| EXE | EXPAND ENERGY CORPORATION | $10.9B | 51% | 2% | 15% | yes |
 
 Filers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):
 
