@@ -8,6 +8,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | Signal | Kind | First on | Close | Next open | Next open to window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
 | forced_selling:spinoff_aftermath | live | 2025-02-24 | $48.60 | $48.30 | 2170% | -3% | 1209% | trading since 2025-02-13 |
+| events:litigation | live | 2025-02-24 | $48.60 | $48.30 | 2170% | -3% | 1209% | 8-K https://www.sec.gov/Archives/edgar/data/2023554/000119312525033433/d849281dex104.htm |
 | proposed:simplification_event | proposed | 2025-02-24 | $48.60 | $48.30 | 2170% | -3% | 1209% | 8-K https://www.sec.gov/Archives/edgar/data/2023554/000119312525033433/d849281dex109.htm |
 | universe:in_universe | live | 2025-03-07 | $51.00 | $50.49 | 2072% | 40% | 1126% |  |
 | forced_selling:sharp_drop | live | 2025-04-03 | $38.26 | $35.72 | 2970% | 259% | 1890% | -20% on 2025-04-03 |
@@ -16,6 +17,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 ## Episodes
 
 - **forced_selling:spinoff_aftermath** (78 days): 2025-02-24 to 2025-06-13
+- **events:litigation** (1 days): 2025-02-24
 - **proposed:simplification_event** (4 days): 2025-02-24, 2025-05-07, 2025-08-14 to 2025-08-21
 - **universe:in_universe** (289 days): 2025-03-07 to 2026-04-30
 - **forced_selling:sharp_drop** (13 days): 2025-04-03 to 2025-04-14, 2025-11-20 to 2025-11-24, 2026-02-04 to 2026-02-06
