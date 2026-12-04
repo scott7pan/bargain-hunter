@@ -210,3 +210,28 @@ def test_tracker_scorecard():
 def test_telegram_split():
     parts = split("line\n" * 2000, 4000)
     assert all(len(p) <= 4000 for p in parts) and len(parts) > 1
+
+
+def test_sharp_drops_tolerates_all_na_columns():
+    import datetime as dt
+    from types import SimpleNamespace
+
+    import numpy as np
+    import pandas as pd
+
+    from bargain_hunter.screens.forced_selling import sharp_drops
+    idx = pd.bdate_range("2026-11-16", "2026-12-03")
+    closes = pd.DataFrame({"AAA": np.linspace(10, 10, len(idx)), "DEAD": np.nan}, index=idx)
+    closes.iloc[-1, 0] = 8.0
+    ctx = SimpleNamespace(store=SimpleNamespace(closes=lambda t, start=None: closes), asof=dt.date(2026, 12, 3),
+                          shared={})
+    u = pd.DataFrame({"ticker": ["AAA", "DEAD"], "name": ["A", "D"], "cik": [1, 2], "fcf_yield": [0.1, np.nan],
+                      "market_cap": [1e9, 1e9]})
+    import bargain_hunter.screens.earnings_move as em
+    orig = em._earnings_dates
+    em._earnings_dates = lambda ctx, cik: []
+    try:
+        out = sharp_drops(ctx, {"sharp_drop_pct": 0.15, "sharp_drop_days": 3}, u)
+    finally:
+        em._earnings_dates = orig
+    assert [c.tickers[0] for c in out] == ["AAA"]

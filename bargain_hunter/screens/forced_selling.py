@@ -28,7 +28,9 @@ def sharp_drops(ctx: Context, p: dict, u: pd.DataFrame) -> list[Candidate]:
     closes = ctx.store.closes(list(u["ticker"]), start=(ctx.asof - dt.timedelta(days=20)).isoformat())
     if closes.empty or len(closes) < days + 1:
         return []
-    rets = closes.pct_change(fill_method=None).iloc[-days:]
+    rets = closes.pct_change(fill_method=None).iloc[-days:].dropna(axis=1, how="all")
+    if rets.empty:
+        return []
     worst, when = rets.min(), rets.idxmin()
     hit = worst[worst <= -thr].sort_values().head(int(p.get("sharp_drop_top", 8)))
     out = []
