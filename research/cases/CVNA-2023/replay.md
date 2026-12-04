@@ -7,40 +7,48 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 | Signal | Kind | First on | Close | Next open | To window end | 6m | 12m | Detail |
 |---|---|---|---|---|---|---|---|---|
+| universe:in_universe | live | 2023-01-03 | $4.63 | $4.66 | 9015% | 425% | 906% |  |
 | proposed:insider_buying | proposed | 2023-01-03 | $4.63 | $4.66 | 9015% | 425% | 906% | GILL DANIEL J.: $1.0M; MAROONE MICHAEL E: $861.0k; PLATT IRA J.: $370.0k; Taira Thomas: $351.4k; SULLIVAN GREGORY B: $80.0k |
 | proposed:simplification_event | proposed | 2023-02-23 | $10.08 | $8.89 | 4087% | 275% | 593% | 10-K https://www.sec.gov/Archives/edgar/data/1690820/000169082023000052/cvna-20221231.htm |
+| forced_selling:post_earnings_drop | live | 2023-02-24 | $8.01 | $8.13 | 5169% | 414% | 904% | -21% on 2023-02-24 |
 | proposed:earnings_reversal | proposed | 2023-05-05 | $8.96 | $9.11 | 4610% | 260% | 1202% | 27% around the 2023-05-04 release, from 98% below the high |
+| forced_selling:sharp_drop | live | 2023-06-09 | $19.07 | $18.50 | 2113% | 111% | 446% | -21% on 2023-06-09 |
 | events:liquidation | live | 2023-07-19 | $55.80 | $53.37 | 656% | -23% | 133% | 8-K https://www.sec.gov/Archives/edgar/data/1690820/000119312523189188/d537573dex101.htm |
 | info:13D_filed | info | 2023-08-25 | $41.20 | $41.79 | 924% | 95% | 285% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1690820/000119312523221542/d528655dsc13da.htm |
+| proposed:quarterly_inflection | proposed | 2023-11-02 | $29.92 | $28.70 | 1310% | 311% | 656% | Q ending 2023-09-30: $782.0M vs $-283.0M a year earlier (NetIncomeLoss); annualised P/E 1.0 |
 
 ## Episodes
 
+- **universe:in_universe** (333 days): 2023-01-03 to 2024-04-30
 - **proposed:insider_buying** (95 days): 2023-01-03 to 2023-02-17, 2024-03-04 to 2024-05-30
 - **proposed:simplification_event** (7 days): 2023-02-23, 2023-07-19, 2023-09-01, 2023-11-02, 2024-02-22, 2025-02-19, 2025-04-29
+- **forced_selling:post_earnings_drop** (6 days): 2023-02-24 to 2023-02-28, 2023-07-20 to 2023-07-24
 - **proposed:earnings_reversal** (6 days): 2023-05-05, 2023-07-20, 2023-11-03, 2024-02-23, 2024-05-02, 2024-08-01
+- **forced_selling:sharp_drop** (6 days): 2023-06-09 to 2023-06-13, 2023-06-23 to 2023-06-27
 - **events:liquidation** (1 days): 2023-07-19
 - **info:13D_filed** (11 days): 2023-08-25, 2023-11-13, 2024-05-14, 2024-07-01, 2024-08-01, 2024-09-09, 2024-10-25, 2024-12-16
+- **proposed:quarterly_inflection** (75 days): 2023-11-02 to 2024-02-21
 
 ## Monthly state
 
 | Month | Close | Market cap | $ vol 20d | In universe | Below 1y high | On |
 |---|---|---|---|---|---|---|
-| 2023-01 | $4.63 | n/a | $82.1M | no | 98% | proposed:insider_buying |
-| 2023-02 | $13.56 | n/a | $151.5M | no | 92% | proposed:insider_buying |
-| 2023-03 | $8.91 | n/a | $256.2M | no | 94% |  |
-| 2023-04 | $9.29 | n/a | $82.6M | no | 93% |  |
-| 2023-05 | $6.93 | n/a | $69.4M | no | 89% |  |
-| 2023-06 | $15.80 | n/a | $181.9M | no | 71% |  |
-| 2023-07 | $25.80 | n/a | $592.5M | no | 53% |  |
-| 2023-08 | $49.11 | n/a | $1.0B | no | 12% |  |
-| 2023-09 | $50.85 | n/a | $392.1M | no | 9% |  |
-| 2023-10 | $39.25 | n/a | $349.2M | no | 30% |  |
-| 2023-11 | $25.99 | n/a | $173.4M | no | 53% |  |
-| 2023-12 | $35.20 | n/a | $233.5M | no | 37% |  |
-| 2024-01 | $48.87 | n/a | $541.3M | no | 18% |  |
-| 2024-02 | $42.53 | n/a | $236.1M | no | 29% |  |
-| 2024-03 | $82.96 | n/a | $410.5M | no | 0% |  |
-| 2024-04 | $86.79 | n/a | $370.5M | no | 4% | proposed:insider_buying |
+| 2023-01 | $4.63 | $490.1M | $82.1M | yes | 98% | proposed:insider_buying, universe:in_universe |
+| 2023-02 | $13.56 | $1.4B | $151.5M | yes | 92% | proposed:insider_buying, universe:in_universe |
+| 2023-03 | $8.91 | $943.2M | $256.2M | yes | 94% | universe:in_universe |
+| 2023-04 | $9.29 | $983.4M | $82.6M | yes | 93% | universe:in_universe |
+| 2023-05 | $6.93 | $733.6M | $69.4M | yes | 89% | universe:in_universe |
+| 2023-06 | $15.80 | $1.7B | $181.9M | yes | 71% | universe:in_universe |
+| 2023-07 | $25.80 | $2.7B | $592.5M | yes | 53% | universe:in_universe |
+| 2023-08 | $49.11 | $5.2B | $1.0B | yes | 12% | universe:in_universe |
+| 2023-09 | $50.85 | $5.4B | $392.1M | yes | 9% | universe:in_universe |
+| 2023-10 | $39.25 | $4.2B | $349.2M | yes | 30% | universe:in_universe |
+| 2023-11 | $25.99 | $2.8B | $173.4M | yes | 53% | universe:in_universe |
+| 2023-12 | $35.20 | $3.7B | $233.5M | yes | 37% | proposed:quarterly_inflection, universe:in_universe |
+| 2024-01 | $48.87 | $5.2B | $541.3M | yes | 18% | proposed:quarterly_inflection, universe:in_universe |
+| 2024-02 | $42.53 | $4.5B | $236.1M | yes | 29% | proposed:quarterly_inflection, universe:in_universe |
+| 2024-03 | $82.96 | $8.8B | $410.5M | yes | 0% | universe:in_universe |
+| 2024-04 | $86.79 | $9.2B | $370.5M | yes | 4% | proposed:insider_buying, universe:in_universe |
 | 2024-05 | $87.09 | n/a | $309.0M | no | 4% | proposed:insider_buying |
 | 2024-06 | $98.96 | n/a | $356.5M | no | 20% |  |
 | 2024-07 | $124.35 | n/a | $483.4M | no | 6% |  |
@@ -74,6 +82,74 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | 2022-11-22 | 2022-11-23 | Taira Thomas | President, Special Projects | 35,000 | $6.86 | $240.1k |
 | 2024-03-01 | 2024-03-04 | PARIKH NEHA | director | 1,300 | $77.00 | $100.1k |
 | 2024-03-05 | 2024-03-06 | PARIKH NEHA | director | 1,300 | $76.68 | $99.7k |
+
+## Lookalikes: everything the inflection rule flagged on the same day
+
+On 2023-11-02 (CY2023Q3 results), 763 filers had quarterly profit that turned positive or doubled; 87 with a current price also met the earnings-yield bar (46 inside the size/liquidity universe). Not assessable: 223 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 65 trade off the main exchanges (excluded, as in the live scan) and 8 listed names had no Yahoo prices.
+
+| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
+|---|---|---|---|---|---|---|---|
+| All flagged | 87 | 11% | 69% | 37% | 13% | 64% | 31% |
+| In universe | 46 | 16% | 78% | 39% | 15% | 72% | 28% |
+| SPY | | 21% | | | 34% | | |
+
+Top flagged by earnings yield:
+
+| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |
+|---|---|---|---|---|---|---|
+| LITS | MEI Pharma, Inc. | $46.0M | 490% | -40% | -43% | no |
+| BRTX | BIORESTORATIVE THERAPIES, INC. | $8.4M | 227% | -18% | -17% | no |
+| NCMI | NATIONAL CINEMEDIA, INC. | $391.0M | 186% | 20% | 76% | yes |
+| EQS | EQUUS TOTAL RETURN, INC. | $20.3M | 140% | -3% | -12% | no |
+| PPLT | abrdn Platinum ETF Trust | $91.1M | 116% | 3% | 6% | no |
+| NSLR | SuRo Capital Corp. | $101.1M | 100% | -5% | 15% | no |
+| GPOR | Gulfport Energy Corp | $2.5B | 98% | 17% | 4% | yes |
+| BNO | United States Brent Oil Fund, LP | $158.1M | 97% | 1% | -2% | yes |
+| DBO | INVESCO DB OIL FUND | $254.5M | 91% | -5% | -8% | yes |
+| MSN | EMERSON RADIO CORP | $11.6M | 91% | 0% | -9% | no |
+| LNC | LINCOLN NATIONAL CORPORATION | $3.9B | 87% | 29% | 51% | yes |
+| TYGO | Tigo Energy, Inc. | $141.0M | 82% | -54% | -54% | no |
+| USO | United States Oil Fund, LP | $1.7B | 82% | -1% | -2% | yes |
+| USL | United States 12 Month Oil Fund, LP | $77.9M | 80% | 0% | -3% | no |
+| ANGO | AngioDynamics, Inc. | $258.6M | 71% | -4% | 4% | yes |
+| NEXT | NextDecade Corp. | $1.1B | 65% | 50% | 26% | yes |
+| AMTX | AEMETIS, INC | $191.3M | 64% | -9% | -42% | yes |
+| WLFC | WILLIS LEASE FINANCE CORP | $93.7M | 62% | 27% | 324% | no |
+| TAOX | Synaptogenix, Inc. | $5.0M | 61% | -35% | -60% | no |
+| DBE | INVESCO DB ENERGY FUND | $92.3M | 60% | -7% | -12% | no |
+
+Filers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):
+
+- ASTRONOVA, INC. (CIK 8146): delisted 2026-08-27 after a completed deal (8-K 2.01)
+- 1st FRANKLIN FINANCIAL CORPORATION (CIK 38723): still reporting (last 10-K/10-Q 2026-11-12); ticker changed, new holding company or never listed
+- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)
+- KAMAN CORPORATION (CIK 54381): delisted 2024-04-19 after a completed deal (8-K 2.01)
+- ALLETE, Inc. (CIK 66756): delisted 2025-12-15 after a completed deal (8-K 2.01)
+- Nordstrom, Inc. (CIK 72333): delisted 2025-05-21 after a completed deal (8-K 2.01)
+- PUBLIX SUPER MARKETS, INC. (CIK 81061): still reporting (last 10-K/10-Q 2026-11-02); ticker changed, new holding company or never listed
+- SERVOTRONICS INC /DE/ (CIK 89140): delisted 2025-07-01 after a completed deal (8-K 2.01)
+- ITERIS, INC. (CIK 350868): delisted 2024-11-01 after a completed deal (8-K 2.01)
+- GLOBAL TECH INDUSTRIES GROUP, INC. (CIK 356590): bankruptcy filing (8-K 1.03) 2024-10-28
+- INRAD OPTICS, INC. (CIK 719494): deregistered 2024-07-02 after a completed deal (8-K 2.01)
+- THE LINCOLN NATIONAL LIFE INSURANCE COMPANY (CIK 726865): still reporting (last 10-K/10-Q 2026-11-20); ticker changed, new holding company or never listed
+- ACCELERATE DIAGNOSTICS, INC. (CIK 727207): bankruptcy filing (8-K 1.03) 2025-05-08
+- LiveRamp Holdings, Inc. (CIK 733269): delisted 2026-11-02 after a completed deal (8-K 2.01)
+- VIDEO DISPLAY CORPORATION (CIK 758743): deregistered 2024-10-30
+- BIG LOTS, INC. (CIK 768835): bankruptcy filing (8-K 1.03) 2024-09-10
+- DPL Inc. (CIK 787250): still reporting (last 10-K/10-Q 2026-11-03); ticker changed, new holding company or never listed
+- ETHEMA HEALTH CORPORATION. (CIK 792935): still reporting (last 10-K/10-Q 2026-07-01); ticker changed, new holding company or never listed
+- EQUITY COMMONWEALTH (CIK 803649): still reporting (last 10-K/10-Q 2025-10-21); ticker changed, new holding company or never listed
+- Baker Hughes Holdings LLC (CIK 808362): no periodic reports since; last filing 2026-11-30
+- CARROLS RESTAURANT GROUP, INC. (CIK 809248): delisted 2024-05-16 after a completed deal (8-K 2.01)
+- FRESH TRACKS THERAPEUTICS, INC. (CIK 819050): delisted 2023-12-27
+- DIVALL INSURED INCOME PROPERTIES 2 LIMITED PARTNERSHIP (CIK 825788): still reporting (last 10-K/10-Q 2025-11-14); ticker changed, new holding company or never listed
+- SCORES HOLDING CO INC (CIK 831489): still reporting (last 10-K/10-Q 2026-10-30); ticker changed, new holding company or never listed
+- EQUITABLE FINANCIAL LIFE INSURANCE COMPANY OF AMERICA (CIK 835357): still reporting (last 10-K/10-Q 2025-03-20); ticker changed, new holding company or never listed
+- TINGO GROUP, INC. (CIK 854800): delisted 2024-03-01
+- ImmunoGen, Inc. (CIK 855654): delisted 2024-02-12 after a completed deal (8-K 2.01)
+- Jacksam Corporation (CIK 860543): still reporting (last 10-K/10-Q 2024-11-19); ticker changed, new holding company or never listed
+- FOMO WORLDWIDE, INC. (CIK 867028): bankruptcy filing (8-K 1.03) 2024-07-01
+- Cornerstone Building Brands, Inc. (CIK 883902): still reporting (last 10-K/10-Q 2026-11-17); ticker changed, new holding company or never listed
 
 ## Not replayable
 
