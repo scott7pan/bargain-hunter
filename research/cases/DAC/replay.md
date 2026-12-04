@@ -10,7 +10,7 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 | info:13D_filed | info | 2020-10-13 | $8.70 | $8.91 | 875% | 497% | 737% | SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm |
 | universe:in_universe | live | 2021-03-04 | $39.50 | $39.32 | 115% | 124% | 144% |  |
 | growth:acceleration | live | 2021-08-03 | $69.23 | $68.99 | 21% | 40% | 12% | revenue y/y 25% (accel +26%) |
-| proposed:quarterly_inflection | proposed | 2021-08-03 | $69.23 | $68.99 | 21% | 40% | 12% | Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 |
+| proposed:quarterly_inflection | proposed | 2021-08-03 | $69.23 | $68.99 | 21% | 40% | 12% | Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuin |
 
 ## Episodes
 
@@ -55,7 +55,7 @@ Top flagged by earnings yield:
 | SNDA | Sonida Senior Living, Inc. | $54.3M | 362% | 21% | -30% | no |
 | GTX | Garrett Motion Inc. | $469.1M | 349% | 0% | -6% | yes |
 | SMHI | SEACOR Marine Holdings Inc. | $95.1M | 205% | 8% | 67% | no |
-| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 6% | no |
+| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 7% | no |
 | UHAL | AMERCO | $1.2B | 119% | 3% | -10% | yes |
 | BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 70% | 83% | yes |
 | DAC | DANAOS CORPORATION | $1.4B | 105% | 40% | 12% | yes |

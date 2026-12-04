@@ -8,7 +8,7 @@
       "2021-08-31"
     ],
     "price_source": "yahoo",
-    "window_return": 22.229639,
+    "window_return": 22.229644,
     "window_low": [
       "2020-07-20",
       3.38
@@ -38,11 +38,11 @@
         ],
         "close_at_first": 8.7,
         "next_open": 8.91,
-        "return_to_window_end": 8.745768,
+        "return_to_window_end": 8.745772,
         "forward": {
-          "3m": 2.445976,
-          "6m": 4.967815,
-          "12m": 7.373521
+          "3m": 2.445977,
+          "6m": 4.967817,
+          "12m": 7.373524
         },
         "note": "SC 13D/A https://www.sec.gov/Archives/edgar/data/1369241/000106823820000206/danaos13da.htm"
       },
@@ -58,7 +58,7 @@
         ],
         "close_at_first": 39.5,
         "next_open": 39.32,
-        "return_to_window_end": 1.146536,
+        "return_to_window_end": 1.146537,
         "forward": {
           "3m": 0.595231,
           "6m": 1.237004,
@@ -80,7 +80,7 @@
         "next_open": 68.989998,
         "return_to_window_end": 0.214788,
         "forward": {
-          "3m": 0.10512,
+          "3m": 0.105119,
           "6m": 0.403993,
           "12m": 0.115968
         },
@@ -100,11 +100,11 @@
         "next_open": 68.989998,
         "return_to_window_end": 0.214788,
         "forward": {
-          "3m": 0.10512,
+          "3m": 0.105119,
           "6m": 0.403993,
           "12m": 0.115968
         },
-        "note": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9"
+        "note": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)"
       }
     }
   },
@@ -322,27 +322,27 @@
         "2021-08-31"
       ],
       "notes": {
-        "2021-08-03": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9",
-        "2021-08-04": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9",
-        "2021-08-05": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-06": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-09": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9",
-        "2021-08-10": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-11": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-12": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-13": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-16": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-17": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-18": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1",
-        "2021-08-19": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-20": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0",
-        "2021-08-23": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1",
-        "2021-08-24": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2",
-        "2021-08-25": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2",
-        "2021-08-26": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1",
-        "2021-08-27": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2",
-        "2021-08-30": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2",
-        "2021-08-31": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1"
+        "2021-08-03": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-04": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-05": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-06": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-09": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 0.9 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-10": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-11": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-12": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-13": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs (P/E under 1: likely a gain)",
+        "2021-08-16": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-17": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-18": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-19": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-20": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.0 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-23": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-24": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-25": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-26": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-27": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-30": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.2 - net income: the filing has no standard continuing-ops tag, may include one-offs",
+        "2021-08-31": "Q ending 2021-06-30: $372.8M vs $38.5M a year earlier (NetIncomeLoss); annualised P/E 1.1 - net income: the filing has no standard continuing-ops tag, may include one-offs"
       }
     },
     "info:13D_filed": {
@@ -431,7 +431,7 @@
       "market_cap": 0.0,
       "dollar_vol_20d": 19214282.074451,
       "in_universe": false,
-      "drawdown_1y": 0.148271,
+      "drawdown_1y": 0.148272,
       "on": []
     },
     {
@@ -681,7 +681,7 @@
         "n": 107,
         "3m": {
           "n": 107,
-          "median": 0.083769,
+          "median": 0.08377,
           "mean": 0.132112,
           "hit_rate": 0.691589,
           "beat_spy": 0.570093
@@ -957,7 +957,7 @@
           "earnings_yield": 1.045779,
           "dollar_vol_20d": 25417857.308197,
           "in_universe": true,
-          "3m": 0.10512,
+          "3m": 0.105119,
           "6m": 0.403993,
           "12m": 0.115968
         },
@@ -1042,7 +1042,7 @@
           "dollar_vol_20d": 1631034.008694,
           "in_universe": true,
           "3m": 0.727061,
-          "6m": 0.354332,
+          "6m": 0.354331,
           "12m": 0.718407
         },
         {
@@ -1083,9 +1083,9 @@
           "earnings_yield": 0.709033,
           "dollar_vol_20d": 8319035.296822,
           "in_universe": true,
-          "3m": 0.259909,
-          "6m": 0.279509,
-          "12m": 0.582945
+          "3m": 0.259908,
+          "6m": 0.279508,
+          "12m": 0.582944
         },
         {
           "ticker": "OCC",
@@ -1336,7 +1336,7 @@
           "dollar_vol_20d": 1068929.99649,
           "in_universe": true,
           "3m": -0.031497,
-          "6m": -0.010224,
+          "6m": -0.010223,
           "12m": 0.008872
         },
         {
@@ -1365,7 +1365,7 @@
           "in_universe": true,
           "3m": 0.092709,
           "6m": 0.234379,
-          "12m": 0.155826
+          "12m": 0.155825
         },
         {
           "ticker": "SHOE",
@@ -1424,7 +1424,7 @@
           "12m": -0.036179
         }
       ],
-      "text": "On 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 136 with a current price also met the earnings-yield bar (107 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 109 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 136 | 7% | 64% | 56% | 2% | 51% | 60% |\n| In universe | 107 | 6% | 64% | 55% | 3% | 52% | 59% |\n| SPY | | 3% | | | -5% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| SNDA | Sonida Senior Living, Inc. | $54.3M | 362% | 21% | -30% | no |\n| GTX | Garrett Motion Inc. | $469.1M | 349% | 0% | -6% | yes |\n| SMHI | SEACOR Marine Holdings Inc. | $95.1M | 205% | 8% | 67% | no |\n| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 6% | no |\n| UHAL | AMERCO | $1.2B | 119% | 3% | -10% | yes |\n| BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 70% | 83% | yes |\n| DAC | DANAOS CORPORATION | $1.4B | 105% | 40% | 12% | yes |\n| GTIM | Good Times Restaurants Inc. | $53.9M | 101% | 6% | -17% | no |\n| HHS | HARTE HANKS INC | $42.3M | 100% | 6% | 89% | no |\n| USO | United States Oil Fund, LP | $3.0B | 87% | 28% | 51% | yes |\n| UNL | United States 12 Month Natural Gas Fund, | $11.2M | 78% | 36% | 116% | no |\n| NVDA | NVIDIA CORP | $12.3B | 77% | 24% | -5% | yes |\n| RYZ | RYERSON HOLDING CORPORATION | $605.6M | 75% | 35% | 72% | yes |\n| IRWD | IRONWOOD PHARMACEUTICALS, INC. | $2.1B | 74% | -14% | -14% | yes |\n| CMG | CHIPOTLE MEXICAN GRILL, INC. | $1.1B | 71% | -20% | -16% | yes |\n| MLI | MUELLER INDUSTRIES, INC. | $614.0M | 71% | 28% | 58% | yes |\n| OCC | OPTICAL CABLE CORP | $30.5M | 70% | 23% | -5% | no |\n| GPOR | Gulfport Energy Corp | $1.5B | 69% | -3% | 25% | yes |\n| DBE | INVESCO DB ENERGY FUND | $109.2M | 60% | 25% | 57% | yes |\n| GNW | GENWORTH FINANCIAL, INC. | $1.7B | 57% | 15% | 25% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- WORLDS INC. (CIK 1961): still reporting (last 10-K/10-Q 2026-06-05); ticker changed, new holding company or never listed\n- ADAMS RESOURCES & ENERGY, INC. (CIK 2178): delisted 2025-02-05 after a completed deal (8-K 2.01)\n- APACHE CORPORATION (CIK 6769): still reporting (last 10-K/10-Q 2024-11-07); ticker changed, new holding company or never listed\n- Trecora Resources (CIK 7039): delisted 2022-06-27 after a completed deal (8-K 2.01)\n- AstroNova, Inc. (CIK 8146): delisted 2026-08-27 after a completed deal (8-K 2.01)\n- BARNES GROUP INC (CIK 9984): delisted 2025-01-27 after a completed deal (8-K 2.01)\n- HEXION INC. (CIK 13239): still reporting (last 10-K/10-Q 2021-11-12); ticker changed, new holding company or never listed\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- Comerica Incorporated (CIK 28412): delisted 2026-02-02 after a completed deal (8-K 2.01)\n- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)\n- FERRO CORP (CIK 35214): delisted 2022-04-22 after a completed deal (8-K 2.01)\n- Ford Motor Credit Co LLC (CIK 38009): delisted 2026-08-20\n- 1st FRANKLIN FINANCIAL CORP (CIK 38723): still reporting (last 10-K/10-Q 2026-11-12); ticker changed, new holding company or never listed\n- TEGNA INC. (CIK 39899): delisted 2026-03-20 after a completed deal (8-K 2.01)\n- HARSCO CORP (CIK 45876): delisted 2026-06-01 after a completed deal (8-K 2.01)\n- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)\n- HOLLYFRONTIER CORP (CIK 48039): delisted 2022-03-15 after a completed deal (8-K 2.01)\n- INTERPUBLIC GROUP OF COMPANIES, INC. (CIK 51644): delisted 2025-11-28 after a completed deal (8-K 2.01)\n- KAMAN CORPORATION (CIK 54381): delisted 2024-04-19 after a completed deal (8-K 2.01)\n- VECTOR GROUP LTD (CIK 59440): delisted 2024-10-07 after a completed deal (8-K 2.01)\n- LYDALL, INC. (CIK 60977): delisted 2021-10-01\n- MICROPAC INDUSTRIES, INC. (CIK 65759): deregistered 2024-12-30 after a completed deal (8-K 2.01)\n- GP STRATEGIES CORP (CIK 70415): delisted 2021-10-15 after a completed deal (8-K 2.01)\n- Nordstrom, Inc. (CIK 72333): delisted 2025-05-21 after a completed deal (8-K 2.01)\n- P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)\n- RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)\n- HSBC USA Inc. (CIK 83246): still reporting (last 10-K/10-Q 2026-10-27); ticker changed, new holding company or never listed\n- SB PARTNERS (CIK 87047): deregistered 2022-12-20 after a completed deal (8-K 2.01)\n- STARRETT L S CO (CIK 93676): delisted 2024-05-23 after a completed deal (8-K 2.01)\n- SUPERIOR INDUSTRIES INTERNATIONAL, INC. (CIK 95552): deregistered 2025-12-19 after a completed deal (8-K 2.01)"
+      "text": "On 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 136 with a current price also met the earnings-yield bar (107 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 109 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.\n\n| Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |\n|---|---|---|---|---|---|---|---|\n| All flagged | 136 | 7% | 64% | 56% | 2% | 51% | 60% |\n| In universe | 107 | 6% | 64% | 55% | 3% | 52% | 59% |\n| SPY | | 3% | | | -5% | | |\n\nTop flagged by earnings yield:\n\n| Ticker | Name | Mkt cap | Annualised E/P | 6m | 12m | In universe |\n|---|---|---|---|---|---|---|\n| SNDA | Sonida Senior Living, Inc. | $54.3M | 362% | 21% | -30% | no |\n| GTX | Garrett Motion Inc. | $469.1M | 349% | 0% | -6% | yes |\n| SMHI | SEACOR Marine Holdings Inc. | $95.1M | 205% | 8% | 67% | no |\n| ESOA | Energy Services of America Corporation | $27.2M | 136% | 47% | 7% | no |\n| UHAL | AMERCO | $1.2B | 119% | 3% | -10% | yes |\n| BXC | BlueLinx Holdings Inc. | $428.7M | 106% | 70% | 83% | yes |\n| DAC | DANAOS CORPORATION | $1.4B | 105% | 40% | 12% | yes |\n| GTIM | Good Times Restaurants Inc. | $53.9M | 101% | 6% | -17% | no |\n| HHS | HARTE HANKS INC | $42.3M | 100% | 6% | 89% | no |\n| USO | United States Oil Fund, LP | $3.0B | 87% | 28% | 51% | yes |\n| UNL | United States 12 Month Natural Gas Fund, | $11.2M | 78% | 36% | 116% | no |\n| NVDA | NVIDIA CORP | $12.3B | 77% | 24% | -5% | yes |\n| RYZ | RYERSON HOLDING CORPORATION | $605.6M | 75% | 35% | 72% | yes |\n| IRWD | IRONWOOD PHARMACEUTICALS, INC. | $2.1B | 74% | -14% | -14% | yes |\n| CMG | CHIPOTLE MEXICAN GRILL, INC. | $1.1B | 71% | -20% | -16% | yes |\n| MLI | MUELLER INDUSTRIES, INC. | $614.0M | 71% | 28% | 58% | yes |\n| OCC | OPTICAL CABLE CORP | $30.5M | 70% | 23% | -5% | no |\n| GPOR | Gulfport Energy Corp | $1.5B | 69% | -3% | 25% | yes |\n| DBE | INVESCO DB ENERGY FUND | $109.2M | 60% | 25% | 57% | yes |\n| GNW | GENWORTH FINANCIAL, INC. | $1.7B | 57% | 15% | 25% | yes |\n\nFilers whose profit turned or doubled but have no current ticker (not priced, so the yield bar could not be checked):\n\n- WORLDS INC. (CIK 1961): still reporting (last 10-K/10-Q 2026-06-05); ticker changed, new holding company or never listed\n- ADAMS RESOURCES & ENERGY, INC. (CIK 2178): delisted 2025-02-05 after a completed deal (8-K 2.01)\n- APACHE CORPORATION (CIK 6769): still reporting (last 10-K/10-Q 2024-11-07); ticker changed, new holding company or never listed\n- Trecora Resources (CIK 7039): delisted 2022-06-27 after a completed deal (8-K 2.01)\n- AstroNova, Inc. (CIK 8146): delisted 2026-08-27 after a completed deal (8-K 2.01)\n- BARNES GROUP INC (CIK 9984): delisted 2025-01-27 after a completed deal (8-K 2.01)\n- HEXION INC. (CIK 13239): still reporting (last 10-K/10-Q 2021-11-12); ticker changed, new holding company or never listed\n- COHERENT, INC. (CIK 21510): delisted 2022-07-01 after a completed deal (8-K 2.01)\n- Comerica Incorporated (CIK 28412): delisted 2026-02-02 after a completed deal (8-K 2.01)\n- Exxon Mobil Corporation (CIK 34088): delisted 2026-07-02 after a completed deal (8-K 2.01)\n- FERRO CORP (CIK 35214): delisted 2022-04-22 after a completed deal (8-K 2.01)\n- Ford Motor Credit Co LLC (CIK 38009): delisted 2026-08-20\n- 1st FRANKLIN FINANCIAL CORP (CIK 38723): still reporting (last 10-K/10-Q 2026-11-12); ticker changed, new holding company or never listed\n- TEGNA INC. (CIK 39899): delisted 2026-03-20 after a completed deal (8-K 2.01)\n- HARSCO CORP (CIK 45876): delisted 2026-06-01 after a completed deal (8-K 2.01)\n- CRAWFORD UNITED Corp (CIK 47307): deregistered 2026-02-26 after a completed deal (8-K 2.01)\n- HOLLYFRONTIER CORP (CIK 48039): delisted 2022-03-15 after a completed deal (8-K 2.01)\n- INTERPUBLIC GROUP OF COMPANIES, INC. (CIK 51644): delisted 2025-11-28 after a completed deal (8-K 2.01)\n- KAMAN CORPORATION (CIK 54381): delisted 2024-04-19 after a completed deal (8-K 2.01)\n- VECTOR GROUP LTD (CIK 59440): delisted 2024-10-07 after a completed deal (8-K 2.01)\n- LYDALL, INC. (CIK 60977): delisted 2021-10-01\n- MICROPAC INDUSTRIES, INC. (CIK 65759): deregistered 2024-12-30 after a completed deal (8-K 2.01)\n- GP STRATEGIES CORP (CIK 70415): delisted 2021-10-15 after a completed deal (8-K 2.01)\n- Nordstrom, Inc. (CIK 72333): delisted 2025-05-21 after a completed deal (8-K 2.01)\n- P&F INDUSTRIES, INC. (CIK 75340): delisted 2023-12-20 after a completed deal (8-K 2.01)\n- RANGER OIL CORPORATION (CIK 77159): delisted 2023-06-20 after a completed deal (8-K 2.01)\n- HSBC USA Inc. (CIK 83246): still reporting (last 10-K/10-Q 2026-10-27); ticker changed, new holding company or never listed\n- SB PARTNERS (CIK 87047): deregistered 2022-12-20 after a completed deal (8-K 2.01)\n- STARRETT L S CO (CIK 93676): delisted 2024-05-23 after a completed deal (8-K 2.01)\n- SUPERIOR INDUSTRIES INTERNATIONAL, INC. (CIK 95552): deregistered 2025-12-19 after a completed deal (8-K 2.01)"
     }
   }
 }
