@@ -1,0 +1,92 @@
+{
+ "id": "growth:BUR",
+ "slug": "growth-BUR",
+ "date": "2026-12-03",
+ "tickers": [
+  "BUR"
+ ],
+ "name": "Burford Capital Ltd",
+ "module": "growth",
+ "subtype": "forward_cheap+revision_momentum+acceleration",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 2,
+ "one_liner": "Screen artifact of $1.6B YPF write-down after 2nd Cir. reversal; ex-YPF ~1x book at 3.2x debt/TBV, EV $3.83 vs $3.70 - no edge. Revisit on SCOTUS cert",
+ "spot": 3.7,
+ "memo": "research/memos/2026-12-03/growth-BUR.md",
+ "fair_value": {
+  "method": "scenario: ex-YPF book/runoff + cert option, 24m",
+  "horizon_months": 24,
+  "scenarios": [
+   {
+    "name": "bear: weak realizations + discount-rate marks, 8% debt cost erodes equity; ~0.75x simple ex-YPF NAV",
+    "prob": 0.35,
+    "value": 1.8,
+    "sigma": 0.35
+   },
+   {
+    "name": "base: ex-YPF book ~3.4 holds, stock ~1.15x book",
+    "prob": 0.45,
+    "value": 4.0,
+    "sigma": 0.25
+   },
+   {
+    "name": "bull: runoff realizes toward Focus Capital case, deleveraging re-rates",
+    "prob": 0.15,
+    "value": 7.0,
+    "sigma": 0.3
+   },
+   {
+    "name": "cert granted on YPF (low odds), option value re-priced",
+    "prob": 0.05,
+    "value": 7.0,
+    "sigma": 0.4
+   }
+  ],
+  "expected_value": 3.83,
+  "upside_pct": 0.035135,
+  "asymmetry": 1.195489,
+  "prob_below_spot": 0.35
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": -0.0445,
+  "annualized_return": -0.0225,
+  "prob_loss": 0.609,
+  "capital_at_risk": 4.0082,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 3.7,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "catalysts": [
+  "SCOTUS conference on cert petition 26-442 (likely Q1 2027)",
+  "FY26 results ~Mar 2027"
+ ],
+ "key_risks": [
+  "fair-value marks on 3.2x levered book",
+  "slow realizations vs 8.2% debt cost",
+  "CEO/CIO 10b5-1 selling"
+ ],
+ "kill_criteria": [
+  "revisit if cert granted, price < $2.50, or realizations well above carrying value"
+ ],
+ "sizing_note": "No position.",
+ "data_checked": "IBKR live pre-market 3.70; Q3 10-Q, 3Q26 deck, SCOTUS docket, Form 4s read; rating levels/covenant definitions not verified",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000112/bur-20260930.htm",
+  "https://www.supremecourt.gov/docket/docketfiles/html/public/26-442.html",
+  "https://seekingalpha.com/news/4569856",
+  "https://focuscapitaladvisers.com/downloads/Position_Paper_--_Whither_Burford.pdf"
+ ]
+}

@@ -1,0 +1,6 @@
+{"spot": 3.70, "horizon_months": 24, "market_vol": 0.65, "div_yield": 0.0,
+ "scenarios": [
+  {"name": "bear: weak realizations + discount-rate marks, 8% debt cost erodes equity; ~0.75x simple ex-YPF NAV", "prob": 0.35, "value": 1.8, "sigma": 0.35},
+  {"name": "base: ex-YPF book ~3.4 holds, stock ~1.15x book", "prob": 0.45, "value": 4.0, "sigma": 0.25},
+  {"name": "bull: runoff realizes toward Focus Capital case, deleveraging re-rates", "prob": 0.15, "value": 7.0, "sigma": 0.30},
+  {"name": "cert granted on YPF (low odds), option value re-priced", "prob": 0.05, "value": 7.0, "sigma": 0.40}]}
