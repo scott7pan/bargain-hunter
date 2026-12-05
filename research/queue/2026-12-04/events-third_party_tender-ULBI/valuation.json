@@ -1,0 +1,137 @@
+{
+  "spot": 15.69,
+  "asof": "2026-12-05",
+  "risk_free": 0.04,
+  "distribution": {
+    "expected_value": 15.62,
+    "upside_pct": -0.004461,
+    "prob_below_spot": 0.04,
+    "asymmetry": 0.809576,
+    "worst_case_pct": -0.585723
+  },
+  "n_evaluated": 2,
+  "top": [
+    {
+      "structure": "long_stock",
+      "note": "buy shares",
+      "tags": [],
+      "eval_years": 0.1667,
+      "entry_cost": 15.69,
+      "capital_at_risk": 15.7949,
+      "expected_pnl": -0.175,
+      "expected_return": -0.0111,
+      "annualized_return": -0.0646,
+      "prob_profit": 0.7072,
+      "prob_loss": 0.2928,
+      "cvar5_return": -0.4822,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "stock",
+          "qty": 1,
+          "price": 15.69,
+          "strike": null,
+          "T": null,
+          "iv": null,
+          "expiry": null
+        }
+      ],
+      "score": -0.046
+    },
+    {
+      "structure": "cash_secured_put",
+      "note": "sell 2027-01-15 15P, cash secured",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": -0.0188,
+      "capital_at_risk": 14.9812,
+      "expected_pnl": -0.2353,
+      "expected_return": -0.0157,
+      "annualized_return": -0.1315,
+      "prob_profit": 0.9537,
+      "prob_loss": 0.0463,
+      "cvar5_return": -0.3417,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "put",
+          "qty": -1,
+          "price": 0.01875,
+          "strike": 15.0,
+          "T": 0.112329,
+          "iv": 0.111788,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": -0.0919
+    }
+  ],
+  "best_by_type": {
+    "long_stock": {
+      "structure": "long_stock",
+      "note": "buy shares",
+      "tags": [],
+      "eval_years": 0.1667,
+      "entry_cost": 15.69,
+      "capital_at_risk": 15.7949,
+      "expected_pnl": -0.175,
+      "expected_return": -0.0111,
+      "annualized_return": -0.0646,
+      "prob_profit": 0.7072,
+      "prob_loss": 0.2928,
+      "cvar5_return": -0.4822,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "stock",
+          "qty": 1,
+          "price": 15.69,
+          "strike": null,
+          "T": null,
+          "iv": null,
+          "expiry": null
+        }
+      ],
+      "score": -0.046
+    },
+    "cash_secured_put": {
+      "structure": "cash_secured_put",
+      "note": "sell 2027-01-15 15P, cash secured",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": -0.0188,
+      "capital_at_risk": 14.9812,
+      "expected_pnl": -0.2353,
+      "expected_return": -0.0157,
+      "annualized_return": -0.1315,
+      "prob_profit": 0.9537,
+      "prob_loss": 0.0463,
+      "cvar5_return": -0.3417,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "put",
+          "qty": -1,
+          "price": 0.01875,
+          "strike": 15.0,
+          "T": 0.112329,
+          "iv": 0.111788,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": -0.0919
+    }
+  },
+  "chain_source": "research/queue/2026-12-04/events-third_party_tender-ULBI/chain.csv",
+  "option_iv_at_horizon": null,
+  "market_vol_written": 0.1,
+  "horizon_log_sd": 0.1958
+}

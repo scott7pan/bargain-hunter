@@ -1,0 +1,4 @@
+{"spot": 15.69, "horizon_months": 2, "market_vol": 0.1, "div_yield": 0.0,
+ "scenarios": [
+  {"name": "completes: HSR + UK NSIA clear, $16 cash paid after Dec 30 or a further extension", "prob": 0.96, "value": 16.0, "sigma": 0.02},
+  {"name": "breaks: regulatory block or MAE, back toward pre-deal $6.01 plus some re-rating", "prob": 0.04, "value": 6.5, "sigma": 0.3}]}

@@ -1,0 +1,91 @@
+{
+ "id": "events:third_party_tender-ULBI",
+ "slug": "events-third_party_tender-ULBI",
+ "date": "2026-12-04",
+ "tickers": [
+  "ULBI"
+ ],
+ "name": "ULTRALIFE CORP",
+ "module": "events",
+ "subtype": "third_party_tender",
+ "hard_fv": true,
+ "verdict": "PASS",
+ "conviction": 2,
+ "spot": 15.69,
+ "screen_artifact": true,
+ "artifact_reason": "Spread annualised over the stale 3 Dec expiry (now 30 Dec) and 'unaffected' price taken after announcement ($15.61 vs true $6.01), so 64%/yr, -1% downside and 23% implied completion are wrong; true implied completion ~97%",
+ "one_liner": "EnerSys $16 cash tender extended to 30 Dec for HSR + UK NSIA; 65% tendered, no financing condition. 2% spread vs -60% break tail; priced ~97% completion, no edge",
+ "fair_value": {
+  "method": "hard-FV two-scenario (completes / breaks)",
+  "horizon_months": 2,
+  "scenarios": [
+   {
+    "name": "completes: HSR + UK NSIA clear, $16 cash paid after Dec 30 or a further extension",
+    "prob": 0.96,
+    "value": 16.0,
+    "sigma": 0.02,
+    "rationale": "Strategic buyer, no financing condition, 65.4% tendered (min >50% met); study base rate: all 60 deals with 0-5% spread closed"
+   },
+   {
+    "name": "breaks: regulatory block or MAE, back toward pre-deal $6.01 plus some re-rating",
+    "prob": 0.04,
+    "value": 6.5,
+    "sigma": 0.3,
+    "rationale": "Residual HSR/UK NSIA or MAE risk; break value near pre-deal close $6.01 (26 Oct 2026)"
+   }
+  ],
+  "expected_value": 15.62,
+  "upside_pct": -0.004461,
+  "asymmetry": 0.809576,
+  "prob_below_spot": 0.04
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": -0.0111,
+  "annualized_return": -0.0646,
+  "prob_loss": 0.2928,
+  "capital_at_risk": 15.7949,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 15.69,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "scenario_reasons": [
+  "Strategic buyer, no financing condition, 65.4% tendered (min >50% met); study base rate: all 60 deals with 0-5% spread closed",
+  "Residual HSR/UK NSIA or MAE risk; break value near pre-deal close $6.01 (26 Oct 2026)"
+ ],
+ "catalysts": [
+  "HSR expiry/early termination",
+  "UK NSIA clearance",
+  "Offer expiry 30 Dec 2026"
+ ],
+ "key_risks": [
+  "HSR second request delays into 2027",
+  "NSIA call-in/conditions",
+  "MAE"
+ ],
+ "kill_criteria": [
+  "HSR second request",
+  "NSIA call-in notice"
+ ],
+ "sizing_note": "No position; if used as cash-plus merger arb, cap at a few % given -60% break leg",
+ "data_checked": "IBKR live last $15.69 (pre-open); insider-trades (none since Jun-26); EnerSys release + SC TO-T/A (4 Dec) and Offer to Purchase via web fetch; fee amounts unverified",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/0000875657/000119312526487689/d174304dex99a1g.htm",
+  "https://www.sec.gov/Archives/edgar/data/0000875657/000119312526487689/d174304dsctota.htm",
+  "https://www.sec.gov/Archives/edgar/data/0000875657/000119312526435071/d153599dex99a1a.htm",
+  "https://www.investing.com/news/company-news/enersys-extends-ultralife-tender-offer-deadline-to-dec-30-93CH-5067092"
+ ],
+ "watch_trigger": null,
+ "memo": "research/memos/2026-12-04/events-third_party_tender-ULBI.md"
+}
