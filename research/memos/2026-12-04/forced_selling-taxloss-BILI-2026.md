@@ -1,0 +1,11 @@
+# Bilibili (BILI) — forced_selling/tax_loss — quick triage
+
+**Verdict: WATCH (conviction 3).** The fall is mostly fundamental and macro, not just tax-loss selling. Q3 2026 revenue grew about 8% and advertising growth slowed to 20% while games declined (headlines: [panabee](https://www.panabee.com/news/bilibili-earnings-q3-2026), [fourweekmba](https://fourweekmba.com/ai-bilibili-ad-growth-slows-to-20-users-hit-a-record-123-5m/), [Outlook Respawn](https://respawn.outlookindia.com/gaming/gaming-news/bilibilis-gaming-decline-offset-by-earnings-gains)). That came on top of a broad China-tech sell-off ([TipRanks](https://www.tipranks.com/news/catalyst/bilibili-sinks-as-china-tech-rout-deepens)). Engagement is at a record and margins are wider, so the cash-generation story could be real. But the pack's 20% FCF yield isn't verified yet.
+
+**Screen check.** The pack has no XBRL annual data, because Bilibili files a 20-F. Its FCF of $948.7M (prior year $760.3M) can't be traced to a filing here. EV is set equal to market cap, with net cash and debt both 0. That ignores Bilibili's large cash pile and its convertible notes, so the EV/FCF figure is unreliable in both directions. The implied revenue (EBIT $161M at a 3.7% operating margin, so roughly $4.3B) is consistent with USD figures, so this isn't an obvious units error. I'm not flagging it as a screen artifact, but the yield needs checking against the 20-F and the Q3 2026 6-K.
+
+**Live check (IBKR, Fri 4 Dec close):** last $11.58, prior close $11.86, YTD -52.9%, 30-day historical vol 59%, implied vol 50%. The pack's chain.csv spot ($10.70) doesn't match the $11.59 close, so the chain is stale. Insider data isn't available because Bilibili is a foreign private issuer and doesn't file Form 4s.
+
+**Trigger:** a deep dive becomes worthwhile once the 20-F and Q3 2026 6-K confirm FCF near the pack's $0.9B and positive net cash while BILI is below $12. Another trigger is the Q4 2026 results (around March 2027) showing advertising growth re-accelerating or games stabilising.
+
+**Data checked:** quick triage. Pack data (delayed), IBKR live quote, web search headlines only. Filings and articles couldn't be fetched in this run (no fetch tool, SEC blocked from the sandbox). No valuation run.

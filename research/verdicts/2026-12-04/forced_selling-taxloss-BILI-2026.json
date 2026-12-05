@@ -1,0 +1,25 @@
+{
+ "id": "forced_selling:taxloss-BILI-2026",
+ "slug": "forced_selling-taxloss-BILI-2026",
+ "date": "2026-12-04",
+ "tickers": ["BILI"],
+ "name": "Bilibili Inc.",
+ "module": "forced_selling",
+ "subtype": "tax_loss",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 3,
+ "one_liner": "-53% YTD on slowing ads (+20%), weak games and the China-tech rout, not just tax-loss selling; the 20% FCF yield is unverified (no XBRL, EV ignores cash and converts)",
+ "spot": 11.58,
+ "memo": "research/memos/2026-12-04/forced_selling-taxloss-BILI-2026.md",
+ "data_checked": "quick triage: pack data (delayed) + IBKR live quote + web search headlines; filings not fetched; FPI so no Form 4 insider data; no valuation run",
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "watch_trigger": "Deep dive once the 20-F/Q3-26 6-K confirm FCF near the pack's ~$0.9B with net cash while BILI < $12, or Q4-26 results (~Mar 2027) show ad growth re-accelerating / games stabilising",
+ "sources": [
+  "https://www.panabee.com/news/bilibili-earnings-q3-2026",
+  "https://fourweekmba.com/ai-bilibili-ad-growth-slows-to-20-users-hit-a-record-123-5m/",
+  "https://www.tipranks.com/news/catalyst/bilibili-sinks-as-china-tech-rout-deepens",
+  "https://za.investing.com/news/stock-market-news/earnings-call-transcript-bilibili-tops-q3-2026-estimates-as-shares-fall-premarket-93CH-4594703"
+ ]
+}
