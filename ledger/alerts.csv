@@ -4,3 +4,9 @@ date,id,ticker,module,subtype,verdict,conviction,spot,fair_value,upside_pct,stru
 2026-12-03,funds:nav-PSEC,PSEC,funds,nav_discount,WATCH,2,1.3,1.3,0.0,long_stock,buy shares,0.2949,digest
 2026-12-03,growth:FLEX,FLEX,growth,forward_cheap+revision_momentum+acceleration,WATCH,3,76.1,110.5,0.452037,long_stock,buy shares,0.3138,digest
 2026-12-03,value:CRMD,CRMD,value,net_cash_or_net_net,WATCH,2,5.52,,,,,,digest
+2026-12-04,events:litigation-IMXI,IMXI,events,litigation,WATCH,3,5.53,8.025,0.451175,long_stock,buy shares,0.3907,digest
+2026-12-04,events:merger_agreement-CZR,CZR,events,merger_agreement,WATCH,3,29.26,30.14,0.030075,long_stock,buy shares,-0.0004,digest
+2026-12-04,events:merger_agreement-SYNA,SYNA,events,merger_agreement,WATCH,3,115.25,118.8,0.030803,long_stock,buy shares,-0.003,digest
+2026-12-04,forced_selling:taxloss-BILI-2026,BILI,forced_selling,tax_loss,WATCH,3,11.58,,,,,,digest
+2026-12-04,forced_selling:taxloss-UPWK-2026,UPWK,forced_selling,tax_loss,WATCH,3,7.65,,,,,,digest
+2026-12-04,value:NUTX,NUTX,value,turnaround_inflection,WATCH,3,173.5,,,,,,digest
