@@ -1,14 +1,14 @@
 {
-  "asof": "2026-12-03",
-  "utc": "2026-12-04T18:23:27.121386+00:00",
+  "asof": "2026-12-04",
+  "utc": "2026-12-05T22:12:44.396773+00:00",
   "sec_tickers": {
     "ok": true,
-    "seconds": 0.7,
-    "rows": 10348,
+    "seconds": 0.5,
+    "rows": 10341,
     "exchanges": {
-      "Nasdaq": 4341,
-      "NYSE": 3252,
-      "OTC": 2544,
+      "Nasdaq": 4336,
+      "NYSE": 3249,
+      "OTC": 2545,
       "CBOE": 44,
       "TXSE": 14
     }
@@ -16,7 +16,7 @@
   "sec_frame_annual": {
     "ok": true,
     "seconds": 0.2,
-    "rows": 2270,
+    "rows": 2271,
     "cols": [
       "accn",
       "cik",
@@ -30,14 +30,14 @@
   },
   "sec_frame_instant": {
     "ok": true,
-    "seconds": 0.2,
+    "seconds": 0.1,
     "frame": "CY2026Q3I",
-    "rows": 3598
+    "rows": 3608
   },
   "sec_frame_nav": {
     "ok": true,
-    "seconds": 0.3,
-    "rows": 281
+    "seconds": 0.1,
+    "rows": 287
   },
   "sec_frame_trust": {
     "ok": true,
@@ -46,7 +46,7 @@
   },
   "sec_submissions": {
     "ok": true,
-    "seconds": 0.0,
+    "seconds": 0.1,
     "recent": 1001,
     "earnings_dates": [
       "2026-01-29",
@@ -62,7 +62,7 @@
   },
   "sec_search": {
     "ok": true,
-    "seconds": 0.9,
+    "seconds": 0.4,
     "hits": 22,
     "sample": {
       "adsh": "0001628280-26-065823",
@@ -82,44 +82,44 @@
   },
   "cboe_chain": {
     "ok": true,
-    "seconds": 3.3,
+    "seconds": 2.1,
     "contracts": 3612,
-    "spot": 346.3859,
-    "iv30": 0.227793,
-    "skew": 0.045824,
+    "spot": 345.0,
+    "iv30": 0.235449,
+    "skew": 0.041818,
     "meta": {
-      "iv30": 22.429
+      "iv30": 22.553
     }
   },
   "cboe_spx": {
     "ok": true,
-    "seconds": 1.5,
-    "contracts": 30870
+    "seconds": 1.8,
+    "contracts": 30086
   },
   "yf_chain": {
     "ok": true,
-    "seconds": 0.8,
-    "contracts": 280
+    "seconds": 1.4,
+    "contracts": 235
   },
   "yf_history": {
     "ok": true,
-    "seconds": 1.7,
+    "seconds": 1.8,
     "rows": 10
   },
   "risk_free": {
     "ok": true,
-    "seconds": 0.1,
-    "rate": 0.04213
+    "seconds": 0.2,
+    "rate": 0.04218
   },
   "massive_grouped": {
     "ok": true,
-    "seconds": 0.2,
-    "rows": 12736
+    "seconds": 0.4,
+    "rows": 12658
   },
   "cftc_cot": {
     "ok": true,
     "seconds": 0.3,
-    "rows": 8,
+    "rows": 9,
     "cols": [
       "report_date_as_yyyy_mm_dd",
       "cftc_contract_market_code",
@@ -142,82 +142,82 @@
       {
         "contract": "CLF27.NYM",
         "approx_expiry": "2027-01-15",
-        "price": 82.830002
+        "price": 83.150002
       },
       {
         "contract": "CLG27.NYM",
         "approx_expiry": "2027-02-15",
-        "price": 81.769997
+        "price": 82.050003
       },
       {
         "contract": "CLH27.NYM",
         "approx_expiry": "2027-03-15",
-        "price": 80.629997
+        "price": 80.919998
       },
       {
         "contract": "CLJ27.NYM",
         "approx_expiry": "2027-04-15",
-        "price": 79.419998
+        "price": 79.760002
       },
       {
         "contract": "CLK27.NYM",
         "approx_expiry": "2027-05-15",
-        "price": 78.269997
+        "price": 78.629997
       },
       {
         "contract": "CLM27.NYM",
         "approx_expiry": "2027-06-15",
-        "price": 77.080002
+        "price": 77.519997
       }
     ]
   },
   "kalshi": {
     "ok": true,
-    "seconds": 0.1,
-    "markets": 30,
+    "seconds": 0.0,
+    "markets": 60,
     "sample": [
       {
-        "ticker": "KXINX-26DEC04H1600-T7524.9999",
-        "event": "KXINX-26DEC04H1600",
-        "title": "Will the S&P 500 be above 7524.9999 on Dec 4, 2026 at 4pm EST?",
+        "ticker": "KXINX-26DEC11H1600-T7749.9999",
+        "event": "KXINX-26DEC11H1600",
+        "title": "Will the S&P 500 be above 7749.9999 on Dec 11, 2026 at 4pm EST?",
         "strike_type": "greater",
-        "floor": 7524.9999,
+        "floor": 7749.9999,
         "cap": null,
         "yes_bid": 0.0,
-        "yes_ask": 0.01,
-        "close_time": "2026-12-04T21:00:00Z",
-        "volume": 5367.25,
-        "open_interest": 4087.37
+        "yes_ask": 0.5,
+        "close_time": "2026-12-11T21:00:00Z",
+        "volume": 0.0,
+        "open_interest": 0.0
       },
       {
-        "ticker": "KXINX-26DEC04H1600-T6825",
-        "event": "KXINX-26DEC04H1600",
-        "title": "Will the S&P 500 be below 6825 on Dec 4, 2026 at 4pm EST?",
+        "ticker": "KXINX-26DEC11H1600-T7050",
+        "event": "KXINX-26DEC11H1600",
+        "title": "Will the S&P 500 be below 7050 on Dec 11, 2026 at 4pm EST?",
         "strike_type": "less",
         "floor": null,
-        "cap": 6825.0,
-        "yes_bid": 0.0,
-        "yes_ask": 0.01,
-        "close_time": "2026-12-04T21:00:00Z",
-        "volume": 499.7,
-        "open_interest": 346.42
+        "cap": 7050.0,
+        "yes_bid": 0.01,
+        "yes_ask": 0.53,
+        "close_time": "2026-12-11T21:00:00Z",
+        "volume": 0.0,
+        "open_interest": 0.0
       }
     ]
   },
   "cefconnect": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.5,
     "rows": 0,
     "cols": []
   },
   "insider_overlay": {
     "ok": true,
-    "seconds": 0.2,
-    "tickers": 225
+    "seconds": 0.3,
+    "tickers": 233
   },
   "substack_profile": {
     "ok": true,
-    "seconds": 1.0,
+    "seconds": 0.4,
     "status": 403,
     "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
     "extra_feeds": {
@@ -230,7 +230,7 @@
   },
   "short_seller_feeds": {
     "ok": true,
-    "seconds": 0.7,
+    "seconds": 1.0,
     "feeds": {
       "Grizzly Research": {
         "items": 10,
@@ -252,7 +252,7 @@
   },
   "activist_13d_search": {
     "ok": true,
-    "seconds": 0.6,
+    "seconds": 0.3,
     "hits": 3,
     "sample": {
       "adsh": "0000921895-26-002741",
@@ -273,7 +273,7 @@
   },
   "fund_13f": {
     "ok": true,
-    "seconds": 2.5,
+    "seconds": 0.8,
     "cik": 1061768,
     "filings": [
       {
@@ -305,7 +305,7 @@
   },
   "openfigi": {
     "ok": true,
-    "seconds": 2.8,
+    "seconds": 2.9,
     "map": {
       "037833100": "AAPL"
     }
@@ -337,7 +337,7 @@
   },
   "yf_estimates": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.2,
     "NVDA": {
       "eps_fy0": 4.77,
       "eps_fy1": 9.65616,
@@ -345,7 +345,7 @@
       "analysts": 55.0,
       "rev_fy0": 215938000000.0,
       "rev_fy1": 423796013670.0,
-      "rev_fy2": 724980056070.0,
+      "rev_fy2": 727015232490.0,
       "eps_fy1_90d_ago": 9.30741,
       "rev90_fy1": 0.03747,
       "eps_fy2_90d_ago": 12.99922,
@@ -354,8 +354,8 @@
   },
   "sec_quarterly": {
     "ok": true,
-    "seconds": 15.3,
-    "rows": 72869,
+    "seconds": 13.3,
+    "rows": 72900,
     "periods": [
       "CY2024Q4",
       "CY2025Q1",
@@ -369,7 +369,7 @@
   },
   "sec_rpo": {
     "ok": true,
-    "seconds": 1.1,
+    "seconds": 1.2,
     "rows": 763
   }
 }
