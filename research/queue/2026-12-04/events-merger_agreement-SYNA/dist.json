@@ -1,0 +1,4 @@
+{"spot": 115.25, "horizon_months": 10, "market_vol": 0.13, "div_yield": 0.0,
+ "scenarios": [
+  {"name": "completes after SAMR review (mid- to late-2027), $123 cash", "prob": 0.88, "value": 123.0, "sigma": 0.02},
+  {"name": "breaks on SAMR / US-China tension: standalone ~$85-90 (pre-revision stock-deal price $101 tied to ON; analyst break est. ~$85)", "prob": 0.12, "value": 88.0, "sigma": 0.25}]}

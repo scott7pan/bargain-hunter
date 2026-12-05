@@ -1,0 +1,97 @@
+{
+ "id": "events:merger_agreement-SYNA",
+ "slug": "events-merger_agreement-SYNA",
+ "date": "2026-12-04",
+ "tickers": [
+  "SYNA"
+ ],
+ "name": "SYNAPTICS Inc",
+ "module": "events",
+ "subtype": "merger_agreement",
+ "hard_fv": true,
+ "verdict": "WATCH",
+ "conviction": 3,
+ "spot": 115.25,
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "one_liner": "onsemi $123 cash: FTC cleared, vote done, SAMR the only gate (close mid/late-2027). 6.7% gross spread vs ~-24% break tail is fairly priced; act on SAMR progress or < $108",
+ "fair_value": {
+  "method": "hard-FV two-scenario (completes / breaks)",
+  "horizon_months": 10,
+  "scenarios": [
+   {
+    "name": "completes after SAMR review (mid- to late-2027), $123 cash",
+    "prob": 0.88,
+    "value": 123.0,
+    "sigma": 0.02,
+    "rationale": "FTC cleared, 98% vote (17 Nov 2026), committed Morgan Stanley financing, limited horizontal overlap (touch ~14-15%); SAMR has cleared comparable deals"
+   },
+   {
+    "name": "breaks on SAMR / US-China tension: standalone ~$85-90 (pre-revision stock-deal price $101 tied to ON; analyst break est. ~$85)",
+    "prob": 0.12,
+    "value": 88.0,
+    "sigma": 0.25,
+    "rationale": "China SAMR is the remaining gate with ~78% of revenue billed to China/Taiwan and US-China tension; break ~$85-90 (analyst est. ~$85; rival bidder supports floor)"
+   }
+  ],
+  "expected_value": 118.8,
+  "upside_pct": 0.030803,
+  "asymmetry": 2.085627,
+  "prob_below_spot": 0.12
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": -0.003,
+  "annualized_return": -0.0036,
+  "prob_loss": 0.1591,
+  "capital_at_risk": 119.1564,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 115.25,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "scenario_reasons": [
+  "FTC cleared, 98% vote (17 Nov 2026), committed Morgan Stanley financing, limited horizontal overlap (touch ~14-15%); SAMR has cleared comparable deals",
+  "China SAMR is the remaining gate with ~78% of revenue billed to China/Taiwan and US-China tension; break ~$85-90 (analyst est. ~$85; rival bidder supports floor)"
+ ],
+ "alternatives": [
+  {
+   "structure": "long_call",
+   "note": "engine top: buy 2027-06-17 110C ~$8.54, E[ret] +6.1%, P(loss) 0.47 - expires before likely SAMR date, delayed quotes; not recommended"
+  }
+ ],
+ "catalysts": [
+  "SAMR acceptance / phase decisions",
+  "US-China trade news",
+  "Outside date 25 Jun 2027 (extendable to Mar 2028)"
+ ],
+ "key_risks": [
+  "SAMR delay/block as trade leverage",
+  "Remedies onsemi rejects",
+  "Semis cycle lowers break value"
+ ],
+ "kill_criteria": [
+  "SAMR refile/withdraw-and-refile",
+  "New US export controls aimed at China chips"
+ ],
+ "watch_trigger": "SAMR clearance/conditional approval announced with spread still >= 3%, or price below $108 without adverse SAMR news",
+ "sizing_note": "No position now",
+ "data_checked": "IBKR live last $115.25 (pre-open, HV30 10%); insider-trades (10b5-1 sales, no buys); onsemi/Synaptics releases, ION PaRR, Substack via web fetch; merger agreement/DEFM14A not read; pack chain delayed",
+ "sources": [
+  "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-and-synaptics-announce-revised-merger-agreement",
+  "https://investor.synaptics.com/news-releases/news-release-details/synaptics-stockholders-approve-merger-onsemi",
+  "https://ionanalytics.com/insights/mergermarket/parr/synaptics-onsemi-likely-to-face-samr-scrutiny/",
+  "https://analysisofficial.substack.com/p/synaptics-nasdaq-syna-from-neural"
+ ],
+ "memo": "research/memos/2026-12-04/events-merger_agreement-SYNA.md"
+}
