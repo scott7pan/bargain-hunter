@@ -99,3 +99,28 @@ def test_fiscal_q4_derived_and_ttm():
     assert q4["val"] == 32.0 and q4["period"] == "CY2025Q3"
     ttm = SEC.ttm(out)
     assert ttm.iloc[0]["ttm_revenue"] == 100.0 and ttm.iloc[0]["ttm_revenue_end"] == "2025-08-28"
+
+
+def test_repair_outliers_replaces_corrupt_bars(tmp_path):
+    import datetime as dt
+    from bargain_hunter.data.prices import repair_outliers
+    from bargain_hunter.data.store import Store
+    st = Store(tmp_path / "p.db")
+    st.upsert_prices([("TPC", "2026-12-03", 97, 99, 96, 98.0, 1e6), ("TPC", "2026-12-04", 15, 16, 15, 15.52, 1e6),
+                      ("XYZ", "2026-12-03", 10, 10, 10, 10.0, 1e6), ("XYZ", "2026-12-04", 3, 3, 3, 3.0, 1e6)])
+    yahoo = [("TPC", "2026-12-04", 97, 99, 97, 98.22, 1e6), ("XYZ", "2026-12-04", 3, 3, 3, 3.05, 1e6)]
+    fixed = repair_outliers(st, dt.date(2026, 12, 4), fetch=lambda t, period: [r for r in yahoo if r[0] in t])
+    assert fixed == ["TPC"]          # XYZ really fell 70%: Yahoo agrees, so it stays
+    assert float(st.closes(["TPC"]).iloc[-1]["TPC"]) == 98.22
+
+
+def test_repair_outliers_fixes_an_earlier_bad_bar(tmp_path):
+    import datetime as dt
+    from bargain_hunter.data.prices import repair_outliers
+    from bargain_hunter.data.store import Store
+    st = Store(tmp_path / "p.db")
+    st.upsert_prices([("TPC", "2026-12-03", 97, 99, 96, 98.0, 1e6), ("TPC", "2026-12-04", 15, 16, 15, 15.52, 1e6),
+                      ("TPC", "2026-12-07", 97, 99, 96, 99.0, 1e6)])
+    yahoo = [("TPC", "2026-12-04", 97, 99, 97, 98.22, 1e6), ("TPC", "2026-12-07", 97, 99, 96, 99.0, 1e6)]
+    assert repair_outliers(st, dt.date(2026, 12, 7), fetch=lambda t, period: yahoo) == ["TPC"]
+    assert list(st.closes(["TPC"])["TPC"]) == [98.0, 98.22, 99.0]

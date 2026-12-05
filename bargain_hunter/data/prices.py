@@ -120,7 +120,32 @@ def update_prices(store: Store, http: Http, tickers: list[str], massive_key: str
         status["days_added"] += len(remaining)
         status["source"] = "yfinance" if not status["source"] else "massive+yfinance"
     status["split_repairs"] = repair_splits(store, target)
+    status["outlier_repairs"] = repair_outliers(store, target)
     return status
+
+
+def repair_outliers(store: Store, day: dt.date, max_move: float = 0.5, tol: float = 0.10,
+                    fetch=None) -> list[str]:
+    """A one-day move of more than 50% (that is not a split) is checked against Yahoo; when
+    Yahoo's close for the day differs by more than 10%, the ticker's last month is replaced with
+    Yahoo's bars. Catches corrupt bars in the whole-market file (TPC printed $15.52 instead of
+    $98.22 on 2026-12-04 and showed up as an 84% 'drop')."""
+    q = """SELECT a.ticker, a.close, b.close FROM prices a JOIN prices b ON a.ticker=b.ticker
+           WHERE a.date=? AND b.date=(SELECT MAX(date) FROM prices WHERE ticker=a.ticker AND date<?)"""
+    movers = [t for t, c1, c0 in store.db.execute(q, (day.isoformat(), day.isoformat()))
+              if c0 and c1 and abs(c1 / c0 - 1) > max_move]
+    if not movers:
+        return []
+    rows = (fetch or yf_history)(movers[:60], period="1mo")
+    ours = {(t, d): c for t, d, c in store.db.execute(
+        f"SELECT ticker, date, close FROM prices WHERE ticker IN ({','.join('?' * len(movers[:60]))}) AND date>=?",
+        (*movers[:60], (day - dt.timedelta(days=40)).isoformat()))}
+    # a corrupt bar shows up either on the day itself or as the jump back to normal afterwards
+    fixed = sorted({r[0] for r in rows if r[5] and ours.get((r[0], r[1])) and abs(ours[(r[0], r[1])] / r[5] - 1) > tol})
+    if fixed:
+        log.warning("replacing corrupt bars with Yahoo's for %s", fixed[:20])
+        store.upsert_prices([r for r in rows if r[0] in fixed])
+    return fixed
 
 
 SPLIT_RATIOS = [2, 3, 4, 5, 8, 10, 15, 20, 25, 1 / 2, 1 / 3, 1 / 4, 1 / 5, 1 / 8, 1 / 10,
