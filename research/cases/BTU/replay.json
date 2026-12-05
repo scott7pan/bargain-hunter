@@ -8,7 +8,7 @@
       "2022-03-31"
     ],
     "price_source": "yahoo",
-    "window_return": 17.725197,
+    "window_return": 17.725193,
     "window_low": [
       "2020-11-10",
       0.831
@@ -30,11 +30,11 @@
         ],
         "close_at_first": 1.31,
         "next_open": 1.34,
-        "return_to_window_end": 17.305975,
+        "return_to_window_end": 17.305971,
         "forward": {
           "3m": 2.246268,
-          "6m": 2.537313,
-          "12m": 7.589552
+          "6m": 2.537314,
+          "12m": 7.589553
         },
         "note": ""
       },
@@ -98,11 +98,11 @@
         ],
         "close_at_first": 1.08,
         "next_open": 1.08,
-        "return_to_window_end": 21.712966,
+        "return_to_window_end": 21.712959,
         "forward": {
           "3m": 2.361111,
-          "6m": 5.185184,
-          "12m": 9.935184
+          "6m": 5.185185,
+          "12m": 9.935185
         },
         "note": "10-Q https://www.sec.gov/Archives/edgar/data/1064728/000106472820000033/btu20200930ex105.htm"
       },
@@ -130,9 +130,9 @@
         ],
         "close_at_first": 1.35,
         "next_open": 1.46,
-        "return_to_window_end": 15.801373,
+        "return_to_window_end": 15.801371,
         "forward": {
-          "3m": 1.856165,
+          "3m": 1.856164,
           "6m": 4.143836,
           "12m": 5.821917
         },
@@ -158,11 +158,11 @@
         ],
         "close_at_first": 2.4,
         "next_open": 2.45,
-        "return_to_window_end": 9.01225,
+        "return_to_window_end": 9.012244,
         "forward": {
           "3m": 0.114286,
           "6m": 1.82449,
-          "12m": 3.363266
+          "12m": 3.363265
         },
         "note": "8-K https://www.sec.gov/Archives/edgar/data/1064728/000119312520326738/d81300dex992.htm"
       },
@@ -182,7 +182,7 @@
         ],
         "close_at_first": 12.35,
         "next_open": 11.95,
-        "return_to_window_end": 1.05272,
+        "return_to_window_end": 1.052719,
         "forward": {
           "3m": -0.05523,
           "6m": 0.091213,
@@ -230,9 +230,9 @@
         ],
         "close_at_first": 15.9,
         "next_open": 15.73,
-        "return_to_window_end": 0.559441,
+        "return_to_window_end": 0.55944,
         "forward": {
-          "3m": -0.206611,
+          "3m": -0.206612,
           "6m": 0.983471,
           "12m": 0.545454
         },
@@ -250,11 +250,11 @@
         ],
         "close_at_first": 17.02,
         "next_open": 16.9,
-        "return_to_window_end": 0.45148,
+        "return_to_window_end": 0.451479,
         "forward": {
           "3m": 0.266272,
-          "6m": 0.370415,
-          "12m": 0.766272
+          "6m": 0.370414,
+          "12m": 0.766273
         },
         "note": "25% around the 2022-02-10 release, from 69% below the high"
       },
@@ -1239,7 +1239,7 @@
       "market_cap": 1150109981.250763,
       "dollar_vol_20d": 91165538.960266,
       "in_universe": true,
-      "drawdown_1y": 0.027432,
+      "drawdown_1y": 0.027431,
       "on": [
         "universe:in_universe"
       ]
@@ -1927,7 +1927,7 @@
         "6m": {
           "n": 35,
           "median": -0.054532,
-          "mean": -0.060942,
+          "mean": -0.060941,
           "hit_rate": 0.342857,
           "beat_spy": 0.457143
         },
@@ -2136,7 +2136,7 @@
           "dollar_vol_20d": 1161113.506198,
           "in_universe": true,
           "3m": -0.175714,
-          "6m": 0.088571,
+          "6m": 0.088572,
           "12m": 0.135714
         },
         {
@@ -2289,7 +2289,7 @@
           "earnings_yield": 0.235775,
           "dollar_vol_20d": 126453118.523026,
           "in_universe": true,
-          "3m": -0.233509,
+          "3m": -0.23351,
           "6m": -0.300583,
           "12m": -0.514005
         },
@@ -2303,9 +2303,9 @@
           "earnings_yield": 0.217908,
           "dollar_vol_20d": 5210936.544132,
           "in_universe": true,
-          "3m": -0.118984,
+          "3m": -0.118983,
           "6m": -0.169316,
-          "12m": -0.107722
+          "12m": -0.107721
         },
         {
           "ticker": "TG",
@@ -2333,7 +2333,7 @@
           "in_universe": true,
           "3m": -0.163651,
           "6m": -0.148392,
-          "12m": 0.062446
+          "12m": 0.062447
         },
         {
           "ticker": "NCPL",
@@ -2361,7 +2361,7 @@
           "in_universe": true,
           "3m": -0.22453,
           "6m": -0.02758,
-          "12m": 0.050184
+          "12m": 0.050185
         },
         {
           "ticker": "CMC",
@@ -2541,9 +2541,9 @@
           "earnings_yield": 0.161731,
           "dollar_vol_20d": 69938987.949181,
           "in_universe": true,
-          "3m": 0.041369,
+          "3m": 0.041368,
           "6m": 0.092353,
-          "12m": 0.159152
+          "12m": 0.159151
         },
         {
           "ticker": "GOLD",
@@ -2557,7 +2557,7 @@
           "in_universe": true,
           "3m": -0.094631,
           "6m": -0.042806,
-          "12m": -0.064346
+          "12m": -0.064347
         },
         {
           "ticker": "GLD",
