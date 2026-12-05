@@ -378,7 +378,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit103xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1012xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -386,7 +386,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1012xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit103xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -546,7 +546,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1016xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
@@ -554,7 +554,7 @@
       "date": "2021-11-09",
       "form": "10-Q",
       "query": "\"receivership\"",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1023xq321.htm"
+      "url": "https://www.sec.gov/Archives/edgar/data/1069996/000106999621000138/exhibit1016xq321.htm"
     },
     {
       "signal": "proposed:simplification_event",
