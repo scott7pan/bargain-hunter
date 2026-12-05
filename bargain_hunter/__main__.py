@@ -76,6 +76,7 @@ def main(argv: list[str] | None = None) -> int:
     hh.add_argument("--end", required=True)
     hh.add_argument("--out", default="deal_history.jsonl.gz")
     hh.add_argument("--relabel", help="re-label an existing announcements file instead of collecting")
+    sub.add_parser("deal-model", help="run the pre-registered merger break-risk test on research/studies/deals")
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -147,6 +148,11 @@ def main(argv: list[str] | None = None) -> int:
             print(cases.write_scoreboard())
         else:
             print(json.dumps(cases.run_pending(args.force, only, cfg), indent=2))
+        return 0
+    if args.cmd == "deal-model":
+        from .deals.break_model import main as model_main
+        from .util import ROOT
+        model_main(ROOT / "research" / "studies")
         return 0
     if args.cmd == "deal-history":
         from pathlib import Path

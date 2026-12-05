@@ -458,3 +458,20 @@ def test_deal_history_outcomes_and_proxy_prices():
     sec2 = types.SimpleNamespace(all_filings=lambda cik, since=None: rows2,
                                  filing_text=lambda url, n: "On June 1, 2024 the Company terminated the Merger Agreement.")
     assert H.outcome(sec2, "1", "2024-03-05", dt.date(2026, 12, 1))["label"] == "broken"
+
+
+def test_break_model_finds_a_real_signal():
+    import numpy as np
+    from bargain_hunter.deals import break_model as B
+    rng = np.random.default_rng(0)
+    rows = []
+    for i in range(900):
+        yr, china = 2012 + i % 14, rng.random() < 0.15
+        spread = abs(rng.normal(0.03, 0.03)) + (0.04 if china else 0)
+        y = rng.random() < 0.97 - 0.25 * china - 1.2 * max(spread - 0.05, 0)
+        rows.append({"cik": str(i), "name": "x", "file_date": f"{yr}-03-01", "terms": {"cash": 20.0},
+                     "features": {"reg_china": china, "stated_value_usd": 1e9},
+                     "prices": {"latest": 20 / (1 + spread), "latest_date": f"{yr}-04-01", "unaffected": 15.0},
+                     "outcome": {"label": "closed" if y else "broken", "date": f"{yr}-09-01"}})
+    res = B.run(tbill={y: 0.03 for y in range(2012, 2027)}, df=B.frame(rows))
+    assert res["log_loss_improvement"] > 0.05 and res["criteria"]["1_log_loss_5pct"]
