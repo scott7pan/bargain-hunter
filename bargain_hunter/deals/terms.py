@@ -596,7 +596,9 @@ def deal_features(texts: list[str], name: str = "", main_count: int = 2) -> dict
 # --- proxy / offer-document prices ----------------------------------------------------------------
 UNAFFECTED_KEY = re.compile(r"last (?:full )?trading day (?:immediately )?(?:prior to|before|preceding)[^.]{0,160}?"
                             r"(?:announc|execution|signing|public disclosure|press release)", re.I)
-LATEST_KEY = re.compile(r"(?:latest|last|most recent) practicable (?:trading )?(?:date|day)", re.I)
+LATEST_KEY = re.compile(r"(?:latest|last|most recent) practicable (?:trading )?(?:date|day)|"
+                        r"last (?:full )?trading day (?:prior to|before) (?:the )?(?:date of (?:this|the)|commencement|filing|mailing|"
+                        r"printing)", re.I)
 
 
 def _date_and_price(t: str, m: re.Match, lo: float | None = None, hi: float | None = None) -> tuple[str, float] | None:
@@ -624,14 +626,14 @@ def proxy_prices(text: str, deal_value: float | None = None) -> dict:
     ignored (they are usually the offer price or a per-share figure from elsewhere)."""
     t = _flat(text)
     out: dict = {}
-    lo, hi = (deal_value * 0.25, deal_value * 1.6) if deal_value else (None, None)
+    lo, hi = (deal_value * 0.25, deal_value * 1.05) if deal_value else (None, None)
     for m in UNAFFECTED_KEY.finditer(t):
         r = _date_and_price(t, m, lo, hi)
         if r and (not deal_value or r[1] != deal_value):
             out["unaffected_date"], out["unaffected"] = r
             break
     for m in LATEST_KEY.finditer(t):
-        r = _date_and_price(t, m, deal_value * 0.4 if deal_value else None, deal_value * 1.3 if deal_value else None)
+        r = _date_and_price(t, m, deal_value * 0.6 if deal_value else None, deal_value * 1.15 if deal_value else None)
         if r:
             out["latest_date"], out["latest"] = r
             break

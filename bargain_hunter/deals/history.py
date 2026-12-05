@@ -107,8 +107,10 @@ def proxy_prices(sec: SEC, cik: str, file_date: str, deal_value: float | None = 
         if ok_u and "unaffected" not in best:
             best.update({"unaffected": p["unaffected"], "unaffected_date": p["unaffected_date"]})
         if p.get("latest_date") and p["latest_date"] > file_date and "latest" not in best:
-            best.update({"latest": p["latest"], "latest_date": p["latest_date"], "proxy_form": h.form, "proxy_url": h.url})
-        if "unaffected" in best and "latest" in best:
+            best.update({"latest": p["latest"], "latest_date": p["latest_date"]})
+        if "proxy_date" not in best and h.form.startswith(("DEFM14", "SC TO-T", "SC 14D9", "PREM14")):
+            best.update({"proxy_date": h.file_date, "proxy_form": h.form, "proxy_url": h.url})
+        if "unaffected" in best and "latest" in best and "proxy_date" in best:
             break
     return best
 
