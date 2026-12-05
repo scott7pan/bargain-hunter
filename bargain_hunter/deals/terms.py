@@ -514,3 +514,103 @@ def parse_litigation(texts: list[str], name: str = "", main_count: int = 2) -> L
     lit.funder = bool(FUNDER_RE.search(ours))
     lit.appeal = bool(re.search(r"appeal|post-trial motion|JMOL|new trial", seg, re.I))
     return lit
+
+
+# --- break-risk features (announcement 8-K and press release) -----------------------------------
+REGULATORS = {
+    "hsr": r"Hart-Scott-Rodino|HSR Act",
+    "cfius": r"\bCFIUS\b|Committee on Foreign Investment",
+    "eu": r"European Commission|EU Merger Regulation",
+    "china": r"\bSAMR\b|State Administration for Market Regulation|People's Republic of China",
+    "uk": r"Competition and Markets Authority|National Security and Investment",
+    "bank": r"Federal Reserve|Board of Governors|Comptroller of the Currency|\bFDIC\b|\bOCC\b|bank regulatory",
+    "insurance": r"Department of Insurance|insurance regulator|Form A\b|insurance regulatory",
+    "fcc": r"\bFCC\b|Federal Communications Commission",
+    "energy": r"\bFERC\b|Nuclear Regulatory|Public Utilit(?:y|ies) Commission|Public Service Commission",
+    "gaming": r"gaming (?:approvals|authorities|regulators|licen)",
+    "foreign_other": r"foreign (?:antitrust|competition|investment)|competition laws? of|antitrust laws of",
+    "state_money": r"money transmitter|Department of Financial Protection|banking department",
+}
+
+
+def _usd(seg: str) -> float | None:
+    m = re.search(rf"\$\s?({NUM})\s*(million|billion)?", seg)
+    if not m:
+        return None
+    return _num(m.group(1)) * {"million": 1e6, "billion": 1e9}.get(m.group(2) or "", 1.0)
+
+
+def deal_features(texts: list[str], name: str = "", main_count: int = 2) -> dict:
+    """Facts that might bear on whether a merger closes, read from the announcement 8-K and
+    press release. Missing means not found, not absent."""
+    t = _flat(" \n ".join(texts[:main_count]))
+    f: dict = {}
+    for k, p in REGULATORS.items():
+        f[f"reg_{k}"] = bool(re.search(p, t))
+    f["n_regulators"] = sum(f[k] for k in f if k.startswith("reg_") and k != "reg_hsr")
+    # termination fees: who pays decides which fee it is
+    for m in re.finditer(r"termination fee[^.]{0,40}?(?:of|equal to|in the amount of)\s+(?:approximately\s+)?\$[^;]{0,30}", t, re.I):
+        amt = _usd(m.group(0))
+        ctx = t[max(0, m.start() - 250): m.start() + 60]
+        reverse = bool(re.search(r"reverse termination|(?:Parent|Buyer|Purchaser|Acquir\w+)\s+(?:will|would|shall|may|must)"
+                                 r"(?: be required to)?\s+pay|payable by (?:Parent|Buyer|Purchaser)|"
+                                 r"pay (?:to )?the Company", ctx))
+        key = "reverse_fee_usd" if reverse else "target_fee_usd"
+        if amt and key not in f:
+            f[key] = amt
+    m = re.search(rf"(?:Outside Date|End Date|Termination Date)[^.]{{0,120}}?({DATE_RE})", t) or \
+        re.search(rf"(?:not (?:been )?(?:consummated|completed) (?:on or )?(?:before|by))\s+({DATE_RE})", t)
+    if m and _date(m.group(1)):
+        f["outside_date"] = _date(m.group(1)).isoformat()
+    f["no_financing_condition"] = bool(re.search(r"not (?:subject to|conditioned (?:on|upon)) (?:any |a )?financing|"
+                                                 r"no financing condition|without a financing condition", t, re.I))
+    f["debt_commitment"] = bool(re.search(r"debt commitment letter|Debt Financing", t))
+    f["equity_commitment"] = bool(re.search(r"equity commitment letter|Equity Financing|limited guarantee|Limited Guarantee", t))
+    f["go_shop"] = bool(re.search(r"go-shop|\"Go-Shop|solicitation period|Window Shop", t, re.I))
+    f["majority_of_minority"] = bool(re.search(r"majority of the (?:outstanding )?(?:shares|votes)[^.]{0,80}?not (?:owned|held)|"
+                                               r"majority[- ]of[- ](?:the[- ])?minority|unaffiliated (?:stock|share)holders", t, re.I))
+    m = re.search(r"(?:voting|support|tender and support) agreements?[^.]{0,250}?(?:approximately\s+)?(\d{1,2}(?:\.\d+)?)\s?%", t, re.I) or \
+        re.search(r"(?:approximately\s+)?(\d{1,2}(?:\.\d+)?)\s?%[^.]{0,200}?(?:voting|support) agreements?", t, re.I)
+    if m:
+        f["support_pct"] = float(m.group(1))
+    f["tender_offer"] = bool(re.search(r"\btender offer\b|\bthe Offer\b", t))
+    f["private_equity"] = f["equity_commitment"] or bool(re.search(
+        r"funds? (?:managed|advised) by|affiliates? of (?:funds|investment funds)|(?:Capital|Equity) Partners|"
+        r"private equity|take-private|take private", t, re.I))
+    f["management_rollover"] = bool(re.search(r"[Rr]ollover|management (?:buyout|group)|Buyer Group|founder", t))
+    f["unsolicited_history"] = bool(re.search(r"(?:received|following|after|in response to) (?:an? |the )?unsolicited|hostile|"
+                                              r"bidding war|competing (?:bid|offer) (?:from|by)", t, re.I))
+    f["foreign_buyer"] = bool(re.search(r"\b(?:plc|N\.V\.|S\.A\.|AG|GmbH|S\.p\.A\.|Ltd\.|Limited|K\.K\.|SE|ASA|AB)\b"
+                                        r"[^.]{0,60}?\(\s*\"(?:Parent|Buyer|Purchaser|Acquiror)", t))
+    f["ticking_fee"] = bool(re.search(r"ticking fee", t, re.I))
+    f["appraisal"] = bool(re.search(r"appraisal rights", t, re.I))
+    m = re.search(r"(?:premium of|represents a premium of)\s+(?:approximately\s+)?(\d{1,3}(?:\.\d+)?)\s?%", t)
+    if m:
+        f["stated_premium"] = float(m.group(1)) / 100
+    m = re.search(r"(?:equity value|transaction value|enterprise value|valued at|total value)[^.$]{0,60}?\$\s?(" + NUM + r")\s*(million|billion)", t, re.I)
+    if m:
+        f["stated_value_usd"] = _num(m.group(1)) * (1e9 if m.group(2).lower() == "billion" else 1e6)
+    return f
+
+
+# --- proxy / offer-document prices ----------------------------------------------------------------
+UNAFFECTED_RE = re.compile(
+    rf"(?:On|on)\s+({DATE_RE}),?\s+the\s+last\s+(?:full\s+)?trading\s+day\s+(?:prior\s+to|before|preceding)"
+    rf"[^$]{{0,400}}?\$\s?({NUM})", re.I)
+LATEST_RE = re.compile(
+    rf"(?:On|on)\s+({DATE_RE}),?\s+(?:the\s+)?(?:latest|last|most recent)\s+practicable\s+(?:trading\s+)?(?:date|day)"
+    rf"[^$]{{0,400}}?\$\s?({NUM})", re.I)
+
+
+def proxy_prices(text: str) -> dict:
+    """Last close before the announcement and the close on the latest practicable date, as the
+    merger proxy (or offer document) states them."""
+    t = _flat(text)
+    out: dict = {}
+    m = UNAFFECTED_RE.search(t)
+    if m and _date(m.group(1)) and not PAR_RE.search(t[m.end(2) - 30: m.end(2) + 10]):
+        out["unaffected_date"], out["unaffected"] = _date(m.group(1)).isoformat(), _num(m.group(2))
+    m = LATEST_RE.search(t)
+    if m and _date(m.group(1)):
+        out["latest_date"], out["latest"] = _date(m.group(1)).isoformat(), _num(m.group(2))
+    return out

@@ -437,3 +437,24 @@ def test_enforcement_suit_takes_price_from_original_deal():
     out = {c.tickers[0]: c for c in events.run(ctx)}
     c = out["IMXI"]
     assert c.subtype == "litigation" and c.metrics["deal_price"] == 16.0 and "upside if enforced" in c.headline
+
+
+def test_deal_history_outcomes_and_proxy_prices():
+    import types
+    from bargain_hunter.deals import history as H
+    from bargain_hunter.deals.terms import proxy_prices
+    txt = ("On March 4, 2024, the last full trading day prior to the public announcement of the merger, the closing price "
+           "of our common stock on Nasdaq was $11.20 per share. On April 30, 2024, the latest practicable trading date "
+           "before the filing of this proxy statement, the closing price was $14.75 per share.")
+    assert proxy_prices(txt) == {"unaffected_date": "2024-03-04", "unaffected": 11.2,
+                                 "latest_date": "2024-04-30", "latest": 14.75}
+    rows = pd.DataFrame({"form": ["8-K", "10-Q", "8-K", "25-NSE"], "filingDate": ["2024-03-05", "2024-05-01", "2024-07-01", "2024-07-02"],
+                         "items": ["1.01", "", "2.01,3.01,5.01", ""], "url": ["a", "b", "c", "d"]})
+    sec = types.SimpleNamespace(all_filings=lambda cik, since=None: rows, filing_text=lambda url, n: "")
+    o = H.outcome(sec, "1", "2024-03-05", dt.date(2026, 12, 1))
+    assert o["label"] == "closed" and o["date"] == "2024-07-01" and o["days"] == 118
+    rows2 = pd.DataFrame({"form": ["8-K", "10-K", "10-Q"], "filingDate": ["2024-06-01", "2025-02-01", "2025-11-01"],
+                          "items": ["1.02,8.01", "", ""], "url": ["t", "k", "q"]})
+    sec2 = types.SimpleNamespace(all_filings=lambda cik, since=None: rows2,
+                                 filing_text=lambda url, n: "On June 1, 2024 the Company terminated the Merger Agreement.")
+    assert H.outcome(sec2, "1", "2024-03-05", dt.date(2026, 12, 1))["label"] == "broken"

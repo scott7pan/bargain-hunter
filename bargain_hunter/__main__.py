@@ -71,6 +71,10 @@ def main(argv: list[str] | None = None) -> int:
     sd.add_argument("--start", required=True)
     sd.add_argument("--end", required=True)
     sd.add_argument("--out", default="deal_study.json")
+    hh = sub.add_parser("deal-history", help="merger announcements with features, outcomes and proxy prices")
+    hh.add_argument("--start", required=True)
+    hh.add_argument("--end", required=True)
+    hh.add_argument("--out", default="deal_history.jsonl.gz")
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -142,6 +146,11 @@ def main(argv: list[str] | None = None) -> int:
             print(cases.write_scoreboard())
         else:
             print(json.dumps(cases.run_pending(args.force, only, cfg), indent=2))
+        return 0
+    if args.cmd == "deal-history":
+        from pathlib import Path
+        from .deals.history import run as history_run
+        history_run(dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end), Path(args.out), cfg.sec_user_agent)
         return 0
     if args.cmd == "deal-study":
         from pathlib import Path
