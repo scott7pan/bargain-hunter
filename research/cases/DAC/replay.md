@@ -48,11 +48,11 @@ Only facts filed by each day are used. 'live' = what the nightly scan does today
 
 **Read these as an upper bound.** The cross-section uses XBRL frames (figures as later restated, and filers who reported after this day), and only names that still trade can be priced. Entry is the next session's open.
 
-On 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 138 with a current price also met the earnings-yield bar (102 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 109 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.
+On 2021-08-03 (CY2021Q2 results), 1531 filers had quarterly profit that turned positive or doubled; 139 with a current price also met the earnings-yield bar (102 inside the size/liquidity universe). Not assessable: 466 filers have no current ticker (the survivorship gap; outcomes of up to 30 below), 108 trade off the main exchanges (excluded, as in the live scan) and 7 listed names had no Yahoo prices.
 
 | Group | n | 6m median | 6m hit rate | 6m beat SPY | 12m median | 12m hit rate | 12m beat SPY |
 |---|---|---|---|---|---|---|---|
-| All flagged | 138 | 6% | 62% | 53% | 1% | 51% | 56% |
+| All flagged | 139 | 6% | 61% | 53% | 1% | 51% | 55% |
 | In universe | 102 | 7% | 65% | 54% | 2% | 55% | 58% |
 | SPY | | 4% | | | -4% | | |
 
