@@ -1,0 +1,28 @@
+{
+ "id": "forced_selling:taxloss-UPWK-2026",
+ "slug": "forced_selling-taxloss-UPWK-2026",
+ "date": "2026-12-04",
+ "tickers": [
+  "UPWK"
+ ],
+ "name": "UPWORK, INC",
+ "module": "forced_selling",
+ "subtype": "tax_loss",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 3,
+ "one_liner": "Optically ~3x EV/FCF after -61% YTD, but the marketplace is shrinking under AI pressure and the CEO and a director sold heavily in Nov at ~$8; wait for the FY27 guide",
+ "spot": 7.65,
+ "memo": "research/memos/2026-12-04/forced_selling-taxloss-UPWK-2026.md",
+ "data_checked": "quick triage: IBKR live last 7.65 (prior close 7.69, HV30 55%, IV 50%); insider-trades connector 12m (sales only); FY25 financials from the pack (delayed, XBRL); 2026 FCF and current debt/cash not verified; no valuation run",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/0001627475/000162747526000053/upwork3q26-pressrelease_3q.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001627475/000162747526000055/upwk-20260930.htm",
+  "https://www.sec.gov/Archives/edgar/data/1753662/000175366226000019/0001753662-26-000019-index.htm",
+  "https://www.sec.gov/Archives/edgar/data/1079457/000107945726000004/0001079457-26-000004-index.htm",
+  "https://thenextweb.com/news/upwork-q2-2026-ai-disruption-guidance-cut"
+ ],
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "watch_trigger": "Q4-26 results (Feb 2027) show active clients/GSV decline stabilising and FY27 FCF guide near FY25's ~$240M, or open-market insider buying; re-check after tax-loss season ends (early Jan 2027)"
+}
