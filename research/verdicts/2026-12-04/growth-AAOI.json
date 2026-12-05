@@ -1,0 +1,25 @@
+{
+ "id": "growth:AAOI",
+ "slug": "growth-AAOI",
+ "date": "2026-12-04",
+ "tickers": ["AAOI"],
+ "name": "APPLIED OPTOELECTRONICS, INC.",
+ "module": "growth",
+ "subtype": "forward_cheap+acceleration",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 2,
+ "one_liner": "Revenue +127% y/y but FY2 EPS cut 27% in 90d, ~$1.15B of ATMs in 2026, FCF -$354M and only insider selling; 12x FY2 on falling estimates is not a bargain yet",
+ "spot": 38.19,
+ "memo": "research/memos/2026-12-04/growth-AAOI.md",
+ "data_checked": "quick triage: pack data (delayed) + IBKR live quote + insider-trades connector + web search headlines; no valuation run",
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "watch_trigger": null,
+ "sources": [
+  "https://247wallst.com/investing/2026/08/24/applied-optoelectronics-sinks-12-on-600m-equity-offering-lumentum-and-coherent-drop-5/",
+  "https://stocktwits.com/news-articles/markets/equity/aaoi-stock-tumbles-after-hours-on-fresh-550-m-at-the-market-equity-offering/cNbO96OR9hg",
+  "https://www.sec.gov/Archives/edgar/data/1158114/000110465926129051/tm2629531-1_424b5.htm",
+  "https://www.sec.gov/Archives/edgar/data/1587420/000168316826004880/0001683168-26-004880-index.htm"
+ ]
+}
