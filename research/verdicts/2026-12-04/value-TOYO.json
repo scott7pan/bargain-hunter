@@ -1,0 +1,25 @@
+{
+ "id": "value:TOYO",
+ "slug": "value-TOYO",
+ "date": "2026-12-04",
+ "tickers": ["TOYO"],
+ "name": "TOYO Co., Ltd",
+ "module": "value",
+ "subtype": "cheap_cash_generator",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 2,
+ "one_liner": "EV/EBIT 2.2 assumes zero debt (no XBRL for this 20-F filer) and peak FY flows; Q3-26 NI fell to $4.3M, US trade actions on Ethiopian cells, 2026 share offerings",
+ "spot": 3.40,
+ "memo": "research/memos/2026-12-04/value-TOYO.md",
+ "data_checked": "quick triage: pack data (delayed, no XBRL) + IBKR live quote + web search headlines; filings not fetched; FPI so no Form 4 data; no valuation run",
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "watch_trigger": null,
+ "sources": [
+  "https://www.stocktitan.net/news/TOYO/toyo-co-ltd-announces-unaudited-third-quarter-and-first-nine-months-gfmo0f11u5pn.html",
+  "https://www.investing.com/news/transcripts/earnings-call-transcript-toyo-misses-q3-2026-estimates-as-shares-fall-93CH-5030245",
+  "https://stablebread.substack.com/p/four-trade-actions-on-ethiopian-cells",
+  "https://www.sec.gov/Archives/edgar/data/1985273/000121390026120259/ea031145301ex99-1.htm"
+ ]
+}
