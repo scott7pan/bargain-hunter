@@ -1,0 +1,135 @@
+{
+ "id": "events:litigation-IMXI",
+ "slug": "events-litigation-IMXI",
+ "date": "2026-12-04",
+ "tickers": [
+  "IMXI"
+ ],
+ "name": "International Money Express, Inc.",
+ "module": "events",
+ "subtype": "litigation",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 3,
+ "one_liner": "Intermex sues WU to force $16 deal after WU terminated hours after final DFPI approval; $5.53 implies ~9% odds vs my 30%, but complaint, remedies and DFPI terms unread",
+ "spot": 5.53,
+ "fair_value": {
+  "method": "litigation decision tree (enforce / settle / lose)",
+  "horizon_months": 12,
+  "scenarios": [
+   {
+    "name": "deal enforced or settled into a close at/near $16 (incl. modest price cut)",
+    "prob": 0.3,
+    "value": 15.0,
+    "sigma": 0.08,
+    "rationale": "0.30: ~5 of ~11 well-known Delaware buyer-walk cases ended in a close (full or cut price); cut because WU withdrew the DFPI application and may claim burdensome conditions"
+   },
+   {
+    "name": "settlement with cash payment, no deal; standalone plus ~$2/sh",
+    "prob": 0.15,
+    "value": 7.0,
+    "sigma": 0.3,
+    "rationale": "0.15: exit-payment settlements (Hexion-style) are a minority outcome; damages terms of this agreement unverified"
+   },
+   {
+    "name": "Western Union wins (conditions unmet / burdensome DFPI terms); standalone de-rates",
+    "prob": 0.55,
+    "value": 4.5,
+    "sigma": 0.35,
+    "rationale": "0.55: buyer wins in the rest of the case set plus unverified DFPI-condition and Con Ed damages risk"
+   }
+  ],
+  "expected_value": 8.025,
+  "upside_pct": 0.451175,
+  "asymmetry": 5.404237,
+  "prob_below_spot": 0.55
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": 0.3907,
+  "annualized_return": 0.3907,
+  "prob_loss": 0.595,
+  "capital_at_risk": 5.7557,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 5.53,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "alternatives": [
+  {
+   "structure": "cash_secured_put",
+   "note": "sell 2026-12-18 8P, cash secured",
+   "tags": [],
+   "eval_years": 0.0356,
+   "entry_cost": -2.625,
+   "capital_at_risk": 5.3713,
+   "expected_pnl": 0.1448,
+   "expected_return": 0.027,
+   "annualized_return": 1.11,
+   "prob_profit": 0.5073,
+   "prob_loss": 0.4927,
+   "cvar5_return": -0.404,
+   "max_loss_return": -1.0,
+   "undefined_risk": false,
+   "quarter_kelly": 0.1159,
+   "legs": [
+    {
+     "kind": "put",
+     "qty": -1,
+     "price": 2.625,
+     "strike": 8.0,
+     "T": 0.035616,
+     "iv": 2.378559,
+     "expiry": "2026-12-18"
+    }
+   ],
+   "score": 0.1337
+  }
+ ],
+ "catalysts": [
+  "Chancery ruling on expedition",
+  "WU answer/counterclaims",
+  "trial (likely mid-2027 if expedited)",
+  "settlement talks",
+  "DFPI stance on re-application"
+ ],
+ "key_risks": [
+  "DFPI conditions may be a burdensome condition WU can refuse",
+  "lost-premium damages may be unavailable (Con Ed) without an express clause",
+  "standalone erosion: remittance volumes, US remittance tax",
+  "COO sold 19k shares on 13 Nov 2026"
+ ],
+ "kill_criteria": [
+  "Chancery denies expedition or finds valid termination",
+  "agreement text lets WU refuse the DFPI conditions",
+  "further insider selling"
+ ],
+ "sizing_note": "binary legal outcome; at most 1-2% of capital in stock; no useful long-dated options",
+ "data_checked": "IBKR live (frozen pre-open) last 5.53, HV/IV; insider-trades connector; 12 Nov 8-K excerpt in pack. Not read: complaint, 20 Nov 8-K, merger agreement remedies/fees, DFPI conditions (sandbox cannot fetch; headlines only). Chain from pack (delayed).",
+ "memo": "research/memos/2026-12-04/events-litigation-IMXI.md",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/1683695/000114036126043232/ef20085433_8k.htm",
+  "https://www.globenewswire.com/news-release/2026/11/24/3409258/0/en/intermex-commences-litigation-in-delaware-court-of-chancery-to-enforce-merger-agreement-with-western-union.html",
+  "https://www.sec.gov/Archives/edgar/data/1962525/000162828026074568/0001628280-26-074568-index.htm",
+  "https://legalspecialsituations.substack.com/p/update-on-intermex-the-lawsuit-is",
+  "https://valueneversleeps.substack.com/p/intermex-imxi-multiple-paths-to-value"
+ ],
+ "watch_trigger": "Actionable if Chancery sets an expedited trial before Q3 2027 AND the merger agreement (DEFM14A) confirms specific performance with no burdensome-condition carve-out covering DFPI's terms; re-check at <$5.00",
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "scenario_reasons": [
+  "0.30: ~5 of ~11 well-known Delaware buyer-walk cases ended in a close (full or cut price); cut because WU withdrew the DFPI application and may claim burdensome conditions",
+  "0.15: exit-payment settlements (Hexion-style) are a minority outcome; damages terms of this agreement unverified",
+  "0.55: buyer wins in the rest of the case set plus unverified DFPI-condition and Con Ed damages risk"
+ ]
+}

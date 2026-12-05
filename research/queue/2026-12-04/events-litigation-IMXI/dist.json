@@ -1,0 +1,5 @@
+{"spot": 5.53, "horizon_months": 12, "market_vol": 0.70, "div_yield": 0.0,
+ "scenarios": [
+   {"name": "deal enforced or settled into a close at/near $16 (incl. modest price cut)", "prob": 0.30, "value": 15.0, "sigma": 0.08},
+   {"name": "settlement with cash payment, no deal; standalone plus ~$2/sh", "prob": 0.15, "value": 7.0, "sigma": 0.30},
+   {"name": "Western Union wins (conditions unmet / burdensome DFPI terms); standalone de-rates", "prob": 0.55, "value": 4.5, "sigma": 0.35}]}
