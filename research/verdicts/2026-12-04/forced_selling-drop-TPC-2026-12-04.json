@@ -1,0 +1,24 @@
+{
+ "id": "forced_selling:drop-TPC-2026-12-04",
+ "slug": "forced_selling-drop-TPC-2026-12-04",
+ "date": "2026-12-04",
+ "tickers": [
+  "TPC"
+ ],
+ "name": "TUTOR PERINI CORP",
+ "module": "forced_selling",
+ "subtype": "sharp_drop",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 1,
+ "one_liner": "Screen artifact: TPC closed $98.22 on 4 Dec (IBKR), not $15.52; the -84% drop, 70% FCF yield and 0.3x EV/EBIT all come from one corrupt price bar",
+ "spot": 98.22,
+ "memo": "research/memos/2026-12-04/forced_selling-drop-TPC-2026-12-04.md",
+ "data_checked": "IBKR live: last 98.22, prior close 97.90, 1-month daily history 5 Nov-4 Dec (range 81.85-101.34, no gap); pack prices.csv last row inspected",
+ "sources": [
+  "IBKR get_price_history TPC conid 60037751 (1M daily)",
+  "research/queue/2026-12-04/forced_selling-drop-TPC-2026-12-04/prices.csv"
+ ],
+ "screen_artifact": true,
+ "artifact_reason": "Bad last bar in prices.csv: 2026-12-04 close 15.52 (fractional volume 289840.26) vs IBKR close 98.22; there was no 84% drop."
+}
