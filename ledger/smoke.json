@@ -1,9 +1,9 @@
 {
   "asof": "2026-12-04",
-  "utc": "2026-12-05T22:12:44.396773+00:00",
+  "utc": "2026-12-05T22:28:14.040107+00:00",
   "sec_tickers": {
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 0.4,
     "rows": 10341,
     "exchanges": {
       "Nasdaq": 4336,
@@ -30,7 +30,7 @@
   },
   "sec_frame_instant": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.4,
     "frame": "CY2026Q3I",
     "rows": 3608
   },
@@ -46,7 +46,7 @@
   },
   "sec_submissions": {
     "ok": true,
-    "seconds": 0.1,
+    "seconds": 0.0,
     "recent": 1001,
     "earnings_dates": [
       "2026-01-29",
@@ -77,12 +77,13 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026065823/mdt-amendedno4scheduleissu.htm",
       "all_ciks": [
         "1613103"
-      ]
+      ],
+      "items": null
     }
   },
   "cboe_chain": {
     "ok": true,
-    "seconds": 2.1,
+    "seconds": 1.9,
     "contracts": 3612,
     "spot": 345.0,
     "iv30": 0.235449,
@@ -93,17 +94,17 @@
   },
   "cboe_spx": {
     "ok": true,
-    "seconds": 1.8,
+    "seconds": 1.4,
     "contracts": 30086
   },
   "yf_chain": {
     "ok": true,
-    "seconds": 1.4,
+    "seconds": 0.9,
     "contracts": 235
   },
   "yf_history": {
     "ok": true,
-    "seconds": 1.8,
+    "seconds": 1.7,
     "rows": 10
   },
   "risk_free": {
@@ -113,12 +114,12 @@
   },
   "massive_grouped": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 0.3,
     "rows": 12658
   },
   "cftc_cot": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.2,
     "rows": 9,
     "cols": [
       "report_date_as_yyyy_mm_dd",
@@ -137,7 +138,7 @@
   },
   "futures_term": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.4,
     "contracts": [
       {
         "contract": "CLF27.NYM",
@@ -206,18 +207,18 @@
   },
   "cefconnect": {
     "ok": true,
-    "seconds": 0.5,
+    "seconds": 0.2,
     "rows": 0,
     "cols": []
   },
   "insider_overlay": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.1,
     "tickers": 233
   },
   "substack_profile": {
     "ok": true,
-    "seconds": 0.4,
+    "seconds": 1.3,
     "status": 403,
     "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
     "extra_feeds": {
@@ -252,7 +253,7 @@
   },
   "activist_13d_search": {
     "ok": true,
-    "seconds": 0.3,
+    "seconds": 0.4,
     "hits": 3,
     "sample": {
       "adsh": "0000921895-26-002741",
@@ -268,12 +269,13 @@
       "all_ciks": [
         "1604778",
         "1517137"
-      ]
+      ],
+      "items": null
     }
   },
   "fund_13f": {
     "ok": true,
-    "seconds": 0.8,
+    "seconds": 0.5,
     "cik": 1061768,
     "filings": [
       {
@@ -305,7 +307,7 @@
   },
   "openfigi": {
     "ok": true,
-    "seconds": 2.9,
+    "seconds": 2.8,
     "map": {
       "037833100": "AAPL"
     }
@@ -354,7 +356,7 @@
   },
   "sec_quarterly": {
     "ok": true,
-    "seconds": 13.3,
+    "seconds": 10.1,
     "rows": 72900,
     "periods": [
       "CY2024Q4",
@@ -369,7 +371,7 @@
   },
   "sec_rpo": {
     "ok": true,
-    "seconds": 1.2,
+    "seconds": 0.8,
     "rows": 763
   }
 }
