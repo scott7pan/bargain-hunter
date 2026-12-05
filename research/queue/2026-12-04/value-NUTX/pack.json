@@ -1,0 +1,327 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "NUTX",
+    "tickers": [
+      "NUTX"
+    ],
+    "name": "Nutex Health Inc.",
+    "headline": "turnaround inflection: op margin 27% -> 39%, 98% below 5y high",
+    "score": 0.857514,
+    "subtype": "turnaround_inflection",
+    "metrics": {
+      "close": 173.5,
+      "market_cap": 1189776944.0,
+      "ev": 982169944.0,
+      "net_cash": 207607000.0,
+      "fcf": 245599000.0,
+      "fcf_prev": 20849000.0,
+      "fcf_yield": 0.206424,
+      "ev_ebit": 3.158113,
+      "earnings_yield": 0.059498,
+      "rev_growth": 0.823646,
+      "op_margin": 0.390443,
+      "op_margin_prev": 0.272316,
+      "interest_cover": null,
+      "ncav_ratio": 0.119162,
+      "p_tbv": 2.964112,
+      "drawdown_5y": 0.977832,
+      "dollar_vol_20d": 19437343.262079,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1479681,
+    "id": "value:NUTX",
+    "slug": "value-NUTX"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [],
+  "price": {
+    "close": 173.5,
+    "as_of": "2026-12-04",
+    "ret_1m": -0.14448,
+    "ret_3m": -0.091442,
+    "ret_6m": 0.324156,
+    "ret_1y": 0.332598,
+    "ret_ytd": 0.184761,
+    "high_52w": 222.347488,
+    "low_52w": 85.984245,
+    "drawdown_5y": 0.977832,
+    "rv20_yz": 0.783767,
+    "vol_forecast_1m": 0.933467,
+    "beta_1y": 1.759802
+  },
+  "valuation_snapshot": {
+    "market_cap": 1189776944.0,
+    "ev": 982169944.0,
+    "net_cash": 207607000.0,
+    "fcf": 245599000.0,
+    "fcf_prev": 20849000.0,
+    "fcf_yield": 0.206424,
+    "ev_ebit": 3.158113,
+    "earnings_yield": 0.059498,
+    "rev_growth": 0.823646,
+    "op_margin": 0.390443,
+    "op_margin_prev": 0.272316,
+    "interest_cover": null,
+    "ncav_ratio": 0.119162,
+    "p_tbv": 2.964112,
+    "debt": 42304000.0,
+    "shares": 6857504.0
+  },
+  "company": {
+    "cik": 1479681,
+    "sic": "7389",
+    "industry": "Services-Business Services, NEC",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 274029061.0,
+      "op_income": 153173887,
+      "net_income": 105969885,
+      "cfo": 86671757,
+      "capex": 61188768.0,
+      "interest": 6432941.0,
+      "cash": 26931,
+      "debt_total": 0.0,
+      "equity": -1133795.0,
+      "shares": 5282545,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 331531311.0,
+      "op_income": 170264898,
+      "net_income": 132593328,
+      "cfo": 173432486,
+      "capex": 36926591.0,
+      "interest": 6196026.0,
+      "cash": 36118284,
+      "debt_total": null,
+      "equity": 114651306.0,
+      "shares": 3951944,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 219294306.0,
+      "op_income": -406599154,
+      "net_income": -424780446,
+      "cfo": 50607108,
+      "capex": 14632414.0,
+      "interest": 12490260.0,
+      "cash": 34255000,
+      "debt_total": null,
+      "equity": 95862701.0,
+      "shares": 4334825,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 247646000.0,
+      "op_income": -31774000,
+      "net_income": -45787000,
+      "cfo": 1257000,
+      "capex": 9497000.0,
+      "interest": 16317869.0,
+      "cash": 22002000,
+      "debt_total": null,
+      "equity": 61453190.0,
+      "shares": 4511199,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 479949000.0,
+      "op_income": 130698000,
+      "net_income": 52097000,
+      "cfo": 23153000,
+      "capex": 2304000.0,
+      "interest": null,
+      "cash": 40640000,
+      "debt_total": null,
+      "equity": 132439000.0,
+      "shares": 5511452,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 875257000.0,
+      "op_income": 275625000,
+      "net_income": 70789000,
+      "cfo": 248125000,
+      "capex": 2526000.0,
+      "interest": null,
+      "cash": 185574000,
+      "debt_total": null,
+      "equity": 329447000.0,
+      "shares": 7086670,
+      "buybacks": 5000000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026074363/nutx-20261116.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026071003/nutx-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026070993/nutx-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026061432/nutx-20260910.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm",
+      "items": "1.05"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026058606/nutx-20260824.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026056696/nutx-20260811.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026054274/nutx-20260806.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026054268/nutx-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026049061/nutx-20260715.htm",
+      "items": "1.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026028852/nutx-20260430.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026028849/nutx-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026026828/nutx-20260423.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026017681/nutx-20260313.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026015174/nutx-20260305.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1195136,
+      "previousShortPositionQuantity": 1164595,
+      "averageDailyVolumeQuantity": 152030,
+      "daysToCoverQuantity": 7.86,
+      "changePercent": 2.62
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1164595,
+      "previousShortPositionQuantity": 1237099,
+      "averageDailyVolumeQuantity": 115422,
+      "daysToCoverQuantity": 10.09,
+      "changePercent": -5.86
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1237099,
+      "previousShortPositionQuantity": 1250508,
+      "averageDailyVolumeQuantity": 163561,
+      "daysToCoverQuantity": 7.56,
+      "changePercent": -1.07
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1250508,
+      "previousShortPositionQuantity": 1234054,
+      "averageDailyVolumeQuantity": 152597,
+      "daysToCoverQuantity": 8.19,
+      "changePercent": 1.33
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 1234054,
+      "previousShortPositionQuantity": 1162501,
+      "averageDailyVolumeQuantity": 164069,
+      "daysToCoverQuantity": 7.52,
+      "changePercent": 6.16
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 1162501,
+      "previousShortPositionQuantity": 1130121,
+      "averageDailyVolumeQuantity": 134426,
+      "daysToCoverQuantity": 8.65,
+      "changePercent": 2.87
+    }
+  ]
+}

@@ -46,5 +46,53 @@
   "vol:UNIT": {
     "date": "2026-12-03",
     "score": 0.897904
+  },
+  "events:third_party_tender-ULBI": {
+    "date": "2026-12-04",
+    "score": 1.0
+  },
+  "events:merger_agreement-CZR": {
+    "date": "2026-12-04",
+    "score": 0.823571
+  },
+  "events:merger_agreement-SYNA": {
+    "date": "2026-12-04",
+    "score": 0.812318
+  },
+  "events:litigation-IMXI": {
+    "date": "2026-12-04",
+    "score": 0.95
+  },
+  "forced_selling:taxloss-UPWK-2026": {
+    "date": "2026-12-04",
+    "score": 0.889516
+  },
+  "value:MNTN": {
+    "date": "2026-12-04",
+    "score": 0.822313
+  },
+  "forced_selling:drop-TPC-2026-12-04": {
+    "date": "2026-12-04",
+    "score": 1.0
+  },
+  "forced_selling:taxloss-ODD-2026": {
+    "date": "2026-12-04",
+    "score": 0.814952
+  },
+  "forced_selling:taxloss-BILI-2026": {
+    "date": "2026-12-04",
+    "score": 0.848388
+  },
+  "value:NUTX": {
+    "date": "2026-12-04",
+    "score": 0.857514
+  },
+  "value:TOYO": {
+    "date": "2026-12-04",
+    "score": 0.785669
+  },
+  "growth:AAOI": {
+    "date": "2026-12-04",
+    "score": 1.0
   }
 }

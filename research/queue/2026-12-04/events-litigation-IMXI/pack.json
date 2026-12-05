@@ -1,0 +1,361 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "litigation-IMXI",
+    "tickers": [
+      "IMXI"
+    ],
+    "name": "International Money Express, Inc.",
+    "headline": "litigation: 8-K 2026-11-12; deal enforcement suit; deal price $16 vs $5.48 (192% upside if enforced); stock -20% since the day before the filing",
+    "score": 0.95,
+    "subtype": "litigation",
+    "metrics": {
+      "close": 5.48,
+      "market_cap": 165579301.48,
+      "amount_to_mcap": 1.919708,
+      "move_since_ruling": -0.204644,
+      "filing": "https://www.sec.gov/Archives/edgar/data/1683695/000114036126043232/ef20085433_8k.htm",
+      "fresh": true,
+      "direction": "pending",
+      "event": "deal enforcement suit",
+      "snippet": "ons (the \" Approval \"). Notwithstanding receipt of the Approval and shortly following its receipt, Western Union delivered a notice (the \" Termination Notice \") to the Company purportedly terminating the Merger Agreement on the basis of the Outside Date Termination Right. Later that night, in response to the Termination Notice, through its outside counsel, the Company responded to Western Union's purported termination of the Merger Agreement, reiterating the Company's commitment to the Merger and highlighting that the Company has satisfied all of its obligations under the Merger Agreement and remains ready to complete the Merger. The Company's response also stated that all conditions to the Merger have been satisfied or their failure to be satisfied was caused by Western Union's breach of its reasonable best efforts obligations to ob",
+      "deal_price": 16.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1683695/000114036126043232/ef20085433_8k.htm"
+    ],
+    "questions": [
+      "Who won what: the ruling, the amount (compensatory, enhanced, interest), and what is still open (post-trial motions, appeal, remand, collection).",
+      "Decision tree: probability each stage holds, time to cash, the counterparty's ability to pay, the share going to a funder or contingency lawyers, tax; compare the expected value per share with the price move since the ruling."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put"
+    ],
+    "cik": 1683695,
+    "id": "events:litigation-IMXI",
+    "slug": "events-litigation-IMXI"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [
+    {
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "headline": "-64% YTD with positive FCF (yield 10%) - tax-loss candidate",
+      "score": 0.705213
+    }
+  ],
+  "price": {
+    "close": 5.48,
+    "as_of": "2026-12-04",
+    "ret_1m": -0.340554,
+    "ret_3m": -0.622329,
+    "ret_6m": -0.633445,
+    "ret_1y": -0.643229,
+    "ret_ytd": -0.642764,
+    "high_52w": 15.94,
+    "low_52w": 5.09,
+    "drawdown_5y": 0.805949,
+    "rv20_yz": 1.097021,
+    "vol_forecast_1m": 0.490216,
+    "beta_1y": 0.305407
+  },
+  "valuation_snapshot": {
+    "market_cap": 165579301.48,
+    "ev": 125802301.48,
+    "net_cash": 39777000.0,
+    "fcf": 15813000.0,
+    "fcf_prev": 23088000.0,
+    "fcf_yield": 0.095501,
+    "ev_ebit": 3.800559,
+    "earnings_yield": 0.197313,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": 0.081429,
+    "p_tbv": 1.702755,
+    "debt": 171414000.0,
+    "shares": 30215201.0
+  },
+  "company": {
+    "cik": 1683695,
+    "sic": "7389",
+    "industry": "Services-Business Services, NEC",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": 52867000.0,
+      "net_income": 33784000.0,
+      "cfo": -880000.0,
+      "capex": 4062000.0,
+      "interest": 6566000.0,
+      "buybacks": 0.0,
+      "cash": 74907000.0,
+      "equity": 94261000.0,
+      "shares": 38217125.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": 67852000.0,
+      "net_income": 46843000.0,
+      "cfo": 78098000.0,
+      "capex": 10588000.0,
+      "interest": 4537000.0,
+      "buybacks": 5566000.0,
+      "cash": 132474000.0,
+      "equity": 143040000.0,
+      "shares": 38478700.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": 82908000.0,
+      "net_income": 57331000.0,
+      "cfo": 15174000.0,
+      "capex": 12173000.0,
+      "interest": 5629000.0,
+      "buybacks": 53734000.0,
+      "cash": 149493000.0,
+      "equity": 149906000.0,
+      "shares": 36630970.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": 95490000.0,
+      "net_income": 59515000.0,
+      "cfo": 143525000.0,
+      "capex": 12803000.0,
+      "interest": 10426000.0,
+      "buybacks": 66264000.0,
+      "cash": 239203000.0,
+      "equity": 149037000.0,
+      "shares": 33823237.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": 95016000.0,
+      "net_income": 58821000.0,
+      "cfo": 53085000.0,
+      "capex": 29997000.0,
+      "interest": null,
+      "buybacks": 75132000.0,
+      "cash": 130503000.0,
+      "equity": 134924000.0,
+      "shares": 30548702.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": 55650000.0,
+      "net_income": 32671000.0,
+      "cfo": 36887000.0,
+      "capex": 21074000.0,
+      "interest": null,
+      "buybacks": 16334000.0,
+      "cash": 168682000.0,
+      "equity": 161054000.0,
+      "shares": 29719115.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036126045083/ef20086145_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036126043232/ef20085433_8k.htm",
+      "items": "1.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000162828026072217/imxi-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036126041709/ef20084808_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036126038416/ef20083225_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000162828026055191/imxi-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000162828026033174/imxi-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000162828026015647/imxi-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036125044991/ef20060920_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000162828025051013/imxi-20250930.htm",
+      "items": ""
+    },
+    {
+      "form": "DEFM14A",
+      "filingDate": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036125040538/ny20053648x2_defm14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-10-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036125037505/ef20056756_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2025-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000110465925086308/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036125030254/ef20053740_8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1683695/000168369525000100/imxi-20250630.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 2261253,
+      "previousShortPositionQuantity": 1531689,
+      "averageDailyVolumeQuantity": 1718936,
+      "daysToCoverQuantity": 1.32,
+      "changePercent": 47.63
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1531689,
+      "previousShortPositionQuantity": 1642764,
+      "averageDailyVolumeQuantity": 545632,
+      "daysToCoverQuantity": 2.81,
+      "changePercent": -6.76
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1642764,
+      "previousShortPositionQuantity": 2271051,
+      "averageDailyVolumeQuantity": 591440,
+      "daysToCoverQuantity": 2.78,
+      "changePercent": -27.67
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2271051,
+      "previousShortPositionQuantity": 2032097,
+      "averageDailyVolumeQuantity": 819230,
+      "daysToCoverQuantity": 2.77,
+      "changePercent": 11.76
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 2032097,
+      "previousShortPositionQuantity": 2024206,
+      "averageDailyVolumeQuantity": 308398,
+      "daysToCoverQuantity": 6.59,
+      "changePercent": 0.39
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 2024206,
+      "previousShortPositionQuantity": 1768444,
+      "averageDailyVolumeQuantity": 582224,
+      "daysToCoverQuantity": 3.48,
+      "changePercent": 14.46
+    }
+  ],
+  "options": {
+    "symbol": "IMXI",
+    "spot": 5.53,
+    "source": "cboe",
+    "n_contracts": 204,
+    "total_volume": 174.0,
+    "total_oi": 27425.0,
+    "iv30": 2.654145,
+    "iv90": 1.585555,
+    "skew25_30d": -0.662933,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 14,
+        "atm_iv": 1.0303
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 42,
+        "atm_iv": 2.9224
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 105,
+        "atm_iv": 1.3269
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 195,
+        "atm_iv": 1.42
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 287,
+        "atm_iv": 0.943
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 378,
+        "atm_iv": 1.4856
+      }
+    ],
+    "median_spread_pct_atm": 2.0
+  }
+}

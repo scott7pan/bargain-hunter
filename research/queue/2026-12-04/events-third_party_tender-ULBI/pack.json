@@ -1,0 +1,359 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "third_party_tender-ULBI",
+    "tickers": [
+      "ULBI"
+    ],
+    "name": "ULTRALIFE CORP",
+    "headline": "third party tender: SC TO-T/A 2026-12-04; $16 cash; vs $15.70; spread 1.9%; 64%/yr over 14d; downside to pre-deal price -1%; market-implied completion 23%",
+    "score": 1.0,
+    "subtype": "third_party_tender",
+    "metrics": {
+      "close": 15.7,
+      "deal_value": 16.0,
+      "spread": 0.019108,
+      "days": 14,
+      "days_assumed": false,
+      "ann_return": 0.638007,
+      "excess_vs_tbill": 0.595827,
+      "unaffected": 15.61,
+      "downside": -0.005733,
+      "implied_p_complete": 0.23077,
+      "terms": {
+        "kind": "tender",
+        "status": "announced",
+        "role": "bidder",
+        "cash": 16.0,
+        "expires": "2026-12-03"
+      },
+      "first_seen": "2026-12-04",
+      "filings": [
+        {
+          "form": "SC TO-T",
+          "file_date": "2026-10-28",
+          "adsh": "0001193125-26-435071",
+          "url": "https://www.sec.gov/Archives/edgar/data/875657/000119312526435071/d153599dsctot.htm"
+        },
+        {
+          "form": "SC TO-T/A",
+          "file_date": "2026-11-13",
+          "adsh": "0001193125-26-459401",
+          "url": "https://www.sec.gov/Archives/edgar/data/875657/000119312526459401/d169477dsctota.htm"
+        },
+        {
+          "form": "SC TO-T/A",
+          "file_date": "2026-12-04",
+          "adsh": "0001193125-26-487689",
+          "url": "https://www.sec.gov/Archives/edgar/data/875657/000119312526487689/d174304dsctota.htm"
+        }
+      ],
+      "book_key": "tender-ULBI",
+      "offer_price": 16.0
+    },
+    "hard_fv": true,
+    "quick_fv": 16.0,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/875657/000119312526435071/d153599dsctot.htm",
+      "https://www.sec.gov/Archives/edgar/data/875657/000119312526459401/d169477dsctota.htm",
+      "https://www.sec.gov/Archives/edgar/data/875657/000119312526487689/d174304dsctota.htm"
+    ],
+    "questions": [
+      "Offer price, financing, conditions, minimum tender, regulatory approvals, expiry.",
+      "Spread vs probability of completion and time to close; annualised return."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 875657,
+    "id": "events:third_party_tender-ULBI",
+    "slug": "events-third_party_tender-ULBI"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [],
+  "price": {
+    "close": 15.7,
+    "as_of": "2026-12-04",
+    "ret_1m": 0.005122,
+    "ret_3m": 1.561175,
+    "ret_6m": 1.346786,
+    "ret_1y": 1.778761,
+    "ret_ytd": 1.778761,
+    "high_52w": 15.79,
+    "low_52w": 5.16,
+    "drawdown_5y": 0.008212,
+    "rv20_yz": 0.065266,
+    "vol_forecast_1m": 0.93978,
+    "beta_1y": 0.837763
+  },
+  "valuation_snapshot": {
+    "market_cap": 261629698.4,
+    "ev": 304519698.4,
+    "net_cash": -42890000.0,
+    "fcf": 7118000.0,
+    "fcf_prev": 14704000.0,
+    "fcf_yield": 0.027206,
+    "ev_ebit": null,
+    "earnings_yield": -0.022543,
+    "rev_growth": 0.162372,
+    "op_margin": -0.021849,
+    "op_margin_prev": 0.060594,
+    "interest_cover": null,
+    "ncav_ratio": 0.102741,
+    "p_tbv": 2.935537,
+    "debt": 50518000.0,
+    "shares": 16664312.0
+  },
+  "company": {
+    "cik": 875657,
+    "sic": "3690",
+    "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 107712000.0,
+      "op_income": 5701000.0,
+      "net_income": 5232000.0,
+      "cfo": 21720000.0,
+      "capex": 3101000.0,
+      "interest": null,
+      "cash": 10562000.0,
+      "equity": 116800000.0,
+      "shares": 15959984.0,
+      "buybacks": 0.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 98267000.0,
+      "op_income": 35000.0,
+      "net_income": -234000.0,
+      "cfo": 4325000.0,
+      "capex": 2814000.0,
+      "interest": null,
+      "cash": 8329000.0,
+      "equity": 117616000.0,
+      "shares": 16135358.0,
+      "buybacks": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 131840000.0,
+      "op_income": 129000.0,
+      "net_income": -119000.0,
+      "cfo": -1263000.0,
+      "capex": 1679000.0,
+      "interest": null,
+      "cash": 5634000.0,
+      "equity": 116277000.0,
+      "shares": 16347493.0,
+      "buybacks": null,
+      "debt_total": 21497000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 158644000.0,
+      "op_income": 9475000.0,
+      "net_income": 7197000.0,
+      "cfo": 1929000.0,
+      "capex": 2552000.0,
+      "interest": null,
+      "cash": 10196000.0,
+      "equity": 125332000.0,
+      "shares": 16347493.0,
+      "buybacks": null,
+      "debt_total": 25747000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 164456000.0,
+      "op_income": 9965000.0,
+      "net_income": 6312000.0,
+      "cfo": 16636000.0,
+      "capex": 1932000.0,
+      "interest": null,
+      "cash": 6854000.0,
+      "equity": 133995000.0,
+      "shares": 16632965.0,
+      "buybacks": null,
+      "debt_total": 55000000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 191159000.0,
+      "op_income": -5902000.0,
+      "net_income": -5898000.0,
+      "cfo": 10990000.0,
+      "capex": 3872000.0,
+      "interest": null,
+      "cash": 9345000.0,
+      "equity": 129995000.0,
+      "shares": 16656503.0,
+      "buybacks": null,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926035865/ulbi20261109_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926035323/ulbi20260930_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 14D9",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926033810/ulbi20261028_sc14d9.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926033731/ulbi20261027_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "SC TO-T",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000119312526435071/d153599dsctot.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926026573/ulbi20260807_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926026432/ulbi20260630_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926024330/ulbi20260723_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926019134/ulbi20260528_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926015750/ulbi20260331_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926015749/ulbi20260507_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926009385/ulbi20251231_10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926007567/ulbi20260310_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774925035515/ulbi20251117_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774925035475/ulbi20250930_10q.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 163250,
+      "previousShortPositionQuantity": 64581,
+      "averageDailyVolumeQuantity": 192766,
+      "daysToCoverQuantity": 1,
+      "changePercent": 152.78
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 64581,
+      "previousShortPositionQuantity": 89820,
+      "averageDailyVolumeQuantity": 361385,
+      "daysToCoverQuantity": 1,
+      "changePercent": -28.1
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 89820,
+      "previousShortPositionQuantity": 102008,
+      "averageDailyVolumeQuantity": 22903,
+      "daysToCoverQuantity": 3.92,
+      "changePercent": -11.95
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 102008,
+      "previousShortPositionQuantity": 104662,
+      "averageDailyVolumeQuantity": 50173,
+      "daysToCoverQuantity": 2.03,
+      "changePercent": -2.54
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 104662,
+      "previousShortPositionQuantity": 110788,
+      "averageDailyVolumeQuantity": 40245,
+      "daysToCoverQuantity": 2.6,
+      "changePercent": -5.53
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 110788,
+      "previousShortPositionQuantity": 92497,
+      "averageDailyVolumeQuantity": 30389,
+      "daysToCoverQuantity": 3.65,
+      "changePercent": 19.77
+    }
+  ],
+  "options": {
+    "symbol": "ULBI",
+    "spot": 15.7,
+    "source": "yfinance",
+    "n_contracts": 1,
+    "total_volume": 1.0,
+    "total_oi": 0.0,
+    "iv30": null,
+    "iv90": null,
+    "skew25_30d": null,
+    "term": [],
+    "median_spread_pct_atm": 2.0
+  }
+}

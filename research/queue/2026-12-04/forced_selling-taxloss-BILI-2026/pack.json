@@ -1,0 +1,236 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-BILI-2026",
+    "tickers": [
+      "BILI"
+    ],
+    "name": "Bilibili Inc.",
+    "headline": "-56% YTD with positive FCF (yield 20%) - tax-loss candidate",
+    "score": 0.848388,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.560485,
+      "fcf_yield": 0.204762,
+      "market_cap": 4633116037.12
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1723690,
+    "id": "forced_selling:taxloss-BILI-2026",
+    "slug": "forced_selling-taxloss-BILI-2026"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [],
+  "price": {
+    "close": 11.59,
+    "as_of": "2026-12-04",
+    "ret_1m": -0.164986,
+    "ret_3m": -0.239002,
+    "ret_6m": -0.336197,
+    "ret_1y": -0.540262,
+    "ret_ytd": -0.560485,
+    "high_52w": 35.919998,
+    "low_52w": 10.6,
+    "drawdown_5y": 0.814441,
+    "rv20_yz": 0.589601,
+    "vol_forecast_1m": 0.533032,
+    "beta_1y": 1.090828
+  },
+  "valuation_snapshot": {
+    "market_cap": 4633116037.12,
+    "ev": 4633116037.12,
+    "net_cash": 0.0,
+    "fcf": 948685000.0,
+    "fcf_prev": 760277000.0,
+    "fcf_yield": 0.204762,
+    "ev_ebit": 28.813807,
+    "earnings_yield": 0.036838,
+    "rev_growth": 0.180573,
+    "op_margin": 0.037052,
+    "op_margin_prev": -0.050089,
+    "interest_cover": 7.467722,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 399751168.0
+  },
+  "company": {
+    "cik": 1723690,
+    "sic": "7374",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "exchanges": [
+      "Nasdaq",
+      "OTC"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "E9"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "SC TO-I",
+      "filingDate": "2024-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312524240020/d870424dsctoi.htm",
+      "items": ""
+    },
+    {
+      "form": "SC TO-I",
+      "filingDate": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312524039241/d733554dsctoi.htm",
+      "items": ""
+    },
+    {
+      "form": "SC TO-I",
+      "filingDate": "2023-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312523138363/d502318dsctoi.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2023-01-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312523004736/d428018d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2023-01-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312523004136/d428018d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2021-03-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312521091829/d146665d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2021-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312521083537/d146665d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2019-04-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312519097787/d697779d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2019-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1723690/000119312519094744/d697779d424b5.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 21119351,
+      "previousShortPositionQuantity": 22594235,
+      "averageDailyVolumeQuantity": 3846294,
+      "daysToCoverQuantity": 5.49,
+      "changePercent": -6.53
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 22594235,
+      "previousShortPositionQuantity": 22996694,
+      "averageDailyVolumeQuantity": 2609737,
+      "daysToCoverQuantity": 8.66,
+      "changePercent": -1.75
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 22996694,
+      "previousShortPositionQuantity": 23928236,
+      "averageDailyVolumeQuantity": 2598793,
+      "daysToCoverQuantity": 8.85,
+      "changePercent": -3.89
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 23928236,
+      "previousShortPositionQuantity": 24614081,
+      "averageDailyVolumeQuantity": 3026676,
+      "daysToCoverQuantity": 7.91,
+      "changePercent": -2.79
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 24614081,
+      "previousShortPositionQuantity": 21997095,
+      "averageDailyVolumeQuantity": 4101488,
+      "daysToCoverQuantity": 6,
+      "changePercent": 11.9
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 21997095,
+      "previousShortPositionQuantity": 21871565,
+      "averageDailyVolumeQuantity": 3128529,
+      "daysToCoverQuantity": 7.03,
+      "changePercent": 0.57
+    }
+  ],
+  "options": {
+    "symbol": "BILI",
+    "spot": 10.7,
+    "source": "cboe",
+    "n_contracts": 310,
+    "total_volume": 3823.0,
+    "total_oi": 245058.0,
+    "iv30": 0.741351,
+    "iv90": 0.631502,
+    "skew25_30d": 0.093371,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 14,
+        "atm_iv": 0.9423
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 42,
+        "atm_iv": 0.6819
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 133,
+        "atm_iv": 0.6165
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 224,
+        "atm_iv": 0.6079
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 378,
+        "atm_iv": 0.6014
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 413,
+        "atm_iv": 0.6002
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 777,
+        "atm_iv": 0.5936
+      }
+    ],
+    "median_spread_pct_atm": 0.382
+  }
+}

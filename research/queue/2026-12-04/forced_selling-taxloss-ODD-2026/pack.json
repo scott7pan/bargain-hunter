@@ -1,0 +1,212 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-ODD-2026",
+    "tickers": [
+      "ODD"
+    ],
+    "name": "Oddity Tech Ltd",
+    "headline": "-67% YTD with positive FCF (yield 14%) - tax-loss candidate",
+    "score": 0.814952,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.670215,
+      "fcf_yield": 0.13939,
+      "market_cap": 600080447.54
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1907085,
+    "id": "forced_selling:taxloss-ODD-2026",
+    "slug": "forced_selling-taxloss-ODD-2026"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [
+    {
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "headline": "cheap cash generator: FCF yield 14%, EV/EBIT 5.1",
+      "score": 0.636121
+    }
+  ],
+  "price": {
+    "close": 13.01,
+    "as_of": "2026-12-04",
+    "ret_1m": -0.396847,
+    "ret_3m": -0.053818,
+    "ret_6m": 0.326198,
+    "ret_1y": -0.706784,
+    "ret_ytd": -0.670215,
+    "high_52w": 45.290001,
+    "low_52w": 9.81,
+    "drawdown_5y": 0.835691,
+    "rv20_yz": 0.954526,
+    "vol_forecast_1m": 0.946251,
+    "beta_1y": 1.156405
+  },
+  "valuation_snapshot": {
+    "market_cap": 600080447.54,
+    "ev": 600080447.54,
+    "net_cash": 0.0,
+    "fcf": 83645000.0,
+    "fcf_prev": 134494000.0,
+    "fcf_yield": 0.13939,
+    "ev_ebit": 5.052458,
+    "earnings_yield": 0.18455,
+    "rev_growth": 0.251614,
+    "op_margin": 0.146658,
+    "op_margin_prev": 0.17866,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 46124554.0
+  },
+  "company": {
+    "cik": 1907085,
+    "sic": "2844",
+    "industry": "Perfumes, Cosmetics & Other Toilet Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "L3"
+  },
+  "annual": [],
+  "filings": [],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 3531730,
+      "previousShortPositionQuantity": 3601012,
+      "averageDailyVolumeQuantity": 1209780,
+      "daysToCoverQuantity": 2.92,
+      "changePercent": -1.92
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 3601012,
+      "previousShortPositionQuantity": 4008504,
+      "averageDailyVolumeQuantity": 561662,
+      "daysToCoverQuantity": 6.41,
+      "changePercent": -10.17
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 4008504,
+      "previousShortPositionQuantity": 4956708,
+      "averageDailyVolumeQuantity": 768707,
+      "daysToCoverQuantity": 5.21,
+      "changePercent": -19.13
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 4956708,
+      "previousShortPositionQuantity": 6270797,
+      "averageDailyVolumeQuantity": 1216324,
+      "daysToCoverQuantity": 4.08,
+      "changePercent": -20.96
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 6270797,
+      "previousShortPositionQuantity": 6836255,
+      "averageDailyVolumeQuantity": 2404124,
+      "daysToCoverQuantity": 2.61,
+      "changePercent": -8.27
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 6836255,
+      "previousShortPositionQuantity": 6583805,
+      "averageDailyVolumeQuantity": 832093,
+      "daysToCoverQuantity": 8.22,
+      "changePercent": 3.83
+    }
+  ],
+  "options": {
+    "symbol": "ODD",
+    "spot": 13.725,
+    "source": "cboe",
+    "n_contracts": 530,
+    "total_volume": 46.0,
+    "total_oi": 23513.0,
+    "iv30": 0.885113,
+    "iv90": 0.927686,
+    "skew25_30d": 0.028307,
+    "term": [
+      {
+        "expiry": "2026-12-11",
+        "days": 7,
+        "atm_iv": 1.3066
+      },
+      {
+        "expiry": "2026-12-18",
+        "days": 14,
+        "atm_iv": 0.9818
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 20,
+        "atm_iv": 0.9606
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 27,
+        "atm_iv": 0.8855
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 42,
+        "atm_iv": 0.884
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 133,
+        "atm_iv": 0.9397
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 224,
+        "atm_iv": 0.8846
+      },
+      {
+        "expiry": "2027-08-20",
+        "days": 259,
+        "atm_iv": 0.9253
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 287,
+        "atm_iv": 0.9032
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 378,
+        "atm_iv": 0.8962
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 413,
+        "atm_iv": 0.8806
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 777,
+        "atm_iv": 0.8493
+      }
+    ],
+    "median_spread_pct_atm": 0.725955
+  }
+}

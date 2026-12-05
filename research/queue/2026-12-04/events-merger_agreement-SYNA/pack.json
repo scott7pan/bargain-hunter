@@ -1,0 +1,392 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-SYNA",
+    "tickers": [
+      "SYNA"
+    ],
+    "name": "SYNAPTICS Inc",
+    "headline": "merger agreement: 8-K 2026-12-04; $123 cash; vs $115.25; spread 6.7%; 10%/yr over 239d; downside to pre-deal price 2%; market-implied completion 0%",
+    "score": 0.812318,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 115.25,
+      "deal_value": 123.0,
+      "spread": 0.067245,
+      "days": 239,
+      "days_assumed": false,
+      "ann_return": 0.104498,
+      "excess_vs_tbill": 0.062318,
+      "unaffected": 117.269997,
+      "downside": 0.017527,
+      "implied_p_complete": 0.0,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "unknown",
+        "cash": 123.0,
+        "acquirer": "ON SEMICONDUCTOR CORP",
+        "target": "Synaptics",
+        "expected_close": "2027-07-31",
+        "close_text": "expected to close by mid-2027",
+        "trading_symbols": [
+          "SYNA"
+        ],
+        "counter_tickers": [
+          "SYNA"
+        ],
+        "notes": [
+          "other tickers mentioned: SYNA"
+        ]
+      },
+      "first_seen": "2026-12-04",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-10-01",
+          "adsh": "0001140361-26-038294",
+          "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126038294/ef20083030_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "file_date": "2026-10-01",
+          "adsh": "0001140361-26-038301",
+          "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126038301/ef20083029_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "file_date": "2026-12-04",
+          "adsh": "0000817720-26-000116",
+          "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/syna-20261130.htm"
+        }
+      ],
+      "book_key": "merger-SYNA",
+      "offer_price": 123.0
+    },
+    "hard_fv": true,
+    "quick_fv": 123.0,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1097864/000114036126038294/ef20083030_8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/817720/000114036126038301/ef20083029_8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/syna-20261130.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 817720,
+    "id": "events:merger_agreement-SYNA",
+    "slug": "events-merger_agreement-SYNA"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [],
+  "price": {
+    "close": 115.25,
+    "as_of": "2026-12-04",
+    "ret_1m": -0.019065,
+    "ret_3m": 0.164259,
+    "ret_6m": -0.061329,
+    "ret_1y": 0.518045,
+    "ret_ytd": 0.521653,
+    "high_52w": 147.570007,
+    "low_52w": 65.080002,
+    "drawdown_5y": 0.615051,
+    "rv20_yz": 0.109868,
+    "vol_forecast_1m": 0.523398,
+    "beta_1y": 1.547151
+  },
+  "valuation_snapshot": {
+    "market_cap": 4575584851.75,
+    "ev": 5045884851.75,
+    "net_cash": -470300000.0,
+    "fcf": 101400000.0,
+    "fcf_prev": 116200000.0,
+    "fcf_yield": 0.022161,
+    "ev_ebit": null,
+    "earnings_yield": -0.107265,
+    "rev_growth": 0.1144,
+    "op_margin": -0.047218,
+    "op_margin_prev": -0.087592,
+    "interest_cover": -2.418803,
+    "ncav_ratio": -0.081673,
+    "p_tbv": 100.341773,
+    "debt": 838000000.0,
+    "shares": 39701387.0
+  },
+  "company": {
+    "cik": 817720,
+    "sic": "3674",
+    "industry": "Semiconductors & Related Devices",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0626",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-06-26",
+      "revenue": null,
+      "op_income": 147000000.0,
+      "net_income": 79600000.0,
+      "cfo": 319200000.0,
+      "capex": 21100000.0,
+      "interest": 29500000.0,
+      "buybacks": 0.0,
+      "cash": 836300000,
+      "equity": 967200000,
+      "shares": 35331903.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-06-25",
+      "revenue": null,
+      "op_income": 350400000.0,
+      "net_income": 257500000.0,
+      "cfo": 462700000.0,
+      "capex": 31100000.0,
+      "interest": 30200000.0,
+      "buybacks": 0.0,
+      "cash": 824000000,
+      "equity": 1266400000,
+      "shares": 39621179.0,
+      "debt_total": 997000000.0
+    },
+    {
+      "fiscal_year_end": "2023-06-24",
+      "revenue": null,
+      "op_income": 154300000.0,
+      "net_income": 73600000.0,
+      "cfo": 331500000.0,
+      "capex": 34200000.0,
+      "interest": 55500000.0,
+      "buybacks": 183500000.0,
+      "cash": 924700000,
+      "equity": 1243400000,
+      "shares": 38571072.0,
+      "debt_total": 991000000.0
+    },
+    {
+      "fiscal_year_end": "2024-06-29",
+      "revenue": null,
+      "op_income": -101600000.0,
+      "net_income": 125600000.0,
+      "cfo": 135900000.0,
+      "capex": 33800000.0,
+      "interest": 65300000.0,
+      "buybacks": 0.0,
+      "cash": 876900000,
+      "equity": 1466800000,
+      "shares": 39567552.0,
+      "debt_total": 972900000.0
+    },
+    {
+      "fiscal_year_end": "2025-06-28",
+      "revenue": null,
+      "op_income": -94100000.0,
+      "net_income": -47800000.0,
+      "cfo": 142000000.0,
+      "capex": 25800000.0,
+      "interest": null,
+      "buybacks": 128300000.0,
+      "cash": 391500000,
+      "equity": 1394900000,
+      "shares": 38642761.0,
+      "debt_total": 834800000.0
+    },
+    {
+      "fiscal_year_end": "2026-06-27",
+      "revenue": null,
+      "op_income": -67100000.0,
+      "net_income": -490800000.0,
+      "cfo": 149400000.0,
+      "capex": 48000000.0,
+      "interest": null,
+      "buybacks": 92700000.0,
+      "cash": 442500000,
+      "equity": 929500000,
+      "shares": 39062676.0,
+      "debt_total": 837300000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000111/syna-20261117.htm",
+      "items": "5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000106/syna-20260926.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000104/syna-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000088/syna-20261027.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "DEFM14A",
+      "filingDate": "2026-10-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126039983/ny20081083x2_defm14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000081/syna-20261013.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126038301/ef20083029_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126036771/ef20081954_425.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000075/syna-20260915.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-08-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126034525/ef20080894_425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000065/form8-kxaugust202026.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000061/syna-20260820.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126032599/ef20080111_425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126032329/ef20080032_425.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000055/syna-20260627.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 2806877,
+      "previousShortPositionQuantity": 2430431,
+      "averageDailyVolumeQuantity": 1191751,
+      "daysToCoverQuantity": 2.36,
+      "changePercent": 15.49
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 2430431,
+      "previousShortPositionQuantity": 2503150,
+      "averageDailyVolumeQuantity": 907864,
+      "daysToCoverQuantity": 2.68,
+      "changePercent": -2.91
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 2503150,
+      "previousShortPositionQuantity": 2750541,
+      "averageDailyVolumeQuantity": 1788710,
+      "daysToCoverQuantity": 1.4,
+      "changePercent": -8.99
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2750541,
+      "previousShortPositionQuantity": 2564856,
+      "averageDailyVolumeQuantity": 550738,
+      "daysToCoverQuantity": 4.99,
+      "changePercent": 7.24
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 2564856,
+      "previousShortPositionQuantity": 2428878,
+      "averageDailyVolumeQuantity": 654819,
+      "daysToCoverQuantity": 3.92,
+      "changePercent": 5.6
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 2428878,
+      "previousShortPositionQuantity": 2729446,
+      "averageDailyVolumeQuantity": 742922,
+      "daysToCoverQuantity": 3.27,
+      "changePercent": -11.01
+    }
+  ],
+  "options": {
+    "symbol": "SYNA",
+    "spot": 116.71,
+    "source": "cboe",
+    "n_contracts": 224,
+    "total_volume": 61.0,
+    "total_oi": 7128.0,
+    "iv30": 0.15941,
+    "iv90": 0.112529,
+    "skew25_30d": -0.035185,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 14,
+        "atm_iv": 0.2161
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 42,
+        "atm_iv": 0.1417
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 105,
+        "atm_iv": 0.1083
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 195,
+        "atm_iv": 0.1207
+      }
+    ],
+    "median_spread_pct_atm": 1.398124
+  }
+}

@@ -1,0 +1,4728 @@
+{
+  "tender-RPID": {
+    "ticker": "RPID",
+    "cik": 1380106,
+    "name": "RAPID MICRO BIOSYSTEMS, INC.",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-T",
+        "file_date": "2026-11-24",
+        "adsh": "0001193125-26-473415",
+        "url": "https://www.sec.gov/Archives/edgar/data/1380106/000119312526473415/d193896dex99a1iii.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-12-04",
+        "adsh": "0001193125-26-487737",
+        "url": "https://www.sec.gov/Archives/edgar/data/1380106/000119312526487737/d190650dsctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 0.75,
+      "expires": "2026-12-08"
+    },
+    "acq_ticker": null,
+    "unaffected": 0.744,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 0.7477,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 0.75,
+      "spread": 0.003076,
+      "days": 14,
+      "days_assumed": false,
+      "ann_return": 0.083369,
+      "excess_vs_tbill": 0.041189,
+      "unaffected": 0.744,
+      "downside": -0.004948,
+      "implied_p_complete": 0.616666
+    }
+  },
+  "tender-ULBI": {
+    "ticker": "ULBI",
+    "cik": 875657,
+    "name": "ULTRALIFE CORP",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-T",
+        "file_date": "2026-10-28",
+        "adsh": "0001193125-26-435071",
+        "url": "https://www.sec.gov/Archives/edgar/data/875657/000119312526435071/d153599dsctot.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-11-13",
+        "adsh": "0001193125-26-459401",
+        "url": "https://www.sec.gov/Archives/edgar/data/875657/000119312526459401/d169477dsctota.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-12-04",
+        "adsh": "0001193125-26-487689",
+        "url": "https://www.sec.gov/Archives/edgar/data/875657/000119312526487689/d174304dsctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 16.0,
+      "expires": "2026-12-03"
+    },
+    "acq_ticker": null,
+    "unaffected": 15.61,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 15.7,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 16.0,
+      "spread": 0.019108,
+      "days": 14,
+      "days_assumed": false,
+      "ann_return": 0.638007,
+      "excess_vs_tbill": 0.595827,
+      "unaffected": 15.61,
+      "downside": -0.005733,
+      "implied_p_complete": 0.23077
+    }
+  },
+  "merger-SYNA": {
+    "ticker": "SYNA",
+    "cik": 817720,
+    "name": "SYNAPTICS Inc",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-01",
+        "adsh": "0001140361-26-038294",
+        "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126038294/ef20083030_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-10-01",
+        "adsh": "0001140361-26-038301",
+        "url": "https://www.sec.gov/Archives/edgar/data/817720/000114036126038301/ef20083029_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-04",
+        "adsh": "0000817720-26-000116",
+        "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/syna-20261130.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 123.0,
+      "acquirer": "ON SEMICONDUCTOR CORP",
+      "expected_close": "2027-07-31",
+      "close_text": "expected to close by mid-2027",
+      "trading_symbols": [
+        "SYNA"
+      ],
+      "counter_tickers": [
+        "SYNA"
+      ],
+      "notes": [
+        "other tickers mentioned: SYNA"
+      ],
+      "target": "Synaptics"
+    },
+    "acq_ticker": "ON",
+    "unaffected": 117.269997,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 115.25,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 123.0,
+      "spread": 0.067245,
+      "days": 239,
+      "days_assumed": false,
+      "ann_return": 0.104498,
+      "excess_vs_tbill": 0.062318,
+      "unaffected": 117.269997,
+      "downside": 0.017527,
+      "implied_p_complete": 0.0
+    }
+  },
+  "merger-HHS": {
+    "ticker": "HHS",
+    "cik": 45919,
+    "name": "HARTE HANKS INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-12-02",
+        "adsh": "0001210708-26-000116",
+        "url": "https://www.sec.gov/Archives/edgar/data/1210708/000121070826000116/strr-20261201.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-02",
+        "adsh": "0001213900-26-125742",
+        "url": "https://www.sec.gov/Archives/edgar/data/1872525/000121390026125742/ea0314212-8k_stran.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-03",
+        "adsh": "0001628280-26-077017",
+        "url": "https://www.sec.gov/Archives/edgar/data/45919/000162828026077017/hhs-20261203.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 4.6,
+      "acquirer": "Str",
+      "target": "Harte Hanks",
+      "cvr": true,
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close in the first quarter of 2027",
+      "trading_symbols": [
+        "HHS"
+      ],
+      "counter_tickers": [
+        "SWAG"
+      ],
+      "notes": [
+        "other tickers mentioned: SWAG"
+      ]
+    },
+    "acq_ticker": "SWAG",
+    "unaffected": 3.76,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 4.42,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 4.6,
+      "spread": 0.040724,
+      "days": 117,
+      "days_assumed": false,
+      "ann_return": 0.132612,
+      "excess_vs_tbill": 0.090432,
+      "unaffected": 3.76,
+      "downside": -0.149321,
+      "implied_p_complete": 0.785714
+    }
+  },
+  "merger-GIW": {
+    "ticker": "GIW",
+    "cik": 2080019,
+    "name": "GigCapital8 Corp.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-09",
+        "adsh": "0001193125-26-418405",
+        "url": "https://www.sec.gov/Archives/edgar/data/2080019/000119312526418405/giwwu-ex99_1.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-02",
+        "adsh": "0001193125-26-485189",
+        "url": "https://www.sec.gov/Archives/edgar/data/2080019/000119312526485189/giwwu-ex2_1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "amended",
+      "role": "unknown",
+      "expected_close": "2027-03-31",
+      "close_text": "expected to be completed in the first quarter of 2027",
+      "trading_symbols": [
+        "GIWWU",
+        "GIW",
+        "GIWWR"
+      ],
+      "counter_tickers": [
+        "WQEY",
+        "LAES",
+        "SAIQ"
+      ],
+      "notes": [
+        "other tickers mentioned: WQEY,LAES,SAIQ"
+      ]
+    },
+    "acq_ticker": "WQEY",
+    "unaffected": 10.24,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 10.28,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-BTCS": {
+    "ticker": "BTCS",
+    "cik": 1436229,
+    "name": "BTCS Inc.",
+    "kind": "tender",
+    "sub": "dutch_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-11-10",
+        "adsh": "0001493152-26-050879",
+        "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226050879/exa5_iii.htm"
+      },
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-11-12",
+        "adsh": "0001493152-26-051144",
+        "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051144/formscto-ia.htm"
+      },
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-12-01",
+        "adsh": "0001493152-26-054780",
+        "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226054780/exa5_iv.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "issuer",
+      "price_low": 0.04,
+      "price_high": 0.15,
+      "expires": "2026-12-15"
+    },
+    "acq_ticker": null,
+    "unaffected": 0.612,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 0.6051,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 0.04,
+      "spread": -0.933895,
+      "days": 16,
+      "days_assumed": false,
+      "ann_return": -1.0,
+      "excess_vs_tbill": -1.04218,
+      "spread_high": -0.752107,
+      "unaffected": 0.612,
+      "downside": 0.011403
+    }
+  },
+  "merger-AIRI": {
+    "ticker": "AIRI",
+    "cik": 1009891,
+    "name": "AIR INDUSTRIES GROUP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-12",
+        "adsh": "0001213900-26-118187",
+        "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026118187/ea0311763-8k_airindus.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-01",
+        "adsh": "0001213900-26-125178",
+        "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026125178/ea031395801ex99-2.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "AIRI"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 2.15,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 2.93,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-DSGR": {
+    "ticker": "DSGR",
+    "cik": 703604,
+    "name": "Distribution Solutions Group, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-27",
+        "adsh": "0001193125-26-434245",
+        "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526434245/d70829d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-01",
+        "adsh": "0001193125-26-483088",
+        "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/d121289dex991.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "DSGR"
+      ],
+      "cash": 35.0
+    },
+    "acq_ticker": null,
+    "unaffected": null,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 35.150002,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 35.0,
+      "spread": -0.004267,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": -0.008635,
+      "excess_vs_tbill": -0.050815
+    }
+  },
+  "merger-OGN": {
+    "ticker": "OGN",
+    "cik": 1821825,
+    "name": "Organon & Co.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-12-01",
+        "adsh": "0001104659-26-133083",
+        "url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/tm2630939d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "OGN"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 13.9,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 13.94,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-SEER": {
+    "ticker": "SEER",
+    "cik": 1726445,
+    "name": "Seer, Inc.",
+    "kind": "tender",
+    "sub": "dutch_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-I",
+        "file_date": "2026-11-30",
+        "adsh": "0001193125-26-480850",
+        "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/d76776dex99a5.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "issuer",
+      "price_low": 2.05,
+      "price_high": 2.35,
+      "odd_lot": true,
+      "tender_size_usd": 40000000.0,
+      "expires": "2026-12-29"
+    },
+    "acq_ticker": null,
+    "unaffected": 1.36,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 1.84,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 2.05,
+      "spread": 0.11413,
+      "days": 30,
+      "days_assumed": false,
+      "ann_return": 2.72439,
+      "excess_vs_tbill": 2.68221,
+      "spread_high": 0.277174,
+      "unaffected": 1.36,
+      "downside": -0.26087,
+      "implied_p_complete": 0.695652
+    }
+  },
+  "merger-LIND": {
+    "ticker": "LIND",
+    "cik": 1512499,
+    "name": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-30",
+        "adsh": "0001104659-26-132610",
+        "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 41.0,
+      "trading_symbols": [
+        "LIND"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 30.26,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 40.43,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 41.0,
+      "spread": 0.014098,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.028796,
+      "excess_vs_tbill": -0.013384,
+      "unaffected": 30.26,
+      "downside": -0.251546,
+      "implied_p_complete": 0.946927
+    }
+  },
+  "merger-BCPC": {
+    "ticker": "BCPC",
+    "cik": 9326,
+    "name": "BALCHEM CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-30",
+        "adsh": "0001140361-26-046095",
+        "url": "https://www.sec.gov/Archives/edgar/data/9326/000114036126046095/ef20086760_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "expected_close": "2026-12-31",
+      "close_text": "expected to close by the end of 2026",
+      "trading_symbols": [
+        "BCPC"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 163.539993,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 163.55,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-DV": {
+    "ticker": "DV",
+    "cik": 1819928,
+    "name": "DoubleVerify Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-29",
+        "adsh": "0001104659-26-120260",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819928/000110465926120260/tm2627835d3_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-09",
+        "adsh": "0001104659-26-124574",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819928/000110465926124574/tm2629362d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-30",
+        "adsh": "0001104659-26-132642",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819928/000110465926132642/tm2630612d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "acquirer": "Neptune BidCo US Inc.",
+      "trading_symbols": [
+        "DV"
+      ],
+      "cash": 13.6
+    },
+    "acq_ticker": null,
+    "unaffected": null,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 13.62,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 13.6,
+      "spread": -0.001468,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": -0.002975,
+      "excess_vs_tbill": -0.045155
+    }
+  },
+  "merger-HSCS": {
+    "ticker": "HSCS",
+    "cik": 1468492,
+    "name": "HeartSciences Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-27",
+        "adsh": "0001213900-26-124612",
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026124612/ea0313805-8k_heartsciences.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "HSCS",
+        "HSCSW"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 2.03,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 1.86,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-AYTU": {
+    "ticker": "AYTU",
+    "cik": 1385818,
+    "name": "AYTU BIOPHARMA, INC",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-T",
+        "file_date": "2026-11-25",
+        "adsh": "0001104659-26-131889",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385818/000110465926131889/tm2629816d3_ex99-a5c.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 2.7,
+      "target": "Aytu BioPharma",
+      "expires": "2026-12-16"
+    },
+    "acq_ticker": null,
+    "unaffected": 2.66,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 2.69,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 2.7,
+      "spread": 0.003717,
+      "days": 17,
+      "days_assumed": false,
+      "ann_return": 0.082928,
+      "excess_vs_tbill": 0.040748,
+      "unaffected": 2.66,
+      "downside": -0.011152,
+      "implied_p_complete": 0.749999
+    }
+  },
+  "merger-IRT": {
+    "ticker": "IRT",
+    "cik": 1466085,
+    "name": "INDEPENDENCE REALTY TRUST, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-25",
+        "adsh": "0001437749-26-038246",
+        "url": "https://www.sec.gov/Archives/edgar/data/1466085/000143774926038246/irt20261120_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "amended",
+      "role": "unknown",
+      "trading_symbols": [
+        "IRT"
+      ],
+      "counter_tickers": [
+        "CSR",
+        "INVH",
+        "ESS",
+        "KKR"
+      ],
+      "notes": [
+        "other tickers mentioned: CSR,INVH,ESS,KKR"
+      ]
+    },
+    "acq_ticker": "CSR",
+    "unaffected": 14.79,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 15.11,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-SGRY": {
+    "ticker": "SGRY",
+    "cik": 1638833,
+    "name": "Surgery Partners, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-26",
+        "adsh": "0001104659-26-118643",
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926118643/tm2628254d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-09",
+        "adsh": "0001104659-26-124236",
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926124236/tm2629312d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-25",
+        "adsh": "0001104659-26-131732",
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926131732/tm2628254d11_ex4-1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 25.0,
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close in the first quarter of 2027",
+      "trading_symbols": [
+        "SGRY"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 26.959999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 26.46,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 25.0,
+      "spread": -0.055178,
+      "days": 117,
+      "days_assumed": false,
+      "ann_return": -0.162276,
+      "excess_vs_tbill": -0.204456,
+      "unaffected": 26.959999,
+      "downside": 0.018896
+    }
+  },
+  "merger-SUPN": {
+    "ticker": "SUPN",
+    "cik": 1625297,
+    "name": "Supernus, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-24",
+        "adsh": "0001625297-26-000036",
+        "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000036/supn-20261124.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "SUPN"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 29.040001,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "signal": {
+      "status": "completed",
+      "file_date": "2026-11-02"
+    },
+    "last_close": 31.33,
+    "last_date": "2026-12-04",
+    "econ": {},
+    "resolved": {
+      "date": "2026-11-02",
+      "exit": 31.33,
+      "outcome": "completed",
+      "note": "exit at the last close"
+    }
+  },
+  "merger-RSSS": {
+    "ticker": "RSSS",
+    "cik": 1386301,
+    "name": "Research Solutions, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-23",
+        "adsh": "0001104659-26-130870",
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000110465926130870/tm2630413d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-24",
+        "adsh": "0001104659-26-131619",
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000110465926131619/tm2630498d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 3.25,
+      "trading_symbols": [
+        "RSSS"
+      ],
+      "cvr": true
+    },
+    "acq_ticker": null,
+    "unaffected": 2.12,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 3.15,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 3.25,
+      "spread": 0.031746,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.065424,
+      "excess_vs_tbill": 0.023244,
+      "unaffected": 2.12,
+      "downside": -0.326984,
+      "implied_p_complete": 0.911504
+    }
+  },
+  "merger-INSM": {
+    "ticker": "INSM",
+    "cik": 1104506,
+    "name": "INSMED Inc",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-24",
+        "adsh": "0001140361-26-045364",
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_8-k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 175.0,
+      "acquirer": "Sanofi",
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close in the first half of 2027",
+      "trading_symbols": [
+        "INSM"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 121.860001,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 170.5,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 175.0,
+      "spread": 0.026393,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": 0.046775,
+      "excess_vs_tbill": 0.004595,
+      "unaffected": 121.860001,
+      "downside": -0.285279,
+      "implied_p_complete": 0.915318
+    }
+  },
+  "merger-MG": {
+    "ticker": "MG",
+    "cik": 1436126,
+    "name": "Mistras Group, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-18",
+        "adsh": "0001140361-26-037107",
+        "url": "https://www.sec.gov/Archives/edgar/data/1436126/000114036126037107/ef20082419_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-24",
+        "adsh": "0001140361-26-045518",
+        "url": "https://www.sec.gov/Archives/edgar/data/1436126/000114036126045518/ef20086431_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 20.35,
+      "acquirer": "Athen",
+      "expected_close": "2027-04-30",
+      "close_text": "expected to close in late 2026 or early 2027",
+      "trading_symbols": [
+        "MG"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 20.190001,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 20.25,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 20.35,
+      "spread": 0.004938,
+      "days": 147,
+      "days_assumed": false,
+      "ann_return": 0.012307,
+      "excess_vs_tbill": -0.029873,
+      "unaffected": 20.190001,
+      "downside": -0.002963,
+      "implied_p_complete": 0.374998
+    }
+  },
+  "tender-CPAC": {
+    "ticker": "CPAC",
+    "cik": 1221029,
+    "name": "CEMENTOS PACASMAYO SAA",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-11-03",
+        "adsh": "0001140361-26-041643",
+        "url": "https://www.sec.gov/Archives/edgar/data/1221029/000114036126041643/ny20084690x1_sctota.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-11-23",
+        "adsh": "0001140361-26-045308",
+        "url": "https://www.sec.gov/Archives/edgar/data/1221029/000114036126045308/ny20084690x4_sctota.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-11-23",
+        "adsh": "0001140361-26-045129",
+        "url": "https://www.sec.gov/Archives/edgar/data/1221029/000114036126045129/ny20084690x3_sctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "expires": "2026-11-20"
+    },
+    "acq_ticker": null,
+    "unaffected": 12.92,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 9.87,
+    "last_date": "2026-12-04",
+    "econ": {},
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 9.87,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-ZS": {
+    "ticker": "ZS",
+    "cik": 1535527,
+    "name": "CrowdStrike Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-23",
+        "adsh": "0001104659-26-130785",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "acquirer",
+      "ratio": 1.135,
+      "acquirer": "CrowdStrike Holdings, Inc.",
+      "target": "Zscaler",
+      "cvr": true,
+      "trading_symbols": [
+        "CRWD"
+      ],
+      "counter_tickers": [
+        "ZS"
+      ],
+      "notes": [
+        "other tickers mentioned: ZS"
+      ]
+    },
+    "acq_ticker": "CRWD",
+    "unaffected": 190.839996,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 296.94,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 303.39685,
+      "spread": 0.021745,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.044586,
+      "excess_vs_tbill": 0.002406,
+      "unaffected": 190.839996,
+      "downside": -0.357311,
+      "implied_p_complete": 0.942635
+    }
+  },
+  "merger-EROK": {
+    "ticker": "EROK",
+    "cik": 2104882,
+    "name": "EagleRock Land, LLC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-23",
+        "adsh": "0001193125-26-472614",
+        "url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526472614/d840326d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "ratio": 0.0831,
+      "acquirer": "Texas Pacific Land Corporation",
+      "trading_symbols": [
+        "EROK"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 20.58,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 23.17,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-OTLY": {
+    "ticker": "OTLY",
+    "cik": 1843586,
+    "name": "Oatly Group AB",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-T",
+        "file_date": "2026-11-20",
+        "adsh": "0001104659-26-130588",
+        "url": "https://www.sec.gov/Archives/edgar/data/1843586/000110465926130588/tm2629659-1_sctot.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 0.2065
+    },
+    "acq_ticker": null,
+    "unaffected": 7.66,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 14.4,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 0.2065,
+      "spread": -0.98566,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": -0.999817,
+      "excess_vs_tbill": -1.041997,
+      "unaffected": 7.66,
+      "downside": -0.468056
+    }
+  },
+  "merger-BILL": {
+    "ticker": "BILL",
+    "cik": 1786352,
+    "name": "BILL Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-20",
+        "adsh": "0001193125-26-469396",
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526469396/d176726d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 63.25,
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close in the first half of 2027",
+      "trading_symbols": [
+        "BILL"
+      ],
+      "counter_tickers": [
+        "CPAY"
+      ],
+      "notes": [
+        "other tickers mentioned: CPAY"
+      ]
+    },
+    "acq_ticker": "CPAY",
+    "unaffected": 54.48,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 61.99,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 63.25,
+      "spread": 0.020326,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": 0.035941,
+      "excess_vs_tbill": -0.006239,
+      "unaffected": 54.48,
+      "downside": -0.121149,
+      "implied_p_complete": 0.856328
+    }
+  },
+  "merger-JMSB": {
+    "ticker": "JMSB",
+    "cik": 1710482,
+    "name": "John Marshall Bancorp, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-19",
+        "adsh": "0001104659-26-130177",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710482/000110465926130177/jmsb-20261119x8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close during the first quarter of 2027",
+      "trading_symbols": [
+        "JMSB"
+      ],
+      "counter_tickers": [
+        "EFSI"
+      ],
+      "notes": [
+        "other tickers mentioned: EFSI"
+      ]
+    },
+    "acq_ticker": "EFSI",
+    "unaffected": 23.07,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 21.89,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-PATK": {
+    "ticker": "PATK",
+    "cik": 76605,
+    "name": "PATRICK INDUSTRIES INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-18",
+        "adsh": "0000076605-26-000116",
+        "url": "https://www.sec.gov/Archives/edgar/data/76605/000007660526000116/patk-20261118.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close in the first half of 2027",
+      "trading_symbols": [
+        "PATK"
+      ],
+      "counter_tickers": [
+        "LCII"
+      ],
+      "notes": [
+        "other tickers mentioned: LCII"
+      ]
+    },
+    "acq_ticker": "LCII",
+    "unaffected": 78.9571,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 85.8,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-VTRS": {
+    "ticker": "VTRS",
+    "cik": 1396814,
+    "name": "Pacira BioSciences, Inc.",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-11-17",
+        "adsh": "0001140361-26-044347",
+        "url": "https://www.sec.gov/Archives/edgar/data/1396814/000114036126044347/ny20085362x2_sctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 36.5,
+      "target": "Pacira",
+      "expires": "2026-11-16"
+    },
+    "acq_ticker": null,
+    "unaffected": 20.722542,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 20.46,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 36.5,
+      "spread": 0.783969,
+      "days": 30,
+      "days_assumed": true,
+      "ann_return": 1143.312636,
+      "excess_vs_tbill": 1143.270456,
+      "unaffected": 20.722542,
+      "downside": 0.012832,
+      "implied_p_complete": 0.0
+    },
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 20.46,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-OLN": {
+    "ticker": "OLN",
+    "cik": 74303,
+    "name": "OLIN Corp",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-17",
+        "adsh": "0000950157-26-001267",
+        "url": "https://www.sec.gov/Archives/edgar/data/74303/000095015726001267/ex10-1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close and become effective during the first quarter of 2027",
+      "trading_symbols": [
+        "OLN"
+      ],
+      "counter_tickers": [
+        "HUN"
+      ],
+      "notes": [
+        "other tickers mentioned: HUN"
+      ]
+    },
+    "acq_ticker": "HUN",
+    "unaffected": 17.292038,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 16.94,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-VCTR": {
+    "ticker": "VCTR",
+    "cik": 1570827,
+    "name": "Victory Capital Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-17",
+        "adsh": "0001193125-26-465677",
+        "url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526465677/vctr-20261117.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "VCTR"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 126.379997,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 125.0,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-HBT": {
+    "ticker": "HBT",
+    "cik": 775215,
+    "name": "HBT Financial, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-02",
+        "adsh": "0000775215-26-000094",
+        "url": "https://www.sec.gov/Archives/edgar/data/775215/000077521526000094/hbt-20261029.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-17",
+        "adsh": "0000775215-26-000103",
+        "url": "https://www.sec.gov/Archives/edgar/data/775215/000077521526000103/hbt-20261116.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "HBT"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 37.529999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 34.69,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-AYTU": {
+    "ticker": "AYTU",
+    "cik": 1385818,
+    "name": "AYTU BIOPHARMA, INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-16",
+        "adsh": "0001437749-26-037155",
+        "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926037155/aytu20261113_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 2.7,
+      "trading_symbols": [
+        "AYTU"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 1.79,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 2.69,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 2.7,
+      "spread": 0.003717,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.007553,
+      "excess_vs_tbill": -0.034627,
+      "unaffected": 1.79,
+      "downside": -0.334573,
+      "implied_p_complete": 0.989011
+    }
+  },
+  "merger-AMD": {
+    "ticker": "AMD",
+    "cik": 2488,
+    "name": "ADVANCED MICRO DEVICES INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-28",
+        "adsh": "0000002488-26-000182",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+      },
+      {
+        "form": "8-K/A",
+        "file_date": "2026-11-16",
+        "adsh": "0001193125-26-462340",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "AMD"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 508.579987,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 451.14,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-TRMK": {
+    "ticker": "TRMK",
+    "cik": 36146,
+    "name": "TRUSTMARK CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-16",
+        "adsh": "0001193125-26-463456",
+        "url": "https://www.sec.gov/Archives/edgar/data/36146/000119312526463456/d190429d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "TRMK"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 45.213108,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 42.38,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-HWC": {
+    "ticker": "HWC",
+    "cik": 750577,
+    "name": "HANCOCK WHITNEY CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-16",
+        "adsh": "0001193125-26-463409",
+        "url": "https://www.sec.gov/Archives/edgar/data/750577/000119312526463409/d38169d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "HWC",
+        "HWCPZ"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 73.279999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 57.23,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-MYPS": {
+    "ticker": "MYPS",
+    "cik": 1823878,
+    "name": "PLAYSTUDIOS, Inc.",
+    "kind": "tender",
+    "sub": "dutch_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-I",
+        "file_date": "2026-11-12",
+        "adsh": "0002077096-26-000313",
+        "url": "https://www.sec.gov/Archives/edgar/data/1823878/000207709626000313/ea031178201ex99a5i.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "issuer",
+      "price_low": 4.3,
+      "price_high": 5.5,
+      "odd_lot": true,
+      "expires": "2026-12-10"
+    },
+    "acq_ticker": null,
+    "unaffected": 4.68,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 5.21,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 4.3,
+      "spread": -0.174664,
+      "days": 14,
+      "days_assumed": false,
+      "ann_return": -0.993294,
+      "excess_vs_tbill": -1.035474,
+      "spread_high": 0.055662,
+      "unaffected": 4.68,
+      "downside": -0.101727
+    }
+  },
+  "tender-DDI": {
+    "ticker": "DDI",
+    "cik": 1799567,
+    "name": "DoubleDown Interactive Co., Ltd.",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "SC TO-T",
+        "file_date": "2026-11-10",
+        "adsh": "0001193125-26-455784",
+        "url": "https://www.sec.gov/Archives/edgar/data/1799567/000119312526455784/d469729dex99a1d.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-11-12",
+        "adsh": "0001193125-26-456623",
+        "url": "https://www.sec.gov/Archives/edgar/data/1799567/000119312526456623/d469729dsctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "expires": "2026-12-10"
+    },
+    "acq_ticker": null,
+    "unaffected": 13.63,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 15.65,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-GPRO": {
+    "ticker": "GPRO",
+    "cik": 1500435,
+    "name": "GoPro, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-12",
+        "adsh": "0001628280-26-073371",
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026073371/gpro2026-11x128xkexhibit21.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "amended",
+      "role": "unknown",
+      "acquirer": "Action Acquisition LLC",
+      "trading_symbols": [
+        "GPRO"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 0.86,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 0.56,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-CDNL": {
+    "ticker": "CDNL",
+    "cik": 2079999,
+    "name": "Cardinal Infrastructure Group Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-19",
+        "adsh": "0001193125-26-424737",
+        "url": "https://www.sec.gov/Archives/edgar/data/2079999/000119312526424737/cdnl-ex2_2.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-12",
+        "adsh": "0001193125-26-456793",
+        "url": "https://www.sec.gov/Archives/edgar/data/2079999/000119312526456793/cdnl-ex2_1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "amended",
+      "role": "unknown",
+      "expected_close": "2026-12-31",
+      "close_text": "expected to close in the fourth quarter of 2026",
+      "trading_symbols": [
+        "CDNL"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 12.585,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 5.37,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-ICMB": {
+    "ticker": "ICMB",
+    "cik": 1578348,
+    "name": "Investcorp Credit Management BDC, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-12",
+        "adsh": "0001193125-26-457105",
+        "url": "https://www.sec.gov/Archives/edgar/data/1578348/000119312526457105/d173515d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "acquirer": "BCP Investment Corporation",
+      "trading_symbols": [
+        "ICMB"
+      ],
+      "counter_tickers": [
+        "BCIC"
+      ],
+      "notes": [
+        "other tickers mentioned: BCIC"
+      ]
+    },
+    "acq_ticker": "BCIC",
+    "unaffected": 0.61,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 1.02,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-BCIC": {
+    "ticker": "BCIC",
+    "cik": 1372807,
+    "name": "BCP Investment Corp",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-12",
+        "adsh": "0001193125-26-457103",
+        "url": "https://www.sec.gov/Archives/edgar/data/1372807/000119312526457103/d182548d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "acquirer": "BCP Investment Corporation",
+      "trading_symbols": [
+        "BCIC"
+      ],
+      "counter_tickers": [
+        "ICMB"
+      ],
+      "notes": [
+        "other tickers mentioned: ICMB"
+      ]
+    },
+    "acq_ticker": "ICMB",
+    "unaffected": 5.886724,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 5.62,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-IMXI": {
+    "ticker": "IMXI",
+    "cik": 1683695,
+    "name": "International Money Express, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-12",
+        "adsh": "0001140361-26-043232",
+        "url": "https://www.sec.gov/Archives/edgar/data/1683695/000114036126043232/ef20085433_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "IMXI"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 7.3,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 5.48,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-CSR": {
+    "ticker": "CSR",
+    "cik": 1466085,
+    "name": "INDEPENDENCE REALTY TRUST, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-10",
+        "adsh": "0001437749-26-036159",
+        "url": "https://www.sec.gov/Archives/edgar/data/1466085/000143774926036159/irt20261110c_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "amended",
+      "role": "unknown",
+      "ratio": 3.8,
+      "trading_symbols": [
+        "IRT"
+      ],
+      "counter_tickers": [
+        "CSR"
+      ],
+      "notes": [
+        "other tickers mentioned: CSR"
+      ]
+    },
+    "acq_ticker": "IRT",
+    "unaffected": 57.259998,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 57.32,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 57.418,
+      "spread": 0.00171,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.00347,
+      "excess_vs_tbill": -0.03871,
+      "unaffected": 57.259998,
+      "downside": -0.001047,
+      "implied_p_complete": 0.379753
+    }
+  },
+  "merger-GXO": {
+    "ticker": "GXO",
+    "cik": 1867949,
+    "name": "Chicago Atlantic Real Estate Finance, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-10",
+        "adsh": "0001213900-26-117737",
+        "url": "https://www.sec.gov/Archives/edgar/data/1867949/000121390026117737/ea031124401ex99-1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "acquirer",
+      "acquirer": "Chicago Atlantic Real Estate Finance, Inc.",
+      "target": "LIEN",
+      "expected_close": "2027-12-31",
+      "close_text": "expected to close in 2027",
+      "trading_symbols": [
+        "REFI"
+      ],
+      "counter_tickers": [
+        "GXO",
+        "XPO",
+        "URI",
+        "LIEN"
+      ],
+      "notes": [
+        "other tickers mentioned: GXO,XPO,URI,LIEN"
+      ]
+    },
+    "acq_ticker": "REFI",
+    "unaffected": 52.029999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 59.7,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-WAFD": {
+    "ticker": "WAFD",
+    "cik": 936528,
+    "name": "WAFD INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-09",
+        "adsh": "0001140361-26-042592",
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126042592/ef20085161_ex10-1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "trading_symbols": [
+        "WAFD",
+        "WAFDP"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 30.052992,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 25.46,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-RLYB": {
+    "ticker": "RLYB",
+    "cik": 1739410,
+    "name": "Rallybio Corp",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-06",
+        "adsh": "0001193125-26-452115",
+        "url": "https://www.sec.gov/Archives/edgar/data/1739410/000119312526452115/d195147d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "RLYB"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": -12.38579,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 6.04,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-FCAP": {
+    "ticker": "FCAP",
+    "cik": 1070296,
+    "name": "FIRST CAPITAL INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-05",
+        "adsh": "0001104659-26-123087",
+        "url": "https://www.sec.gov/Archives/edgar/data/1070296/000110465926123087/tm2628974d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "ratio": 0.3075,
+      "expected_close": "2027-06-30",
+      "close_text": "expected to be completed in the first half of 2027",
+      "trading_symbols": [
+        "FCAP"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 63.799999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 65.61,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-SGI": {
+    "ticker": "SGI",
+    "cik": 1206264,
+    "name": "SOMNIGROUP INTERNATIONAL INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-11-05",
+        "adsh": "0001206264-26-000125",
+        "url": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000125/sgi-20260826.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "ratio": 0.1455,
+      "trading_symbols": [
+        "SGI"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 64.250534,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 64.97,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-SHLS": {
+    "ticker": "SHLS",
+    "cik": 1831651,
+    "name": "Shoals Technologies Group, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-04",
+        "adsh": "0001193125-26-446356",
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526446356/d130123d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-11-04",
+        "adsh": "0001193125-26-446483",
+        "url": "https://www.sec.gov/Archives/edgar/data/1820721/000119312526446483/d184627d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "acquirer",
+      "ratio": 1.6931,
+      "trading_symbols": [
+        "ARRY"
+      ],
+      "counter_tickers": [
+        "SHLS"
+      ],
+      "notes": [
+        "other tickers mentioned: SHLS"
+      ],
+      "acquirer": "Array Technologies, Inc.",
+      "target": "Class"
+    },
+    "acq_ticker": "ARRY",
+    "unaffected": 7.56,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 7.07,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 7.026365,
+      "spread": -0.006172,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": -0.012475,
+      "excess_vs_tbill": -0.054655,
+      "unaffected": 7.56,
+      "downside": 0.069307
+    }
+  },
+  "merger-OPFI": {
+    "ticker": "OPFI",
+    "cik": 1818502,
+    "name": "OppFi Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-03",
+        "adsh": "0001818502-26-000094",
+        "url": "https://www.sec.gov/Archives/edgar/data/1818502/000181850226000094/opfi-20261103.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "OPFI"
+      ],
+      "counter_tickers": [
+        "BNCC"
+      ],
+      "notes": [
+        "other tickers mentioned: BNCC"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 5.45,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 5.92,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-SAFT": {
+    "ticker": "SAFT",
+    "cik": 1172052,
+    "name": "SAFETY INSURANCE GROUP INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-11-03",
+        "adsh": "0001172052-26-000026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1172052/000117205226000026/saft-20261103x8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target"
+    },
+    "acq_ticker": null,
+    "unaffected": 103.342552,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 103.89,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-TCBS": {
+    "ticker": "TCBS",
+    "cik": 1849466,
+    "name": "Texas Community Bancshares, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-30",
+        "adsh": "0001104659-26-120589",
+        "url": "https://www.sec.gov/Archives/edgar/data/1849466/000110465926120589/tcbs-20261029x8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close in the first quarter of 2027",
+      "counter_tickers": [
+        "TCBS"
+      ],
+      "notes": [
+        "other tickers mentioned: TCBS"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 17.144609,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 18.48,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-FHB": {
+    "ticker": "FHB",
+    "cik": 356171,
+    "name": "TRICO BANCSHARES /",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-30",
+        "adsh": "0000356171-26-000119",
+        "url": "https://www.sec.gov/Archives/edgar/data/356171/000035617126000119/tcbk-20261029.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "acquirer",
+      "acquirer": "TRICO BANCSHARES /",
+      "target": "First Hawaiian",
+      "trading_symbols": [
+        "TCBK"
+      ],
+      "counter_tickers": [
+        "FHB"
+      ],
+      "notes": [
+        "other tickers mentioned: FHB"
+      ]
+    },
+    "acq_ticker": "TCBK",
+    "unaffected": 25.074339,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 22.59,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-FMBH": {
+    "ticker": "FMBH",
+    "cik": 700565,
+    "name": "FIRST MID BANCSHARES, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-29",
+        "adsh": "0001171843-26-006953",
+        "url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326006953/f8k_102826.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 5.2,
+      "ratio": 0.4081,
+      "expected_close": "2027-03-31",
+      "close_text": "anticipated to be completed in the first quarter of 2027",
+      "trading_symbols": [
+        "FMBH"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 50.363544,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 47.03,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 5.2,
+      "spread": -0.889432,
+      "days": 117,
+      "days_assumed": false,
+      "ann_return": -0.998961,
+      "excess_vs_tbill": -1.041141,
+      "unaffected": 50.363544,
+      "downside": 0.070881
+    }
+  },
+  "merger-ARXS": {
+    "ticker": "ARXS",
+    "cik": 2093536,
+    "name": "Arxis, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-10-29",
+        "adsh": "0001193125-26-437030",
+        "url": "https://www.sec.gov/Archives/edgar/data/2093536/000119312526437030/arxs-ex99_4.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "ARXS"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 49.68,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 55.66,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-ADT": {
+    "ticker": "ADT",
+    "cik": 1703056,
+    "name": "ADT Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-29",
+        "adsh": "0001193125-26-437964",
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000119312526437964/d184339d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 10.0,
+      "trading_symbols": [
+        "ADT"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 6.99,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 9.93,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 10.0,
+      "spread": 0.007049,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.014346,
+      "excess_vs_tbill": -0.027834,
+      "unaffected": 6.99,
+      "downside": -0.296073,
+      "implied_p_complete": 0.976744
+    }
+  },
+  "merger-EPAC": {
+    "ticker": "EPAC",
+    "cik": 6955,
+    "name": "ENERPAC TOOL GROUP CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-28",
+        "adsh": "0001140361-26-040940",
+        "url": "https://www.sec.gov/Archives/edgar/data/6955/000114036126040940/ef20084465_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "amended",
+      "role": "unknown",
+      "trading_symbols": [
+        "EPAC"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 35.459999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "signal": {
+      "status": "completed",
+      "file_date": "2026-10-28"
+    },
+    "last_close": 37.32,
+    "last_date": "2026-12-04",
+    "econ": {},
+    "resolved": {
+      "date": "2026-10-28",
+      "exit": 37.32,
+      "outcome": "completed",
+      "note": "exit at the last close"
+    }
+  },
+  "merger-ULBI": {
+    "ticker": "ULBI",
+    "cik": 875657,
+    "name": "ULTRALIFE CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-27",
+        "adsh": "0001193125-26-434415",
+        "url": "https://www.sec.gov/Archives/edgar/data/1289308/000119312526434415/d143472d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-10-28",
+        "adsh": "0001437749-26-033731",
+        "url": "https://www.sec.gov/Archives/edgar/data/875657/000143774926033731/ulbi20261027_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 16.0,
+      "acquirer": "EnerSys",
+      "target": "Ultralife",
+      "trading_symbols": [
+        "ULBI"
+      ],
+      "counter_tickers": [
+        "ENS"
+      ],
+      "notes": [
+        "other tickers mentioned: ENS"
+      ]
+    },
+    "acq_ticker": "ENS",
+    "unaffected": 6.21,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 15.7,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 16.0,
+      "spread": 0.019108,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.039128,
+      "excess_vs_tbill": -0.003052,
+      "unaffected": 6.21,
+      "downside": -0.604459,
+      "implied_p_complete": 0.969356
+    }
+  },
+  "merger-TXNM": {
+    "ticker": "TXNM",
+    "cik": 1108426,
+    "name": "TXNM ENERGY INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-28",
+        "adsh": "0001108426-26-000064",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000064/pnm-20261027.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "trading_symbols": [
+        "TXNM"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 58.068729,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 59.3,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-CSGP": {
+    "ticker": "CSGP",
+    "cik": 1057352,
+    "name": "COSTAR GROUP, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-27",
+        "adsh": "0001057352-26-000078",
+        "url": "https://www.sec.gov/Archives/edgar/data/1057352/000105735226000078/csgp-20261027.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "CSGP"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 33.049999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 33.43,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-RNST": {
+    "ticker": "RNST",
+    "cik": 715072,
+    "name": "RENASANT CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-27",
+        "adsh": "0001193125-26-434444",
+        "url": "https://www.sec.gov/Archives/edgar/data/715072/000119312526434444/d180138d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "ratio": 0.8798,
+      "acquirer": "Renasant Corporation",
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close in the first quarter of 2027",
+      "trading_symbols": [
+        "RNST"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 40.34,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 38.07,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-MFIC": {
+    "ticker": "MFIC",
+    "cik": 1278752,
+    "name": "MidCap Financial Investment Corp",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-27",
+        "adsh": "0001193125-26-432622",
+        "url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526432622/d115048d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 1.21,
+      "acquirer": "Ares Capital Corporation",
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close in the first half of 2027",
+      "trading_symbols": [
+        "MFIC",
+        "MFICL"
+      ],
+      "counter_tickers": [
+        "ARCC",
+        "ARES"
+      ],
+      "notes": [
+        "other tickers mentioned: ARCC,ARES"
+      ]
+    },
+    "acq_ticker": "ARCC",
+    "unaffected": 8.26,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 10.21,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 1.21,
+      "spread": -0.881489,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": -0.976307,
+      "excess_vs_tbill": -1.018487,
+      "unaffected": 8.26,
+      "downside": -0.190989
+    }
+  },
+  "merger-ARCC": {
+    "ticker": "ARCC",
+    "cik": 1287750,
+    "name": "ARES CAPITAL CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-27",
+        "adsh": "0001104659-26-118958",
+        "url": "https://www.sec.gov/Archives/edgar/data/1287750/000110465926118958/tm2628314d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 1.21,
+      "acquirer": "Ares Capital Corporation",
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close in the first half of 2027",
+      "trading_symbols": [
+        "ARCC"
+      ],
+      "counter_tickers": [
+        "MFIC",
+        "ARES"
+      ],
+      "notes": [
+        "other tickers mentioned: MFIC,ARES"
+      ]
+    },
+    "acq_ticker": "MFIC",
+    "unaffected": 18.51,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 19.09,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 1.21,
+      "spread": -0.936616,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": -0.992099,
+      "excess_vs_tbill": -1.034279,
+      "unaffected": 18.51,
+      "downside": -0.030382
+    }
+  },
+  "merger-RDNT": {
+    "ticker": "RDNT",
+    "cik": 790526,
+    "name": "RadNet, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-26",
+        "adsh": "0001683168-26-008094",
+        "url": "https://www.sec.gov/Archives/edgar/data/790526/000168316826008094/radnet_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "expected_close": "2027-04-30",
+      "close_text": "expected to close in early 2027",
+      "trading_symbols": [
+        "RDNT"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 69.269997,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 72.6,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-BOLT": {
+    "ticker": "BOLT",
+    "cik": 1641281,
+    "name": "Bolt Biotherapeutics, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-23",
+        "adsh": "0001193125-26-429647",
+        "url": "https://www.sec.gov/Archives/edgar/data/1641281/000119312526429647/bolt-20261023.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "BOLT"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 4.0,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 5.41,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-SUNS": {
+    "ticker": "SUNS",
+    "cik": 2012706,
+    "name": "Sunrise Realty Trust, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-23",
+        "adsh": "0001628280-26-063244",
+        "url": "https://www.sec.gov/Archives/edgar/data/2012706/000162828026063244/suns-20260917.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-10-23",
+        "adsh": "0001628280-26-067043",
+        "url": "https://www.sec.gov/Archives/edgar/data/2012706/000162828026067043/suns-mergerapprovalandstub.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "trading_symbols": [
+        "SUNS"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 6.307371,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 6.65,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-CDLR": {
+    "ticker": "CDLR",
+    "cik": 1978867,
+    "name": "Cadeler A/S",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-T",
+        "file_date": "2026-09-22",
+        "adsh": "0001104659-26-109516",
+        "url": "https://www.sec.gov/Archives/edgar/data/1978867/000110465926109516/tm2625350d1_ex99-a5f.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-10-22",
+        "adsh": "0001104659-26-117967",
+        "url": "https://www.sec.gov/Archives/edgar/data/1978867/000110465926117967/tm2628018d1_sctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "expires": "2026-10-28"
+    },
+    "acq_ticker": null,
+    "unaffected": 21.360001,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 5.62,
+    "last_date": "2026-12-04",
+    "econ": {},
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 5.62,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-AUUD": {
+    "ticker": "AUUD",
+    "cik": 1554818,
+    "name": "AUDDIA INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-24",
+        "adsh": "0001683168-26-007356",
+        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826007356/auddia_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-10-06",
+        "adsh": "0001683168-26-007636",
+        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826007636/auddia_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-10-22",
+        "adsh": "0001683168-26-008024",
+        "url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826008024/auddia_ex1001.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "AUUD"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 14.225352,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 2.32,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-LNTH": {
+    "ticker": "LNTH",
+    "cik": 1521036,
+    "name": "Lantheus Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-14",
+        "adsh": "0001193125-26-421732",
+        "url": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526421732/d183496d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-10-22",
+        "adsh": "0001193125-26-428324",
+        "url": "https://www.sec.gov/Archives/edgar/data/1521036/000119312526428324/d19181d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "acquirer": "Curium US Holdings LLC",
+      "trading_symbols": [
+        "LNTH"
+      ],
+      "cvr": true
+    },
+    "acq_ticker": null,
+    "unaffected": 99.989998,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 102.26,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-RGR": {
+    "ticker": "RGR",
+    "cik": 95029,
+    "name": "STURM RUGER & CO INC",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-T",
+        "file_date": "2026-09-17",
+        "adsh": "0001193805-26-001242",
+        "url": "https://www.sec.gov/Archives/edgar/data/95029/000119380526001242/e665781_ex99-a1vi.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-10-16",
+        "adsh": "0001193805-26-001376",
+        "url": "https://www.sec.gov/Archives/edgar/data/95029/000119380526001376/e665843_sctota-src.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-10-20",
+        "adsh": "0001193805-26-001383",
+        "url": "https://www.sec.gov/Archives/edgar/data/95029/000119380526001383/e665847_sctota-src.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 44.8,
+      "expires": "2026-10-15"
+    },
+    "acq_ticker": null,
+    "unaffected": 43.009876,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 54.14,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 44.8,
+      "spread": -0.172516,
+      "days": 30,
+      "days_assumed": true,
+      "ann_return": -0.900136,
+      "excess_vs_tbill": -0.942316,
+      "unaffected": 43.009876,
+      "downside": -0.20558,
+      "implied_p_complete": 1.0
+    },
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 54.14,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-DCBG": {
+    "ticker": "DCBG",
+    "cik": 846617,
+    "name": "Dime Commercial Bancshares, Inc. /NY/",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-20",
+        "adsh": "0001104659-26-117199",
+        "url": "https://www.sec.gov/Archives/edgar/data/846617/000110465926117199/tm2627821d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close in the first quarter of 2027",
+      "trading_symbols": [
+        "DCOM",
+        "PR",
+        "DCBG"
+      ],
+      "counter_tickers": [
+        "ESBS"
+      ],
+      "notes": [
+        "other tickers mentioned: ESBS"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 25.51,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 25.98,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-BRZE": {
+    "ticker": "BRZE",
+    "cik": 1676238,
+    "name": "Braze, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-20",
+        "adsh": "0000950103-26-015850",
+        "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326015850/dp254600_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 47.5,
+      "trading_symbols": [
+        "BRZE"
+      ],
+      "counter_tickers": [
+        "CRM"
+      ],
+      "notes": [
+        "other tickers mentioned: CRM"
+      ]
+    },
+    "acq_ticker": "CRM",
+    "unaffected": 28.93,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 46.59,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 47.5,
+      "spread": 0.019532,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.040004,
+      "excess_vs_tbill": -0.002176,
+      "unaffected": 28.93,
+      "downside": -0.379051,
+      "implied_p_complete": 0.950996
+    }
+  },
+  "merger-LFCR": {
+    "ticker": "LFCR",
+    "cik": 1005286,
+    "name": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-20",
+        "adsh": "0001005286-26-000040",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000100528626000040/lfcr-20261016.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "LFCR"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 6.42,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 6.47,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-MOBX": {
+    "ticker": "MOBX",
+    "cik": 1855467,
+    "name": "MOBIX LABS, INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-19",
+        "adsh": "0001493152-26-047589",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226047589/form8-k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "MOBX",
+        "MOBXW"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 5.46,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 1.14,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-CPRT": {
+    "ticker": "CPRT",
+    "cik": 1637873,
+    "name": "ACV Auctions Inc.",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-10-08",
+        "adsh": "0001193125-26-417451",
+        "url": "https://www.sec.gov/Archives/edgar/data/1637873/000119312526417451/d181465dsctota.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-10-14",
+        "adsh": "0001193125-26-421044",
+        "url": "https://www.sec.gov/Archives/edgar/data/1637873/000119312526421044/d160128dsctota.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-10-16",
+        "adsh": "0001193125-26-423456",
+        "url": "https://www.sec.gov/Archives/edgar/data/1637873/000119312526423456/d123963dsctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 10.5,
+      "target": "ACV Auctions Inc",
+      "expires": "2026-10-15"
+    },
+    "acq_ticker": null,
+    "unaffected": 27.32,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 28.38,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 10.5,
+      "spread": -0.630021,
+      "days": 30,
+      "days_assumed": true,
+      "ann_return": -0.999994,
+      "excess_vs_tbill": -1.042174,
+      "unaffected": 27.32,
+      "downside": -0.03735
+    },
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 28.38,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-PAG": {
+    "ticker": "PAG",
+    "cik": 1019849,
+    "name": "PENSKE AUTOMOTIVE GROUP, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-15",
+        "adsh": "0001140361-26-039664",
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126039664/ef20083688_ex99-1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 212.0,
+      "acquirer": "Motown Acquisition Corp.",
+      "cvr": true,
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close in the first quarter of 2027",
+      "trading_symbols": [
+        "PAG"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 196.694061,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 213.64,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 212.0,
+      "spread": -0.007676,
+      "days": 117,
+      "days_assumed": false,
+      "ann_return": -0.023754,
+      "excess_vs_tbill": -0.065934,
+      "unaffected": 196.694061,
+      "downside": -0.07932,
+      "implied_p_complete": 1.0
+    }
+  },
+  "merger-CCC": {
+    "ticker": "CCC",
+    "cik": 1818201,
+    "name": "CCC Intelligent Solutions Holdings Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-15",
+        "adsh": "0001193125-26-422320",
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526422320/d140608d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 7.75,
+      "cvr": true,
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close in the first quarter of 2027",
+      "trading_symbols": [
+        "CCC"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 6.57,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 7.7,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 7.75,
+      "spread": 0.006494,
+      "days": 117,
+      "days_assumed": false,
+      "ann_return": 0.020397,
+      "excess_vs_tbill": -0.021783,
+      "unaffected": 6.57,
+      "downside": -0.146753,
+      "implied_p_complete": 0.957627
+    }
+  },
+  "merger-ESQ": {
+    "ticker": "ESQ",
+    "cik": 1531031,
+    "name": "Esquire Financial Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-10-15",
+        "adsh": "0001104659-26-115958",
+        "url": "https://www.sec.gov/Archives/edgar/data/1531031/000110465926115958/tm2627509d1_8ka.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "ratio": 2.671,
+      "trading_symbols": [
+        "ESQ"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 117.880699,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 130.965,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-VRNS": {
+    "ticker": "VRNS",
+    "cik": 1361113,
+    "name": "VARONIS SYSTEMS INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-15",
+        "adsh": "0001213900-26-109901",
+        "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026109901/ea0308610-8k_varonis.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 49.75,
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close in the first half of 2027",
+      "trading_symbols": [
+        "VRNS"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 48.880001,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 49.78,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 49.75,
+      "spread": -0.000603,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": -0.001057,
+      "excess_vs_tbill": -0.043237,
+      "unaffected": 48.880001,
+      "downside": -0.01808,
+      "implied_p_complete": 1.0
+    }
+  },
+  "tender-MDT": {
+    "ticker": "MDT",
+    "cik": 1613103,
+    "name": "Medtronic plc",
+    "kind": "tender",
+    "sub": "odd_lot_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-10-13",
+        "adsh": "0001628280-26-065599",
+        "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026065599/mdt-amendedno3scheduleissu.htm"
+      },
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-10-14",
+        "adsh": "0001628280-26-065823",
+        "url": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026065823/mdt-amendedno4scheduleissu.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "issuer"
+    },
+    "acq_ticker": null,
+    "unaffected": 85.510002,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 94.06,
+    "last_date": "2026-12-04",
+    "econ": {},
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 94.06,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-CAPS": {
+    "ticker": "CAPS",
+    "cik": 887151,
+    "name": "Capstone Holding Corp.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-13",
+        "adsh": "0001437749-26-032507",
+        "url": "https://www.sec.gov/Archives/edgar/data/887151/000143774926032507/ex_1025188.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "CAPS"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 4.2,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 1.28,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-BMBL": {
+    "ticker": "BMBL",
+    "cik": 1830043,
+    "name": "Bumble Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-13",
+        "adsh": "0000950103-26-015480",
+        "url": "https://www.sec.gov/Archives/edgar/data/1830043/000095010326015480/dp254907_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 6.05,
+      "acquirer": "Ithac",
+      "cvr": true,
+      "trading_symbols": [
+        "BMBL"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 2.51,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 6.0,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 6.05,
+      "spread": 0.008333,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.016971,
+      "excess_vs_tbill": -0.025209,
+      "unaffected": 2.51,
+      "downside": -0.581667,
+      "implied_p_complete": 0.985876
+    }
+  },
+  "merger-TCRT": {
+    "ticker": "TCRT",
+    "cik": 1107421,
+    "name": "Alaunos Therapeutics, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-13",
+        "adsh": "0001193125-26-419829",
+        "url": "https://www.sec.gov/Archives/edgar/data/1107421/000119312526419829/tcrt-20261013.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "counter_tickers": [
+        "COGT",
+        "CBIO",
+        "DMRA",
+        "ORKA"
+      ],
+      "notes": [
+        "other tickers mentioned: COGT,CBIO,DMRA,ORKA"
+      ]
+    },
+    "acq_ticker": "COGT",
+    "unaffected": 0.74,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 2.54,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-TARS": {
+    "ticker": "TARS",
+    "cik": 1819790,
+    "name": "Tarsus Pharmaceuticals, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-10-13",
+        "adsh": "0001819790-26-000069",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000069/tars-20260904.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 136.5479,
+      "trading_symbols": [
+        "TARS"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 74.110001,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "signal": {
+      "status": "completed",
+      "file_date": "2026-09-10"
+    },
+    "last_close": 83.68,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 136.5479,
+      "spread": 0.631787,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 1.699194,
+      "excess_vs_tbill": 1.657014,
+      "unaffected": 74.110001,
+      "downside": -0.114364,
+      "implied_p_complete": 0.153272
+    },
+    "resolved": {
+      "date": "2026-09-10",
+      "exit": 136.5479,
+      "outcome": "completed",
+      "note": "exit at the cash consideration"
+    }
+  },
+  "merger-VEEE": {
+    "ticker": "VEEE",
+    "cik": 1855509,
+    "name": "Twin Vee PowerCats, Co.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-08",
+        "adsh": "0001731122-26-001330",
+        "url": "https://www.sec.gov/Archives/edgar/data/1855509/000173112226001330/e7999_ex10-1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cvr": true,
+      "trading_symbols": [
+        "VEEE"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 11.26,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 7.045,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-PAYO": {
+    "ticker": "PAYO",
+    "cik": 1845815,
+    "name": "Payoneer Global Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-08",
+        "adsh": "0000950103-26-013665",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845815/000095010326013665/dp253036_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-09-14",
+        "adsh": "0000950103-26-013916",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845815/000095010326013916/dp253325_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-10-08",
+        "adsh": "0000950103-26-015392",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845815/000095010326015392/dp254728_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "PAYO"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 7.14,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 7.21,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-PTC": {
+    "ticker": "PTC",
+    "cik": 857005,
+    "name": "PTC INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-05",
+        "adsh": "0001193125-26-413124",
+        "url": "https://www.sec.gov/Archives/edgar/data/857005/000119312526413124/d174191d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 205.0,
+      "acquirer": "France",
+      "trading_symbols": [
+        "PTC"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 139.690002,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 196.5,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 205.0,
+      "spread": 0.043257,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.089666,
+      "excess_vs_tbill": 0.047486,
+      "unaffected": 139.690002,
+      "downside": -0.289109,
+      "implied_p_complete": 0.869851
+    }
+  },
+  "merger-JSPR": {
+    "ticker": "JSPR",
+    "cik": 1788028,
+    "name": "Jasper Therapeutics, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-10-01",
+        "adsh": "0001213900-26-105924",
+        "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026105924/ea0306860-8ka1_jasper.htm"
+      },
+      {
+        "form": "8-K/A",
+        "file_date": "2026-10-05",
+        "adsh": "0001213900-26-106574",
+        "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026106574/ea030760201ex99-3.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cvr": true,
+      "trading_symbols": [
+        "JSPR"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 18.780001,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 16.16,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-ANGX": {
+    "ticker": "ANGX",
+    "cik": 1865200,
+    "name": "Angel Studios, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-02",
+        "adsh": "0001104659-26-112974",
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000110465926112974/tm2626858d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "ANGX"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 4.8,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 4.41,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-ABUS": {
+    "ticker": "ABUS",
+    "cik": 1447028,
+    "name": "Arbutus Biopharma Corp",
+    "kind": "tender",
+    "sub": "odd_lot_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-09-30",
+        "adsh": "0001104659-26-112115",
+        "url": "https://www.sec.gov/Archives/edgar/data/1447028/000110465926112115/tm2626584d1_ex99-a5iii.htm"
+      },
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-10-01",
+        "adsh": "0001104659-26-112579",
+        "url": "https://www.sec.gov/Archives/edgar/data/1447028/000110465926112579/tm2626584d2_ex99-a5iv.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "issuer",
+      "cash": 5.75
+    },
+    "acq_ticker": null,
+    "unaffected": 4.88,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 4.36,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 5.75,
+      "spread": 0.318807,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.752674,
+      "excess_vs_tbill": 0.710494,
+      "unaffected": 4.88,
+      "downside": 0.119266,
+      "implied_p_complete": 0.0
+    },
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 4.36,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-SMTI": {
+    "ticker": "SMTI",
+    "cik": 714256,
+    "name": "Sanara MedTech Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-10-01",
+        "adsh": "0001213900-26-105390",
+        "url": "https://www.sec.gov/Archives/edgar/data/714256/000121390026105390/ea0307287-8k_sanara.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "trading_symbols": [
+        "SMTI"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 35.099998,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 33.01,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-CBNK": {
+    "ticker": "CBNK",
+    "cik": 1419536,
+    "name": "Capital Bancorp Inc",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-30",
+        "adsh": "0001419536-26-000145",
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000145/cbnk-20260929.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-09-30",
+        "adsh": "0000318300-26-000205",
+        "url": "https://www.sec.gov/Archives/edgar/data/318300/000031830026000205/pebo-20260930.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "ratio": 1.11,
+      "acquirer": "Peoples Bancorp Inc.",
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close during the first half of 2027",
+      "trading_symbols": [
+        "PEBO"
+      ],
+      "counter_tickers": [
+        "CBNK"
+      ],
+      "notes": [
+        "other tickers mentioned: CBNK"
+      ]
+    },
+    "acq_ticker": "PEBO",
+    "unaffected": 35.502357,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 39.31,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 39.7935,
+      "spread": 0.0123,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": 0.021684,
+      "excess_vs_tbill": -0.020496,
+      "unaffected": 35.502357,
+      "downside": -0.096862,
+      "implied_p_complete": 0.887326
+    }
+  },
+  "merger-GNL": {
+    "ticker": "GNL",
+    "cik": 1526113,
+    "name": "Global Net Lease, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-09-11",
+        "adsh": "0001104659-26-106905",
+        "url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926106905/tm2624701d2_8ka.htm"
+      },
+      {
+        "form": "8-K/A",
+        "file_date": "2026-09-30",
+        "adsh": "0001104659-26-112359",
+        "url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926112359/tm2626196d1_8ka.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "GNL",
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "counter_tickers": [
+        "MDV"
+      ],
+      "notes": [
+        "other tickers mentioned: MDV"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 8.463053,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 6.32,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "tender-UTMD": {
+    "ticker": "UTMD",
+    "cik": 706698,
+    "name": "UTAH MEDICAL PRODUCTS INC",
+    "kind": "tender",
+    "sub": "odd_lot_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-I/A",
+        "file_date": "2026-09-29",
+        "adsh": "0001096906-26-001481",
+        "url": "https://www.sec.gov/Archives/edgar/data/706698/000109690626001481/utah_exa1a.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "issuer",
+      "cash": 75.0,
+      "odd_lot": true,
+      "expires": "2026-10-07"
+    },
+    "acq_ticker": null,
+    "unaffected": 76.660004,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 70.37,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 75.0,
+      "spread": 0.065795,
+      "days": 30,
+      "days_assumed": true,
+      "ann_return": 1.171185,
+      "excess_vs_tbill": 1.129005,
+      "unaffected": 76.660004,
+      "downside": 0.089385
+    },
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 70.37,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "tender-YTRA": {
+    "ticker": "YTRA",
+    "cik": 1516899,
+    "name": "Yatra Online, Inc.",
+    "kind": "tender",
+    "sub": "third_party_tender",
+    "first_seen": "2026-12-04",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-09-11",
+        "adsh": "0001539497-26-002487",
+        "url": "https://www.sec.gov/Archives/edgar/data/1516899/000153949726002487/n6080_x2-sctota.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-09-18",
+        "adsh": "0001539497-26-002545",
+        "url": "https://www.sec.gov/Archives/edgar/data/1516899/000153949726002545/exh99_a1ia.htm"
+      },
+      {
+        "form": "SC TO-T/A",
+        "file_date": "2026-09-29",
+        "adsh": "0001539497-26-002610",
+        "url": "https://www.sec.gov/Archives/edgar/data/1516899/000153949726002610/n6080_x6-sctota.htm"
+      }
+    ],
+    "terms": {
+      "kind": "tender",
+      "status": "announced",
+      "role": "bidder",
+      "cash": 1.1,
+      "expires": "2026-09-25"
+    },
+    "acq_ticker": null,
+    "unaffected": 1.05,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 0.780101,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 1.1,
+      "spread": 0.410074,
+      "days": 30,
+      "days_assumed": true,
+      "ann_return": 64.429838,
+      "excess_vs_tbill": 64.387658,
+      "unaffected": 1.05,
+      "downside": 0.345979,
+      "implied_p_complete": 0.0
+    },
+    "resolved": {
+      "date": "2026-12-04",
+      "exit": 0.780101,
+      "outcome": "expired",
+      "note": "exit at the close after expiry (proration not modelled)"
+    }
+  },
+  "merger-PEBO": {
+    "ticker": "PEBO",
+    "cik": 318300,
+    "name": "PEOPLES BANCORP INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-28",
+        "adsh": "0000318300-26-000202",
+        "url": "https://www.sec.gov/Archives/edgar/data/318300/000031830026000202/pressreleaseannouncementof.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "PEBO"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 38.614883,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 35.85,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-MGLD": {
+    "ticker": "MGLD",
+    "cik": 1005101,
+    "name": "Marygold Companies, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-28",
+        "adsh": "0001493152-26-044491",
+        "url": "https://www.sec.gov/Archives/edgar/data/1005101/000149315226044491/form8-k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 2.0,
+      "cvr": true,
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close during the first half of 2027",
+      "trading_symbols": [
+        "MGLD"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 0.985,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 1.97,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 2.0,
+      "spread": 0.015228,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": 0.026876,
+      "excess_vs_tbill": -0.015304,
+      "unaffected": 0.985,
+      "downside": -0.5,
+      "implied_p_complete": 0.970443
+    }
+  },
+  "merger-AIRE": {
+    "ticker": "AIRE",
+    "cik": 1859199,
+    "name": "reAlpha Tech Corp.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-09-23",
+        "adsh": "0001213900-26-102384",
+        "url": "https://www.sec.gov/Archives/edgar/data/1859199/000121390026102384/ea0303605-8ka1_realpha.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "AIRE"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 1.41,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 0.47,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-CZR": {
+    "ticker": "CZR",
+    "cik": 1590895,
+    "name": "Caesars Entertainment, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-22",
+        "adsh": "0001193125-26-397323",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590895/000119312526397323/d156527d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-09-23",
+        "adsh": "0001193125-26-398606",
+        "url": "https://www.sec.gov/Archives/edgar/data/1590895/000119312526398606/d743488d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "trading_symbols": [
+        "CZR"
+      ],
+      "cash": 31.0
+    },
+    "acq_ticker": null,
+    "unaffected": 29.67,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 29.37,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 31.0,
+      "spread": 0.055499,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.115751,
+      "excess_vs_tbill": 0.073571,
+      "unaffected": 29.67,
+      "downside": 0.010215,
+      "implied_p_complete": 0.0
+    }
+  },
+  "merger-IRTC": {
+    "ticker": "IRTC",
+    "cik": 1388658,
+    "name": "iRhythm Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-22",
+        "adsh": "0001388658-26-000080",
+        "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000080/irtc-20260922.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "IRTC"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 111.879997,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 101.0,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-IMDX": {
+    "ticker": "IMDX",
+    "cik": 1642380,
+    "name": "Insight Molecular Diagnostics Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-21",
+        "adsh": "0001493152-26-043560",
+        "url": "https://www.sec.gov/Archives/edgar/data/1642380/000149315226043560/ex2-1.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "amended",
+      "role": "unknown",
+      "acquirer": "Californi",
+      "trading_symbols": [
+        "IMDX"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 4.02,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 2.03,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-PRTH": {
+    "ticker": "PRTH",
+    "cik": 1653558,
+    "name": "Priority Technology Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-21",
+        "adsh": "0001213900-26-101651",
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026101651/ea0306047-8k_priority.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 8.05,
+      "acquirer": "WD Capital Partners Parent Inc.",
+      "expected_close": "2027-06-30",
+      "close_text": "expected to close in the first half of 2027",
+      "trading_symbols": [
+        "PRTH"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 6.005,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 7.92,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 8.05,
+      "spread": 0.016414,
+      "days": 208,
+      "days_assumed": false,
+      "ann_return": 0.028982,
+      "excess_vs_tbill": -0.013198,
+      "unaffected": 6.005,
+      "downside": -0.241793,
+      "implied_p_complete": 0.93643
+    }
+  },
+  "merger-AZIO": {
+    "ticker": "AZIO",
+    "cik": 1563568,
+    "name": "AZIO AI HOLDINGS, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-09-15",
+        "adsh": "0001437749-26-030466",
+        "url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926030466/adom20260910_8ka.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "AZIO"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 1.24,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 0.3742,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-BWIN": {
+    "ticker": "BWIN",
+    "cik": 1781755,
+    "name": "Baldwin Insurance Group, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-14",
+        "adsh": "0000950103-26-013874",
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000095010326013874/dp253297_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 32.5,
+      "cvr": true,
+      "trading_symbols": [
+        "BWIN"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 30.879999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 32.23,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 32.5,
+      "spread": 0.008377,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.01706,
+      "excess_vs_tbill": -0.02512,
+      "unaffected": 30.879999,
+      "downside": -0.041886,
+      "implied_p_complete": 0.833333
+    }
+  },
+  "merger-NEE": {
+    "ticker": "NEE",
+    "cik": 753308,
+    "name": "NEXTERA ENERGY INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-14",
+        "adsh": "0001104659-26-107537",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926107537/tm2625368d1_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "NEE",
+        "PRS",
+        "PRT",
+        "PRV"
+      ],
+      "counter_tickers": [
+        "D"
+      ],
+      "notes": [
+        "other tickers mentioned: D"
+      ]
+    },
+    "acq_ticker": "D",
+    "unaffected": 82.821442,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 87.44,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-AROW": {
+    "ticker": "AROW",
+    "cik": 717538,
+    "name": "ARROW FINANCIAL CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-09-14",
+        "adsh": "0000717538-26-000127",
+        "url": "https://www.sec.gov/Archives/edgar/data/717538/000071753826000127/arow-20260701.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "ratio": 1.861,
+      "trading_symbols": [
+        "AROW"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 39.266472,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 36.01,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-SYY": {
+    "ticker": "SYY",
+    "cik": 96021,
+    "name": "SYSCO CORP",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-14",
+        "adsh": "0001104659-26-107510",
+        "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926107510/tm2625144d3_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "SYY"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 79.483879,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 83.38,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-KPLT": {
+    "ticker": "KPLT",
+    "cik": 1785424,
+    "name": "Katapult Holdings, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-09-11",
+        "adsh": "0001104659-26-107062",
+        "url": "https://www.sec.gov/Archives/edgar/data/1785424/000110465926107062/tm2624719d1_8ka.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "KPLT"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 6.8,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 8.41,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-AXGN": {
+    "ticker": "AXGN",
+    "cik": 805928,
+    "name": "Axogen, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-09-10",
+        "adsh": "0001628280-26-061393",
+        "url": "https://www.sec.gov/Archives/edgar/data/805928/000162828026061393/axgn-20260909.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "AXGN"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 48.299999,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 63.27,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-CPRT": {
+    "ticker": "CPRT",
+    "cik": 900075,
+    "name": "COPART INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-10",
+        "adsh": "0001193125-26-388064",
+        "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526388064/d138322d8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "cash": 10.5,
+      "trading_symbols": [
+        "CPRT"
+      ],
+      "counter_tickers": [
+        "ACVA"
+      ],
+      "notes": [
+        "other tickers mentioned: ACVA"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 32.16,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 28.38,
+    "last_date": "2026-12-04",
+    "econ": {
+      "deal_value": 10.5,
+      "spread": -0.630021,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": -0.866845,
+      "excess_vs_tbill": -0.909025,
+      "unaffected": 32.16,
+      "downside": 0.133192
+    }
+  },
+  "merger-NXH": {
+    "ticker": "NXH",
+    "cik": 1130713,
+    "name": "NEIGHBORHOOD INTELLIGENCE, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-08",
+        "adsh": "0001140361-26-035920",
+        "url": "https://www.sec.gov/Archives/edgar/data/1130713/000114036126035920/ef20081710_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "NXH",
+        "BBBYW"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 3.93,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 1.3,
+    "last_date": "2026-12-04",
+    "econ": {}
+  },
+  "merger-EFSI": {
+    "ticker": "EFSI",
+    "cik": 880641,
+    "name": "EAGLE FINANCIAL SERVICES INC",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-04",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-09-08",
+        "adsh": "0001193125-26-384457",
+        "url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526384457/d436411d8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-09-08",
+        "adsh": "0001552781-26-000472",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710482/000155278126000472/e26378_jmsb-8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "acquirer",
+      "expected_close": "2027-03-31",
+      "close_text": "expected to close early in the first quarter of 2027",
+      "trading_symbols": [
+        "JMSB"
+      ],
+      "counter_tickers": [
+        "EFSI"
+      ],
+      "notes": [
+        "other tickers mentioned: EFSI"
+      ],
+      "acquirer": "John Marshall Bancorp, Inc.",
+      "target": "EFSI"
+    },
+    "acq_ticker": "JMSB",
+    "unaffected": 41.029228,
+    "r": 0.04218,
+    "missing_runs": 0,
+    "last_close": 43.7,
+    "last_date": "2026-12-04",
+    "econ": {}
+  }
+}

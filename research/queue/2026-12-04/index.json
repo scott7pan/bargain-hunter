@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-04",
+  "generated": "2026-12-05T04:09:25.391531+00:00",
+  "risk_free": 0.04218,
+  "items": [
+    {
+      "id": "events:third_party_tender-ULBI",
+      "slug": "events-third_party_tender-ULBI",
+      "module": "events",
+      "subtype": "third_party_tender",
+      "tickers": [
+        "ULBI"
+      ],
+      "name": "ULTRALIFE CORP",
+      "score": 1.0,
+      "headline": "third party tender: SC TO-T/A 2026-12-04; $16 cash; vs $15.70; spread 1.9%; 64%/yr over 14d; downside to pre-deal price -1%; market-implied completion 23%",
+      "pack": "research/queue/2026-12-04/events-third_party_tender-ULBI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-CZR",
+      "slug": "events-merger_agreement-CZR",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "CZR"
+      ],
+      "name": "Caesars Entertainment, Inc.",
+      "score": 0.823571,
+      "headline": "merger agreement: 8-K 2026-09-23; $31 cash; vs $29.37; spread 5.5%; 12%/yr over 180d (timing assumed); downside to pre-deal price 1%; market-implied completion 0%",
+      "pack": "research/queue/2026-12-04/events-merger_agreement-CZR/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-SYNA",
+      "slug": "events-merger_agreement-SYNA",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "SYNA"
+      ],
+      "name": "SYNAPTICS Inc",
+      "score": 0.812318,
+      "headline": "merger agreement: 8-K 2026-12-04; $123 cash; vs $115.25; spread 6.7%; 10%/yr over 239d; downside to pre-deal price 2%; market-implied completion 0%",
+      "pack": "research/queue/2026-12-04/events-merger_agreement-SYNA/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:litigation-IMXI",
+      "slug": "events-litigation-IMXI",
+      "module": "events",
+      "subtype": "litigation",
+      "tickers": [
+        "IMXI"
+      ],
+      "name": "International Money Express, Inc.",
+      "score": 0.95,
+      "headline": "litigation: 8-K 2026-11-12; deal enforcement suit; deal price $16 vs $5.48 (192% upside if enforced); stock -20% since the day before the filing",
+      "pack": "research/queue/2026-12-04/events-litigation-IMXI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-UPWK-2026",
+      "slug": "forced_selling-taxloss-UPWK-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "UPWK"
+      ],
+      "name": "UPWORK, INC",
+      "score": 0.889516,
+      "headline": "-61% YTD with positive FCF (yield 25%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-04/forced_selling-taxloss-UPWK-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:MNTN",
+      "slug": "value-MNTN",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "MNTN"
+      ],
+      "name": "MNTN, Inc.",
+      "score": 0.822313,
+      "headline": "cheap cash generator: FCF yield 13%, EV/EBIT 4.2",
+      "pack": "research/queue/2026-12-04/value-MNTN/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-TPC-2026-12-04",
+      "slug": "forced_selling-drop-TPC-2026-12-04",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "TPC"
+      ],
+      "name": "TUTOR PERINI CORP",
+      "score": 1.0,
+      "headline": "fell 84% on 2026-12-04 with no earnings release that day; FCF yield 70%",
+      "pack": "research/queue/2026-12-04/forced_selling-drop-TPC-2026-12-04/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-ODD-2026",
+      "slug": "forced_selling-taxloss-ODD-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "ODD"
+      ],
+      "name": "Oddity Tech Ltd",
+      "score": 0.814952,
+      "headline": "-67% YTD with positive FCF (yield 14%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-04/forced_selling-taxloss-ODD-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-BILI-2026",
+      "slug": "forced_selling-taxloss-BILI-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "BILI"
+      ],
+      "name": "Bilibili Inc.",
+      "score": 0.848388,
+      "headline": "-56% YTD with positive FCF (yield 20%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-04/forced_selling-taxloss-BILI-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:NUTX",
+      "slug": "value-NUTX",
+      "module": "value",
+      "subtype": "turnaround_inflection",
+      "tickers": [
+        "NUTX"
+      ],
+      "name": "Nutex Health Inc.",
+      "score": 0.857514,
+      "headline": "turnaround inflection: op margin 27% -> 39%, 98% below 5y high",
+      "pack": "research/queue/2026-12-04/value-NUTX/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:TOYO",
+      "slug": "value-TOYO",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "TOYO"
+      ],
+      "name": "TOYO Co., Ltd",
+      "score": 0.785669,
+      "headline": "cheap cash generator: FCF yield 31%, EV/EBIT 2.2",
+      "pack": "research/queue/2026-12-04/value-TOYO/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:AAOI",
+      "slug": "growth-AAOI",
+      "module": "growth",
+      "subtype": "forward_cheap+acceleration",
+      "tickers": [
+        "AAOI"
+      ],
+      "name": "APPLIED OPTOELECTRONICS, INC.",
+      "score": 1.0,
+      "headline": "P/E n/m trailing → 12 on FY2 (EPS CAGR 383%, PEG 0.23); FY2 EPS est. -27% in 90d vs price -65%; revenue y/y 51% → 86% → 127%; theme: AI compute and infrastructure (filings mention \"hyperscale\")",
+      "pack": "research/queue/2026-12-04/growth-AAOI/pack.md",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-TPC-2026-12-04",
+    "tickers": [
+      "TPC"
+    ],
+    "name": "TUTOR PERINI CORP",
+    "headline": "fell 84% on 2026-12-04 with no earnings release that day; FCF yield 70%",
+    "score": 1.0,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.841471,
+      "date": "2026-12-04",
+      "earnings_day": false,
+      "fcf_yield": 0.69522,
+      "market_cap": 815872695.84
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 77543,
+    "id": "forced_selling:drop-TPC-2026-12-04",
+    "slug": "forced_selling-drop-TPC-2026-12-04"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [],
+  "price": {
+    "close": 15.52,
+    "as_of": "2026-12-04",
+    "ret_1m": -0.81313,
+    "ret_3m": -0.823892,
+    "ret_6m": -0.77953,
+    "ret_1y": -0.769503,
+    "ret_ytd": -0.775416,
+    "high_52w": 101.245255,
+    "low_52w": 15.52,
+    "drawdown_5y": 0.847998,
+    "rv20_yz": 6.572221,
+    "vol_forecast_1m": 1.479857,
+    "beta_1y": 2.855104
+  },
+  "valuation_snapshot": {
+    "market_cap": 815872695.84,
+    "ev": 108464695.84,
+    "net_cash": 707408000.0,
+    "fcf": 567211000.0,
+    "fcf_prev": 466135000.0,
+    "fcf_yield": 0.69522,
+    "ev_ebit": 0.307747,
+    "earnings_yield": 0.098594,
+    "rev_growth": 0.281058,
+    "op_margin": 0.056354,
+    "op_margin_prev": -0.023978,
+    "interest_cover": null,
+    "ncav_ratio": 0.3872,
+    "p_tbv": 0.78904,
+    "debt": 403641000.0,
+    "shares": 52569117.0
+  },
+  "company": {
+    "cik": 77543,
+    "sic": "1540",
+    "industry": "General Bldg Contractors - Nonresidential Bldgs",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "MA"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 5318763000.0,
+      "op_income": 262344000.0,
+      "net_income": 108394000.0,
+      "cfo": 172772000.0,
+      "capex": 54781000.0,
+      "interest": 76212000.0,
+      "cash": 374289000,
+      "debt_total": 1025465000.0,
+      "equity": 1553856000,
+      "shares": 50827205.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 4641830000.0,
+      "op_income": 226804000.0,
+      "net_income": 91925000.0,
+      "cfo": -148454000.0,
+      "capex": 38594000.0,
+      "interest": 69026000.0,
+      "cash": 202197000,
+      "debt_total": 993654000.0,
+      "equity": 1654921000,
+      "shares": 51095706.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 3790755000.0,
+      "op_income": -204764000.0,
+      "net_income": -210009000.0,
+      "cfo": 206971000.0,
+      "capex": 59780000.0,
+      "interest": 69638000.0,
+      "cash": 259351000,
+      "debt_total": 958439000.0,
+      "equity": 1449718000,
+      "shares": 51521336.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 3880227000.0,
+      "op_income": -114597000.0,
+      "net_income": -171155000.0,
+      "cfo": 308471000.0,
+      "capex": 52953000.0,
+      "interest": 85157000.0,
+      "cash": 380564000,
+      "debt_total": 899745000.0,
+      "equity": 1291588000,
+      "shares": 52025497.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 4326922000.0,
+      "op_income": -103753000.0,
+      "net_income": -163721000.0,
+      "cfo": 503544000.0,
+      "capex": 37409000.0,
+      "interest": null,
+      "cash": 455084000,
+      "debt_total": 534138000.0,
+      "equity": 1134723000,
+      "shares": 52485719.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 5543039000.0,
+      "op_income": 231961000.0,
+      "net_income": 80440000.0,
+      "cfo": 748065000.0,
+      "capex": 180854000.0,
+      "interest": null,
+      "cash": 734553000,
+      "debt_total": 407374000.0,
+      "equity": 1218634000,
+      "shares": 52791451.0,
+      "buybacks": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000220/tpc-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000218/tpc-20261104.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000204/tpc-20261007.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000193/tpc-20260811.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000186/tpc-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000184/tpc-20260805.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000163/tpc-20260702.htm",
+      "items": "1.01,2.03,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000156/tpc-20260622.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000141/tpc-20260520.htm",
+      "items": "5.02,5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000114/tpc-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000112/tpc-20260506.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000088/tpc-20260409.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000028/tpc-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000026/tpc-20260226.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754325000257/tpc-20251118.htm",
+      "items": "7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1798572,
+      "previousShortPositionQuantity": 1812977,
+      "averageDailyVolumeQuantity": 994813,
+      "daysToCoverQuantity": 1.81,
+      "changePercent": -0.79
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1812977,
+      "previousShortPositionQuantity": 1904787,
+      "averageDailyVolumeQuantity": 350661,
+      "daysToCoverQuantity": 5.17,
+      "changePercent": -4.82
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1904787,
+      "previousShortPositionQuantity": 1878081,
+      "averageDailyVolumeQuantity": 416664,
+      "daysToCoverQuantity": 4.57,
+      "changePercent": 1.42
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1878081,
+      "previousShortPositionQuantity": 1935608,
+      "averageDailyVolumeQuantity": 467184,
+      "daysToCoverQuantity": 4.02,
+      "changePercent": -2.97
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 1935608,
+      "previousShortPositionQuantity": 2095489,
+      "averageDailyVolumeQuantity": 376895,
+      "daysToCoverQuantity": 5.14,
+      "changePercent": -7.63
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 2095489,
+      "previousShortPositionQuantity": 1795658,
+      "averageDailyVolumeQuantity": 450639,
+      "daysToCoverQuantity": 4.65,
+      "changePercent": 16.7
+    }
+  ],
+  "options": {
+    "symbol": "TPC",
+    "spot": 87.02,
+    "source": "cboe",
+    "n_contracts": 166,
+    "total_volume": 159.0,
+    "total_oi": 10871.0,
+    "iv30": 0.563509,
+    "iv90": 0.537493,
+    "skew25_30d": -0.034458,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 14,
+        "atm_iv": 0.7115
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 42,
+        "atm_iv": 0.52
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 133,
+        "atm_iv": 0.5423
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 224,
+        "atm_iv": 0.5397
+      }
+    ],
+    "median_spread_pct_atm": 0.225264
+  }
+}

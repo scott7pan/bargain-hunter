@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "modules": {
     "dual_class": {
       "status": "ok",
@@ -8,48 +8,46 @@
     },
     "earnings_move": {
       "status": "ok",
-      "candidates": 2,
-      "seconds": 234
+      "candidates": 4,
+      "seconds": 155
     },
     "events": {
       "status": "ok",
       "candidates": 15,
-      "seconds": 13
+      "seconds": 379
     },
     "forced_selling": {
-      "status": "error",
-      "error": "ValueError: Encountered all NA values",
-      "trace": "tedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 15775, in idxmin\n    res = data._reduce(\n          ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 13635, in _reduce\n    res = df._mgr.reduce(blk_func)\n          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/internals/managers.py\", line 1694, in reduce\n    res_blocks = [blk.reduce(func) for blk in self.blocks]\n                  ^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/internals/blocks.py\", line 358, in reduce\n    result = func(self.values)\n             ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py\", line 13565, in blk_func\n    return op(values, axis=axis, skipna=skipna, **kwds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/nanops.py\", line 1216, in nanargmin\n    result = _maybe_arg_null_out(result, axis, mask, skipna)  # type: ignore[arg-type]\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/nanops.py\", line 1489, in _maybe_arg_null_out\n    raise ValueError(\"Encountered all NA values\")\nValueError: Encountered all NA values\n"
+      "status": "ok",
+      "candidates": 72,
+      "seconds": 71
     },
     "funds": {
-      "status": "ok",
-      "candidates": 133,
-      "seconds": 0
+      "status": "disabled"
     },
     "futures": {
       "status": "ok",
-      "candidates": 4,
-      "seconds": 4
+      "candidates": 6,
+      "seconds": 6
     },
     "growth": {
       "status": "ok",
       "candidates": 15,
-      "seconds": 105
+      "seconds": 103
     },
     "smart_money": {
       "status": "ok",
       "candidates": 15,
-      "seconds": 36
+      "seconds": 18
     },
     "idea_flow": {
       "status": "ok",
       "candidates": 0,
-      "seconds": 0
+      "seconds": 1
     },
     "kalshi": {
       "status": "ok",
       "candidates": 0,
-      "seconds": 46
+      "seconds": 37
     },
     "value": {
       "status": "ok",
@@ -59,10 +57,10 @@
     "vol": {
       "status": "ok",
       "candidates": 10,
-      "seconds": 482
+      "seconds": 438
     }
   },
-  "n_candidates": 225,
+  "n_candidates": 168,
   "n_packs": 12,
-  "seconds": 1729
+  "seconds": 1303
 }

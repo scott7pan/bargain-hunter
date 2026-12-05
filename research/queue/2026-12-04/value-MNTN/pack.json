@@ -1,0 +1,328 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "MNTN",
+    "tickers": [
+      "MNTN"
+    ],
+    "name": "MNTN, Inc.",
+    "headline": "cheap cash generator: FCF yield 13%, EV/EBIT 4.2",
+    "score": 0.822313,
+    "subtype": "cheap_cash_generator",
+    "metrics": {
+      "close": 5.55,
+      "market_cap": 444391302.75,
+      "ev": 192069302.75,
+      "net_cash": 252322000.0,
+      "fcf": 56471000.0,
+      "fcf_prev": 42548000.0,
+      "fcf_yield": 0.127075,
+      "ev_ebit": 4.179781,
+      "earnings_yield": -0.01446,
+      "rev_growth": 0.286039,
+      "op_margin": 0.14202,
+      "op_margin_prev": -0.007297,
+      "interest_cover": 99.0,
+      "ncav_ratio": 0.604913,
+      "p_tbv": 1.459413,
+      "drawdown_5y": 0.829178,
+      "dollar_vol_20d": 7110825.321221,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1891027,
+    "id": "value:MNTN",
+    "slug": "value-MNTN"
+  },
+  "asof": "2026-12-04",
+  "risk_free": 0.04218,
+  "also_flagged": [
+    {
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "headline": "-54% YTD with positive FCF (yield 13%) - tax-loss candidate",
+      "score": 0.689917
+    }
+  ],
+  "price": {
+    "close": 5.55,
+    "as_of": "2026-12-04",
+    "ret_1m": -0.464802,
+    "ret_3m": -0.571429,
+    "ret_6m": -0.407684,
+    "ret_1y": -0.594298,
+    "ret_ytd": -0.544709,
+    "high_52w": 13.49,
+    "low_52w": 4.44,
+    "drawdown_5y": 0.829178,
+    "rv20_yz": 0.707131,
+    "vol_forecast_1m": 0.829659,
+    "beta_1y": 2.541388
+  },
+  "valuation_snapshot": {
+    "market_cap": 444391302.75,
+    "ev": 192069302.75,
+    "net_cash": 252322000.0,
+    "fcf": 56471000.0,
+    "fcf_prev": 42548000.0,
+    "fcf_yield": 0.127075,
+    "ev_ebit": 4.179781,
+    "earnings_yield": -0.01446,
+    "rev_growth": 0.286039,
+    "op_margin": 0.14202,
+    "op_margin_prev": -0.007297,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.604913,
+    "p_tbv": 1.459413,
+    "debt": 0.0,
+    "shares": 80070505.0
+  },
+  "company": {
+    "cik": 1891027,
+    "sic": "7310",
+    "industry": "Services-Advertising",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "buybacks": null,
+      "cash": null,
+      "equity": -105913000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 225571000.0,
+      "op_income": -1646000.0,
+      "net_income": -32877000.0,
+      "cfo": 42548000.0,
+      "buybacks": 333000.0,
+      "cash": 82562000.0,
+      "equity": -107599000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2025-05-22",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "buybacks": null,
+      "cash": null,
+      "equity": null,
+      "shares": 16441170.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 290093000.0,
+      "op_income": 24044000.0,
+      "net_income": -6426000.0,
+      "cfo": 56471000.0,
+      "buybacks": 10025000.0,
+      "cash": 210160000.0,
+      "equity": 305736000.0,
+      "shares": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000103/mntn-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000100/mntn-20261101.htm",
+      "items": "2.02,5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000089/mntn-20260903.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000073/mntn-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000070/mntn-20260804.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000060/mntn-20260611.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000040/mntn-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000038/mntn-20260505.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000033/mntn-20260430.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000019/mntn-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102726000004/mntn-20260210.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102725000022/mntn-20250930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102725000019/mntn-20251104.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102725000012/mntn-20250630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1891027/000189102725000009/mntn-20250805.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 3367712,
+      "previousShortPositionQuantity": 3358714,
+      "averageDailyVolumeQuantity": 2675428,
+      "daysToCoverQuantity": 1.26,
+      "changePercent": 0.27
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 3358714,
+      "previousShortPositionQuantity": 3542448,
+      "averageDailyVolumeQuantity": 577671,
+      "daysToCoverQuantity": 5.81,
+      "changePercent": -5.19
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 3542448,
+      "previousShortPositionQuantity": 3972678,
+      "averageDailyVolumeQuantity": 625244,
+      "daysToCoverQuantity": 5.67,
+      "changePercent": -10.83
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 3972678,
+      "previousShortPositionQuantity": 3892559,
+      "averageDailyVolumeQuantity": 999265,
+      "daysToCoverQuantity": 3.98,
+      "changePercent": 2.06
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 3892559,
+      "previousShortPositionQuantity": 4309752,
+      "averageDailyVolumeQuantity": 669705,
+      "daysToCoverQuantity": 5.81,
+      "changePercent": -9.68
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 4309752,
+      "previousShortPositionQuantity": 4581186,
+      "averageDailyVolumeQuantity": 975504,
+      "daysToCoverQuantity": 4.42,
+      "changePercent": -5.92
+    }
+  ],
+  "options": {
+    "symbol": "MNTN",
+    "spot": 4.44,
+    "source": "cboe",
+    "n_contracts": 60,
+    "total_volume": 680.0,
+    "total_oi": 4721.0,
+    "iv30": 1.250663,
+    "iv90": 0.934603,
+    "skew25_30d": 0.007476,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 14,
+        "atm_iv": 1.7946
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 42,
+        "atm_iv": 1.0724
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 105,
+        "atm_iv": 0.9159
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 195,
+        "atm_iv": 0.8843
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}
