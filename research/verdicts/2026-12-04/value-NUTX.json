@@ -1,0 +1,25 @@
+{
+ "id": "value:NUTX",
+ "slug": "value-NUTX",
+ "date": "2026-12-04",
+ "tickers": ["NUTX"],
+ "name": "Nutex Health Inc.",
+ "module": "value",
+ "subtype": "turnaround_inflection",
+ "hard_fv": false,
+ "verdict": "WATCH",
+ "conviction": 3,
+ "one_liner": "EV/EBIT ~3 on real FY25 margin jump, but earnings rest on No Surprises Act arbitration (HaloMD) with legislative/litigation risk and rising receivables; '98% below 5y high' is a split-history quirk",
+ "spot": 173.5,
+ "memo": "research/memos/2026-12-04/value-NUTX.md",
+ "data_checked": "quick triage: pack data (delayed, XBRL) + IBKR live quote + insider-trades connector + web search headlines; no valuation run",
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "watch_trigger": "Clarity on federal IDR rule/legislative changes, or FY2026 10-K (~Mar 2027) showing CFO >= net income and receivables converting to cash",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/1479681/000162828026070993/nutx-20260930.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001479681/000162828026071003/nutx-20260930xexx99.htm",
+  "https://finviz.com/news/418559/nutex-health-edges-past-estimates-as-visit-growth-surges-but-falling-revenue-per-visit-margin-compression-and-idr-legislative-risk-cloud-the-quarter",
+  "https://www.stocktitan.net/sec-filings/NUTX/8-k-nutex-health-inc-reports-material-event-d8ca7f707087.html"
+ ]
+}
