@@ -1,0 +1,25 @@
+{
+ "id": "forced_selling:taxloss-ODD-2026",
+ "slug": "forced_selling-taxloss-ODD-2026",
+ "date": "2026-12-04",
+ "tickers": [
+  "ODD"
+ ],
+ "name": "Oddity Tech Ltd",
+ "module": "forced_selling",
+ "subtype": "tax_loss",
+ "hard_fv": false,
+ "verdict": "PASS",
+ "conviction": 2,
+ "one_liner": "Pack has no balance sheet (no XBRL; net cash shown as 0) and the cause of the -40% month after a Q3 beat-and-raise is not identified; Il Makiage demand still unfixed",
+ "spot": 13.01,
+ "memo": "research/memos/2026-12-04/forced_selling-taxloss-ODD-2026.md",
+ "data_checked": "quick triage: IBKR live last 13.01 (prior 13.74, HV30 87%, IV 75%); insider-trades connector 12m (CFO sales only); pack has no XBRL annual data, net cash and share count unverified; Q3 details from headlines only; no valuation run",
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/0001907085/000110465926125812/tm2629351d1_ex99-1.htm",
+  "https://finviz.com/news/421075/oddity-beats-as-revenue-decline-narrows-to-2-but-margin-erosion-buyback-aided-eps-and-an-unfixed-il-makiage-problem-temper-the-recovery",
+  "https://en.globes.co.il/en/article-1001545779"
+ ],
+ "screen_artifact": false,
+ "artifact_reason": null
+}
