@@ -1,0 +1,4 @@
+{"spot": 29.26, "horizon_months": 9, "market_vol": 0.1, "div_yield": 0.0,
+ "scenarios": [
+  {"name": "completes ~Q3 2027 after FTC second request (possible divestitures) and state gaming approvals; $31 + ~$0.4 ticking fee", "prob": 0.85, "value": 31.4, "sigma": 0.02},
+  {"name": "breaks (FTC suit / financing / gaming): standalone ~unaffected $20.8 plus part of $450M reverse fee (~$2.2/sh)", "prob": 0.15, "value": 23.0, "sigma": 0.25}]}

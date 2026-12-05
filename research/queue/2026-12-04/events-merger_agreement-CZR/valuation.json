@@ -1,0 +1,644 @@
+{
+  "spot": 29.26,
+  "asof": "2026-12-05",
+  "risk_free": 0.04,
+  "distribution": {
+    "expected_value": 30.14,
+    "upside_pct": 0.030075,
+    "prob_below_spot": 0.15,
+    "asymmetry": 1.937167,
+    "worst_case_pct": -0.213944
+  },
+  "n_evaluated": 31,
+  "top": [
+    {
+      "structure": "call_vertical",
+      "note": "2027-01-15 33/34 call spread",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": -0.0063,
+      "capital_at_risk": 0.0,
+      "expected_pnl": 0.0295,
+      "expected_return": 29483.0054,
+      "annualized_return": 6.169090278034068e+39,
+      "prob_profit": 1.0,
+      "prob_loss": 0.0,
+      "cvar5_return": 6278.1454,
+      "max_loss_return": -0.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.0125,
+          "strike": 33.0,
+          "T": 0.112329,
+          "iv": 0.162136,
+          "expiry": "2027-01-15"
+        },
+        {
+          "kind": "call",
+          "qty": -1,
+          "price": 0.01875,
+          "strike": 34.0,
+          "T": 0.112329,
+          "iv": 0.226282,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 393106.7387
+    },
+    {
+      "structure": "call_vertical",
+      "note": "2027-01-15 31/34 call spread",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": 0.0162,
+      "capital_at_risk": 0.0163,
+      "expected_pnl": 0.214,
+      "expected_return": 13.1122,
+      "annualized_return": 17147042713.2246,
+      "prob_profit": 0.2015,
+      "prob_loss": 0.7985,
+      "cvar5_return": -1.0,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0024,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.035,
+          "strike": 31.0,
+          "T": 0.112329,
+          "iv": 0.10498,
+          "expiry": "2027-01-15"
+        },
+        {
+          "kind": "call",
+          "qty": -1,
+          "price": 0.01875,
+          "strike": 34.0,
+          "T": 0.112329,
+          "iv": 0.226282,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 10.5911
+    },
+    {
+      "structure": "call_vertical",
+      "note": "2027-01-15 31/33 call spread",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": 0.0275,
+      "capital_at_risk": 0.0276,
+      "expected_pnl": 0.1795,
+      "expected_return": 6.499,
+      "annualized_return": 61610384.9065,
+      "prob_profit": 0.1987,
+      "prob_loss": 0.8013,
+      "cvar5_return": -1.0,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0047,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.035,
+          "strike": 31.0,
+          "T": 0.112329,
+          "iv": 0.10498,
+          "expiry": "2027-01-15"
+        },
+        {
+          "kind": "call",
+          "qty": -1,
+          "price": 0.0075,
+          "strike": 33.0,
+          "T": 0.112329,
+          "iv": 0.162136,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 5.1558
+    },
+    {
+      "structure": "long_call",
+      "note": "buy 2027-01-15 31C",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": 0.035,
+      "capital_at_risk": 0.0352,
+      "expected_pnl": 0.2045,
+      "expected_return": 5.8154,
+      "annualized_return": 26307633.9379,
+      "prob_profit": 0.1982,
+      "prob_loss": 0.8018,
+      "cvar5_return": -1.0,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0042,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.035,
+          "strike": 31.0,
+          "T": 0.112329,
+          "iv": 0.10498,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 4.5986
+    },
+    {
+      "structure": "leaps",
+      "note": "buy 2028-01-21 30C",
+      "tags": [],
+      "eval_years": 1.1288,
+      "entry_cost": 1.15,
+      "capital_at_risk": 1.2031,
+      "expected_pnl": 0.9238,
+      "expected_return": 0.7679,
+      "annualized_return": 0.6566,
+      "prob_profit": 0.4358,
+      "prob_loss": 0.5642,
+      "cvar5_return": -1.0,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0312,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 1.15,
+          "strike": 30.0,
+          "T": 1.128767,
+          "iv": 0.062964,
+          "expiry": "2028-01-21"
+        }
+      ],
+      "score": 0.6366
+    },
+    {
+      "structure": "long_call",
+      "note": "buy 2027-01-15 33C",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": 0.0125,
+      "capital_at_risk": 0.0126,
+      "expected_pnl": 0.0199,
+      "expected_return": 1.5852,
+      "annualized_return": 4700.8605,
+      "prob_profit": 0.0365,
+      "prob_loss": 0.9635,
+      "cvar5_return": -1.0,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0013,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.0125,
+          "strike": 33.0,
+          "T": 0.112329,
+          "iv": 0.162136,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 0.1774
+    },
+    {
+      "structure": "cash_secured_put",
+      "note": "sell 2027-01-15 15P, cash secured",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": -0.0188,
+      "capital_at_risk": 14.9812,
+      "expected_pnl": 0.0188,
+      "expected_return": 0.0013,
+      "annualized_return": 0.0112,
+      "prob_profit": 1.0,
+      "prob_loss": 0.0,
+      "cvar5_return": 0.0013,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 1.0,
+      "legs": [
+        {
+          "kind": "put",
+          "qty": -1,
+          "price": 0.01875,
+          "strike": 15.0,
+          "T": 0.112329,
+          "iv": 0.886355,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 0.0173
+    },
+    {
+      "structure": "risk_reversal",
+      "note": "2027-08-20 buy 23C / sell 37P",
+      "tags": [],
+      "eval_years": 0.7068,
+      "entry_cost": 0.275,
+      "capital_at_risk": 37.2829,
+      "expected_pnl": 0.1744,
+      "expected_return": 0.0047,
+      "annualized_return": 0.0066,
+      "prob_profit": 0.6805,
+      "prob_loss": 0.3195,
+      "cvar5_return": -0.5292,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.037,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 7.625,
+          "strike": 23.0,
+          "T": 0.706849,
+          "iv": 0.234382,
+          "expiry": "2027-08-20"
+        },
+        {
+          "kind": "put",
+          "qty": -1,
+          "price": 7.35,
+          "strike": 37.0,
+          "T": 0.706849,
+          "iv": 0.324496,
+          "expiry": "2027-08-20"
+        }
+      ],
+      "score": 0.0126
+    }
+  ],
+  "best_by_type": {
+    "call_vertical": {
+      "structure": "call_vertical",
+      "note": "2027-01-15 33/34 call spread",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": -0.0063,
+      "capital_at_risk": 0.0,
+      "expected_pnl": 0.0295,
+      "expected_return": 29483.0054,
+      "annualized_return": 6.169090278034068e+39,
+      "prob_profit": 1.0,
+      "prob_loss": 0.0,
+      "cvar5_return": 6278.1454,
+      "max_loss_return": -0.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.0125,
+          "strike": 33.0,
+          "T": 0.112329,
+          "iv": 0.162136,
+          "expiry": "2027-01-15"
+        },
+        {
+          "kind": "call",
+          "qty": -1,
+          "price": 0.01875,
+          "strike": 34.0,
+          "T": 0.112329,
+          "iv": 0.226282,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 393106.7387
+    },
+    "long_call": {
+      "structure": "long_call",
+      "note": "buy 2027-01-15 31C",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": 0.035,
+      "capital_at_risk": 0.0352,
+      "expected_pnl": 0.2045,
+      "expected_return": 5.8154,
+      "annualized_return": 26307633.9379,
+      "prob_profit": 0.1982,
+      "prob_loss": 0.8018,
+      "cvar5_return": -1.0,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0042,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.035,
+          "strike": 31.0,
+          "T": 0.112329,
+          "iv": 0.10498,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 4.5986
+    },
+    "leaps": {
+      "structure": "leaps",
+      "note": "buy 2028-01-21 30C",
+      "tags": [],
+      "eval_years": 1.1288,
+      "entry_cost": 1.15,
+      "capital_at_risk": 1.2031,
+      "expected_pnl": 0.9238,
+      "expected_return": 0.7679,
+      "annualized_return": 0.6566,
+      "prob_profit": 0.4358,
+      "prob_loss": 0.5642,
+      "cvar5_return": -1.0,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0312,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 1.15,
+          "strike": 30.0,
+          "T": 1.128767,
+          "iv": 0.062964,
+          "expiry": "2028-01-21"
+        }
+      ],
+      "score": 0.6366
+    },
+    "cash_secured_put": {
+      "structure": "cash_secured_put",
+      "note": "sell 2027-01-15 15P, cash secured",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": -0.0188,
+      "capital_at_risk": 14.9812,
+      "expected_pnl": 0.0188,
+      "expected_return": 0.0013,
+      "annualized_return": 0.0112,
+      "prob_profit": 1.0,
+      "prob_loss": 0.0,
+      "cvar5_return": 0.0013,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 1.0,
+      "legs": [
+        {
+          "kind": "put",
+          "qty": -1,
+          "price": 0.01875,
+          "strike": 15.0,
+          "T": 0.112329,
+          "iv": 0.886355,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": 0.0173
+    },
+    "risk_reversal": {
+      "structure": "risk_reversal",
+      "note": "2027-08-20 buy 23C / sell 37P",
+      "tags": [],
+      "eval_years": 0.7068,
+      "entry_cost": 0.275,
+      "capital_at_risk": 37.2829,
+      "expected_pnl": 0.1744,
+      "expected_return": 0.0047,
+      "annualized_return": 0.0066,
+      "prob_profit": 0.6805,
+      "prob_loss": 0.3195,
+      "cvar5_return": -0.5292,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.037,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 7.625,
+          "strike": 23.0,
+          "T": 0.706849,
+          "iv": 0.234382,
+          "expiry": "2027-08-20"
+        },
+        {
+          "kind": "put",
+          "qty": -1,
+          "price": 7.35,
+          "strike": 37.0,
+          "T": 0.706849,
+          "iv": 0.324496,
+          "expiry": "2027-08-20"
+        }
+      ],
+      "score": 0.0126
+    },
+    "long_stock": {
+      "structure": "long_stock",
+      "note": "buy shares",
+      "tags": [],
+      "eval_years": 0.75,
+      "entry_cost": 29.26,
+      "capital_at_risk": 30.1511,
+      "expected_pnl": -0.0111,
+      "expected_return": -0.0004,
+      "annualized_return": -0.0005,
+      "prob_profit": 0.8472,
+      "prob_loss": 0.1528,
+      "cvar5_return": -0.4336,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "stock",
+          "qty": 1,
+          "price": 29.26,
+          "strike": null,
+          "T": null,
+          "iv": null,
+          "expiry": null
+        }
+      ],
+      "score": -0.0012
+    },
+    "covered_call": {
+      "structure": "covered_call",
+      "note": "buy shares, sell 2027-01-15 35C",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": 29.2375,
+      "capital_at_risk": 29.3692,
+      "expected_pnl": -0.0021,
+      "expected_return": -0.0001,
+      "annualized_return": -0.0006,
+      "prob_profit": 0.493,
+      "prob_loss": 0.507,
+      "cvar5_return": -0.1372,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "stock",
+          "qty": 1,
+          "price": 29.26,
+          "strike": null,
+          "T": null,
+          "iv": null,
+          "expiry": null
+        },
+        {
+          "kind": "call",
+          "qty": -1,
+          "price": 0.0225,
+          "strike": 35.0,
+          "T": 0.112329,
+          "iv": 0.270714,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": -0.0013
+    },
+    "put_vertical": {
+      "structure": "put_vertical",
+      "note": "2027-01-15 36/15 bull put spread",
+      "tags": [],
+      "eval_years": 0.1123,
+      "entry_cost": -6.3187,
+      "capital_at_risk": 14.6528,
+      "expected_pnl": -0.2839,
+      "expected_return": -0.0194,
+      "annualized_return": -0.1598,
+      "prob_profit": 0.436,
+      "prob_loss": 0.564,
+      "cvar5_return": -0.2943,
+      "max_loss_return": -1.0,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "put",
+          "qty": -1,
+          "price": 6.35,
+          "strike": 36.0,
+          "T": 0.112329,
+          "iv": 0.487212,
+          "expiry": "2027-01-15"
+        },
+        {
+          "kind": "put",
+          "qty": 1,
+          "price": 0.03125,
+          "strike": 15.0,
+          "T": 0.112329,
+          "iv": 0.886355,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": -0.1318
+    },
+    "collar": {
+      "structure": "collar",
+      "note": "shares + 2027-04-16 36P / 22C collar",
+      "tags": [],
+      "eval_years": 0.3616,
+      "entry_cost": 29.585,
+      "capital_at_risk": 29.585,
+      "expected_pnl": -1.6617,
+      "expected_return": -0.0562,
+      "annualized_return": -0.1477,
+      "prob_profit": 0.2822,
+      "prob_loss": 0.7178,
+      "cvar5_return": -0.2601,
+      "max_loss_return": -0.271,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "stock",
+          "qty": 1,
+          "price": 29.26,
+          "strike": null,
+          "T": null,
+          "iv": null,
+          "expiry": null
+        },
+        {
+          "kind": "put",
+          "qty": 1,
+          "price": 7.38125,
+          "strike": 36.0,
+          "T": 0.361644,
+          "iv": 0.348629,
+          "expiry": "2027-04-16"
+        },
+        {
+          "kind": "call",
+          "qty": -1,
+          "price": 7.05625,
+          "strike": 22.0,
+          "T": 0.361644,
+          "iv": 0.440561,
+          "expiry": "2027-04-16"
+        }
+      ],
+      "score": -0.4321
+    },
+    "long_straddle": {
+      "structure": "long_straddle",
+      "note": "buy 2027-01-15 31 straddle",
+      "tags": [
+        "volatility"
+      ],
+      "eval_years": 0.1123,
+      "entry_cost": 7.385,
+      "capital_at_risk": 7.385,
+      "expected_pnl": -0.5475,
+      "expected_return": -0.0741,
+      "annualized_return": -0.4963,
+      "prob_profit": 0.351,
+      "prob_loss": 0.649,
+      "cvar5_return": -0.3275,
+      "max_loss_return": -0.3275,
+      "undefined_risk": false,
+      "quarter_kelly": 0.0,
+      "legs": [
+        {
+          "kind": "call",
+          "qty": 1,
+          "price": 0.035,
+          "strike": 31.0,
+          "T": 0.112329,
+          "iv": 0.10498,
+          "expiry": "2027-01-15"
+        },
+        {
+          "kind": "put",
+          "qty": 1,
+          "price": 7.35,
+          "strike": 36.0,
+          "T": 0.112329,
+          "iv": 0.487212,
+          "expiry": "2027-01-15"
+        }
+      ],
+      "score": -0.4525
+    }
+  },
+  "chain_source": "research/queue/2026-12-04/events-merger_agreement-CZR/chain.csv",
+  "option_iv_at_horizon": 0.207753,
+  "market_vol_written": 0.1,
+  "horizon_log_sd": 0.157
+}

@@ -1,0 +1,100 @@
+{
+ "id": "events:merger_agreement-CZR",
+ "slug": "events-merger_agreement-CZR",
+ "date": "2026-12-04",
+ "tickers": [
+  "CZR"
+ ],
+ "name": "Caesars Entertainment, Inc.",
+ "module": "events",
+ "subtype": "merger_agreement",
+ "hard_fv": true,
+ "verdict": "WATCH",
+ "conviction": 3,
+ "spot": 29.26,
+ "screen_artifact": false,
+ "artifact_reason": null,
+ "one_liner": "Fertitta $31 cash LBO: vote done, FTC second request pending, $450M reverse fee, ticking fee from Jun-27. 5.9% gross spread ~fair (mkt ~75% vs my 85%); act on FTC clearance",
+ "fair_value": {
+  "method": "hard-FV two-scenario (completes / breaks)",
+  "horizon_months": 9,
+  "scenarios": [
+   {
+    "name": "completes ~Q3 2027 after FTC second request (possible divestitures) and state gaming approvals; $31 + ~$0.4 ticking fee",
+    "prob": 0.85,
+    "value": 31.4,
+    "sigma": 0.02,
+    "rationale": "Signed, shareholder-approved (22 Sep 2026), committed 10-bank financing; overlaps limited to a few local markets, usually solved by divestitures; incl. ~$0.4 ticking fee"
+   },
+   {
+    "name": "breaks (FTC suit / financing / gaming): standalone ~unaffected $20.8 plus part of $450M reverse fee (~$2.2/sh)",
+    "prob": 0.15,
+    "value": 23.0,
+    "sigma": 0.25,
+    "rationale": "FTC second request (14 Sep 2026) + LBO leverage (FY25 interest cover 0.77x); study: 4 of 6 deals with >5% spreads broke; break = unaffected $20.8 + part of $450M reverse fee"
+   }
+  ],
+  "expected_value": 30.14,
+  "upside_pct": 0.030075,
+  "asymmetry": 1.937167,
+  "prob_below_spot": 0.15
+ },
+ "best_structure": {
+  "structure": "long_stock",
+  "note": "buy shares",
+  "expected_return": -0.0004,
+  "annualized_return": -0.0005,
+  "prob_loss": 0.1528,
+  "capital_at_risk": 30.1511,
+  "max_loss_return": -1.0,
+  "undefined_risk": false,
+  "legs": [
+   {
+    "kind": "stock",
+    "qty": 1,
+    "price": 29.26,
+    "strike": null,
+    "T": null,
+    "iv": null,
+    "expiry": null
+   }
+  ]
+ },
+ "scenario_reasons": [
+  "Signed, shareholder-approved (22 Sep 2026), committed 10-bank financing; overlaps limited to a few local markets, usually solved by divestitures; incl. ~$0.4 ticking fee",
+  "FTC second request (14 Sep 2026) + LBO leverage (FY25 interest cover 0.77x); study: 4 of 6 deals with >5% spreads broke; break = unaffected $20.8 + part of $450M reverse fee"
+ ],
+ "alternatives": [
+  {
+   "structure": "call_vertical",
+   "note": "engine's top 2027-01-15 33/34 call spread has negative entry cost from stale delayed quotes - artifact, ignored"
+  }
+ ],
+ "catalysts": [
+  "FTC substantial compliance + 30 days / consent decree (likely H1 2027)",
+  "State gaming approvals (NV, NJ, others)",
+  "Ticking fee from 26 Jun 2027; outside date 27 May 2027 auto-extending to Nov 2027"
+ ],
+ "key_risks": [
+  "FTC suit",
+  "LBO financing strain",
+  "Gaming regulator delays",
+  "Standalone decline in a casino downturn"
+ ],
+ "kill_criteria": [
+  "FTC files suit",
+  "Financing re-cut news",
+  "Spread >10% without explanation"
+ ],
+ "watch_trigger": "FTC clears or consent decree announced while spread is still >= 4% (then ~97% completion, ~10%+/yr to a Q3-27 close)",
+ "sizing_note": "No position now; after FTC clearance size as merger arb <=5% of capital (-21% break leg)",
+ "data_checked": "IBKR live last $29.26 (pre-open; IV junk, HV30 8%); insider-trades (sales only); press release, 8-K, 10-Q (partial, fee terms from summary), trade press via web fetch; pack chain delayed",
+ "sources": [
+  "https://newsroom.caesars.com/press-releases/press-release-details/2026/Caesars-Entertainment-Enters-Into-Agreement-to-Be-Acquired-by-Fertitta-Entertainment/default.aspx",
+  "https://www.sec.gov/Archives/edgar/data/0001590895/000119312526393853/d242276d8k.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001590895/000159089526000033/czr-20260930.htm",
+  "https://igamingbusiness.com/casino/fertitta-caesars-acquisition-licensing/",
+  "https://newmoonspecialsituations.substack.com/p/caesars-entertainment-czr-a-46-gap"
+ ],
+ "memo": "research/memos/2026-12-04/events-merger_agreement-CZR.md"
+}
