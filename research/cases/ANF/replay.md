@@ -1,4 +1,4 @@
-# Replay: Abercrombie & Fitch Co. (ANF), 2022-09-01 to 2024-06-28
+# Replay: Abercrombie & Fitch Co. (ANF), 2022-09-01 to 2024-06-28
 
 
 Prices: yahoo. Window return 1052%; low $15.05 on 2022-09-15; peak $192.34 on 2024-06-12.
