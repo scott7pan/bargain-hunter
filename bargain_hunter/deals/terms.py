@@ -594,23 +594,45 @@ def deal_features(texts: list[str], name: str = "", main_count: int = 2) -> dict
 
 
 # --- proxy / offer-document prices ----------------------------------------------------------------
-UNAFFECTED_RE = re.compile(
-    rf"(?:On|on)\s+({DATE_RE}),?\s+the\s+last\s+(?:full\s+)?trading\s+day\s+(?:prior\s+to|before|preceding)"
-    rf"[^$]{{0,400}}?\$\s?({NUM})", re.I)
-LATEST_RE = re.compile(
-    rf"(?:On|on)\s+({DATE_RE}),?\s+(?:the\s+)?(?:latest|last|most recent)\s+practicable\s+(?:trading\s+)?(?:date|day)"
-    rf"[^$]{{0,400}}?\$\s?({NUM})", re.I)
+UNAFFECTED_KEY = re.compile(r"last (?:full )?trading day (?:immediately )?(?:prior to|before|preceding)[^.]{0,160}?"
+                            r"(?:announc|execution|signing|public disclosure|press release)", re.I)
+LATEST_KEY = re.compile(r"(?:latest|last|most recent) practicable (?:trading )?(?:date|day)", re.I)
 
 
-def proxy_prices(text: str) -> dict:
+def _date_and_price(t: str, m: re.Match, lo: float | None = None, hi: float | None = None) -> tuple[str, float] | None:
+    """The date and share price stated around a key phrase ('On <date>, the last trading day ...
+    the closing price was $X' or 'the closing price on <date>, the last trading day ..., was $X')."""
+    win_before, win_after = t[max(0, m.start() - 300): m.start()], t[m.end(): m.end() + 400]
+    dates = [_date(x) for x in re.findall(DATE_RE, win_before)][-1:] + [_date(x) for x in re.findall(DATE_RE, win_after)][:1]
+    dates = [d for d in dates if d]
+    if not dates:
+        return None
+    for seg in (win_after, win_before[::-1]):
+        nums = re.findall(rf"\$\s?({NUM})", seg if seg is win_after else win_before)
+        nums = nums if seg is win_after else nums[::-1]
+        for x in nums:
+            v = _num(x)
+            if v <= 0 or (lo and v < lo) or (hi and v > hi):
+                continue
+            return dates[0].isoformat(), v
+    return None
+
+
+def proxy_prices(text: str, deal_value: float | None = None) -> dict:
     """Last close before the announcement and the close on the latest practicable date, as the
-    merger proxy (or offer document) states them."""
+    merger proxy (or offer document) states them. With a deal value, prices far from it are
+    ignored (they are usually the offer price or a per-share figure from elsewhere)."""
     t = _flat(text)
     out: dict = {}
-    m = UNAFFECTED_RE.search(t)
-    if m and _date(m.group(1)) and not PAR_RE.search(t[m.end(2) - 30: m.end(2) + 10]):
-        out["unaffected_date"], out["unaffected"] = _date(m.group(1)).isoformat(), _num(m.group(2))
-    m = LATEST_RE.search(t)
-    if m and _date(m.group(1)):
-        out["latest_date"], out["latest"] = _date(m.group(1)).isoformat(), _num(m.group(2))
+    lo, hi = (deal_value * 0.25, deal_value * 1.6) if deal_value else (None, None)
+    for m in UNAFFECTED_KEY.finditer(t):
+        r = _date_and_price(t, m, lo, hi)
+        if r and (not deal_value or r[1] != deal_value):
+            out["unaffected_date"], out["unaffected"] = r
+            break
+    for m in LATEST_KEY.finditer(t):
+        r = _date_and_price(t, m, deal_value * 0.4 if deal_value else None, deal_value * 1.3 if deal_value else None)
+        if r:
+            out["latest_date"], out["latest"] = r
+            break
     return out

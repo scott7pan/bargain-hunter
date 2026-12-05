@@ -74,6 +74,7 @@ class Hit:
     file_type: str
     url: str
     all_ciks: list[str] | None = None
+    items: list[str] | None = None        # 8-K item numbers, when the search index has them
 
 
 class SEC:
@@ -420,7 +421,7 @@ class SEC:
                     tickers=_tickers_from_display(names[0]), form=src.get("form", ""),
                     file_date=src.get("file_date", ""), file_type=src.get("file_type", ""),
                     url=self.filing_url(cik, src.get("adsh", adsh), fname) if cik else "",
-                    all_ciks=[c.lstrip("0") for c in ciks if c]))
+                    all_ciks=[c.lstrip("0") for c in ciks if c], items=src.get("items") or None))
             if len(batch) < 100:
                 break
         return hits

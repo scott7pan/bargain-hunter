@@ -64,7 +64,7 @@ QUESTIONS = {
 DEAL_SUBS = {"odd_lot_tender", "dutch_tender", "third_party_tender", "merger_agreement", "liquidation"}
 
 
-def deal_texts(sec, h, max_docs: int = 5) -> tuple[list[str], int]:
+def deal_texts(sec, h, max_docs: int = 5, include_hit: bool = True) -> tuple[list[str], int]:
     """Main document and press releases first (their count is returned), then the merger
     agreement or offer document, then the matching document itself if not already read."""
     docs = sec.filing_documents(h.cik, h.adsh) if h.cik and h.adsh else []
@@ -81,7 +81,7 @@ def deal_texts(sec, h, max_docs: int = 5) -> tuple[list[str], int]:
         except Exception as e:  # best effort
             log.debug("doc %s: %s", d["url"], e)
     n_main = min(len(texts), len(main) + len(press))
-    if h.url and h.url not in {d["url"] for d in chosen}:
+    if include_hit and h.url and h.url not in {d["url"] for d in chosen}:
         try:
             texts.append(sec.filing_text(h.url, 150_000))
         except Exception as e:

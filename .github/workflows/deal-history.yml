@@ -1,0 +1,46 @@
+name: deal-history
+
+# Builds the merger deal history for the break-risk test (research/studies/break_model_PREREG.md),
+# one year at a time, committing research/studies/deals/<year>.jsonl.gz after each year.
+# Groups run one after another so the whole crawl stays inside SEC's 10 requests/second.
+on:
+  workflow_dispatch:
+    inputs:
+      groups:
+        description: "JSON list of space-separated year groups, run in sequence"
+        default: '["2025 2024 2023", "2022 2021 2020", "2019 2018 2017", "2016 2015 2014", "2013 2012"]'
+
+permissions:
+  contents: write
+
+jobs:
+  years:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        group: ${{ fromJSON(github.event.inputs.groups) }}
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Collect and commit each year
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          git config user.name bargain-hunter-bot
+          git config user.email actions@users.noreply.github.com
+          mkdir -p research/studies/deals
+          for Y in $GROUP; do
+            python -m bargain_hunter deal-history --start "$Y-01-01" --end "$Y-12-31" --out "research/studies/deals/$Y.jsonl.gz" || continue
+            for i in 1 2 3 4 5; do
+              git pull -q --rebase origin main && git add "research/studies/deals/$Y.jsonl.gz" \
+                && git commit -qm "deal history: $Y" && git push -q origin HEAD:main && break
+              sleep $((i * 10))
+            done
+          done

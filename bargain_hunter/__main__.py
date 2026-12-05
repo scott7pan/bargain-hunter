@@ -75,6 +75,7 @@ def main(argv: list[str] | None = None) -> int:
     hh.add_argument("--start", required=True)
     hh.add_argument("--end", required=True)
     hh.add_argument("--out", default="deal_history.jsonl.gz")
+    hh.add_argument("--relabel", help="re-label an existing announcements file instead of collecting")
     args = ap.parse_args(argv)
     setup_logging(args.log)
     cfg = load_config()
@@ -150,7 +151,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "deal-history":
         from pathlib import Path
         from .deals.history import run as history_run
-        history_run(dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end), Path(args.out), cfg.sec_user_agent)
+        history_run(dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end), Path(args.out), cfg.sec_user_agent,
+                    relabel=Path(args.relabel) if args.relabel else None)
         return 0
     if args.cmd == "deal-study":
         from pathlib import Path

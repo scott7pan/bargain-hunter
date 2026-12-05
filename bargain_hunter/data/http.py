@@ -20,9 +20,7 @@ BROWSER_UA = (
 
 # Minimum seconds between requests per host (SEC asks for <= 10 req/s).
 HOST_INTERVAL = {
-    "www.sec.gov": 0.12,
-    "data.sec.gov": 0.12,
-    "efts.sec.gov": 0.25,
+    "sec.gov": 0.11,                  # www, data and efts share SEC's 10/s fair-access limit
     "cdn.cboe.com": 0.15,
     "api.massive.com": 12.5,          # free tier: 5 calls/minute
     "publicreporting.cftc.gov": 0.3,
@@ -45,6 +43,9 @@ class Http:
         self._lock = threading.Lock()
 
     def _throttle(self, host: str) -> None:
+        # SEC's fair-access limit (10 requests a second) covers all of its hosts together
+        if host.endswith("sec.gov"):
+            host = "sec.gov"
         gap = HOST_INTERVAL.get(host, 0.2)
         with self._lock:
             wait = self._last.get(host, 0) + gap - time.monotonic()

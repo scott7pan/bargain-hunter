@@ -19,8 +19,7 @@ from . import terms as T
 
 CLOSE_FORMS = {"25-NSE", "25", "15-12B", "15-12G", "15-15D", "15F-12B", "15F-12G"}
 PROXY_FORMS = ["DEFM14A", "PREM14A", "DEFM14C", "PREM14C", "SC 14D9", "SC TO-T", "SC 13E3", "DEFA14A", "S-4", "424B3"]
-TERM_RE = re.compile(r"terminat\w*[^.]{0,120}(?:Merger Agreement|Agreement and Plan of Merger|merger agreement)|"
-                     r"(?:Merger Agreement|merger agreement)[^.]{0,80}(?:was|has been|is) terminated", re.I)
+TERM_RE = T.TERMINATED_RE
 SUPERIOR_RE = re.compile(r"Superior (?:Company )?Proposal|superior proposal", re.I)
 
 
@@ -35,9 +34,11 @@ def announcements(sec: SEC, start: dt.date, end: dt.date, pages: int = 3) -> lis
         for h in hits:
             if h.adsh in seen or not h.cik or h.cik in out:
                 continue
+            if h.items and not any(str(i).startswith("1.01") for i in h.items):
+                continue                        # new agreements are Item 1.01; skip completions and the rest
             seen.add(h.adsh)
             try:
-                texts, n = deal_texts(sec, h, max_docs=3)
+                texts, n = deal_texts(sec, h, max_docs=2, include_hit=False)
             except Exception as e:
                 log.debug("texts %s: %s", h.url, e)
                 continue
@@ -64,7 +65,8 @@ def outcome(sec: SEC, cik: str, file_date: str, asof: dt.date) -> dict:
     items = df["items"].fillna("") if "items" in df else ""
     closing = df[(df["form"].isin(CLOSE_FORMS)) | ((df["form"] == "8-K") & items.str.contains("5.01", regex=False))]
     close_date = closing["filingDate"].min() if len(closing) else None
-    terms_8k = df[(df["form"] == "8-K") & items.str.contains("1.02", regex=False)]
+    terms_8k = df[(df["form"] == "8-K") & items.str.contains("1.02", regex=False)
+                  & ~items.str.contains("2.01|5.01")]   # a closing 8-K also ends credit agreements
     if close_date:
         terms_8k = terms_8k[terms_8k["filingDate"] <= close_date]
     for _, r in terms_8k.iterrows():
@@ -81,22 +83,23 @@ def outcome(sec: SEC, cik: str, file_date: str, asof: dt.date) -> dict:
     last = df["filingDate"].max() if len(df) else None
     periodic = df[df["form"].isin(["10-K", "10-Q"])]
     if len(periodic) and (dt.date.fromisoformat(periodic["filingDate"].max()) - start).days > 540:
-        return {"label": "broken_silent", "date": periodic["filingDate"].max(), "why": "still filing 18 months later"}
+        # no termination filing found: an unparsed break, or the filer was really the acquirer
+        return {"label": "unclear", "date": periodic["filingDate"].max(), "why": "still filing 18 months later"}
     if (asof - start).days < 540:
         return {"label": "pending", "last_filing": last}
     return {"label": "unknown", "last_filing": last}
 
 
-def proxy_prices(sec: SEC, cik: str, file_date: str) -> dict:
+def proxy_prices(sec: SEC, cik: str, file_date: str, deal_value: float | None = None) -> dict:
     start = dt.date.fromisoformat(file_date)
     hits = sec.search('"practicable"', PROXY_FORMS, start, start + dt.timedelta(days=270), max_pages=1,
                       cik_filter=[int(cik)])
-    hits += sec.search('"last full trading day"', PROXY_FORMS, start, start + dt.timedelta(days=270), max_pages=1,
+    hits += sec.search('"last trading day"', PROXY_FORMS, start, start + dt.timedelta(days=270), max_pages=1,
                        cik_filter=[int(cik)])
     best: dict = {}
     for h in sorted({h.url: h for h in hits}.values(), key=lambda h: h.file_date):
         try:
-            p = T.proxy_prices(sec.filing_text(h.url, 400_000))
+            p = T.proxy_prices(sec.filing_text(h.url, 400_000), deal_value)
         except Exception as e:
             log.debug("proxy %s: %s", h.url, e)
             continue
@@ -110,10 +113,15 @@ def proxy_prices(sec: SEC, cik: str, file_date: str) -> dict:
     return best
 
 
-def run(start: dt.date, end: dt.date, out_path: Path, ua: str, asof: dt.date | None = None) -> int:
+def run(start: dt.date, end: dt.date, out_path: Path, ua: str, asof: dt.date | None = None,
+        relabel: Path | None = None) -> int:
+    """Collect announcements (or reuse a file of them with `relabel`), then label outcomes and prices."""
     sec = SEC(Http(ua))
     asof = asof or dt.date.today()
-    deals = announcements(sec, start, end)
+    if relabel:
+        deals = [json.loads(line) for line in gzip.open(relabel, "rt")]
+    else:
+        deals = announcements(sec, start, end)
     log.info("history: %d announcements %s..%s; labelling", len(deals), start, end)
     with gzip.open(out_path, "wt") as f:
         for i, d in enumerate(deals):
@@ -122,7 +130,7 @@ def run(start: dt.date, end: dt.date, out_path: Path, ua: str, asof: dt.date | N
             except Exception as e:
                 d["outcome"] = {"label": "error", "why": str(e)[:200]}
             try:
-                d["prices"] = proxy_prices(sec, d["cik"], d["file_date"])
+                d["prices"] = proxy_prices(sec, d["cik"], d["file_date"], d["terms"].get("cash"))
             except Exception as e:
                 d["prices"] = {"error": str(e)[:200]}
             f.write(json.dumps(d, default=str) + "\n")
