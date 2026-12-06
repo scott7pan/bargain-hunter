@@ -1,0 +1,60 @@
+{
+ "n_train": 665,
+ "n_test": 180,
+ "train_breaks": 12,
+ "test_breaks": 4,
+ "baseline_uses_implied_p": true,
+ "baseline": {
+  "n": 180,
+  "breaks": 4,
+  "log_loss": 0.10683637602543021,
+  "brier": 0.02176802609924813,
+  "auc": 0.6875000000000001
+ },
+ "model": {
+  "n": 180,
+  "breaks": 4,
+  "log_loss": 0.12029605307674801,
+  "brier": 0.02245711063777906,
+  "auc": 0.5298295454545454
+ },
+ "log_loss_improvement": -0.1259840285869862,
+ "rule": {
+  "n": 0
+ },
+ "top_coefficients": {
+  "debt_commitment": -0.7506157522435485,
+  "days_to_outside": 0.6524175184942921,
+  "reg_china": -0.6410500130104086,
+  "support_pct": 0.6303292834987307,
+  "target_fee_pct_missing": -0.6291306068250838,
+  "go_shop": -0.6257871512115524,
+  "private_equity": 0.5415018868099807,
+  "log_value_missing": -0.5308671945564399,
+  "has_reverse_fee": -0.43144462641169545,
+  "reg_cfius": -0.27583735638866774,
+  "cvr": 0.2612865771329088,
+  "tender_offer": -0.24851768515187145
+ },
+ "criteria": {
+  "1_log_loss_5pct": false,
+  "2_rule_30_deals_tbill_plus_3": false,
+  "3_labels_hand_checked": null
+ },
+ "keep": false,
+ "coverage": {
+  "announcements": 2016,
+  "cash_deals": 1502,
+  "labels": {
+   "closed": 1774,
+   "unclear": 146,
+   "broken": 67,
+   "topped": 14,
+   "pending": 10,
+   "unknown": 5
+  },
+  "usable": 845,
+  "with_proxy_price": 1191,
+  "with_unaffected": 1132
+ }
+}

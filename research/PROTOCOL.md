@@ -45,6 +45,11 @@ Read `config.yaml` (sections `valuation`, `alerts`), `research/RUBRIC.md` and
   above 5% broke or fell far short (TaskUs vote failed, Intermex terminated, Brighthouse,
   UniFirst). Buying every deal mechanically returned −2%/yr. A wide spread is the market's
   warning, not a gift: a BARGAIN on one needs a specific, sourced reason the market is wrong.
+- **Break-risk features** (`research/studies/break_model_results.md`): a model built on
+  2012-2021 filing features did not beat the spread on 2022-2025 deals, so there is no
+  mechanical break model. As a checklist only (few cases): deals needing China's SAMR, a
+  majority-of-minority vote, or two or more regulators besides HSR broke several times more often
+  than average; private-equity buyouts and tender offers broke less. Name the specific risk.
 - **Deal enforcement suits** (litigation subtype, e.g. a target suing its buyer to close
   after a contested termination): value as litigation (Delaware specific-performance odds,
   timing, damages if not enforced, the buyer's ability to pay) against the gap to the deal

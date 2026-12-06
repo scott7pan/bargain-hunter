@@ -68,7 +68,10 @@ def outcome(sec: SEC, cik: str, file_date: str, asof: dt.date) -> dict:
     terms_8k = df[(df["form"] == "8-K") & items.str.contains("1.02", regex=False)
                   & ~items.str.contains("2.01|5.01")]   # a closing 8-K also ends credit agreements
     if close_date:
-        terms_8k = terms_8k[terms_8k["filingDate"] <= close_date]
+        # a termination filed within days of the closing is the closing itself ending credit
+        # agreements (TeamHealth, Feb 2017), not a broken deal
+        cutoff = (dt.date.fromisoformat(close_date) - dt.timedelta(days=5)).isoformat()
+        terms_8k = terms_8k[terms_8k["filingDate"] < cutoff]
     for _, r in terms_8k.iterrows():
         try:
             txt = T._flat(sec.filing_text(r["url"], 60_000))
