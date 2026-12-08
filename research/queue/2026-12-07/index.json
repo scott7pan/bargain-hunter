@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-07",
+  "generated": "2026-12-08T08:08:13.466704+00:00",
+  "risk_free": 0.04232,
+  "items": [
+    {
+      "id": "events:merger_agreement-PTC",
+      "slug": "events-merger_agreement-PTC",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "PTC"
+      ],
+      "name": "PTC INC.",
+      "score": 0.721469,
+      "headline": "merger agreement: 8-K 2026-10-05 (in book since 2026-12-04); $205 cash; vs $196.12; spread 4.5%; 9%/yr over 180d (timing assumed); downside to pre-deal price -29%; market-implied completion 86%",
+      "pack": "research/queue/2026-12-07/events-merger_agreement-PTC/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-RSSS",
+      "slug": "events-merger_agreement-RSSS",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "RSSS"
+      ],
+      "name": "Research Solutions, Inc.",
+      "score": 0.695794,
+      "headline": "merger agreement: 8-K 2026-11-24 (in book since 2026-12-04); $3.25 cash + CVR; vs $3.15; spread 3.2%; 7%/yr over 180d (timing assumed); downside to pre-deal price -33%; market-implied completion 91%",
+      "pack": "research/queue/2026-12-07/events-merger_agreement-RSSS/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-ADT",
+      "slug": "events-merger_agreement-ADT",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "ADT"
+      ],
+      "name": "ADT Inc.",
+      "score": 0.55,
+      "headline": "merger agreement: 8-K 2026-12-04; $10 cash; vs $9.93; spread 0.7%; 1%/yr over 180d (timing assumed); downside to pre-deal price -30%; market-implied completion 98%",
+      "pack": "research/queue/2026-12-07/events-merger_agreement-ADT/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-EPRX-2026-12-07",
+      "slug": "forced_selling-drop-EPRX-2026-12-07",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "EPRX"
+      ],
+      "name": "EUPRAXIA PHARMACEUTICALS INC.",
+      "score": 1.0,
+      "headline": "fell 59% on 2026-12-07 with no earnings release that day; FCF yield -17%",
+      "pack": "research/queue/2026-12-07/forced_selling-drop-EPRX-2026-12-07/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-MNRO-2026",
+      "slug": "forced_selling-taxloss-MNRO-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "MNRO"
+      ],
+      "name": "MONRO, INC.",
+      "score": 0.902738,
+      "headline": "-65% YTD with positive FCF (yield 19%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-07/forced_selling-taxloss-MNRO-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:UPWK",
+      "slug": "value-UPWK",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "UPWK"
+      ],
+      "name": "UPWORK, INC",
+      "score": 0.796388,
+      "headline": "cheap cash generator: FCF yield 24%, EV/EBIT 5.8",
+      "pack": "research/queue/2026-12-07/value-UPWK/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-FIS-2026",
+      "slug": "forced_selling-taxloss-FIS-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "FIS"
+      ],
+      "name": "Fidelity National Information Services, Inc.",
+      "score": 0.845012,
+      "headline": "-59% YTD with positive FCF (yield 18%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-07/forced_selling-taxloss-FIS-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-ZUMZ-2026",
+      "slug": "forced_selling-taxloss-ZUMZ-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "ZUMZ"
+      ],
+      "name": "Zumiez Inc",
+      "score": 0.844959,
+      "headline": "-56% YTD with positive FCF (yield 24%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-07/forced_selling-taxloss-ZUMZ-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:ONTO",
+      "slug": "growth-ONTO",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "ONTO"
+      ],
+      "name": "ONTO INNOVATION INC.",
+      "score": 1.0,
+      "headline": "P/E 64 trailing → 14 on FY2 (EPS CAGR 61%, PEG 0.28); FY2 EPS est. +11% in 90d vs price -33%; revenue y/y 10% → 35% → 88%; theme: AI compute and infrastructure / semicap_and_packaging",
+      "pack": "research/queue/2026-12-07/growth-ONTO/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13f-PS-2026-09-30-Pershing Square",
+      "slug": "smart_money-13f-PS-2026-09-30-Pershing-Square",
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "tickers": [
+        "PS"
+      ],
+      "name": "PERSHING SQUARE INC",
+      "score": 0.65,
+      "headline": "Pershing Square new position (33.5% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "pack": "research/queue/2026-12-07/smart_money-13f-PS-2026-09-30-Pershing-Square/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:PGY",
+      "slug": "value-PGY",
+      "module": "value",
+      "subtype": "turnaround_inflection",
+      "tickers": [
+        "PGY"
+      ],
+      "name": "Pagaya Technologies Ltd.",
+      "score": 0.780579,
+      "headline": "turnaround inflection: op margin 6% -> 26%, 96% below 5y high",
+      "pack": "research/queue/2026-12-07/value-PGY/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:CLS",
+      "slug": "growth-CLS",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum",
+      "tickers": [
+        "CLS"
+      ],
+      "name": "CELESTICA INC",
+      "score": 1.0,
+      "headline": "P/E 29 trailing → 9 on FY2 (EPS CAGR 90%, PEG 0.17); FY2 EPS est. +13% in 90d vs price -37%; revenue y/y 53% → 62% → 83%; theme: AI compute and infrastructure / servers_and_systems",
+      "pack": "research/queue/2026-12-07/growth-CLS/pack.md",
+      "status": "pending"
+    }
+  ]
+}

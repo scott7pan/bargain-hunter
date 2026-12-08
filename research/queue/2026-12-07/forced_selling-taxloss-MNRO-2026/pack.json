@@ -1,0 +1,339 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-MNRO-2026",
+    "tickers": [
+      "MNRO"
+    ],
+    "name": "MONRO, INC.",
+    "headline": "-65% YTD with positive FCF (yield 19%) - tax-loss candidate",
+    "score": 0.902738,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.65229,
+      "fcf_yield": 0.190453,
+      "market_cap": 203625025.5
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 876427,
+    "id": "forced_selling:taxloss-MNRO-2026",
+    "slug": "forced_selling-taxloss-MNRO-2026"
+  },
+  "asof": "2026-12-07",
+  "risk_free": 0.04232,
+  "also_flagged": [],
+  "price": {
+    "close": 6.5,
+    "as_of": "2026-12-07",
+    "ret_1m": -0.425287,
+    "ret_3m": -0.480416,
+    "ret_6m": -0.547366,
+    "ret_1y": -0.644531,
+    "ret_ytd": -0.65229,
+    "high_52w": 22.593773,
+    "low_52w": 6.5,
+    "drawdown_5y": 0.868116,
+    "rv20_yz": 0.951927,
+    "vol_forecast_1m": 0.64249,
+    "beta_1y": 1.396351
+  },
+  "valuation_snapshot": {
+    "market_cap": 203625025.5,
+    "ev": 288667025.5,
+    "net_cash": -85042000.0,
+    "fcf": 38781000.0,
+    "fcf_prev": 105550000.0,
+    "fcf_yield": 0.190453,
+    "ev_ebit": 14.697914,
+    "earnings_yield": 0.010672,
+    "rev_growth": -0.031922,
+    "op_margin": 0.017258,
+    "op_margin_prev": 0.010512,
+    "interest_cover": null,
+    "ncav_ratio": -3.622359,
+    "p_tbv": null,
+    "debt": 100000000.0,
+    "shares": 31326927.0
+  },
+  "company": {
+    "cik": 876427,
+    "sic": "7500",
+    "industry": "Services-Automotive Repair, Services & Parking",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0327",
+    "state": "NY"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-03-27",
+      "revenue": 1125721000.0,
+      "op_income": 72238000.0,
+      "net_income": 34319000.0,
+      "cfo": 184905000.0,
+      "capex": 51725000.0,
+      "cash": 29960000,
+      "debt_total": 190000000.0,
+      "equity": 749684000,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-03-26",
+      "revenue": 1359328000.0,
+      "op_income": 101298000.0,
+      "net_income": 61568000.0,
+      "cfo": 173759000.0,
+      "capex": 27830000.0,
+      "cash": 7948000,
+      "debt_total": 176500000.0,
+      "equity": 782906000,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2023-03-25",
+      "revenue": 1325382000.0,
+      "op_income": 79750000.0,
+      "net_income": 39048000.0,
+      "cfo": 215016000.0,
+      "capex": 38990000.0,
+      "cash": 4884000,
+      "debt_total": 105000000.0,
+      "equity": 694922000,
+      "buybacks": 96919000.0
+    },
+    {
+      "fiscal_year_end": "2024-03-30",
+      "revenue": 1276789000.0,
+      "op_income": 71425000.0,
+      "net_income": 37571000.0,
+      "cfo": 125196000.0,
+      "capex": 25480000.0,
+      "cash": 6561000,
+      "debt_total": 102000000.0,
+      "equity": 656775000,
+      "buybacks": 44044000.0
+    },
+    {
+      "fiscal_year_end": "2025-03-29",
+      "revenue": 1195334000.0,
+      "op_income": 12565000.0,
+      "net_income": -5182000.0,
+      "cfo": 131912000.0,
+      "capex": 26362000.0,
+      "cash": 20762000,
+      "debt_total": 61250000.0,
+      "equity": 620761000,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2026-03-28",
+      "revenue": 1157176000.0,
+      "op_income": 20029000.0,
+      "net_income": 2173000.0,
+      "cfo": 70438000.0,
+      "capex": 31657000.0,
+      "cash": 14633000,
+      "debt_total": 60000000.0,
+      "equity": 591473000,
+      "buybacks": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526471010/d125105d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526447246/d459293d8k.htm",
+      "items": "1.01,3.03,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000087642726000012/mnro-20260926x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526437009/d12848d8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526347931/d143308d8k.htm",
+      "items": "5.07,8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000087642726000010/mnro-20260627x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526322170/d66984d8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526293555/d129459ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526271817/d119626d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-05-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000087642726000007/mnro-20260328x10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526240509/d128639d8k.htm",
+      "items": "2.02,7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526051342/d47975d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-01-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000087642726000004/mnro-20251227x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312526025738/d38086d8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/876427/000119312525307525/d77368d8k.htm",
+      "items": "5.02,7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 7249016,
+      "previousShortPositionQuantity": 7140724,
+      "averageDailyVolumeQuantity": 1100284,
+      "daysToCoverQuantity": 6.59,
+      "changePercent": 1.52
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 7140724,
+      "previousShortPositionQuantity": 7246267,
+      "averageDailyVolumeQuantity": 978577,
+      "daysToCoverQuantity": 7.3,
+      "changePercent": -1.46
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 7246267,
+      "previousShortPositionQuantity": 7550975,
+      "averageDailyVolumeQuantity": 660033,
+      "daysToCoverQuantity": 10.98,
+      "changePercent": -4.04
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 7550975,
+      "previousShortPositionQuantity": 7518268,
+      "averageDailyVolumeQuantity": 1131885,
+      "daysToCoverQuantity": 6.67,
+      "changePercent": 0.44
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 7518268,
+      "previousShortPositionQuantity": 7031290,
+      "averageDailyVolumeQuantity": 754741,
+      "daysToCoverQuantity": 9.96,
+      "changePercent": 6.93
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 7031290,
+      "previousShortPositionQuantity": 6729116,
+      "averageDailyVolumeQuantity": 1231457,
+      "daysToCoverQuantity": 5.71,
+      "changePercent": 4.49
+    }
+  ],
+  "options": {
+    "symbol": "MNRO",
+    "spot": 9.5,
+    "source": "cboe",
+    "n_contracts": 116,
+    "total_volume": 402.0,
+    "total_oi": 38315.0,
+    "iv30": 0.900848,
+    "iv90": 0.679575,
+    "skew25_30d": 0.219007,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 11,
+        "atm_iv": 1.0955
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 39,
+        "atm_iv": 0.8716
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 130,
+        "atm_iv": 0.6259
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 192,
+        "atm_iv": 0.7225
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 221,
+        "atm_iv": 0.6394
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 375,
+        "atm_iv": 0.7487
+      }
+    ],
+    "median_spread_pct_atm": 0.5338
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13f-PS-2026-09-30-Pershing Square",
+    "tickers": [
+      "PS"
+    ],
+    "name": "PERSHING SQUARE INC",
+    "headline": "Pershing Square new position (33.5% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+    "score": 0.65,
+    "subtype": "fund_new_position",
+    "metrics": {
+      "fund": "Pershing Square",
+      "issuer": "PERSHING SQUARE INC",
+      "cusip": "71531U102",
+      "ticker": "PS",
+      "weight": 0.334751,
+      "new": true,
+      "change": null,
+      "period": "2026-09-30"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Why might the fund own it (fund letter, 13D/G, public comments)?",
+      "Approximate cost basis (quarter VWAP) vs. today's price; position size in the fund.",
+      "Does the fund typically hold for years or trade around positions?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps"
+    ],
+    "cik": 2026053,
+    "id": "smart_money:13f-PS-2026-09-30-Pershing Square",
+    "slug": "smart_money-13f-PS-2026-09-30-Pershing-Square"
+  },
+  "asof": "2026-12-07",
+  "risk_free": 0.04232,
+  "also_flagged": [],
+  "price": {
+    "close": 35.82,
+    "as_of": "2026-12-07",
+    "ret_1m": -0.288439,
+    "ret_3m": -0.135023,
+    "ret_6m": 0.074383,
+    "ret_1y": null,
+    "ret_ytd": 0.488154,
+    "high_52w": 59.636955,
+    "low_52w": 24.070093,
+    "drawdown_5y": 0.40583,
+    "rv20_yz": 0.941412,
+    "vol_forecast_1m": 0.914692,
+    "beta_1y": 1.869473
+  },
+  "valuation_snapshot": {
+    "market_cap": 14328000000.0,
+    "ev": 14621468557.0,
+    "net_cash": -293468557.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": null,
+    "p_tbv": 10.180531,
+    "debt": 294236237.0,
+    "shares": 400000000.0
+  },
+  "company": {
+    "cik": 2026053,
+    "sic": "6282",
+    "industry": "Investment Advice",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "NV"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526450239/ps-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526443749/d141430d8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526349628/ps-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526347123/ps-20260813.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526257665/ps-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000119312526257657/ps-20260604.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000114036126019621/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000114036126018597/ny20040230x31_8k.htm",
+      "items": "1.01,2.03,3.02,5.02,8.01,9.01"
+    },
+    {
+      "form": "S-1",
+      "filingDate": "2026-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000114036126008560/ny20040230x14_s1.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1778378,
+      "previousShortPositionQuantity": 2372692,
+      "averageDailyVolumeQuantity": 520754,
+      "daysToCoverQuantity": 3.42,
+      "changePercent": -25.05
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 2372692,
+      "previousShortPositionQuantity": 2203403,
+      "averageDailyVolumeQuantity": 283203,
+      "daysToCoverQuantity": 8.38,
+      "changePercent": 7.68
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 2203403,
+      "previousShortPositionQuantity": 2370595,
+      "averageDailyVolumeQuantity": 303805,
+      "daysToCoverQuantity": 7.25,
+      "changePercent": -7.05
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2370595,
+      "previousShortPositionQuantity": 830406,
+      "averageDailyVolumeQuantity": 1086041,
+      "daysToCoverQuantity": 2.18,
+      "changePercent": 185.47
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 830406,
+      "previousShortPositionQuantity": 453660,
+      "averageDailyVolumeQuantity": 387576,
+      "daysToCoverQuantity": 2.14,
+      "changePercent": 83.05
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 453660,
+      "previousShortPositionQuantity": 232453,
+      "averageDailyVolumeQuantity": 181306,
+      "daysToCoverQuantity": 2.5,
+      "changePercent": 95.16
+    }
+  ],
+  "options": {
+    "symbol": "PS",
+    "spot": 33.61,
+    "source": "cboe",
+    "n_contracts": 148,
+    "total_volume": 6694.0,
+    "total_oi": 5140.0,
+    "iv30": 0.758668,
+    "iv90": 0.600413,
+    "skew25_30d": 0.03744,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 11,
+        "atm_iv": 1.0148
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 39,
+        "atm_iv": 0.7176
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 74,
+        "atm_iv": 0.6247
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 165,
+        "atm_iv": 0.5459
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 410,
+        "atm_iv": 0.4803
+      }
+    ],
+    "median_spread_pct_atm": 0.415686
+  }
+}

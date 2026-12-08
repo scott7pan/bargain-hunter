@@ -94,5 +94,53 @@
   "growth:AAOI": {
     "date": "2026-12-04",
     "score": 1.0
+  },
+  "events:merger_agreement-PTC": {
+    "date": "2026-12-07",
+    "score": 0.721469
+  },
+  "events:merger_agreement-RSSS": {
+    "date": "2026-12-07",
+    "score": 0.695794
+  },
+  "events:merger_agreement-ADT": {
+    "date": "2026-12-07",
+    "score": 0.55
+  },
+  "forced_selling:drop-EPRX-2026-12-07": {
+    "date": "2026-12-07",
+    "score": 1.0
+  },
+  "forced_selling:taxloss-MNRO-2026": {
+    "date": "2026-12-07",
+    "score": 0.902738
+  },
+  "value:UPWK": {
+    "date": "2026-12-07",
+    "score": 0.796388
+  },
+  "forced_selling:taxloss-FIS-2026": {
+    "date": "2026-12-07",
+    "score": 0.845012
+  },
+  "forced_selling:taxloss-ZUMZ-2026": {
+    "date": "2026-12-07",
+    "score": 0.844959
+  },
+  "growth:ONTO": {
+    "date": "2026-12-07",
+    "score": 1.0
+  },
+  "smart_money:13f-PS-2026-09-30-Pershing Square": {
+    "date": "2026-12-07",
+    "score": 0.65
+  },
+  "value:PGY": {
+    "date": "2026-12-07",
+    "score": 0.780579
+  },
+  "growth:CLS": {
+    "date": "2026-12-07",
+    "score": 1.0
   }
 }

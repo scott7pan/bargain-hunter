@@ -1,0 +1,348 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "PGY",
+    "tickers": [
+      "PGY"
+    ],
+    "name": "Pagaya Technologies Ltd.",
+    "headline": "turnaround inflection: op margin 6% -> 26%, 96% below 5y high",
+    "score": 0.780579,
+    "subtype": "turnaround_inflection",
+    "metrics": {
+      "close": 14.81,
+      "market_cap": 1458406797.03,
+      "ev": 1676338797.03,
+      "net_cash": -217932000.0,
+      "fcf": 224718000.0,
+      "fcf_prev": 30014000.0,
+      "fcf_yield": 0.154085,
+      "ev_ebit": 4.433973,
+      "earnings_yield": 0.055807,
+      "rev_growth": 0.260705,
+      "op_margin": 0.26433,
+      "op_margin_prev": 0.064752,
+      "interest_cover": null,
+      "ncav_ratio": null,
+      "p_tbv": 2.461396,
+      "drawdown_5y": 0.964227,
+      "dollar_vol_20d": 23004884.971666,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1883085,
+    "id": "value:PGY",
+    "slug": "value-PGY"
+  },
+  "asof": "2026-12-07",
+  "risk_free": 0.04232,
+  "also_flagged": [],
+  "price": {
+    "close": 14.81,
+    "as_of": "2026-12-07",
+    "ret_1m": -0.149339,
+    "ret_3m": -0.329257,
+    "ret_6m": -0.030759,
+    "ret_1y": -0.404743,
+    "ret_ytd": -0.335278,
+    "high_52w": 26.030001,
+    "low_52w": 10.64,
+    "drawdown_5y": 0.964227,
+    "rv20_yz": 0.78225,
+    "vol_forecast_1m": 0.815547,
+    "beta_1y": 2.569881
+  },
+  "valuation_snapshot": {
+    "market_cap": 1458406797.03,
+    "ev": 1676338797.03,
+    "net_cash": -217932000.0,
+    "fcf": 224718000.0,
+    "fcf_prev": 30014000.0,
+    "fcf_yield": 0.154085,
+    "ev_ebit": 4.433973,
+    "earnings_yield": 0.055807,
+    "rev_growth": 0.260705,
+    "op_margin": 0.26433,
+    "op_margin_prev": 0.064752,
+    "interest_cover": null,
+    "ncav_ratio": null,
+    "p_tbv": 2.461396,
+    "debt": 465047000.0,
+    "shares": 98474463.0
+  },
+  "company": {
+    "cik": 1883085,
+    "sic": "6199",
+    "industry": "Finance Services",
+    "exchanges": [
+      "Nasdaq",
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "L3"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 474588000,
+      "op_income": -5809000,
+      "net_income": -91151000,
+      "cfo": 49811000,
+      "capex": 6624000,
+      "cash": 190778000,
+      "equity": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 748928000,
+      "op_income": -251505000,
+      "net_income": -302321000,
+      "cfo": -40000000,
+      "capex": 22406000,
+      "cash": 309793000,
+      "equity": 553520000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 812051000,
+      "op_income": -24400000,
+      "net_income": -128438000,
+      "cfo": -21659000,
+      "capex": 20189000,
+      "cash": 186478000,
+      "equity": 559721000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 1032248000,
+      "op_income": 66840000,
+      "net_income": -401406000,
+      "cfo": 47751000,
+      "capex": 17737000,
+      "cash": 187921000,
+      "equity": 326491000.0,
+      "debt_total": 321317000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 1301360000,
+      "op_income": 263827000,
+      "net_income": 81389000,
+      "cfo": 238620000,
+      "capex": 13902000,
+      "cash": 235329000,
+      "equity": 480017000.0,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000066/pgy-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000062/pgy-20261029.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000162828026064763/pgy-20261005.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000162828026057738/pgy-20260817.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000058/pgy-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000052/pgy-20260730.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000039/pgy-20260706.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000162828026045809/pgy-20260626.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000031/pgy-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000027/pgy-20260507.htm",
+      "items": "2.02,5.02,7.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000018/pgy-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000010/pgy-20260209.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308526000004/pgy-20260113.htm",
+      "items": "7.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308525000204/pgy-20251205.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1883085/000188308525000195/pgy-20250930.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 9480075,
+      "previousShortPositionQuantity": 9977725,
+      "averageDailyVolumeQuantity": 1744938,
+      "daysToCoverQuantity": 5.43,
+      "changePercent": -4.99
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 9977725,
+      "previousShortPositionQuantity": 10118386,
+      "averageDailyVolumeQuantity": 1959658,
+      "daysToCoverQuantity": 5.09,
+      "changePercent": -1.39
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 10118386,
+      "previousShortPositionQuantity": 10722503,
+      "averageDailyVolumeQuantity": 2050262,
+      "daysToCoverQuantity": 4.94,
+      "changePercent": -5.63
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 10722503,
+      "previousShortPositionQuantity": 10145814,
+      "averageDailyVolumeQuantity": 2878029,
+      "daysToCoverQuantity": 3.73,
+      "changePercent": 5.68
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 10145814,
+      "previousShortPositionQuantity": 10426236,
+      "averageDailyVolumeQuantity": 1954219,
+      "daysToCoverQuantity": 5.19,
+      "changePercent": -2.69
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 10426236,
+      "previousShortPositionQuantity": 11380373,
+      "averageDailyVolumeQuantity": 2181679,
+      "daysToCoverQuantity": 4.78,
+      "changePercent": -8.38
+    }
+  ],
+  "options": {
+    "symbol": "PGY",
+    "spot": 14.63,
+    "source": "cboe",
+    "n_contracts": 392,
+    "total_volume": 1101.0,
+    "total_oi": 100789.0,
+    "iv30": 0.946178,
+    "iv90": 0.854711,
+    "skew25_30d": 0.176121,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 11,
+        "atm_iv": 1.0882
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 39,
+        "atm_iv": 0.9256
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 74,
+        "atm_iv": 0.8875
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 165,
+        "atm_iv": 0.7813
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 192,
+        "atm_iv": 0.7805
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 410,
+        "atm_iv": 0.7817
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 774,
+        "atm_iv": 0.7636
+      }
+    ],
+    "median_spread_pct_atm": 0.474878
+  }
+}

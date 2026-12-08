@@ -1,0 +1,141 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-EPRX-2026-12-07",
+    "tickers": [
+      "EPRX"
+    ],
+    "name": "EUPRAXIA PHARMACEUTICALS INC.",
+    "headline": "fell 59% on 2026-12-07 with no earnings release that day; FCF yield -17%",
+    "score": 1.0,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.591707,
+      "date": "2026-12-07",
+      "earnings_day": false,
+      "fcf_yield": -0.165802,
+      "market_cap": 172206722.56
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1581178,
+    "id": "forced_selling:drop-EPRX-2026-12-07",
+    "slug": "forced_selling-drop-EPRX-2026-12-07"
+  },
+  "asof": "2026-12-07",
+  "risk_free": 0.04232,
+  "also_flagged": [],
+  "price": {
+    "close": 2.56,
+    "as_of": "2026-12-07",
+    "ret_1m": -0.612121,
+    "ret_3m": -0.689697,
+    "ret_6m": -0.572621,
+    "ret_1y": -0.563884,
+    "ret_ytd": -0.661823,
+    "high_52w": 9.1,
+    "low_52w": 2.56,
+    "drawdown_5y": 0.725322,
+    "rv20_yz": 3.623791,
+    "vol_forecast_1m": 1.38444,
+    "beta_1y": 1.785478
+  },
+  "valuation_snapshot": {
+    "market_cap": 172206722.56,
+    "ev": 172206722.56,
+    "net_cash": 0.0,
+    "fcf": -28552218.0,
+    "fcf_prev": -29994491.0,
+    "fcf_yield": -0.165802,
+    "ev_ebit": null,
+    "earnings_yield": -0.224011,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 67268251.0
+  },
+  "company": {
+    "cik": 1581178,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "A1"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "SC 13D",
+      "filingDate": "2024-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1581178/000089914024001143/f80836234.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 6508900,
+      "previousShortPositionQuantity": 6246800,
+      "averageDailyVolumeQuantity": 560698,
+      "daysToCoverQuantity": 11.61,
+      "changePercent": 4.2
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 6246800,
+      "previousShortPositionQuantity": 6538961,
+      "averageDailyVolumeQuantity": 602929,
+      "daysToCoverQuantity": 10.36,
+      "changePercent": -4.47
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 6538961,
+      "previousShortPositionQuantity": 6798798,
+      "averageDailyVolumeQuantity": 1246015,
+      "daysToCoverQuantity": 5.25,
+      "changePercent": -3.82
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 6798798,
+      "previousShortPositionQuantity": 7582355,
+      "averageDailyVolumeQuantity": 614408,
+      "daysToCoverQuantity": 11.07,
+      "changePercent": -10.33
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 7582355,
+      "previousShortPositionQuantity": 7112440,
+      "averageDailyVolumeQuantity": 673955,
+      "daysToCoverQuantity": 11.25,
+      "changePercent": 6.61
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 7112440,
+      "previousShortPositionQuantity": 6336985,
+      "averageDailyVolumeQuantity": 385471,
+      "daysToCoverQuantity": 18.45,
+      "changePercent": 12.24
+    }
+  ]
+}

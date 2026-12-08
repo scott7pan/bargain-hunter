@@ -1,0 +1,335 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-ZUMZ-2026",
+    "tickers": [
+      "ZUMZ"
+    ],
+    "name": "Zumiez Inc",
+    "headline": "-56% YTD with positive FCF (yield 24%) - tax-loss candidate",
+    "score": 0.844959,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.556199,
+      "fcf_yield": 0.241767,
+      "market_cap": 175429320.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1318008,
+    "id": "forced_selling:taxloss-ZUMZ-2026",
+    "slug": "forced_selling-taxloss-ZUMZ-2026"
+  },
+  "asof": "2026-12-07",
+  "risk_free": 0.04232,
+  "also_flagged": [],
+  "price": {
+    "close": 11.49,
+    "as_of": "2026-12-07",
+    "ret_1m": -0.210309,
+    "ret_3m": -0.350847,
+    "ret_6m": -0.389804,
+    "ret_1y": -0.578503,
+    "ret_ytd": -0.556199,
+    "high_52w": 30.620001,
+    "low_52w": 11.49,
+    "drawdown_5y": 0.770108,
+    "rv20_yz": 0.616688,
+    "vol_forecast_1m": 0.55874,
+    "beta_1y": 1.57972
+  },
+  "valuation_snapshot": {
+    "market_cap": 175429320.0,
+    "ev": 133208320.0,
+    "net_cash": 42221000.0,
+    "fcf": 42413000.0,
+    "fcf_prev": 5697000.0,
+    "fcf_yield": 0.241767,
+    "ev_ebit": 9.287988,
+    "earnings_yield": 0.076384,
+    "rev_growth": 0.044821,
+    "op_margin": 0.015644,
+    "op_margin_prev": 0.002193,
+    "interest_cover": 99.0,
+    "ncav_ratio": -0.261564,
+    "p_tbv": 0.724062,
+    "debt": 0.0,
+    "shares": 15268000.0
+  },
+  "company": {
+    "cik": 1318008,
+    "sic": "5600",
+    "industry": "Retail-Apparel & Accessory Stores",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0203",
+    "state": "WA"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-01-30",
+      "revenue": 990652000.0,
+      "op_income": 96938000.0,
+      "net_income": 76227000.0,
+      "cfo": 138412000.0,
+      "capex": 9057000.0,
+      "buybacks": 13417000.0,
+      "cash": 73622000,
+      "equity": 552596000.0,
+      "shares": 25599000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-01-29",
+      "revenue": 1183867000.0,
+      "op_income": 157810000.0,
+      "net_income": 119289000.0,
+      "cfo": 134950000.0,
+      "capex": 15749000.0,
+      "buybacks": 193789000.0,
+      "cash": 117223000,
+      "equity": 468318000.0,
+      "shares": 21215000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2023-01-28",
+      "revenue": 958380000.0,
+      "op_income": 31100000.0,
+      "net_income": 21034000.0,
+      "cfo": -379000.0,
+      "capex": 25627000.0,
+      "buybacks": 87860000.0,
+      "cash": 81503000,
+      "equity": 407328000.0,
+      "shares": 19489000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-02-03",
+      "revenue": 875486000.0,
+      "op_income": -64789000.0,
+      "net_income": -62610000.0,
+      "cfo": 14755000.0,
+      "capex": 20350000.0,
+      "buybacks": null,
+      "cash": 88875000,
+      "equity": 353210000.0,
+      "shares": 19833000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-02-01",
+      "revenue": 889202000.0,
+      "op_income": 1950000.0,
+      "net_income": -1713000.0,
+      "cfo": 20701000.0,
+      "capex": 15004000.0,
+      "buybacks": 25206000.0,
+      "cash": 112668000,
+      "equity": 328977000.0,
+      "shares": 19159000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2026-01-31",
+      "revenue": 929057000.0,
+      "op_income": 17041000.0,
+      "net_income": 13377000.0,
+      "cfo": 53474000.0,
+      "capex": 11061000.0,
+      "buybacks": 38253000.0,
+      "cash": 127860000,
+      "equity": 324285000.0,
+      "shares": 16971000.0,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/f8k_120326.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526486921/zumz-20261031.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326005980/f8k_091026.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526387835/zumz-20260801.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526292534/d97070d8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526258315/d14604d8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326003916/f8k_060426.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526257341/zumz-20260502.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526177072/zumz-20260422.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326001527/f8k_031226.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312526104063/zumz-20260131.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326000201/f8k_011226.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312525328920/d212774d8k.htm",
+      "items": "1.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184325007756/f8k_120425.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000119312525308054/zumz-20251101.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1999245,
+      "previousShortPositionQuantity": 2090976,
+      "averageDailyVolumeQuantity": 162029,
+      "daysToCoverQuantity": 12.34,
+      "changePercent": -4.39
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 2090976,
+      "previousShortPositionQuantity": 1779002,
+      "averageDailyVolumeQuantity": 294669,
+      "daysToCoverQuantity": 7.1,
+      "changePercent": 17.54
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1779002,
+      "previousShortPositionQuantity": 1593671,
+      "averageDailyVolumeQuantity": 325168,
+      "daysToCoverQuantity": 5.47,
+      "changePercent": 11.63
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1593671,
+      "previousShortPositionQuantity": 1557116,
+      "averageDailyVolumeQuantity": 378059,
+      "daysToCoverQuantity": 4.22,
+      "changePercent": 2.35
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 1557116,
+      "previousShortPositionQuantity": 1425010,
+      "averageDailyVolumeQuantity": 391667,
+      "daysToCoverQuantity": 3.98,
+      "changePercent": 9.27
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 1425010,
+      "previousShortPositionQuantity": 1286684,
+      "averageDailyVolumeQuantity": 203156,
+      "daysToCoverQuantity": 7.01,
+      "changePercent": 10.75
+    }
+  ],
+  "options": {
+    "symbol": "ZUMZ",
+    "spot": 13.01,
+    "source": "cboe",
+    "n_contracts": 86,
+    "total_volume": 38.0,
+    "total_oi": 928.0,
+    "iv30": 0.900181,
+    "iv90": 0.667301,
+    "skew25_30d": -0.01112,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 11,
+        "atm_iv": 1.3489
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 39,
+        "atm_iv": 0.8219
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 74,
+        "atm_iv": 0.6779
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 165,
+        "atm_iv": 0.6444
+      }
+    ],
+    "median_spread_pct_atm": 0.562935
+  }
+}
