@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-09T07:19:24.073236+00:00",
+  "risk_free": 0.04247,
+  "items": [
+    {
+      "id": "events:merger_agreement-LIND",
+      "slug": "events-merger_agreement-LIND",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "LIND"
+      ],
+      "name": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "score": 0.495,
+      "headline": "merger agreement: 8-K 2026-11-30 (in book since 2026-12-04); $41 cash; vs $40.42; spread 1.4%; 3%/yr over 180d (timing assumed); downside to pre-deal price -25%; market-implied completion 95%",
+      "pack": "research/queue/2026-12-08/events-merger_agreement-LIND/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-INSM",
+      "slug": "events-merger_agreement-INSM",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "INSM"
+      ],
+      "name": "INSMED Inc",
+      "score": 0.495,
+      "headline": "merger agreement: 8-K 2026-11-24 (in book since 2026-12-04); $175 cash; vs $170.77; spread 2.5%; 4%/yr over 204d; downside to pre-deal price -29%; market-implied completion 92%",
+      "pack": "research/queue/2026-12-08/events-merger_agreement-INSM/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-ZS",
+      "slug": "events-merger_agreement-ZS",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "ZS"
+      ],
+      "name": "CrowdStrike Holdings, Inc.",
+      "score": 0.495,
+      "headline": "merger agreement: 8-K 2026-11-23 (in book since 2026-12-04); 1.135x CRWD + CVR; vs $287.36; spread 1.6%; 3%/yr over 180d (timing assumed); downside to pre-deal price -34%; market-implied completion 95%",
+      "pack": "research/queue/2026-12-08/events-merger_agreement-ZS/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-APTV-2026",
+      "slug": "forced_selling-taxloss-APTV-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "APTV"
+      ],
+      "name": "Aptiv PLC",
+      "score": 0.829169,
+      "headline": "-54% YTD with positive FCF (yield 21%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-08/forced_selling-taxloss-APTV-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-TANH-2026-12-08",
+      "slug": "forced_selling-drop-TANH-2026-12-08",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "TANH"
+      ],
+      "name": "TANTECH HOLDINGS LTD",
+      "score": 0.933654,
+      "headline": "fell 44% on 2026-12-08 with no earnings release that day; FCF yield -5%",
+      "pack": "research/queue/2026-12-08/forced_selling-drop-TANH-2026-12-08/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-SKYA-2026-12-07",
+      "slug": "forced_selling-drop-SKYA-2026-12-07",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "SKYA"
+      ],
+      "name": "SkyAI, Inc.",
+      "score": 0.862189,
+      "headline": "fell 39% on 2026-12-07 with no earnings release that day; FCF yield -11%",
+      "pack": "research/queue/2026-12-08/forced_selling-drop-SKYA-2026-12-07/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-FUTU-2026",
+      "slug": "forced_selling-taxloss-FUTU-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "FUTU"
+      ],
+      "name": "Futu Holdings Ltd",
+      "score": 0.783246,
+      "headline": "-48% YTD with positive FCF (yield 41%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-08/forced_selling-taxloss-FUTU-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "idea_flow:WULF-2026-12-04",
+      "slug": "idea_flow-WULF-2026-12-04",
+      "module": "idea_flow",
+      "subtype": "newsletter_mention",
+      "tickers": [
+        "WULF"
+      ],
+      "name": "TERAWULF INC.",
+      "score": 0.45,
+      "headline": "Triple S Special Situations Investing: \"TeraWulf (WULF)\" (2026-12-04)",
+      "pack": "research/queue/2026-12-08/idea_flow-WULF-2026-12-04/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13f-META-2026-09-30-Third Point",
+      "slug": "smart_money-13f-META-2026-09-30-Third-Point",
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "tickers": [
+        "META"
+      ],
+      "name": "META PLATFORMS INC",
+      "score": 0.65,
+      "headline": "Third Point new position (10.5% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "pack": "research/queue/2026-12-08/smart_money-13f-META-2026-09-30-Third-Point/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:AMPY",
+      "slug": "value-AMPY",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "AMPY"
+      ],
+      "name": "Amplify Energy Corp.",
+      "score": 0.763716,
+      "headline": "cheap cash generator: FCF yield 36%, EV/EBIT 2.7",
+      "pack": "research/queue/2026-12-08/value-AMPY/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:OPRX",
+      "slug": "value-OPRX",
+      "module": "value",
+      "subtype": "turnaround_inflection",
+      "tickers": [
+        "OPRX"
+      ],
+      "name": "OptimizeRx Corp",
+      "score": 0.744803,
+      "headline": "turnaround inflection: op margin -15% -> 12%, 88% below 5y high",
+      "pack": "research/queue/2026-12-08/value-OPRX/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "earnings_move:FIZZ-2026-12-11",
+      "slug": "earnings_move-FIZZ-2026-12-11",
+      "module": "earnings_move",
+      "subtype": "rich_event_move",
+      "tickers": [
+        "FIZZ"
+      ],
+      "name": "NATIONAL BEVERAGE CORP",
+      "score": 0.964842,
+      "headline": "earnings ~2026-12-11 (est.): options imply 12.1% event move vs 3.2% avg of last 8 (x3.79)",
+      "pack": "research/queue/2026-12-08/earnings_move-FIZZ-2026-12-11/pack.md",
+      "status": "pending"
+    }
+  ]
+}

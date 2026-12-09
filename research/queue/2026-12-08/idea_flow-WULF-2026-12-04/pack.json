@@ -1,0 +1,389 @@
+{
+  "candidate": {
+    "module": "idea_flow",
+    "key": "WULF-2026-12-04",
+    "tickers": [
+      "WULF"
+    ],
+    "name": "TERAWULF INC.",
+    "headline": "Triple S Special Situations Investing: \"TeraWulf (WULF)\" (2026-12-04)",
+    "score": 0.45,
+    "subtype": "newsletter_mention",
+    "metrics": {
+      "mentions": [
+        {
+          "source": "Triple S Special Situations Investing",
+          "title": "TeraWulf (WULF)",
+          "link": "https://triplesinvesting.substack.com/p/terawulf-wulf",
+          "published": "2026-12-04"
+        }
+      ]
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://triplesinvesting.substack.com/p/terawulf-wulf"
+    ],
+    "questions": [
+      "Summarise the writer's thesis in 3 bullets; which facts can be verified in filings?",
+      "Is it already priced in (move since the post, how widely the idea is pitched elsewhere)?",
+      "What would make the writer wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put"
+    ],
+    "cik": 1083301,
+    "id": "idea_flow:WULF-2026-12-04",
+    "slug": "idea_flow-WULF-2026-12-04"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [],
+  "price": {
+    "close": 10.555,
+    "as_of": "2026-12-08",
+    "ret_1m": -0.07168,
+    "ret_3m": -0.38383,
+    "ret_6m": -0.582806,
+    "ret_1y": -0.272069,
+    "ret_ytd": -0.171507,
+    "high_52w": 28.98,
+    "low_52w": 9.85,
+    "drawdown_5y": 0.698429,
+    "rv20_yz": 1.352538,
+    "vol_forecast_1m": 1.04653,
+    "beta_1y": 3.660421
+  },
+  "valuation_snapshot": {
+    "market_cap": 5291977343.55,
+    "ev": 6793608343.55,
+    "net_cash": -1501631000.0,
+    "fcf": -1183369000.0,
+    "fcf_prev": -292362000.0,
+    "fcf_yield": -0.223616,
+    "ev_ebit": null,
+    "earnings_yield": -0.124985,
+    "rev_growth": 0.202812,
+    "op_margin": -2.500144,
+    "op_margin_prev": -0.544202,
+    "interest_cover": null,
+    "ncav_ratio": -0.917061,
+    "p_tbv": 6.491432,
+    "debt": 3103758000.0,
+    "shares": 501371610.0
+  },
+  "company": {
+    "cik": 1083301,
+    "sic": "6199",
+    "industry": "Finance Services",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-03-31",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": 6300000.0,
+      "debt_total": null,
+      "equity": 28266000,
+      "shares": 50000000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": -43399000.0,
+      "net_income": -95683000.0,
+      "cfo": -24099000.0,
+      "capex": 109072000.0,
+      "interest": 2255000.0,
+      "buybacks": null,
+      "cash": 43448000.0,
+      "debt_total": 94627000.0,
+      "equity": 123179000,
+      "shares": 99976253.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": -43745000.0,
+      "net_income": -90791000.0,
+      "cfo": -34066000.0,
+      "capex": 61116000.0,
+      "interest": 24679000.0,
+      "buybacks": 0.0,
+      "cash": 1279000.0,
+      "debt_total": 124905000.0,
+      "equity": 117754000,
+      "shares": 145492971.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 69229000.0,
+      "op_income": -29421000.0,
+      "net_income": -73421000.0,
+      "cfo": 4263000.0,
+      "capex": 75168000.0,
+      "interest": 34812000.0,
+      "buybacks": 0.0,
+      "cash": 54439000.0,
+      "debt_total": 123521000.0,
+      "equity": 222489000,
+      "shares": 276733329.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 140051000.0,
+      "op_income": -76216000.0,
+      "net_income": -72418000.0,
+      "cfo": -24422000.0,
+      "capex": 267940000.0,
+      "interest": null,
+      "buybacks": 118217000.0,
+      "cash": 274065000.0,
+      "debt_total": 0.0,
+      "equity": 244445000,
+      "shares": 385654278.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 168455000.0,
+      "op_income": -186213000.0,
+      "net_income": -661416000.0,
+      "cfo": -123180000.0,
+      "capex": 1060189000.0,
+      "interest": null,
+      "buybacks": 33292000.0,
+      "cash": 3266389000.0,
+      "debt_total": 3098556000.0,
+      "equity": 140445000,
+      "shares": 420065944.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/wulf-20261106.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026069810/wulf-20261104.htm",
+      "items": "1.01,7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026067100/wulf-20261023.htm",
+      "items": "1.01,2.03"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026064757/wulf-20261001.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000166/wulf-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000162/wulf-20260805.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926080583/tm2619468d1_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000115/wulf-20260609.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000109/wulf-20260522.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000092/wulf-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000083/wulf-20260508.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000077/wulf-20260428.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926044387/tm2611661d9_8k.htm",
+      "items": "1.01,8.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926044031/tm2611661-8_424b5.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 125514676,
+      "previousShortPositionQuantity": 122054730,
+      "averageDailyVolumeQuantity": 58434169,
+      "daysToCoverQuantity": 2.15,
+      "changePercent": 2.83
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 122054730,
+      "previousShortPositionQuantity": 128133970,
+      "averageDailyVolumeQuantity": 45109965,
+      "daysToCoverQuantity": 2.71,
+      "changePercent": -4.74
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 128133970,
+      "previousShortPositionQuantity": 119364725,
+      "averageDailyVolumeQuantity": 38127678,
+      "daysToCoverQuantity": 3.36,
+      "changePercent": 7.35
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 119364725,
+      "previousShortPositionQuantity": 121146308,
+      "averageDailyVolumeQuantity": 26511085,
+      "daysToCoverQuantity": 4.5,
+      "changePercent": -1.47
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 121146308,
+      "previousShortPositionQuantity": 122289767,
+      "averageDailyVolumeQuantity": 28091970,
+      "daysToCoverQuantity": 4.31,
+      "changePercent": -0.94
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 122289767,
+      "previousShortPositionQuantity": 107155929,
+      "averageDailyVolumeQuantity": 30588781,
+      "daysToCoverQuantity": 4,
+      "changePercent": 14.12
+    }
+  ],
+  "options": {
+    "symbol": "WULF",
+    "spot": 10.48,
+    "source": "cboe",
+    "n_contracts": 1034,
+    "total_volume": 85477.0,
+    "total_oi": 3572717.0,
+    "iv30": 1.085539,
+    "iv90": 1.041503,
+    "skew25_30d": 0.097049,
+    "term": [
+      {
+        "expiry": "2026-12-11",
+        "days": 3,
+        "atm_iv": 1.3754
+      },
+      {
+        "expiry": "2026-12-18",
+        "days": 10,
+        "atm_iv": 1.1706
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 16,
+        "atm_iv": 1.0923
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 23,
+        "atm_iv": 1.1035
+      },
+      {
+        "expiry": "2027-01-08",
+        "days": 31,
+        "atm_iv": 1.0836
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 38,
+        "atm_iv": 1.0796
+      },
+      {
+        "expiry": "2027-01-22",
+        "days": 45,
+        "atm_iv": 1.0407
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 73,
+        "atm_iv": 1.049
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 101,
+        "atm_iv": 1.038
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 129,
+        "atm_iv": 1.0064
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 164,
+        "atm_iv": 0.9931
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 191,
+        "atm_iv": 1.0033
+      }
+    ],
+    "median_spread_pct_atm": 0.200604
+  }
+}

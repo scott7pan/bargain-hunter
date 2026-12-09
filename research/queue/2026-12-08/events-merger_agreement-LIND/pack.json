@@ -1,0 +1,368 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-LIND",
+    "tickers": [
+      "LIND"
+    ],
+    "name": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+    "headline": "merger agreement: 8-K 2026-11-30 (in book since 2026-12-04); $41 cash; vs $40.42; spread 1.4%; 3%/yr over 180d (timing assumed); downside to pre-deal price -25%; market-implied completion 95%",
+    "score": 0.495,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 40.42,
+      "deal_value": 41.0,
+      "spread": 0.014349,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.029312,
+      "excess_vs_tbill": -0.013158,
+      "unaffected": 30.26,
+      "downside": -0.251361,
+      "implied_p_complete": 0.945996,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "unknown",
+        "cash": 41.0,
+        "trading_symbols": [
+          "LIND"
+        ]
+      },
+      "first_seen": "2026-12-04",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-11-30",
+          "adsh": "0001104659-26-132610",
+          "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_8k.htm"
+        }
+      ],
+      "book_key": "merger-LIND",
+      "offer_price": 41.0
+    },
+    "hard_fv": true,
+    "quick_fv": 41.0,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_8k.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1512499,
+    "id": "events:merger_agreement-LIND",
+    "slug": "events-merger_agreement-LIND"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [],
+  "price": {
+    "close": 40.42,
+    "as_of": "2026-12-08",
+    "ret_1m": 0.189523,
+    "ret_3m": 0.593849,
+    "ret_6m": 0.814998,
+    "ret_1y": 2.291531,
+    "ret_ytd": 1.799169,
+    "high_52w": 40.560001,
+    "low_52w": 12.49,
+    "drawdown_5y": 0.008098,
+    "rv20_yz": 0.891486,
+    "vol_forecast_1m": 0.575451,
+    "beta_1y": 1.733067
+  },
+  "valuation_snapshot": {
+    "market_cap": 2652365614.18,
+    "ev": 3041932614.18,
+    "net_cash": -389567000.0,
+    "fcf": 63838000.0,
+    "fcf_prev": 58835000.0,
+    "fcf_yield": 0.024068,
+    "ev_ebit": 46.931816,
+    "earnings_yield": -0.013045,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": -0.30984,
+    "p_tbv": null,
+    "debt": 664516000.0,
+    "shares": 65620129.0
+  },
+  "company": {
+    "cik": 1512499,
+    "sic": "4700",
+    "industry": "Transportation Services",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": -88398000.0,
+      "net_income": -98737000.0,
+      "cfo": -92257000.0,
+      "capex": 155479000.0,
+      "interest": null,
+      "cash": 187531000,
+      "equity": 34958000.0,
+      "shares": 49818676.0,
+      "buybacks": null,
+      "debt_total": 482614000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": -110831000.0,
+      "net_income": -119206000.0,
+      "cfo": 32495000.0,
+      "capex": 96688000.0,
+      "interest": null,
+      "cash": 150753000,
+      "equity": -78583000.0,
+      "shares": 50755546.0,
+      "buybacks": null,
+      "debt_total": 544719000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": -63046000.0,
+      "net_income": -111381000.0,
+      "cfo": -2203000.0,
+      "capex": 38205000.0,
+      "interest": null,
+      "cash": 87177000,
+      "equity": -182675000.0,
+      "shares": 53110132.0,
+      "buybacks": null,
+      "debt_total": 552789000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": 10599000.0,
+      "net_income": -45610000.0,
+      "cfo": 25441000.0,
+      "capex": 29963000.0,
+      "interest": null,
+      "cash": 156845000,
+      "equity": -225064000.0,
+      "shares": 53332150.0,
+      "buybacks": null,
+      "debt_total": 621825000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": 21553000.0,
+      "net_income": -31179000.0,
+      "cfo": 92355000.0,
+      "capex": 33520000.0,
+      "interest": null,
+      "cash": 183941000,
+      "equity": -253114000.0,
+      "shares": 54376154.0,
+      "buybacks": null,
+      "debt_total": 625454000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": 45487000.0,
+      "net_income": -29721000.0,
+      "cfo": 111583000.0,
+      "capex": 47745000.0,
+      "interest": null,
+      "cash": 256692000,
+      "equity": -284526000.0,
+      "shares": 55323495.0,
+      "buybacks": null,
+      "debt_total": 662674000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926034680/lindb20260930c_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926034519/lindb20261002_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926030390/lindb20260914_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926025462/lindb20260630c_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926025309/lindb20260528_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926020326/lindb20260610_8k.htm",
+      "items": "5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926014912/lindb20260331_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926014742/lindb20260409_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926049586/tm261473-1_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926009801/lindb20260325_8k.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926006604/lindb20260303_8k.htm",
+      "items": "1.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926005873/lindb20251231c_10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926005736/lindb20251106_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000143774926001488/lindb20260116_8k.htm",
+      "items": "7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 5096524,
+      "previousShortPositionQuantity": 5238108,
+      "averageDailyVolumeQuantity": 912739,
+      "daysToCoverQuantity": 5.58,
+      "changePercent": -2.7
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 5238108,
+      "previousShortPositionQuantity": 5816297,
+      "averageDailyVolumeQuantity": 780995,
+      "daysToCoverQuantity": 6.71,
+      "changePercent": -9.94
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 5816297,
+      "previousShortPositionQuantity": 5971410,
+      "averageDailyVolumeQuantity": 965678,
+      "daysToCoverQuantity": 6.02,
+      "changePercent": -2.6
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5971410,
+      "previousShortPositionQuantity": 5250531,
+      "averageDailyVolumeQuantity": 943507,
+      "daysToCoverQuantity": 6.33,
+      "changePercent": 13.73
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 5250531,
+      "previousShortPositionQuantity": 5326710,
+      "averageDailyVolumeQuantity": 902174,
+      "daysToCoverQuantity": 5.82,
+      "changePercent": -1.43
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 5326710,
+      "previousShortPositionQuantity": 5669873,
+      "averageDailyVolumeQuantity": 708703,
+      "daysToCoverQuantity": 7.52,
+      "changePercent": -6.05
+    }
+  ],
+  "options": {
+    "symbol": "LIND",
+    "spot": 30.27,
+    "source": "cboe",
+    "n_contracts": 82,
+    "total_volume": 7.0,
+    "total_oi": 905.0,
+    "iv30": 0.706299,
+    "iv90": 0.614136,
+    "skew25_30d": 0.126797,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 10,
+        "atm_iv": 0.9546
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 38,
+        "atm_iv": 0.6749
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 129,
+        "atm_iv": 0.5999
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 220,
+        "atm_iv": 0.556
+      }
+    ],
+    "median_spread_pct_atm": 0.62069
+  }
+}

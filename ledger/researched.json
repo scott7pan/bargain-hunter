@@ -142,5 +142,53 @@
   "growth:CLS": {
     "date": "2026-12-07",
     "score": 1.0
+  },
+  "events:merger_agreement-LIND": {
+    "date": "2026-12-08",
+    "score": 0.495
+  },
+  "events:merger_agreement-INSM": {
+    "date": "2026-12-08",
+    "score": 0.495
+  },
+  "events:merger_agreement-ZS": {
+    "date": "2026-12-08",
+    "score": 0.495
+  },
+  "forced_selling:taxloss-APTV-2026": {
+    "date": "2026-12-08",
+    "score": 0.829169
+  },
+  "forced_selling:drop-TANH-2026-12-08": {
+    "date": "2026-12-08",
+    "score": 0.933654
+  },
+  "forced_selling:drop-SKYA-2026-12-07": {
+    "date": "2026-12-08",
+    "score": 0.862189
+  },
+  "forced_selling:taxloss-FUTU-2026": {
+    "date": "2026-12-08",
+    "score": 0.783246
+  },
+  "idea_flow:WULF-2026-12-04": {
+    "date": "2026-12-08",
+    "score": 0.45
+  },
+  "smart_money:13f-META-2026-09-30-Third Point": {
+    "date": "2026-12-08",
+    "score": 0.65
+  },
+  "value:AMPY": {
+    "date": "2026-12-08",
+    "score": 0.763716
+  },
+  "value:OPRX": {
+    "date": "2026-12-08",
+    "score": 0.744803
+  },
+  "earnings_move:FIZZ-2026-12-11": {
+    "date": "2026-12-08",
+    "score": 0.964842
   }
 }

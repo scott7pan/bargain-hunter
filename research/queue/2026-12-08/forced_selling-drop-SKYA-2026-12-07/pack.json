@@ -1,0 +1,312 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-SKYA-2026-12-07",
+    "tickers": [
+      "SKYA"
+    ],
+    "name": "SkyAI, Inc.",
+    "headline": "fell 39% on 2026-12-07 with no earnings release that day; FCF yield -11%",
+    "score": 0.862189,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.391459,
+      "date": "2026-12-07",
+      "earnings_day": false,
+      "fcf_yield": -0.109479,
+      "market_cap": 101658623.22
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1737995,
+    "id": "forced_selling:drop-SKYA-2026-12-07",
+    "slug": "forced_selling-drop-SKYA-2026-12-07"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [],
+  "price": {
+    "close": 2.07,
+    "as_of": "2026-12-08",
+    "ret_1m": -0.298305,
+    "ret_3m": 0.604651,
+    "ret_6m": 0.784483,
+    "ret_1y": -0.158537,
+    "ret_ytd": -0.075893,
+    "high_52w": 4.13,
+    "low_52w": 0.95,
+    "drawdown_5y": 0.999913,
+    "rv20_yz": 3.537993,
+    "vol_forecast_1m": 2.029518,
+    "beta_1y": 2.487693
+  },
+  "valuation_snapshot": {
+    "market_cap": 101658623.22,
+    "ev": 94180851.22,
+    "net_cash": 7477772.0,
+    "fcf": -11129455.0,
+    "fcf_prev": -4401392.0,
+    "fcf_yield": -0.109479,
+    "ev_ebit": null,
+    "earnings_yield": -2.778929,
+    "rev_growth": null,
+    "op_margin": -976.469307,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.090745,
+    "p_tbv": 0.421541,
+    "debt": 0.0,
+    "shares": 49110446.0
+  },
+  "company": {
+    "cik": 1737995,
+    "sic": "6199",
+    "industry": "Finance Services",
+    "exchanges": [
+      "Nasdaq",
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "NV"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "interest": null,
+      "cash": null,
+      "equity": 2130823,
+      "shares": null,
+      "capex": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": -4497666.0,
+      "net_income": -4664412.0,
+      "cfo": -3147736.0,
+      "interest": null,
+      "cash": 1479166.0,
+      "equity": 3136197,
+      "shares": 5187062.0,
+      "capex": 2221830.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": -8738793.0,
+      "net_income": -4639662.0,
+      "cfo": -6433159.0,
+      "interest": null,
+      "cash": 4170897.0,
+      "equity": 9641134,
+      "shares": 9407415.0,
+      "capex": 542662.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": -10126650.0,
+      "net_income": -9841638.0,
+      "cfo": -8507300.0,
+      "interest": null,
+      "cash": 3012908.0,
+      "equity": 7934285,
+      "shares": 694294.0,
+      "capex": 698277.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": -5567599.0,
+      "net_income": -9296201.0,
+      "cfo": -4401392.0,
+      "interest": 1664712.0,
+      "cash": 754802.0,
+      "equity": 1996129,
+      "shares": 6827.0,
+      "capex": 138804.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 204120.0,
+      "op_income": -269735374.0,
+      "net_income": -282502126.0,
+      "cfo": -10990651.0,
+      "interest": 416660.0,
+      "cash": 10382745.0,
+      "equity": 264380146,
+      "shares": 28995402.0,
+      "capex": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226050470/form10-q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226048827/form8-k.htm",
+      "items": "1.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226047520/form8-k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "SC TO-I",
+      "filingDate": "2026-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000093041326003076/c117899_sctoi.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226047079/form8-k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226046759/form8-k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226044081/form8-k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000092189526002475/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-08-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226038805/formdef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226036513/form10-q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226033796/form8-k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226026534/form8-k.htm",
+      "items": "5.03,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226026381/form8-k.htm",
+      "items": "1.01,5.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226023214/form10-q.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226014261/form10-k.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1146277,
+      "previousShortPositionQuantity": 1360840,
+      "averageDailyVolumeQuantity": 786130,
+      "daysToCoverQuantity": 1.46,
+      "changePercent": -15.77
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1360840,
+      "previousShortPositionQuantity": 776391,
+      "averageDailyVolumeQuantity": 1628130,
+      "daysToCoverQuantity": 1,
+      "changePercent": 75.28
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 776391,
+      "previousShortPositionQuantity": 541352,
+      "averageDailyVolumeQuantity": 4465854,
+      "daysToCoverQuantity": 1,
+      "changePercent": 43.42
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 541352,
+      "previousShortPositionQuantity": 601180,
+      "averageDailyVolumeQuantity": 463292,
+      "daysToCoverQuantity": 1.17,
+      "changePercent": -9.95
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 601180,
+      "previousShortPositionQuantity": 579872,
+      "averageDailyVolumeQuantity": 244302,
+      "daysToCoverQuantity": 2.46,
+      "changePercent": 3.67
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 579872,
+      "previousShortPositionQuantity": 516194,
+      "averageDailyVolumeQuantity": 604581,
+      "daysToCoverQuantity": 1,
+      "changePercent": 12.34
+    }
+  ],
+  "options": {
+    "symbol": "SKYA",
+    "spot": 2.12,
+    "source": "cboe",
+    "n_contracts": 32,
+    "total_volume": 825.0,
+    "total_oi": 5287.0,
+    "iv30": null,
+    "iv90": null,
+    "skew25_30d": null,
+    "term": [],
+    "median_spread_pct_atm": null
+  }
+}

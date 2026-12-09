@@ -1,0 +1,358 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-APTV-2026",
+    "tickers": [
+      "APTV"
+    ],
+    "name": "Aptiv PLC",
+    "headline": "-54% YTD with positive FCF (yield 21%) - tax-loss candidate",
+    "score": 0.829169,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.536461,
+      "fcf_yield": 0.206483,
+      "market_cap": 7404969901.68
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1521332,
+    "id": "forced_selling:taxloss-APTV-2026",
+    "slug": "forced_selling-taxloss-APTV-2026"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [
+    {
+      "module": "vol",
+      "subtype": "rich_premium",
+      "headline": "IV30 92% vs forecast RV 43% (x2.14); IV30/IV90 1.38",
+      "score": 0.729017
+    }
+  ],
+  "price": {
+    "close": 36.36,
+    "as_of": "2026-12-08",
+    "ret_1m": -0.078093,
+    "ret_3m": -0.183105,
+    "ret_6m": -0.469042,
+    "ret_1y": -0.523897,
+    "ret_ytd": -0.536461,
+    "high_52w": 88.669998,
+    "low_52w": 35.330002,
+    "drawdown_5y": 0.793303,
+    "rv20_yz": 0.390465,
+    "vol_forecast_1m": 0.430703,
+    "beta_1y": 1.161687
+  },
+  "valuation_snapshot": {
+    "market_cap": 7404969901.68,
+    "ev": 12090969901.68,
+    "net_cash": -4686000000.0,
+    "fcf": 1529000000.0,
+    "fcf_prev": 1616000000.0,
+    "fcf_yield": 0.206483,
+    "ev_ebit": 8.332853,
+    "earnings_yield": 0.022282,
+    "rev_growth": 0.034749,
+    "op_margin": 0.086824,
+    "op_margin_prev": 0.093441,
+    "interest_cover": 4.019391,
+    "ncav_ratio": -0.435113,
+    "p_tbv": 2.436647,
+    "debt": 5356000000.0,
+    "shares": 203657038.0
+  },
+  "company": {
+    "cik": 1521332,
+    "sic": "3714",
+    "industry": "Motor Vehicle Parts & Accessories",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "Y9"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 13066000000.0,
+      "op_income": 2118000000.0,
+      "net_income": 1804000000.0,
+      "cfo": 1413000000.0,
+      "capex": 584000000.0,
+      "interest": 164000000.0,
+      "buybacks": 57000000.0,
+      "cash": 2821000000,
+      "equity": 7905000000.0,
+      "shares": 270025374.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 15618000000.0,
+      "op_income": 1189000000.0,
+      "net_income": 590000000.0,
+      "cfo": 1222000000.0,
+      "capex": 611000000.0,
+      "interest": 150000000.0,
+      "buybacks": 0.0,
+      "cash": 3139000000,
+      "equity": 8347000000.0,
+      "shares": 270514140.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 17489000000.0,
+      "op_income": 1263000000.0,
+      "net_income": 594000000.0,
+      "cfo": 1263000000.0,
+      "capex": 844000000.0,
+      "interest": 219000000.0,
+      "buybacks": 0.0,
+      "cash": 1531000000,
+      "equity": 8809000000.0,
+      "shares": 270949579.0,
+      "debt_total": 6581000000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 20051000000.0,
+      "op_income": 1559000000.0,
+      "net_income": 2938000000.0,
+      "cfo": 1896000000.0,
+      "capex": null,
+      "interest": 285000000.0,
+      "buybacks": 398000000.0,
+      "cash": 1640000000,
+      "equity": 11548000000.0,
+      "shares": 279033365.0,
+      "debt_total": 6296000000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 19713000000.0,
+      "op_income": 1842000000.0,
+      "net_income": 1787000000.0,
+      "cfo": 2446000000.0,
+      "capex": null,
+      "interest": 337000000.0,
+      "buybacks": 4104000000.0,
+      "cash": 1573000000,
+      "equity": 8796000000.0,
+      "shares": 235035739.0,
+      "debt_total": 8465000000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 20398000000.0,
+      "op_income": 1184000000.0,
+      "net_income": 165000000.0,
+      "cfo": 2185000000.0,
+      "capex": null,
+      "interest": 361000000.0,
+      "buybacks": 397000000.0,
+      "cash": 1851000000,
+      "equity": 9207000000.0,
+      "shares": 212746899.0,
+      "debt_total": 7653000000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000075/aptv-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000071/aptv-20261103.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000061/aptv-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000057/aptv-20260804.htm",
+      "items": "2.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000048/aptv-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000044/aptv-20260505.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000039/aptv-20260429.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000095010326005345/dp244900_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000119312526138225/d110967d8k.htm",
+      "items": "1.01,2.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000095010326004474/dp243887_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000032/aptv-20260313.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-03-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000119312526108328/aptv-20260311.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000024/aptv-20260306.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000095010326003376/dp242855_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1521332/000152133226000022/aptv-20260305.htm",
+      "items": "8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 11519465,
+      "previousShortPositionQuantity": 11087532,
+      "averageDailyVolumeQuantity": 3996769,
+      "daysToCoverQuantity": 2.88,
+      "changePercent": 3.9
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 11087532,
+      "previousShortPositionQuantity": 9313545,
+      "averageDailyVolumeQuantity": 2554185,
+      "daysToCoverQuantity": 4.34,
+      "changePercent": 19.05
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 9313545,
+      "previousShortPositionQuantity": 9242390,
+      "averageDailyVolumeQuantity": 2525791,
+      "daysToCoverQuantity": 3.69,
+      "changePercent": 0.77
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 9242390,
+      "previousShortPositionQuantity": 7383432,
+      "averageDailyVolumeQuantity": 4336879,
+      "daysToCoverQuantity": 2.13,
+      "changePercent": 25.18
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 7383432,
+      "previousShortPositionQuantity": 10692442,
+      "averageDailyVolumeQuantity": 3527932,
+      "daysToCoverQuantity": 2.09,
+      "changePercent": -30.95
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 10692442,
+      "previousShortPositionQuantity": 9328977,
+      "averageDailyVolumeQuantity": 5663153,
+      "daysToCoverQuantity": 1.89,
+      "changePercent": 14.62
+    }
+  ],
+  "options": {
+    "symbol": "APTV",
+    "spot": 37.055,
+    "source": "cboe",
+    "n_contracts": 382,
+    "total_volume": 973.0,
+    "total_oi": 56235.0,
+    "iv30": 0.922622,
+    "iv90": 0.667777,
+    "skew25_30d": -0.514772,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 10,
+        "atm_iv": 0.6698
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 38,
+        "atm_iv": 0.9453
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 73,
+        "atm_iv": 0.7558
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 164,
+        "atm_iv": 0.4508
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 409,
+        "atm_iv": 0.4518
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 773,
+        "atm_iv": 0.4398
+      }
+    ],
+    "median_spread_pct_atm": 0.356653
+  }
+}

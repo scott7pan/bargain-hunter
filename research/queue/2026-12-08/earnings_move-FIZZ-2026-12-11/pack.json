@@ -1,0 +1,342 @@
+{
+  "candidate": {
+    "module": "earnings_move",
+    "key": "FIZZ-2026-12-11",
+    "tickers": [
+      "FIZZ"
+    ],
+    "name": "NATIONAL BEVERAGE CORP",
+    "headline": "earnings ~2026-12-11 (est.): options imply 12.1% event move vs 3.2% avg of last 8 (x3.79)",
+    "score": 0.964842,
+    "subtype": "rich_event_move",
+    "metrics": {
+      "next_earnings_est": "2026-12-11",
+      "expiry": "2026-12-18",
+      "straddle_move": 0.130139,
+      "implied_event_move": 0.121196,
+      "hist_moves": [
+        0.026374,
+        0.02981,
+        0.039349,
+        0.043821,
+        0.030495,
+        0.014781,
+        0.042318,
+        0.028701
+      ],
+      "hist_mean": 0.031956,
+      "ratio": 3.792587,
+      "base_iv": 0.401347
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Confirm the earnings date and time (before open / after close) on the company IR site.",
+      "What is different this quarter (guidance change, new segment, macro shock) vs the historical reactions?",
+      "Pick a defined-risk structure: long straddle/strangle if cheap, iron fly/condor if rich."
+    ],
+    "instruments": [
+      "iron_fly"
+    ],
+    "cik": 69891,
+    "id": "earnings_move:FIZZ-2026-12-11",
+    "slug": "earnings_move-FIZZ-2026-12-11"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [],
+  "price": {
+    "close": 39.52,
+    "as_of": "2026-12-08",
+    "ret_1m": 0.064082,
+    "ret_3m": 0.294041,
+    "ret_6m": 0.175625,
+    "ret_1y": 0.314932,
+    "ret_ytd": 0.38097,
+    "high_52w": 39.52,
+    "low_52w": 28.020992,
+    "drawdown_5y": 0.187362,
+    "rv20_yz": 0.349534,
+    "vol_forecast_1m": 0.289406,
+    "beta_1y": -0.082787
+  },
+  "valuation_snapshot": {
+    "market_cap": 3699676735.04,
+    "ev": 3592578735.04,
+    "net_cash": 107098000.0,
+    "fcf": 156112000.0,
+    "fcf_prev": 170415000.0,
+    "fcf_yield": 0.042196,
+    "ev_ebit": 16.493792,
+    "earnings_yield": 0.049639,
+    "rev_growth": -0.017315,
+    "op_margin": 0.184479,
+    "op_margin_prev": 0.195995,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.030539,
+    "p_tbv": 10.482363,
+    "debt": 0.0,
+    "shares": 93615302.0
+  },
+  "company": {
+    "cik": 69891,
+    "sic": "2086",
+    "industry": "Bottled & Canned Soft Drinks & Carbonated Waters",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0502",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-05-01",
+      "revenue": 1072210000.0,
+      "net_income": 174146000.0,
+      "cfo": 193770000.0,
+      "capex": 25308000.0,
+      "interest": null,
+      "cash": 193589000,
+      "equity": 355997000.0,
+      "op_income": 227825000.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2022-04-30",
+      "revenue": 1138013000.0,
+      "net_income": 158512000.0,
+      "cfo": 133133000.0,
+      "capex": 29015000.0,
+      "interest": null,
+      "cash": 48050000,
+      "equity": 239438000.0,
+      "op_income": 207856000.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2023-04-29",
+      "revenue": 1172932000.0,
+      "net_income": 142164000.0,
+      "cfo": 161665000.0,
+      "capex": 21979000.0,
+      "interest": null,
+      "cash": 158074000,
+      "equity": 372487000.0,
+      "op_income": 186684000.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2024-04-27",
+      "revenue": 1191694000.0,
+      "net_income": 176732000.0,
+      "cfo": 197907000.0,
+      "capex": 30300000.0,
+      "interest": null,
+      "cash": 327047000,
+      "equity": 559512000.0,
+      "op_income": 218510000.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2025-05-03",
+      "revenue": 1201354000.0,
+      "net_income": 186821000.0,
+      "cfo": 206696000.0,
+      "capex": 36281000.0,
+      "interest": null,
+      "cash": 193835000,
+      "equity": 443999000.0,
+      "op_income": 235459000.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2026-05-02",
+      "revenue": 1180552000.0,
+      "net_income": 183648000.0,
+      "cfo": 181254000.0,
+      "capex": 25142000.0,
+      "interest": null,
+      "cash": 349543000,
+      "equity": 635714000.0,
+      "op_income": 230110000.0,
+      "buybacks": 673000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926032043/fizz20261002_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926030186/fizz20260910_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926030095/fizz20260801_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926029176/fizz20260820_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926022532/fizz20260702_8k.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926022315/fizz20260502_10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926008252/fizz20260312_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-03-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926007987/fizz20260125_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774925037735/fizz20251211_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774925037558/fizz20251025_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774925032615/fizz20251031_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-10-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774925030552/fizz20251006_8k.htm",
+      "items": "5.02,5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-09-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774925028947/fizz20250911_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774925028856/fizz20250802_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2025-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/69891/000143774925027770/fizz20250818_def14a.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 3975035,
+      "previousShortPositionQuantity": 4287976,
+      "averageDailyVolumeQuantity": 314385,
+      "daysToCoverQuantity": 12.64,
+      "changePercent": -7.3
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 4287976,
+      "previousShortPositionQuantity": 4269908,
+      "averageDailyVolumeQuantity": 285565,
+      "daysToCoverQuantity": 15.02,
+      "changePercent": 0.42
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 4269908,
+      "previousShortPositionQuantity": 4506212,
+      "averageDailyVolumeQuantity": 427903,
+      "daysToCoverQuantity": 9.98,
+      "changePercent": -5.24
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 4506212,
+      "previousShortPositionQuantity": 4195515,
+      "averageDailyVolumeQuantity": 426588,
+      "daysToCoverQuantity": 10.56,
+      "changePercent": 7.41
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 4195515,
+      "previousShortPositionQuantity": 4218416,
+      "averageDailyVolumeQuantity": 442304,
+      "daysToCoverQuantity": 9.49,
+      "changePercent": -0.54
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 4218416,
+      "previousShortPositionQuantity": 4302830,
+      "averageDailyVolumeQuantity": 309057,
+      "daysToCoverQuantity": 13.65,
+      "changePercent": -1.96
+    }
+  ],
+  "options": {
+    "symbol": "FIZZ",
+    "spot": 37.46,
+    "source": "cboe",
+    "n_contracts": 78,
+    "total_volume": 43.0,
+    "total_oi": 1089.0,
+    "iv30": 0.492561,
+    "iv90": 0.401347,
+    "skew25_30d": -0.084469,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 10,
+        "atm_iv": 0.9036
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 38,
+        "atm_iv": 0.4269
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 129,
+        "atm_iv": 0.3955
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 220,
+        "atm_iv": 0.3738
+      }
+    ],
+    "median_spread_pct_atm": 0.833158
+  }
+}

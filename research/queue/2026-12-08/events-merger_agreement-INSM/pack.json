@@ -1,0 +1,405 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-INSM",
+    "tickers": [
+      "INSM"
+    ],
+    "name": "INSMED Inc",
+    "headline": "merger agreement: 8-K 2026-11-24 (in book since 2026-12-04); $175 cash; vs $170.77; spread 2.5%; 4%/yr over 204d; downside to pre-deal price -29%; market-implied completion 92%",
+    "score": 0.495,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 170.77,
+      "deal_value": 175.0,
+      "spread": 0.02477,
+      "days": 204,
+      "days_assumed": false,
+      "ann_return": 0.044752,
+      "excess_vs_tbill": 0.002282,
+      "unaffected": 121.860001,
+      "downside": -0.286409,
+      "implied_p_complete": 0.920399,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "target",
+        "cash": 175.0,
+        "acquirer": "Sanofi",
+        "expected_close": "2027-06-30",
+        "close_text": "expected to close in the first half of 2027",
+        "trading_symbols": [
+          "INSM"
+        ]
+      },
+      "first_seen": "2026-12-04",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-11-24",
+          "adsh": "0001140361-26-045364",
+          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_8-k.htm"
+        }
+      ],
+      "book_key": "merger-INSM",
+      "offer_price": 175.0
+    },
+    "hard_fv": true,
+    "quick_fv": 175.0,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_8-k.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1104506,
+    "id": "events:merger_agreement-INSM",
+    "slug": "events-merger_agreement-INSM"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [],
+  "price": {
+    "close": 170.77,
+    "as_of": "2026-12-08",
+    "ret_1m": 0.492614,
+    "ret_3m": 0.325854,
+    "ret_6m": 0.724253,
+    "ret_1y": -0.162892,
+    "ret_ytd": -0.035851,
+    "high_52w": 200.669998,
+    "low_52w": 91.879997,
+    "drawdown_5y": 0.197321,
+    "rv20_yz": 0.694659,
+    "vol_forecast_1m": 0.672771,
+    "beta_1y": 0.371447
+  },
+  "valuation_snapshot": {
+    "market_cap": 37453356149.59,
+    "ev": 36861824149.59,
+    "net_cash": 591532000.0,
+    "fcf": -967575000.0,
+    "fcf_prev": -705805000.0,
+    "fcf_yield": -0.025834,
+    "ev_ebit": null,
+    "earnings_yield": -0.03409,
+    "rev_growth": 0.667339,
+    "op_margin": -0.371111,
+    "op_margin_prev": -2.414724,
+    "interest_cover": -6.730533,
+    "ncav_ratio": 0.005518,
+    "p_tbv": 63.469077,
+    "debt": 555094000.0,
+    "shares": 219320467.0
+  },
+  "company": {
+    "cik": 1104506,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "VA"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": -265232000.0,
+      "net_income": -294090000.0,
+      "cfo": -219348000.0,
+      "capex": 6240000.0,
+      "interest": 29564000.0,
+      "equity": 275884000,
+      "cash": 532756000.0,
+      "shares": 102763060.0,
+      "debt_total": 450000000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": -375094000.0,
+      "net_income": -434654000.0,
+      "cfo": -363302000.0,
+      "capex": 7289000.0,
+      "interest": 40473000.0,
+      "equity": 410468000,
+      "cash": 716782000.0,
+      "shares": 118738266.0,
+      "debt_total": 800000000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": -457321000.0,
+      "net_income": -481534000.0,
+      "cfo": -400439000.0,
+      "capex": 9878000.0,
+      "interest": 26446000.0,
+      "equity": 87951000,
+      "cash": 1074036000.0,
+      "shares": 135653731.0,
+      "debt_total": 1154165000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": -709626000.0,
+      "net_income": -749567000.0,
+      "cfo": -536247000.0,
+      "capex": 13288000.0,
+      "interest": 81694000.0,
+      "equity": -331923000,
+      "cash": 482374000.0,
+      "shares": 147977960.0,
+      "debt_total": 1177537000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": -878252000.0,
+      "net_income": -913772000.0,
+      "cfo": -683882000.0,
+      "capex": 21923000.0,
+      "interest": 84913000.0,
+      "equity": 285379000,
+      "cash": 555030000.0,
+      "shares": 179382635.0,
+      "debt_total": 1121693000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": -1246769000.0,
+      "net_income": -1276775000.0,
+      "cfo": -935014000.0,
+      "capex": 32561000.0,
+      "interest": 83795000.0,
+      "equity": 738976000,
+      "cash": 510445000.0,
+      "shares": 214255853.0,
+      "debt_total": 546770000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_8-k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126041097/ef20084500_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000047/insm-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126040177/ef20084030_8k.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126038529/ef20083216_8k.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126031502/ef20079469_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000041/insm-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126028602/ef20078093_8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126021648/ef20073378_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126019430/ef20072589_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000032/insm-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126013659/ef20070042_8k.htm",
+      "items": "7.01,8.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000022/insm-20260401.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126010651/ef20068516_8k.htm",
+      "items": "7.01,8.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1104506/000110450626000009/insm-20251231.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 14557806,
+      "previousShortPositionQuantity": 14080405,
+      "averageDailyVolumeQuantity": 3225035,
+      "daysToCoverQuantity": 4.51,
+      "changePercent": 3.39
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 14080405,
+      "previousShortPositionQuantity": 13477593,
+      "averageDailyVolumeQuantity": 3955688,
+      "daysToCoverQuantity": 3.56,
+      "changePercent": 4.47
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 13477593,
+      "previousShortPositionQuantity": 13800693,
+      "averageDailyVolumeQuantity": 3261711,
+      "daysToCoverQuantity": 4.13,
+      "changePercent": -2.34
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 13800693,
+      "previousShortPositionQuantity": 10802070,
+      "averageDailyVolumeQuantity": 2123248,
+      "daysToCoverQuantity": 6.5,
+      "changePercent": 27.76
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 10802070,
+      "previousShortPositionQuantity": 11440176,
+      "averageDailyVolumeQuantity": 2049480,
+      "daysToCoverQuantity": 5.27,
+      "changePercent": -5.58
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 11440176,
+      "previousShortPositionQuantity": 10892278,
+      "averageDailyVolumeQuantity": 1668674,
+      "daysToCoverQuantity": 6.86,
+      "changePercent": 5.03
+    }
+  ],
+  "options": {
+    "symbol": "INSM",
+    "spot": 170.3,
+    "source": "cboe",
+    "n_contracts": 1016,
+    "total_volume": 15641.0,
+    "total_oi": 201863.0,
+    "iv30": 0.124493,
+    "iv90": 0.085102,
+    "skew25_30d": 0.011914,
+    "term": [
+      {
+        "expiry": "2026-12-11",
+        "days": 3,
+        "atm_iv": 0.393
+      },
+      {
+        "expiry": "2026-12-18",
+        "days": 10,
+        "atm_iv": 0.1368
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 16,
+        "atm_iv": 0.1704
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 23,
+        "atm_iv": 0.1422
+      },
+      {
+        "expiry": "2027-01-08",
+        "days": 31,
+        "atm_iv": 0.1225
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 38,
+        "atm_iv": 0.076
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 73,
+        "atm_iv": 0.085
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 101,
+        "atm_iv": 0.0852
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 164,
+        "atm_iv": 0.0591
+      },
+      {
+        "expiry": "2027-08-20",
+        "days": 255,
+        "atm_iv": 0.0825
+      },
+      {
+        "expiry": "2027-11-19",
+        "days": 346,
+        "atm_iv": 0.0826
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 409,
+        "atm_iv": 0.0796
+      }
+    ],
+    "median_spread_pct_atm": 1.234756
+  }
+}

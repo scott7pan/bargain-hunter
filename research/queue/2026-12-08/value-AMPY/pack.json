@@ -1,0 +1,360 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "AMPY",
+    "tickers": [
+      "AMPY"
+    ],
+    "name": "Amplify Energy Corp.",
+    "headline": "cheap cash generator: FCF yield 36%, EV/EBIT 2.7",
+    "score": 0.763716,
+    "subtype": "cheap_cash_generator",
+    "metrics": {
+      "close": 3.31,
+      "market_cap": 134939048.04,
+      "ev": 124986048.04,
+      "net_cash": 9953000.0,
+      "fcf": 49200000.0,
+      "fcf_prev": 51293000.0,
+      "fcf_yield": 0.364609,
+      "ev_ebit": 2.742125,
+      "earnings_yield": 0.325836,
+      "rev_growth": -0.106284,
+      "op_margin": 0.230037,
+      "op_margin_prev": 0.10323,
+      "interest_cover": 99.0,
+      "ncav_ratio": -0.780078,
+      "p_tbv": 0.322647,
+      "drawdown_5y": 0.681118,
+      "dollar_vol_20d": 3100489.105105,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1533924,
+    "id": "value:AMPY",
+    "slug": "value-AMPY"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [],
+  "price": {
+    "close": 3.31,
+    "as_of": "2026-12-08",
+    "ret_1m": -0.006006,
+    "ret_3m": -0.327236,
+    "ret_6m": -0.251131,
+    "ret_1y": -0.404676,
+    "ret_ytd": -0.285097,
+    "high_52w": 6.63,
+    "low_52w": 3.18,
+    "drawdown_5y": 0.681118,
+    "rv20_yz": 0.758572,
+    "vol_forecast_1m": 0.58481,
+    "beta_1y": -0.18916
+  },
+  "valuation_snapshot": {
+    "market_cap": 134939048.04,
+    "ev": 124986048.04,
+    "net_cash": 9953000.0,
+    "fcf": 49200000.0,
+    "fcf_prev": 51293000.0,
+    "fcf_yield": 0.364609,
+    "ev_ebit": 2.742125,
+    "earnings_yield": 0.325836,
+    "rev_growth": -0.106284,
+    "op_margin": 0.230037,
+    "op_margin_prev": 0.10323,
+    "interest_cover": 99.0,
+    "ncav_ratio": -0.780078,
+    "p_tbv": 0.322647,
+    "debt": 0.0,
+    "shares": 40767084.0
+  },
+  "company": {
+    "cik": 1533924,
+    "sic": "1311",
+    "industry": "Crude Petroleum & Natural Gas",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": ""
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": -441889000.0,
+      "net_income": null,
+      "cfo": 74330000.0,
+      "interest": null,
+      "cash": 10364000.0,
+      "equity": -33737000.0,
+      "shares": 37663509.0,
+      "buybacks": 0.0,
+      "debt_total": 260516000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": -25609000.0,
+      "net_income": -32070000.0,
+      "cfo": 62969000.0,
+      "interest": null,
+      "cash": 18799000.0,
+      "equity": -64841000.0,
+      "shares": 38024142.0,
+      "buybacks": null,
+      "debt_total": 230000000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": 71989000.0,
+      "net_income": 57875000.0,
+      "cfo": 64485000.0,
+      "interest": null,
+      "cash": 0.0,
+      "equity": -4565000.0,
+      "shares": 38459731.0,
+      "buybacks": null,
+      "debt_total": 190000000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": 76216000.0,
+      "net_income": 392750000.0,
+      "cfo": 141590000.0,
+      "interest": null,
+      "cash": 20746000.0,
+      "equity": 391036000.0,
+      "shares": 39147205.0,
+      "buybacks": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": 30420000.0,
+      "net_income": 12946000.0,
+      "cfo": 51293000.0,
+      "interest": null,
+      "cash": null,
+      "equity": 408912000.0,
+      "shares": 39795138.0,
+      "buybacks": null,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": 76940000.0,
+      "net_income": 43968000.0,
+      "cfo": 49200000.0,
+      "interest": null,
+      "cash": 60666000.0,
+      "equity": 458723000.0,
+      "shares": 40719957.0,
+      "buybacks": null,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926134526/tm2631141d1_8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926124496/ampy-20260930x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926124492/ampy-20261109x8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926093408/ampy-20260630x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926093400/ampy-20260810x8k.htm",
+      "items": "2.02,7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926070091/tm2616835d1_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926058661/ampy-20260331x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926058653/ampy-20260511x8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926047701/tm264826-1_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926025299/ampy-20251231x10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926025276/tm268338d1_8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926004096/ampy-20260112x8k.htm",
+      "items": "4.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465925125672/tm2533464d3_8k.htm",
+      "items": "1.01,2.03,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465925124890/tm2533464d2_8k.htm",
+      "items": "2.01,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465925124255/tm2533464d1_8k.htm",
+      "items": "2.01,7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 3956972,
+      "previousShortPositionQuantity": 3191359,
+      "averageDailyVolumeQuantity": 1060440,
+      "daysToCoverQuantity": 3.73,
+      "changePercent": 23.99
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 3191359,
+      "previousShortPositionQuantity": 3315973,
+      "averageDailyVolumeQuantity": 508080,
+      "daysToCoverQuantity": 6.28,
+      "changePercent": -3.76
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 3315973,
+      "previousShortPositionQuantity": 3211279,
+      "averageDailyVolumeQuantity": 434918,
+      "daysToCoverQuantity": 7.62,
+      "changePercent": 3.26
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 3211279,
+      "previousShortPositionQuantity": 3834259,
+      "averageDailyVolumeQuantity": 527803,
+      "daysToCoverQuantity": 6.08,
+      "changePercent": -16.25
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 3834259,
+      "previousShortPositionQuantity": 3874473,
+      "averageDailyVolumeQuantity": 583852,
+      "daysToCoverQuantity": 6.57,
+      "changePercent": -1.04
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 3874473,
+      "previousShortPositionQuantity": 3579654,
+      "averageDailyVolumeQuantity": 664327,
+      "daysToCoverQuantity": 5.83,
+      "changePercent": 8.24
+    }
+  ],
+  "options": {
+    "symbol": "AMPY",
+    "spot": 3.7,
+    "source": "cboe",
+    "n_contracts": 86,
+    "total_volume": 443.0,
+    "total_oi": 17759.0,
+    "iv30": 0.809113,
+    "iv90": 0.685376,
+    "skew25_30d": -0.059124,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 10,
+        "atm_iv": 1.2462
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 38,
+        "atm_iv": 0.7484
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 129,
+        "atm_iv": 0.6707
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 220,
+        "atm_iv": 0.6205
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 409,
+        "atm_iv": 0.6422
+      }
+    ],
+    "median_spread_pct_atm": 0.468864
+  }
+}

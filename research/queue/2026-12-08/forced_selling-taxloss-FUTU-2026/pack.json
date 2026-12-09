@@ -1,0 +1,243 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-FUTU-2026",
+    "tickers": [
+      "FUTU"
+    ],
+    "name": "Futu Holdings Ltd",
+    "headline": "-48% YTD with positive FCF (yield 41%) - tax-loss candidate",
+    "score": 0.783246,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.479057,
+      "fcf_yield": 0.407976,
+      "market_cap": 12827795652.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1754581,
+    "id": "forced_selling:taxloss-FUTU-2026",
+    "slug": "forced_selling-taxloss-FUTU-2026"
+  },
+  "asof": "2026-12-08",
+  "risk_free": 0.04247,
+  "also_flagged": [
+    {
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "headline": "cheap cash generator: FCF yield 41%, EV/EBIT 7.1",
+      "score": 0.688592
+    }
+  ],
+  "price": {
+    "close": 91.5,
+    "as_of": "2026-12-08",
+    "ret_1m": -0.066898,
+    "ret_3m": -0.216207,
+    "ret_6m": 0.002081,
+    "ret_1y": -0.457283,
+    "ret_ytd": -0.479057,
+    "high_52w": 185.140793,
+    "low_52w": 83.019997,
+    "drawdown_5y": 0.54097,
+    "rv20_yz": 0.671999,
+    "vol_forecast_1m": 0.61746,
+    "beta_1y": 1.585175
+  },
+  "valuation_snapshot": {
+    "market_cap": 12827795652.0,
+    "ev": 12827795652.0,
+    "net_cash": 0.0,
+    "fcf": 5233435000.0,
+    "fcf_prev": 3968844000.0,
+    "fcf_yield": 0.407976,
+    "ev_ebit": 7.090792,
+    "earnings_yield": 0.113556,
+    "rev_growth": 0.677771,
+    "op_margin": 0.616302,
+    "op_margin_prev": 0.487244,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 140194488.0
+  },
+  "company": {
+    "cik": 1754581,
+    "sic": "6211",
+    "industry": "Security Brokers, Dealers & Flotation Companies",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "E9"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "424B5",
+      "filingDate": "2021-04-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746921000984/a2243219z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2021-04-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746921000971/a2243094z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2020-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746920004661/a2242293z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2020-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746920004643/a2242284z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2019-03-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000095014219000563/eh1900404_13d-futu.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 4218614,
+      "previousShortPositionQuantity": 4359576,
+      "averageDailyVolumeQuantity": 1206089,
+      "daysToCoverQuantity": 3.5,
+      "changePercent": -3.23
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 4359576,
+      "previousShortPositionQuantity": 4625385,
+      "averageDailyVolumeQuantity": 879007,
+      "daysToCoverQuantity": 4.96,
+      "changePercent": -5.75
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 4625385,
+      "previousShortPositionQuantity": 5052178,
+      "averageDailyVolumeQuantity": 1308765,
+      "daysToCoverQuantity": 3.53,
+      "changePercent": -8.45
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5052178,
+      "previousShortPositionQuantity": 4574882,
+      "averageDailyVolumeQuantity": 945937,
+      "daysToCoverQuantity": 5.34,
+      "changePercent": 10.43
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 4574882,
+      "previousShortPositionQuantity": 5084017,
+      "averageDailyVolumeQuantity": 798592,
+      "daysToCoverQuantity": 5.73,
+      "changePercent": -10.01
+    },
+    {
+      "settlementDate": "2026-08-31",
+      "currentShortPositionQuantity": 5084017,
+      "previousShortPositionQuantity": 5516047,
+      "averageDailyVolumeQuantity": 1907552,
+      "daysToCoverQuantity": 2.67,
+      "changePercent": -7.83
+    }
+  ],
+  "options": {
+    "symbol": "FUTU",
+    "spot": 89.75,
+    "source": "cboe",
+    "n_contracts": 1112,
+    "total_volume": 1977.0,
+    "total_oi": 75988.0,
+    "iv30": 0.646663,
+    "iv90": 0.597355,
+    "skew25_30d": -0.053772,
+    "term": [
+      {
+        "expiry": "2026-12-11",
+        "days": 3,
+        "atm_iv": 1.4542
+      },
+      {
+        "expiry": "2026-12-18",
+        "days": 10,
+        "atm_iv": 1.0134
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 16,
+        "atm_iv": 0.7808
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 23,
+        "atm_iv": 0.6727
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 38,
+        "atm_iv": 0.628
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 73,
+        "atm_iv": 0.6004
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 164,
+        "atm_iv": 0.5915
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 191,
+        "atm_iv": 0.6153
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 283,
+        "atm_iv": 0.5994
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 374,
+        "atm_iv": 0.5809
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 409,
+        "atm_iv": 0.5883
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 773,
+        "atm_iv": 0.5443
+      }
+    ],
+    "median_spread_pct_atm": 0.529744
+  }
+}
