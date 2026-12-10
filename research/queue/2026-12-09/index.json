@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-10T11:00:26.242374+00:00",
+  "risk_free": 0.04243,
+  "items": [
+    {
+      "id": "events:merger_agreement-MOD",
+      "slug": "events-merger_agreement-MOD",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "MOD"
+      ],
+      "name": "MODEXUS SOLUTIONS, INC.",
+      "score": 0.844083,
+      "headline": "merger agreement: 8-K 2026-12-09; $267.35 cash; vs $251.00; spread 6.5%; 14%/yr over 180d (timing assumed); downside to pre-deal price -43%; market-implied completion 87%",
+      "pack": "research/queue/2026-12-09/events-merger_agreement-MOD/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-NUS",
+      "slug": "events-merger_agreement-NUS",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "NUS"
+      ],
+      "name": "NU SKIN ENTERPRISES, INC.",
+      "score": 0.55,
+      "headline": "merger agreement: 8-K 2026-12-09; $5.3 cash; vs $5.16; spread 2.7%; 6%/yr over 180d (timing assumed); downside to pre-deal price -24%; market-implied completion 90%",
+      "pack": "research/queue/2026-12-09/events-merger_agreement-NUS/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-BILL",
+      "slug": "events-merger_agreement-BILL",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "BILL"
+      ],
+      "name": "BILL Holdings, Inc.",
+      "score": 0.495,
+      "headline": "merger agreement: 8-K 2026-11-20 (in book since 2026-12-04); $63.25 cash; vs $61.95; spread 2.1%; 4%/yr over 203d; downside to pre-deal price -12%; market-implied completion 85%",
+      "pack": "research/queue/2026-12-09/events-merger_agreement-BILL/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-IVA-2026-12-09",
+      "slug": "forced_selling-drop-IVA-2026-12-09",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "IVA"
+      ],
+      "name": "Inventiva S.A.",
+      "score": 1.0,
+      "headline": "fell 83% on 2026-12-09 with no earnings release that day",
+      "pack": "research/queue/2026-12-09/forced_selling-drop-IVA-2026-12-09/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-TOYO-2026",
+      "slug": "forced_selling-taxloss-TOYO-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "TOYO"
+      ],
+      "name": "TOYO Co., Ltd",
+      "score": 0.77047,
+      "headline": "-46% YTD with positive FCF (yield 34%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-09/forced_selling-taxloss-TOYO-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-LZ-2026",
+      "slug": "forced_selling-taxloss-LZ-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "LZ"
+      ],
+      "name": "LEGALZOOM.COM, INC.",
+      "score": 0.81677,
+      "headline": "-53% YTD with positive FCF (yield 20%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-09/forced_selling-taxloss-LZ-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-WB-2026",
+      "slug": "forced_selling-taxloss-WB-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "WB"
+      ],
+      "name": "WEIBO Corp",
+      "score": 0.793761,
+      "headline": "-49% YTD with positive FCF (yield 39%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-09/forced_selling-taxloss-WB-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13f-UNM-2026-09-30-Third Point",
+      "slug": "smart_money-13f-UNM-2026-09-30-Third-Point",
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "tickers": [
+        "UNM"
+      ],
+      "name": "UNUM GROUP",
+      "score": 0.639691,
+      "headline": "Third Point new position (9.7% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "pack": "research/queue/2026-12-09/smart_money-13f-UNM-2026-09-30-Third-Point/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:NRDS",
+      "slug": "value-NRDS",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "NRDS"
+      ],
+      "name": "NERDWALLET, INC.",
+      "score": 0.767714,
+      "headline": "cheap cash generator: FCF yield 26%, EV/EBIT 5.8",
+      "pack": "research/queue/2026-12-09/value-NRDS/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:COHR",
+      "slug": "growth-COHR",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "COHR"
+      ],
+      "name": "COHERENT CORP.",
+      "score": 1.0,
+      "headline": "P/E 60 trailing → 15 on FY2 (EPS CAGR 68%, PEG 0.31); FY2 EPS est. +13% in 90d vs price -13%; revenue y/y 17% → 21% → 50%; theme: AI compute and infrastructure / networking_and_optics",
+      "pack": "research/queue/2026-12-09/growth-COHR/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:NVDA",
+      "slug": "growth-NVDA",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "NVDA"
+      ],
+      "name": "NVIDIA CORP",
+      "score": 1.0,
+      "headline": "P/E 27 trailing → 8 on FY2 (EPS CAGR 87%, PEG 0.16); FY2 EPS est. +28% in 90d vs price -40%; revenue y/y 85% → 106% → 103%; backlog 56% y/y; theme: AI compute and infrastructure / accelerators_and_semis",
+      "pack": "research/queue/2026-12-09/growth-NVDA/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:VISN",
+      "slug": "value-VISN",
+      "module": "value",
+      "subtype": "net_cash_or_net_net",
+      "tickers": [
+        "VISN"
+      ],
+      "name": "Vistance Networks, Inc.",
+      "score": 0.742942,
+      "headline": "net cash or net net: net cash $683.1M vs mkt cap $875.3M, NCAV/mcap 0.95",
+      "pack": "research/queue/2026-12-09/value-VISN/pack.md",
+      "status": "pending"
+    }
+  ]
+}

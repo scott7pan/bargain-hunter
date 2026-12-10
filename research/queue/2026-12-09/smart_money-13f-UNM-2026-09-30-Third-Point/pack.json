@@ -1,0 +1,356 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13f-UNM-2026-09-30-Third Point",
+    "tickers": [
+      "UNM"
+    ],
+    "name": "UNUM GROUP",
+    "headline": "Third Point new position (9.7% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+    "score": 0.639691,
+    "subtype": "fund_new_position",
+    "metrics": {
+      "fund": "Third Point",
+      "issuer": "UNUM GROUP",
+      "cusip": "91529Y106",
+      "ticker": "UNM",
+      "weight": 0.096564,
+      "new": true,
+      "change": null,
+      "period": "2026-09-30"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Why might the fund own it (fund letter, 13D/G, public comments)?",
+      "Approximate cost basis (quarter VWAP) vs. today's price; position size in the fund.",
+      "Does the fund typically hold for years or trade around positions?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps"
+    ],
+    "cik": 5513,
+    "id": "smart_money:13f-UNM-2026-09-30-Third Point",
+    "slug": "smart_money-13f-UNM-2026-09-30-Third-Point"
+  },
+  "asof": "2026-12-09",
+  "risk_free": 0.04243,
+  "also_flagged": [],
+  "price": {
+    "close": 77.28,
+    "as_of": "2026-12-09",
+    "ret_1m": -0.036769,
+    "ret_3m": -0.176032,
+    "ret_6m": -0.138012,
+    "ret_1y": 0.086339,
+    "ret_ytd": 0.024307,
+    "high_52w": 96.037537,
+    "low_52w": 69.446648,
+    "drawdown_5y": 0.196978,
+    "rv20_yz": 0.282051,
+    "vol_forecast_1m": 0.293658,
+    "beta_1y": 0.320557
+  },
+  "valuation_snapshot": {
+    "market_cap": 11977011278.4,
+    "ev": 11697111278.4,
+    "net_cash": 279900000.0,
+    "fcf": 555400000.0,
+    "fcf_prev": 1387500000.0,
+    "fcf_yield": 0.046372,
+    "ev_ebit": null,
+    "earnings_yield": 0.06166,
+    "rev_growth": 0.014604,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": 1.150673,
+    "debt": 0.0,
+    "shares": 154982030.0
+  },
+  "company": {
+    "cik": 5513,
+    "sic": "6321",
+    "industry": "Accident & Health Insurance",
+    "exchanges": [
+      "NYSE",
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 13162100000,
+      "net_income": 793000000,
+      "cfo": 469300000,
+      "buybacks": 0,
+      "equity": 10871000000,
+      "interest": null,
+      "op_income": null,
+      "debt_total": 3345700000.0,
+      "capex": 119100000.0,
+      "cash": 197000000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 12007800000,
+      "net_income": 981000000,
+      "cfo": 1387500000,
+      "buybacks": 50000000,
+      "equity": 6033900000,
+      "interest": null,
+      "op_income": null,
+      "debt_total": 3442200000.0,
+      "capex": 110300000.0,
+      "cash": 75000000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 11984100000,
+      "net_income": 1407200000,
+      "cfo": 1418700000,
+      "buybacks": 200100000,
+      "equity": 8735000000,
+      "interest": null,
+      "op_income": null,
+      "debt_total": 3429800000.0,
+      "capex": 102200000.0,
+      "cash": 119200000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 12385900000,
+      "net_income": 1283800000,
+      "cfo": 1202800000,
+      "buybacks": 250100000,
+      "equity": 9651400000,
+      "interest": null,
+      "op_income": null,
+      "debt_total": 3430400000.0,
+      "capex": 134800000.0,
+      "cash": 146000000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 12887300000,
+      "net_income": 1779100000,
+      "cfo": 1513200000,
+      "buybacks": 972900000,
+      "equity": 10961100000,
+      "interest": null,
+      "op_income": null,
+      "debt_total": 3739800000.0,
+      "capex": 125700000.0,
+      "cash": 162800000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 13075500000,
+      "net_income": 738500000,
+      "cfo": 687700000,
+      "buybacks": 1010300000,
+      "equity": 11119100000,
+      "interest": null,
+      "op_income": null,
+      "debt_total": 3767600000.0,
+      "capex": 132300000.0,
+      "cash": 158200000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000086/unm-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000085/unm-20261103.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000082/unm-20260826.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000075/unm-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000073/unm-20260728.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000069/unm-20260702.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000066/unm-20260701.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000053/unm-20260521.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000051/unm-20260521.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000044/unm-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000041/unm-20260428.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000026/unm-20260409.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000013/unm-20260304.htm",
+      "items": "5.03,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000008/unm-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000002/unm-20260205.htm",
+      "items": "2.02,7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 4794908,
+      "previousShortPositionQuantity": 5198705,
+      "averageDailyVolumeQuantity": 1687787,
+      "daysToCoverQuantity": 2.84,
+      "changePercent": -7.77
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 5198705,
+      "previousShortPositionQuantity": 4955166,
+      "averageDailyVolumeQuantity": 3553344,
+      "daysToCoverQuantity": 1.46,
+      "changePercent": 4.91
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 4955166,
+      "previousShortPositionQuantity": 4932082,
+      "averageDailyVolumeQuantity": 1330187,
+      "daysToCoverQuantity": 3.73,
+      "changePercent": 0.47
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 4932082,
+      "previousShortPositionQuantity": 4472272,
+      "averageDailyVolumeQuantity": 1740900,
+      "daysToCoverQuantity": 2.83,
+      "changePercent": 10.28
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 4472272,
+      "previousShortPositionQuantity": 4260658,
+      "averageDailyVolumeQuantity": 2298609,
+      "daysToCoverQuantity": 1.95,
+      "changePercent": 4.97
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 4260658,
+      "previousShortPositionQuantity": 4207576,
+      "averageDailyVolumeQuantity": 1654959,
+      "daysToCoverQuantity": 2.57,
+      "changePercent": 1.26
+    }
+  ],
+  "options": {
+    "symbol": "UNM",
+    "spot": 75.9,
+    "source": "cboe",
+    "n_contracts": 400,
+    "total_volume": 1299.0,
+    "total_oi": 138953.0,
+    "iv30": 0.394528,
+    "iv90": 0.371347,
+    "skew25_30d": 0.004409,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 9,
+        "atm_iv": 0.5175
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 37,
+        "atm_iv": 0.3828
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 100,
+        "atm_iv": 0.3705
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 190,
+        "atm_iv": 0.3562
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 373,
+        "atm_iv": 0.3217
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 408,
+        "atm_iv": 0.3353
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 772,
+        "atm_iv": 0.3113
+      }
+    ],
+    "median_spread_pct_atm": 0.292175
+  }
+}

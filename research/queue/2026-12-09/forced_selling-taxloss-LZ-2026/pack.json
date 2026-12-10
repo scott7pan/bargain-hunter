@@ -1,0 +1,346 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-LZ-2026",
+    "tickers": [
+      "LZ"
+    ],
+    "name": "LEGALZOOM.COM, INC.",
+    "headline": "-53% YTD with positive FCF (yield 20%) - tax-loss candidate",
+    "score": 0.81677,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.528676,
+      "fcf_yield": 0.196915,
+      "market_cap": 751187840.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1286139,
+    "id": "forced_selling:taxloss-LZ-2026",
+    "slug": "forced_selling-taxloss-LZ-2026"
+  },
+  "asof": "2026-12-09",
+  "risk_free": 0.04243,
+  "also_flagged": [],
+  "price": {
+    "close": 4.52,
+    "as_of": "2026-12-09",
+    "ret_1m": -0.068041,
+    "ret_3m": -0.235195,
+    "ret_6m": -0.229983,
+    "ret_1y": -0.526205,
+    "ret_ytd": -0.528676,
+    "high_52w": 10.4,
+    "low_52w": 4.3,
+    "drawdown_5y": 0.752057,
+    "rv20_yz": 0.556611,
+    "vol_forecast_1m": 0.63757,
+    "beta_1y": 0.618557
+  },
+  "valuation_snapshot": {
+    "market_cap": 751187840.0,
+    "ev": 569485840.0,
+    "net_cash": 181702000.0,
+    "fcf": 147920000.0,
+    "fcf_prev": 99943000.0,
+    "fcf_yield": 0.196915,
+    "ev_ebit": 14.39004,
+    "earnings_yield": 0.020537,
+    "rev_growth": 0.108761,
+    "op_margin": 0.049625,
+    "op_margin_prev": 0.052181,
+    "interest_cover": 99.0,
+    "ncav_ratio": -0.146473,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 166192000.0
+  },
+  "company": {
+    "cik": 1286139,
+    "sic": "7374",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2022-06-30",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": 215537000.0,
+      "equity": 170948000,
+      "debt_total": null,
+      "shares": 196076.0
+    },
+    {
+      "fiscal_year_end": "2022-09-30",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": 211812000.0,
+      "equity": 157245000,
+      "debt_total": null,
+      "shares": 193848.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 619979000.0,
+      "op_income": -41739000.0,
+      "net_income": -48733000.0,
+      "cfo": 73837000.0,
+      "capex": 22098000.0,
+      "interest": 260000.0,
+      "buybacks": 95126000.0,
+      "cash": 189082000.0,
+      "equity": 142375000,
+      "debt_total": null,
+      "shares": 190822000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 660727000.0,
+      "op_income": 21059000.0,
+      "net_income": 13953000.0,
+      "cfo": 124308000.0,
+      "capex": 31593000.0,
+      "interest": 493000.0,
+      "buybacks": 54873000.0,
+      "cash": 225719000.0,
+      "equity": 168834000,
+      "debt_total": null,
+      "shares": 188538000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 681881000.0,
+      "op_income": 35581000.0,
+      "net_income": 29963000.0,
+      "cfo": 135639000.0,
+      "capex": 35696000.0,
+      "interest": null,
+      "buybacks": 165014000.0,
+      "cash": 142064000.0,
+      "equity": 93257000,
+      "debt_total": null,
+      "shares": 173619000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 756043000.0,
+      "op_income": 24976000.0,
+      "net_income": 15427000.0,
+      "cfo": 178197000.0,
+      "capex": 30277000.0,
+      "interest": null,
+      "buybacks": 80532000.0,
+      "cash": 203100000.0,
+      "equity": 171882000,
+      "debt_total": null,
+      "shares": 177624000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000036/lz-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000035/lz-20261104.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000031/lz-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000029/lz-20260805.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000024/lz-20260603.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000022/lz-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000020/lz-20260506.htm",
+      "items": "2.02,7.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000119312526170325/d74649ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000012/lz-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000007/lz-20260219.htm",
+      "items": "2.02,7.01,8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613925000103/lz-20250930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613925000101/lz-20251105.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613925000087/lz-20250630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000128613925000085/lz-20250807.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1286139/000162828025035220/lz-20250714.htm",
+      "items": "1.01,2.03,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 12132073,
+      "previousShortPositionQuantity": 10908841,
+      "averageDailyVolumeQuantity": 1791510,
+      "daysToCoverQuantity": 6.77,
+      "changePercent": 11.21
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 10908841,
+      "previousShortPositionQuantity": 11796542,
+      "averageDailyVolumeQuantity": 3199420,
+      "daysToCoverQuantity": 3.41,
+      "changePercent": -7.53
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 11796542,
+      "previousShortPositionQuantity": 12888873,
+      "averageDailyVolumeQuantity": 2375126,
+      "daysToCoverQuantity": 4.97,
+      "changePercent": -8.47
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 12888873,
+      "previousShortPositionQuantity": 12380093,
+      "averageDailyVolumeQuantity": 2671278,
+      "daysToCoverQuantity": 4.82,
+      "changePercent": 4.11
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 12380093,
+      "previousShortPositionQuantity": 11612092,
+      "averageDailyVolumeQuantity": 2813014,
+      "daysToCoverQuantity": 4.4,
+      "changePercent": 6.61
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 11612092,
+      "previousShortPositionQuantity": 12578661,
+      "averageDailyVolumeQuantity": 2651001,
+      "daysToCoverQuantity": 4.38,
+      "changePercent": -7.68
+    }
+  ],
+  "options": {
+    "symbol": "LZ",
+    "spot": 4.47,
+    "source": "cboe",
+    "n_contracts": 130,
+    "total_volume": 31.0,
+    "total_oi": 30161.0,
+    "iv30": 0.805735,
+    "iv90": 0.735917,
+    "skew25_30d": 0.077118,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 9,
+        "atm_iv": 1.2308
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 37,
+        "atm_iv": 0.7609
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 100,
+        "atm_iv": 0.7341
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 190,
+        "atm_iv": 0.7326
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 408,
+        "atm_iv": 0.7409
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

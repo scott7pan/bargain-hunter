@@ -1,0 +1,209 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-WB-2026",
+    "tickers": [
+      "WB"
+    ],
+    "name": "WEIBO Corp",
+    "headline": "-49% YTD with positive FCF (yield 39%) - tax-loss candidate",
+    "score": 0.793761,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.492202,
+      "fcf_yield": 0.388412,
+      "market_cap": 1228362860.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1595761,
+    "id": "forced_selling:taxloss-WB-2026",
+    "slug": "forced_selling-taxloss-WB-2026"
+  },
+  "asof": "2026-12-09",
+  "risk_free": 0.04243,
+  "also_flagged": [],
+  "price": {
+    "close": 5.0,
+    "as_of": "2026-12-09",
+    "ret_1m": -0.219969,
+    "ret_3m": -0.24357,
+    "ret_6m": -0.347258,
+    "ret_1y": -0.477325,
+    "ret_ytd": -0.492202,
+    "high_52w": 10.481684,
+    "low_52w": 4.88,
+    "drawdown_5y": 0.808291,
+    "rv20_yz": 0.430642,
+    "vol_forecast_1m": 0.336328,
+    "beta_1y": 0.635279
+  },
+  "valuation_snapshot": {
+    "market_cap": 1228362860.0,
+    "ev": 1228362860.0,
+    "net_cash": 0.0,
+    "fcf": 477111000.0,
+    "fcf_prev": 578429000.0,
+    "fcf_yield": 0.388412,
+    "ev_ebit": 2.642635,
+    "earnings_yield": 0.365543,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 5.638206,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 245672572.0
+  },
+  "company": {
+    "cik": 1595761,
+    "sic": "7370",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "exchanges": [
+      "Nasdaq",
+      "OTC"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "E9"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "424B5",
+      "filingDate": "2023-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595761/000110465923122553/tm2331532-7_424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2023-11-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595761/000110465923122068/tm2331532-4_424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2021-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595761/000110465921146072/tm2132392-6_424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2021-11-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595761/000110465921143917/tm2132392-4_424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2020-06-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595761/000104746920003909/a2241720z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2019-06-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595761/000104746919003739/a2239071z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2016-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1595761/000110465916143997/a16-18168_1sc13d.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 16339096,
+      "previousShortPositionQuantity": 16508789,
+      "averageDailyVolumeQuantity": 2368069,
+      "daysToCoverQuantity": 6.9,
+      "changePercent": -1.03
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 16508789,
+      "previousShortPositionQuantity": 17183840,
+      "averageDailyVolumeQuantity": 696028,
+      "daysToCoverQuantity": 23.72,
+      "changePercent": -3.93
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 17183840,
+      "previousShortPositionQuantity": 16401869,
+      "averageDailyVolumeQuantity": 1086220,
+      "daysToCoverQuantity": 15.82,
+      "changePercent": 4.77
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 16401869,
+      "previousShortPositionQuantity": 16849933,
+      "averageDailyVolumeQuantity": 827630,
+      "daysToCoverQuantity": 19.82,
+      "changePercent": -2.66
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 16849933,
+      "previousShortPositionQuantity": 15689764,
+      "averageDailyVolumeQuantity": 974622,
+      "daysToCoverQuantity": 17.29,
+      "changePercent": 7.39
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 15689764,
+      "previousShortPositionQuantity": 14999437,
+      "averageDailyVolumeQuantity": 1070726,
+      "daysToCoverQuantity": 14.65,
+      "changePercent": 4.6
+    }
+  ],
+  "options": {
+    "symbol": "WB",
+    "spot": 5.2201,
+    "source": "cboe",
+    "n_contracts": 60,
+    "total_volume": 75.0,
+    "total_oi": 15144.0,
+    "iv30": 0.518575,
+    "iv90": 2.080303,
+    "skew25_30d": -0.033038,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 9,
+        "atm_iv": 1.169
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 37,
+        "atm_iv": 0.4242
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 128,
+        "atm_iv": 2.2776
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 219,
+        "atm_iv": 1.1216
+      }
+    ],
+    "median_spread_pct_atm": 1.318841
+  }
+}

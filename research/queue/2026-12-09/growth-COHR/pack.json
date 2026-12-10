@@ -1,0 +1,421 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "COHR",
+    "tickers": [
+      "COHR"
+    ],
+    "name": "COHERENT CORP.",
+    "headline": "P/E 60 trailing → 15 on FY2 (EPS CAGR 68%, PEG 0.31); FY2 EPS est. +13% in 90d vs price -13%; revenue y/y 17% → 21% → 50%; theme: AI compute and infrastructure / networking_and_optics",
+    "score": 1.0,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": 23.210705,
+      "fwd_pe2": 15.285,
+      "eps_cagr": 0.67563,
+      "peg2": 0.3057,
+      "eps_revision_90d": 0.129218,
+      "rev_cagr": 0.477964,
+      "trailing_pe": 60.253836,
+      "price_90d": -0.133427,
+      "revision_gap": 0.262645,
+      "consensus": {
+        "eps_fy0": 5.61,
+        "eps_fy1": 10.3728,
+        "eps_fy2": 15.75139,
+        "analysts": 24.0,
+        "rev_fy0": 7118200000.0,
+        "rev_fy1": 11205038580.0,
+        "rev_fy2": 15548830320.0,
+        "eps_fy1_90d_ago": 9.40614,
+        "rev90_fy1": 0.102769,
+        "eps_fy2_90d_ago": 13.94894,
+        "rev90_fy2": 0.129218
+      },
+      "theme": "AI compute and infrastructure / networking_and_optics",
+      "q_yoy0": 0.498898,
+      "q_yoy1": 0.205465,
+      "q_yoy2": 0.174929,
+      "accel": 0.323969,
+      "gm0": null,
+      "gm_change": null,
+      "rpo_growth": null,
+      "rev_growth": 0.225136,
+      "op_margin": 0.013504,
+      "fcf_yield": -0.021582,
+      "market_cap": 47419769148.439995,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ],
+      "peak_cycle": false,
+      "op_margin_q": null,
+      "op_margin_base": null,
+      "analysts": 24.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 820318,
+    "id": "growth:COHR",
+    "slug": "growth-COHR"
+  },
+  "asof": "2026-12-09",
+  "risk_free": 0.04243,
+  "also_flagged": [],
+  "price": {
+    "close": 240.76,
+    "as_of": "2026-12-09",
+    "ret_1m": 0.069142,
+    "ret_3m": -0.17877,
+    "ret_6m": -0.321363,
+    "ret_1y": 0.295384,
+    "ret_ytd": 0.238923,
+    "high_52w": 426.890015,
+    "low_52w": 169.759995,
+    "drawdown_5y": 0.452818,
+    "rv20_yz": 1.520751,
+    "vol_forecast_1m": 0.933184,
+    "beta_1y": 3.589994
+  },
+  "valuation_snapshot": {
+    "market_cap": 47419769148.439995,
+    "ev": 49667438148.439995,
+    "net_cash": -2247669000.0,
+    "fcf": -1023395000.0,
+    "fcf_prev": 192764000.0,
+    "fcf_yield": -0.021582,
+    "ev_ebit": 516.717868,
+    "earnings_yield": 0.016596,
+    "rev_growth": 0.225136,
+    "op_margin": 0.013504,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": -0.013953,
+    "p_tbv": 6.89073,
+    "debt": 4000598000.0,
+    "shares": 196958669.0
+  },
+  "company": {
+    "cik": 820318,
+    "sic": "3827",
+    "industry": "Optical Instruments & Lenses",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "0630",
+    "state": "PA"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-06-30",
+      "revenue": null,
+      "net_income": 297552000.0,
+      "cfo": 574353000.0,
+      "capex": 146337000.0,
+      "interest": 59899000.0,
+      "buybacks": 0.0,
+      "cash": 1591892000,
+      "debt_total": 1375141000.0,
+      "equity": 3406170000.0,
+      "op_income": 402119000.0
+    },
+    {
+      "fiscal_year_end": "2022-06-30",
+      "revenue": null,
+      "net_income": 234759000.0,
+      "cfo": 413332000.0,
+      "capex": 314332000.0,
+      "interest": 121254000.0,
+      "buybacks": 0.0,
+      "cash": 2582371000,
+      "debt_total": 2300426000.0,
+      "equity": 3616475000.0,
+      "op_income": 414294000.0
+    },
+    {
+      "fiscal_year_end": "2023-06-30",
+      "revenue": null,
+      "net_income": -259458000.0,
+      "cfo": 634025000.0,
+      "capex": 436060000.0,
+      "interest": 286872000.0,
+      "buybacks": null,
+      "cash": 821310000,
+      "debt_total": 4309798000.0,
+      "equity": 4987551000.0,
+      "op_income": -37120000.0
+    },
+    {
+      "fiscal_year_end": "2024-06-30",
+      "revenue": null,
+      "net_income": -156154000.0,
+      "cfo": 545731000.0,
+      "capex": 346816000.0,
+      "interest": null,
+      "buybacks": null,
+      "cash": 926033000,
+      "debt_total": 4100218000.0,
+      "equity": 5210115000.0,
+      "op_income": 96121000.0
+    },
+    {
+      "fiscal_year_end": "2025-06-30",
+      "revenue": null,
+      "net_income": 49364000.0,
+      "cfo": 633600000.0,
+      "capex": 440836000.0,
+      "interest": null,
+      "buybacks": null,
+      "cash": 909200000,
+      "debt_total": 3686921000.0,
+      "equity": 5644514000.0,
+      "op_income": null
+    },
+    {
+      "fiscal_year_end": "2026-06-30",
+      "revenue": null,
+      "net_income": 804998000.0,
+      "cfo": 79514000.0,
+      "capex": 1102909000.0,
+      "interest": null,
+      "buybacks": null,
+      "cash": 1162018000,
+      "debt_total": 3222224000.0,
+      "equity": 10903495000.0,
+      "op_income": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526470356/d349041d8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
+      "items": "7.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/iivi-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836d8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000110465926114847/tm264288-6_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526375462/d110649d8k.htm",
+      "items": "5.02,8.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526346860/d128030d8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526208972/d57080d8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000013/iivi-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526187297/d107137d8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526084366/d42735d8k.htm",
+      "items": "3.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000006/iivi-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526037556/d101115d8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031825000024/iivi-20251216.htm",
+      "items": "8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 11727807,
+      "previousShortPositionQuantity": 11808878,
+      "averageDailyVolumeQuantity": 9936752,
+      "daysToCoverQuantity": 1.18,
+      "changePercent": -0.69
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 11808878,
+      "previousShortPositionQuantity": 10021335,
+      "averageDailyVolumeQuantity": 11583809,
+      "daysToCoverQuantity": 1.02,
+      "changePercent": 17.84
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 10021335,
+      "previousShortPositionQuantity": 9048189,
+      "averageDailyVolumeQuantity": 7763085,
+      "daysToCoverQuantity": 1.29,
+      "changePercent": 10.76
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 9048189,
+      "previousShortPositionQuantity": 11041145,
+      "averageDailyVolumeQuantity": 7745378,
+      "daysToCoverQuantity": 1.17,
+      "changePercent": -18.05
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 11041145,
+      "previousShortPositionQuantity": 10178444,
+      "averageDailyVolumeQuantity": 6604484,
+      "daysToCoverQuantity": 1.67,
+      "changePercent": 8.48
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 10178444,
+      "previousShortPositionQuantity": 10764076,
+      "averageDailyVolumeQuantity": 5993518,
+      "daysToCoverQuantity": 1.7,
+      "changePercent": -5.44
+    }
+  ],
+  "options": {
+    "symbol": "COHR",
+    "spot": 215.3104,
+    "source": "cboe",
+    "n_contracts": 2300,
+    "total_volume": 20889.0,
+    "total_oi": 323143.0,
+    "iv30": 1.169356,
+    "iv90": 0.986232,
+    "skew25_30d": 0.073904,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 9,
+        "atm_iv": 1.7588
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 15,
+        "atm_iv": 1.4396
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 22,
+        "atm_iv": 1.278
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 37,
+        "atm_iv": 1.1086
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 72,
+        "atm_iv": 1.0257
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 100,
+        "atm_iv": 0.97
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 128,
+        "atm_iv": 0.9219
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 163,
+        "atm_iv": 0.912
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 190,
+        "atm_iv": 0.8911
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 219,
+        "atm_iv": 0.8795
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 282,
+        "atm_iv": 0.8665
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 373,
+        "atm_iv": 0.8491
+      }
+    ],
+    "median_spread_pct_atm": 0.113126
+  }
+}

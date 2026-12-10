@@ -1,0 +1,434 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "NVDA",
+    "tickers": [
+      "NVDA"
+    ],
+    "name": "NVIDIA CORP",
+    "headline": "P/E 27 trailing → 8 on FY2 (EPS CAGR 87%, PEG 0.16); FY2 EPS est. +28% in 90d vs price -40%; revenue y/y 85% → 106% → 103%; backlog 56% y/y; theme: AI compute and infrastructure / accelerators_and_semis",
+    "score": 1.0,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": 13.763716,
+      "fwd_pe2": 7.998661,
+      "eps_cagr": 0.865795,
+      "peg2": 0.159973,
+      "eps_revision_90d": 0.277406,
+      "rev_cagr": 0.83303,
+      "trailing_pe": 26.659798,
+      "price_90d": -0.39677,
+      "revision_gap": 0.674176,
+      "consensus": {
+        "eps_fy0": 4.77,
+        "eps_fy1": 9.65001,
+        "eps_fy2": 16.60528,
+        "analysts": 55.0,
+        "rev_fy0": 215938000000.0,
+        "rev_fy1": 423120322650.0,
+        "rev_fy2": 725551144770.0,
+        "eps_fy1_90d_ago": 9.30695,
+        "rev90_fy1": 0.036861,
+        "eps_fy2_90d_ago": 12.99922,
+        "rev90_fy2": 0.277406
+      },
+      "theme": "AI compute and infrastructure / accelerators_and_semis",
+      "q_yoy0": 1.032137,
+      "q_yoy1": 1.058511,
+      "q_yoy2": 0.852276,
+      "accel": 0.179861,
+      "gm0": 0.748213,
+      "gm_change": 0.014097,
+      "rpo_growth": 0.56,
+      "rev_growth": 0.654735,
+      "op_margin": 0.660819,
+      "fcf_yield": 0.030202,
+      "market_cap": 3200962000000.0,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ],
+      "peak_cycle": false,
+      "op_margin_q": 0.669176,
+      "op_margin_base": 0.608433,
+      "analysts": 55.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 1045810,
+    "id": "growth:NVDA",
+    "slug": "growth-NVDA"
+  },
+  "asof": "2026-12-09",
+  "risk_free": 0.04243,
+  "also_flagged": [
+    {
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "headline": "Third Point new position (7.5% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "score": 0.576239
+    }
+  ],
+  "price": {
+    "close": 132.82,
+    "as_of": "2026-12-09",
+    "ret_1m": -0.25543,
+    "ret_3m": -0.390766,
+    "ret_6m": -0.33549,
+    "ret_1y": -0.28136,
+    "ret_ytd": -0.293918,
+    "high_52w": 238.858246,
+    "low_52w": 125.329689,
+    "drawdown_5y": 0.453374,
+    "rv20_yz": 1.41255,
+    "vol_forecast_1m": 0.644931,
+    "beta_1y": 2.406293
+  },
+  "valuation_snapshot": {
+    "market_cap": 3200962000000.0,
+    "ev": 3204244000000.0,
+    "net_cash": -3282000000.0,
+    "fcf": 96676000000.0,
+    "fcf_prev": 60853000000.0,
+    "fcf_yield": 0.030202,
+    "ev_ebit": 13.401888,
+    "earnings_yield": 0.03751,
+    "rev_growth": 0.654735,
+    "op_margin": 0.660819,
+    "op_margin_prev": 0.624175,
+    "interest_cover": null,
+    "ncav_ratio": 0.036387,
+    "p_tbv": 13.554266,
+    "debt": 32371000000.0,
+    "shares": 24100000000.0
+  },
+  "company": {
+    "cik": 1045810,
+    "sic": "3674",
+    "industry": "Semiconductors & Related Devices",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0131",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-01-31",
+      "revenue": 16675000000.0,
+      "op_income": 4532000000.0,
+      "net_income": 4332000000.0,
+      "cfo": 5822000000.0,
+      "interest": 184000000.0,
+      "buybacks": 0.0,
+      "cash": 847000000,
+      "equity": 16893000000,
+      "shares": 2479000000.0,
+      "capex": null,
+      "debt_total": 6963000000.0
+    },
+    {
+      "fiscal_year_end": "2022-01-30",
+      "revenue": 26914000000.0,
+      "op_income": 10041000000.0,
+      "net_income": 9752000000.0,
+      "cfo": 9108000000.0,
+      "interest": 236000000.0,
+      "buybacks": 0.0,
+      "cash": 1990000000,
+      "equity": 26612000000,
+      "shares": 2506000000.0,
+      "capex": null,
+      "debt_total": 10946000000.0
+    },
+    {
+      "fiscal_year_end": "2023-01-29",
+      "revenue": 26974000000.0,
+      "op_income": 4224000000.0,
+      "net_income": 4368000000.0,
+      "cfo": 5641000000.0,
+      "interest": 262000000.0,
+      "buybacks": 10039000000.0,
+      "cash": 3389000000,
+      "equity": 22101000000,
+      "shares": 2466000000.0,
+      "capex": null,
+      "debt_total": 10953000000.0
+    },
+    {
+      "fiscal_year_end": "2024-01-28",
+      "revenue": 60922000000.0,
+      "op_income": 32972000000.0,
+      "net_income": 29760000000.0,
+      "cfo": 28090000000.0,
+      "interest": 257000000.0,
+      "buybacks": 9533000000.0,
+      "cash": 7280000000,
+      "equity": 42978000000,
+      "shares": 24643000000.0,
+      "capex": null,
+      "debt_total": 9709000000.0
+    },
+    {
+      "fiscal_year_end": "2025-01-26",
+      "revenue": 130497000000.0,
+      "op_income": 81453000000.0,
+      "net_income": 72880000000.0,
+      "cfo": 64089000000.0,
+      "interest": null,
+      "buybacks": 33706000000.0,
+      "cash": 8589000000,
+      "equity": 79327000000,
+      "shares": 24477000000.0,
+      "capex": null,
+      "debt_total": 8463000000.0
+    },
+    {
+      "fiscal_year_end": "2026-01-25",
+      "revenue": 215938000000.0,
+      "op_income": 130387000000.0,
+      "net_income": 120067000000.0,
+      "cfo": 102718000000.0,
+      "interest": null,
+      "buybacks": 40086000000.0,
+      "cash": 10605000000,
+      "equity": 157293000000,
+      "shares": 24304000000.0,
+      "capex": null,
+      "debt_total": 8468000000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
+      "items": "1.01,2.03,7.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000056/nvda-20260624.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526273139/d118718d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526270302/d118718d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/nvda-20260520.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 333748482,
+      "previousShortPositionQuantity": 305326286,
+      "averageDailyVolumeQuantity": 397322858,
+      "daysToCoverQuantity": 1,
+      "changePercent": 9.31
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 305326286,
+      "previousShortPositionQuantity": 279579505,
+      "averageDailyVolumeQuantity": 312384862,
+      "daysToCoverQuantity": 1,
+      "changePercent": 9.21
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 279579505,
+      "previousShortPositionQuantity": 301622687,
+      "averageDailyVolumeQuantity": 99940095,
+      "daysToCoverQuantity": 2.8,
+      "changePercent": -7.31
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 301622687,
+      "previousShortPositionQuantity": 311389688,
+      "averageDailyVolumeQuantity": 103633729,
+      "daysToCoverQuantity": 2.91,
+      "changePercent": -3.14
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 311389688,
+      "previousShortPositionQuantity": 294225803,
+      "averageDailyVolumeQuantity": 110290688,
+      "daysToCoverQuantity": 2.82,
+      "changePercent": 5.83
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 294225803,
+      "previousShortPositionQuantity": 298301619,
+      "averageDailyVolumeQuantity": 115324892,
+      "daysToCoverQuantity": 2.55,
+      "changePercent": -1.37
+    }
+  ],
+  "options": {
+    "symbol": "NVDA",
+    "spot": 132.95,
+    "source": "cboe",
+    "n_contracts": 5364,
+    "total_volume": 3797950.0,
+    "total_oi": 21465865.0,
+    "iv30": 0.032117,
+    "iv90": 0.603651,
+    "skew25_30d": -0.107458,
+    "term": [
+      {
+        "expiry": "2026-12-14",
+        "days": 5,
+        "atm_iv": 0.897
+      },
+      {
+        "expiry": "2026-12-16",
+        "days": 7,
+        "atm_iv": 0.8689
+      },
+      {
+        "expiry": "2026-12-18",
+        "days": 9,
+        "atm_iv": 0.4636
+      },
+      {
+        "expiry": "2026-12-21",
+        "days": 12,
+        "atm_iv": 0.7812
+      },
+      {
+        "expiry": "2026-12-23",
+        "days": 14,
+        "atm_iv": 0.8165
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 15,
+        "atm_iv": 0.4087
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 22,
+        "atm_iv": 0.0394
+      },
+      {
+        "expiry": "2027-01-08",
+        "days": 30,
+        "atm_iv": 0.0321
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 37,
+        "atm_iv": 0.6543
+      },
+      {
+        "expiry": "2027-01-22",
+        "days": 44,
+        "atm_iv": 0.0436
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 72,
+        "atm_iv": 0.6096
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 100,
+        "atm_iv": 0.6013
+      }
+    ],
+    "median_spread_pct_atm": 0.057143
+  }
+}
