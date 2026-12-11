@@ -1,0 +1,355 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "KROS",
+    "tickers": [
+      "KROS"
+    ],
+    "name": "Keros Therapeutics, Inc.",
+    "headline": "net cash or net net: net cash $259.5M vs mkt cap $242.3M, NCAV/mcap 1.07",
+    "score": 0.724122,
+    "subtype": "net_cash_or_net_net",
+    "metrics": {
+      "close": 12.22,
+      "market_cap": 242330799.62,
+      "ev": -17133200.38,
+      "net_cash": 259464000.0,
+      "fcf": 105954000.0,
+      "fcf_prev": -162800000.0,
+      "fcf_yield": 0.437229,
+      "ev_ebit": null,
+      "earnings_yield": 0.359071,
+      "rev_growth": null,
+      "op_margin": -1.812573,
+      "op_margin_prev": null,
+      "interest_cover": 99.0,
+      "ncav_ratio": 1.070277,
+      "p_tbv": 0.868264,
+      "drawdown_5y": 0.832603,
+      "dollar_vol_20d": 3290310.419454,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1664710,
+    "id": "value:KROS",
+    "slug": "value-KROS"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [],
+  "price": {
+    "close": 12.22,
+    "as_of": "2026-12-10",
+    "ret_1m": 0.309753,
+    "ret_3m": 0.102888,
+    "ret_6m": 0.21592,
+    "ret_1y": -0.43242,
+    "ret_ytd": -0.340885,
+    "high_52w": 21.84,
+    "low_52w": 9.17,
+    "drawdown_5y": 0.832603,
+    "rv20_yz": 0.82456,
+    "vol_forecast_1m": 0.765268,
+    "beta_1y": 1.145472
+  },
+  "valuation_snapshot": {
+    "market_cap": 242330799.62,
+    "ev": -17133200.38,
+    "net_cash": 259464000.0,
+    "fcf": 105954000.0,
+    "fcf_prev": -162800000.0,
+    "fcf_yield": 0.437229,
+    "ev_ebit": null,
+    "earnings_yield": 0.359071,
+    "rev_growth": null,
+    "op_margin": -1.812573,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": 1.070277,
+    "p_tbv": 0.868264,
+    "debt": 0.0,
+    "shares": 19830671.0
+  },
+  "company": {
+    "cik": 1664710,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": ""
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": -46657000.0,
+      "net_income": -45361000.0,
+      "cfo": -36894000.0,
+      "capex": 294000.0,
+      "interest": 6000.0,
+      "buybacks": null,
+      "cash": 265876000.0,
+      "equity": 261721000,
+      "shares": 23192866.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": -56373000.0,
+      "net_income": -58744000.0,
+      "cfo": -62148000.0,
+      "capex": 1024000.0,
+      "interest": 4000.0,
+      "buybacks": null,
+      "cash": 230042000.0,
+      "equity": 243174000,
+      "shares": 23974834.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": -114790000.0,
+      "net_income": -104679000.0,
+      "cfo": -70062000.0,
+      "capex": 1241000.0,
+      "interest": 1000.0,
+      "buybacks": null,
+      "cash": 279048000.0,
+      "equity": 277423000,
+      "shares": 27543453.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": -169941000.0,
+      "net_income": -152992000.0,
+      "cfo": -124508000.0,
+      "capex": 2464000.0,
+      "interest": 0.0,
+      "buybacks": null,
+      "cash": 331147000.0,
+      "equity": 332213000,
+      "shares": 31841084.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 0.0,
+      "op_income": -210833000.0,
+      "net_income": -187353000.0,
+      "cfo": -160869000.0,
+      "capex": 1931000.0,
+      "interest": 0.0,
+      "buybacks": 0.0,
+      "cash": 559931000.0,
+      "equity": 571553000,
+      "shares": 40554705.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 243864000.0,
+      "op_income": 67569000.0,
+      "net_income": 87014000.0,
+      "cfo": 107505000.0,
+      "capex": 1551000.0,
+      "interest": null,
+      "buybacks": 375000000.0,
+      "cash": 287415000.0,
+      "equity": 303132000,
+      "shares": 19543706.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/kros-20261116.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000067/kros-20261105.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000066/kros-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000065/kros-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000059/kros-20260929.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000056/kros-20260928.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "S-3",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000162828026061321/keros-sx3september2026.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000053/kros-20260908.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000050/kros-20260803.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000049/kros-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000048/kros-20260803.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000043/kros-20260730.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000038/kros-20260717.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000036/kros-20260623.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000034/kros-20260603.htm",
+      "items": "5.07"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 941879,
+      "previousShortPositionQuantity": 1077517,
+      "averageDailyVolumeQuantity": 342989,
+      "daysToCoverQuantity": 2.75,
+      "changePercent": -12.59
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1077517,
+      "previousShortPositionQuantity": 1086309,
+      "averageDailyVolumeQuantity": 222214,
+      "daysToCoverQuantity": 4.85,
+      "changePercent": -0.81
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1086309,
+      "previousShortPositionQuantity": 1136901,
+      "averageDailyVolumeQuantity": 153862,
+      "daysToCoverQuantity": 7.06,
+      "changePercent": -4.45
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1136901,
+      "previousShortPositionQuantity": 1149418,
+      "averageDailyVolumeQuantity": 174612,
+      "daysToCoverQuantity": 6.51,
+      "changePercent": -1.09
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1149418,
+      "previousShortPositionQuantity": 1342620,
+      "averageDailyVolumeQuantity": 205020,
+      "daysToCoverQuantity": 5.61,
+      "changePercent": -14.39
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 1342620,
+      "previousShortPositionQuantity": 1165086,
+      "averageDailyVolumeQuantity": 147052,
+      "daysToCoverQuantity": 9.13,
+      "changePercent": 15.24
+    }
+  ],
+  "options": {
+    "symbol": "KROS",
+    "spot": 11.08,
+    "source": "cboe",
+    "n_contracts": 70,
+    "total_volume": 0.0,
+    "total_oi": 273.0,
+    "iv30": 2.264339,
+    "iv90": 1.419579,
+    "skew25_30d": -0.29013,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 8,
+        "atm_iv": 2.7018
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 36,
+        "atm_iv": 2.2351
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 99,
+        "atm_iv": 1.3545
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 189,
+        "atm_iv": 1.0268
+      }
+    ],
+    "median_spread_pct_atm": 1.96
+  }
+}

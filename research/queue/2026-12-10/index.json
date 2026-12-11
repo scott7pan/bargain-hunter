@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-11T12:06:44.842244+00:00",
+  "risk_free": 0.0424,
+  "items": [
+    {
+      "id": "events:merger_agreement-BRZE",
+      "slug": "events-merger_agreement-BRZE",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "BRZE"
+      ],
+      "name": "Braze, Inc.",
+      "score": 0.495,
+      "headline": "merger agreement: 8-K 2026-10-20 (in book since 2026-12-04); $47.5 cash; vs $46.53; spread 2.1%; 4%/yr over 180d (timing assumed); downside to pre-deal price -38%; market-implied completion 95%",
+      "pack": "research/queue/2026-12-10/events-merger_agreement-BRZE/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-MEI-2026-12-10",
+      "slug": "forced_selling-drop-MEI-2026-12-10",
+      "module": "forced_selling",
+      "subtype": "post_earnings_drop",
+      "tickers": [
+        "MEI"
+      ],
+      "name": "METHODE ELECTRONICS INC",
+      "score": 0.986357,
+      "headline": "fell 57% on 2026-12-10 around earnings; FCF yield 10%",
+      "pack": "research/queue/2026-12-10/forced_selling-drop-MEI-2026-12-10/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-PRQR-2026-12-10",
+      "slug": "forced_selling-drop-PRQR-2026-12-10",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "PRQR"
+      ],
+      "name": "ProQR Therapeutics N.V.",
+      "score": 0.793182,
+      "headline": "fell 35% on 2026-12-10 with no earnings release that day",
+      "pack": "research/queue/2026-12-10/forced_selling-drop-PRQR-2026-12-10/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-JBI-2026",
+      "slug": "forced_selling-taxloss-JBI-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "JBI"
+      ],
+      "name": "Janus International Group, Inc.",
+      "score": 0.788571,
+      "headline": "-49% YTD with positive FCF (yield 25%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-10/forced_selling-taxloss-JBI-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-ANNX-2026-12-08",
+      "slug": "forced_selling-drop-ANNX-2026-12-08",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "ANNX"
+      ],
+      "name": "Annexon, Inc.",
+      "score": 0.733824,
+      "headline": "fell 31% on 2026-12-08 with no earnings release that day; FCF yield -35%",
+      "pack": "research/queue/2026-12-10/forced_selling-drop-ANNX-2026-12-08/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:MRVL",
+      "slug": "growth-MRVL",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "MRVL"
+      ],
+      "name": "Marvell Technology, Inc.",
+      "score": 1.0,
+      "headline": "P/E 48 trailing → 17 on FY2 (EPS CAGR 75%, PEG 0.34); FY2 EPS est. +29% in 90d vs price -31%; revenue y/y 28% → 37% → 52%; theme: AI compute and infrastructure / accelerators_and_semis",
+      "pack": "research/queue/2026-12-10/growth-MRVL/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13f-META-2026-09-30-Berkshire Hathaway",
+      "slug": "smart_money-13f-META-2026-09-30-Berkshire-Hathaway",
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "tickers": [
+        "META"
+      ],
+      "name": "META PLATFORMS INC",
+      "score": 0.58315,
+      "headline": "Berkshire Hathaway added 63% (7.8% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "pack": "research/queue/2026-12-10/smart_money-13f-META-2026-09-30-Berkshire-Hathaway/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:VRT",
+      "slug": "growth-VRT",
+      "module": "growth",
+      "subtype": "forward_cheap+acceleration",
+      "tickers": [
+        "VRT"
+      ],
+      "name": "Vertiv Holdings Co",
+      "score": 0.998415,
+      "headline": "P/E 49 trailing → 17 on FY2 (EPS CAGR 54%, PEG 0.34); FY2 EPS est. +9% in 90d vs price -33%; revenue y/y 30% → 24% → 61%; theme: AI compute and infrastructure / power_and_cooling",
+      "pack": "research/queue/2026-12-10/growth-VRT/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:GDRX",
+      "slug": "value-GDRX",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "GDRX"
+      ],
+      "name": "GoodRx Holdings, Inc.",
+      "score": 0.736912,
+      "headline": "cheap cash generator: FCF yield 24%, EV/EBIT 6.8",
+      "pack": "research/queue/2026-12-10/value-GDRX/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:NATR",
+      "slug": "value-NATR",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "NATR"
+      ],
+      "name": "NATURES SUNSHINE PRODUCTS INC",
+      "score": 0.72307,
+      "headline": "cheap cash generator: FCF yield 16%, EV/EBIT 3.7",
+      "pack": "research/queue/2026-12-10/value-NATR/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:WOOF",
+      "slug": "value-WOOF",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "WOOF"
+      ],
+      "name": "Petco Health & Wellness Company, Inc.",
+      "score": 0.727622,
+      "headline": "cheap cash generator: FCF yield 37%, EV/EBIT 2.2",
+      "pack": "research/queue/2026-12-10/value-WOOF/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:KROS",
+      "slug": "value-KROS",
+      "module": "value",
+      "subtype": "net_cash_or_net_net",
+      "tickers": [
+        "KROS"
+      ],
+      "name": "Keros Therapeutics, Inc.",
+      "score": 0.724122,
+      "headline": "net cash or net net: net cash $259.5M vs mkt cap $242.3M, NCAV/mcap 1.07",
+      "pack": "research/queue/2026-12-10/value-KROS/pack.md",
+      "status": "pending"
+    }
+  ]
+}

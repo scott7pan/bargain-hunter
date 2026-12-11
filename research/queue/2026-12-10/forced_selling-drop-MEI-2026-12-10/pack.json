@@ -1,0 +1,338 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-MEI-2026-12-10",
+    "tickers": [
+      "MEI"
+    ],
+    "name": "METHODE ELECTRONICS INC",
+    "headline": "fell 57% on 2026-12-10 around earnings; FCF yield 10%",
+    "score": 0.986357,
+    "subtype": "post_earnings_drop",
+    "metrics": {
+      "drop": -0.574238,
+      "date": "2026-12-10",
+      "earnings_day": true,
+      "fcf_yield": 0.101074,
+      "market_cap": 154343079.49
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 65270,
+    "id": "forced_selling:drop-MEI-2026-12-10",
+    "slug": "forced_selling-drop-MEI-2026-12-10"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [],
+  "price": {
+    "close": 4.33,
+    "as_of": "2026-12-10",
+    "ret_1m": -0.634907,
+    "ret_3m": -0.703401,
+    "ret_6m": -0.618267,
+    "ret_1y": -0.351866,
+    "ret_ytd": -0.340258,
+    "high_52w": 19.289066,
+    "low_52w": 4.33,
+    "drawdown_5y": 0.904112,
+    "rv20_yz": 1.98683,
+    "vol_forecast_1m": 1.160498,
+    "beta_1y": 3.963818
+  },
+  "valuation_snapshot": {
+    "market_cap": 154343079.49,
+    "ev": 351043079.49,
+    "net_cash": -196700000.0,
+    "fcf": 15600000.0,
+    "fcf_prev": -15200000.0,
+    "fcf_yield": 0.101074,
+    "ev_ebit": null,
+    "earnings_yield": -0.231303,
+    "rev_growth": -0.027574,
+    "op_margin": -0.009961,
+    "op_margin_prev": -0.022803,
+    "interest_cover": null,
+    "ncav_ratio": -0.124398,
+    "p_tbv": 0.597997,
+    "debt": 309500000.0,
+    "shares": 35645053.0
+  },
+  "company": {
+    "cik": 65270,
+    "sic": "3678",
+    "industry": "Electronic Connectors",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "0503",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-05-01",
+      "revenue": null,
+      "op_income": 127900000.0,
+      "net_income": 122300000.0,
+      "cfo": 179800000.0,
+      "capex": 24900000.0,
+      "cash": 233200000,
+      "debt_total": 240100000.0,
+      "equity": 918000000.0,
+      "shares": null,
+      "buybacks": 6700000.0
+    },
+    {
+      "fiscal_year_end": "2022-04-30",
+      "revenue": null,
+      "op_income": 111700000.0,
+      "net_income": 102200000.0,
+      "cfo": 98800000.0,
+      "capex": 38000000.0,
+      "cash": 172000000,
+      "debt_total": 210500000.0,
+      "equity": 913800000.0,
+      "shares": null,
+      "buybacks": 64500000.0
+    },
+    {
+      "fiscal_year_end": "2023-04-29",
+      "revenue": null,
+      "op_income": 90400000.0,
+      "net_income": 77100000.0,
+      "cfo": 132800000.0,
+      "capex": 42000000.0,
+      "cash": 157000000,
+      "debt_total": 306800000.0,
+      "equity": 941800000.0,
+      "shares": null,
+      "buybacks": 48100000.0
+    },
+    {
+      "fiscal_year_end": "2024-04-27",
+      "revenue": null,
+      "op_income": -112000000.0,
+      "net_income": -123300000.0,
+      "cfo": 47500000.0,
+      "capex": 50200000.0,
+      "cash": 161500000,
+      "debt_total": 330900000.0,
+      "equity": 766000000.0,
+      "shares": null,
+      "buybacks": 13700000.0
+    },
+    {
+      "fiscal_year_end": "2025-05-03",
+      "revenue": null,
+      "op_income": -23900000.0,
+      "net_income": -62600000.0,
+      "cfo": 26400000.0,
+      "capex": 41600000.0,
+      "cash": 103600000,
+      "debt_total": 317600000.0,
+      "equity": 693300000.0,
+      "shares": null,
+      "buybacks": 1600000.0
+    },
+    {
+      "fiscal_year_end": "2026-05-02",
+      "revenue": null,
+      "op_income": 8800000.0,
+      "net_income": -35700000.0,
+      "cfo": 38000000.0,
+      "capex": 22400000.0,
+      "cash": 139600000,
+      "debt_total": 325000000.0,
+      "equity": 677500000.0,
+      "shares": null,
+      "buybacks": 0.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000071/mei-20261031.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000070/mei-20261209.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000058/mei-20261019.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000056/mei-20260922.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000052/mei-20260916.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000045/mei-20260801.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000044/mei-20260902.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000114036126030317/ny20074561x1_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000031/mei-20260502.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000030/mei-20260624.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000017/mei-20260514.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000007/mei-20260131.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000005/mei-20260305.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527025000019/mei-20251216.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527025000016/mei-20251101.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 3251128,
+      "previousShortPositionQuantity": 3179109,
+      "averageDailyVolumeQuantity": 532853,
+      "daysToCoverQuantity": 6.1,
+      "changePercent": 2.27
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 3179109,
+      "previousShortPositionQuantity": 3095888,
+      "averageDailyVolumeQuantity": 742399,
+      "daysToCoverQuantity": 4.28,
+      "changePercent": 2.69
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 3095888,
+      "previousShortPositionQuantity": 3457767,
+      "averageDailyVolumeQuantity": 678669,
+      "daysToCoverQuantity": 4.56,
+      "changePercent": -10.47
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 3457767,
+      "previousShortPositionQuantity": 3101637,
+      "averageDailyVolumeQuantity": 652635,
+      "daysToCoverQuantity": 5.3,
+      "changePercent": 11.48
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 3101637,
+      "previousShortPositionQuantity": 3171340,
+      "averageDailyVolumeQuantity": 592310,
+      "daysToCoverQuantity": 5.24,
+      "changePercent": -2.2
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 3171340,
+      "previousShortPositionQuantity": 2813509,
+      "averageDailyVolumeQuantity": 945469,
+      "daysToCoverQuantity": 3.35,
+      "changePercent": 12.72
+    }
+  ],
+  "options": {
+    "symbol": "MEI",
+    "spot": 10.21,
+    "source": "cboe",
+    "n_contracts": 86,
+    "total_volume": 461.0,
+    "total_oi": 16500.0,
+    "iv30": 1.506534,
+    "iv90": 1.032348,
+    "skew25_30d": -0.063692,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 8,
+        "atm_iv": 2.7088
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 36,
+        "atm_iv": 1.4009
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 127,
+        "atm_iv": 0.9442
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 218,
+        "atm_iv": 0.8752
+      }
+    ],
+    "median_spread_pct_atm": 0.506667
+  }
+}

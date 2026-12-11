@@ -1,0 +1,332 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-ANNX-2026-12-08",
+    "tickers": [
+      "ANNX"
+    ],
+    "name": "Annexon, Inc.",
+    "headline": "fell 31% on 2026-12-08 with no earnings release that day; FCF yield -35%",
+    "score": 0.733824,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.305882,
+      "date": "2026-12-08",
+      "earnings_day": false,
+      "fcf_yield": -0.350487,
+      "market_cap": 532097131.8
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1528115,
+    "id": "forced_selling:drop-ANNX-2026-12-08",
+    "slug": "forced_selling-drop-ANNX-2026-12-08"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [
+    {
+      "module": "vol",
+      "subtype": "rich_premium",
+      "headline": "IV30 390% vs forecast RV 83% (x4.72); IV30/IV90 1.18",
+      "score": 0.89244
+    }
+  ],
+  "price": {
+    "close": 2.6,
+    "as_of": "2026-12-10",
+    "ret_1m": -0.382423,
+    "ret_3m": -0.340102,
+    "ret_6m": -0.446808,
+    "ret_1y": -0.465021,
+    "ret_ytd": -0.445629,
+    "high_52w": 6.96,
+    "low_52w": 2.36,
+    "drawdown_5y": 0.849581,
+    "rv20_yz": 1.03002,
+    "vol_forecast_1m": 0.80912,
+    "beta_1y": 1.31043
+  },
+  "valuation_snapshot": {
+    "market_cap": 532097131.8,
+    "ev": 479048131.8,
+    "net_cash": 53049000.0,
+    "fcf": -186493000.0,
+    "fcf_prev": -118021000.0,
+    "fcf_yield": -0.350487,
+    "ev_ebit": null,
+    "earnings_yield": -0.388463,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": 0.207267,
+    "p_tbv": 3.726301,
+    "debt": 49340000.0,
+    "shares": 204652743.0
+  },
+  "company": {
+    "cik": 1528115,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "op_income": -63469000.0,
+      "net_income": -63412000.0,
+      "cfo": -53087000.0,
+      "capex": 464000.0,
+      "cash": 268565000,
+      "equity": 344278000,
+      "shares": 38157618.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "op_income": -130713000.0,
+      "net_income": -130323000.0,
+      "cfo": -106110000.0,
+      "capex": 1654000.0,
+      "cash": 74843000,
+      "equity": 231909000,
+      "shares": 38560854.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "op_income": -145599000.0,
+      "net_income": -141947000.0,
+      "cfo": -116309000.0,
+      "capex": 6526000.0,
+      "cash": 140020000,
+      "equity": 231194000,
+      "shares": 47722995.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "op_income": -143723000.0,
+      "net_income": -134237000.0,
+      "cfo": -121142000.0,
+      "capex": 193000.0,
+      "cash": 225110000,
+      "equity": 250556000,
+      "shares": 78369099.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "op_income": -154073000.0,
+      "net_income": -138200000.0,
+      "cfo": -118006000.0,
+      "capex": 15000.0,
+      "cash": 49498000,
+      "equity": 293105000,
+      "shares": 109381556.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "op_income": -216407000.0,
+      "net_income": -206690000.0,
+      "cfo": -186356000.0,
+      "capex": 137000.0,
+      "cash": 162051000,
+      "equity": 211648000,
+      "shares": 149362800.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453585/annx-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526453557/annx-20261109.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526346779/annx-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526345672/d119960d8k.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526342524/d130710d8k.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526336867/d159969d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526326199/d113783d8k.htm",
+      "items": "1.01,2.03,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526269479/d123141d8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526211931/annx-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526211863/annx-20260507.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000114036126017085/ny20063060x2_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000114036126015123/ny20063060x1_pre14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131782/annx-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526131746/annx-20260330.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528115/000119312526054695/d21497d8k.htm",
+      "items": "5.02"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 29241559,
+      "previousShortPositionQuantity": 29643993,
+      "averageDailyVolumeQuantity": 4357429,
+      "daysToCoverQuantity": 6.71,
+      "changePercent": -1.36
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 29643993,
+      "previousShortPositionQuantity": 28984850,
+      "averageDailyVolumeQuantity": 3504519,
+      "daysToCoverQuantity": 8.46,
+      "changePercent": 2.27
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 28984850,
+      "previousShortPositionQuantity": 31627401,
+      "averageDailyVolumeQuantity": 4030996,
+      "daysToCoverQuantity": 7.19,
+      "changePercent": -8.36
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 31627401,
+      "previousShortPositionQuantity": 32009914,
+      "averageDailyVolumeQuantity": 3069100,
+      "daysToCoverQuantity": 10.31,
+      "changePercent": -1.19
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 32009914,
+      "previousShortPositionQuantity": 32871995,
+      "averageDailyVolumeQuantity": 3597520,
+      "daysToCoverQuantity": 8.9,
+      "changePercent": -2.62
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 32871995,
+      "previousShortPositionQuantity": 32094286,
+      "averageDailyVolumeQuantity": 2813644,
+      "daysToCoverQuantity": 11.68,
+      "changePercent": 2.42
+    }
+  ],
+  "options": {
+    "symbol": "ANNX",
+    "spot": 3.41,
+    "source": "cboe",
+    "n_contracts": 106,
+    "total_volume": 706.0,
+    "total_oi": 105699.0,
+    "iv30": 3.898505,
+    "iv90": 3.31487,
+    "skew25_30d": 0.717163,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 36,
+        "atm_iv": 3.8985
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 127,
+        "atm_iv": 3.1892
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 218,
+        "atm_iv": 2.3341
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 407,
+        "atm_iv": 2.7591
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 771,
+        "atm_iv": 2.062
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-JBI-2026",
+    "tickers": [
+      "JBI"
+    ],
+    "name": "Janus International Group, Inc.",
+    "headline": "-49% YTD with positive FCF (yield 25%) - tax-loss candidate",
+    "score": 0.788571,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.485714,
+      "fcf_yield": 0.253452,
+      "market_cap": 449789155.74
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1839839,
+    "id": "forced_selling:taxloss-JBI-2026",
+    "slug": "forced_selling-taxloss-JBI-2026"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [],
+  "price": {
+    "close": 3.42,
+    "as_of": "2026-12-10",
+    "ret_1m": -0.12532,
+    "ret_3m": -0.254902,
+    "ret_6m": -0.353497,
+    "ret_1y": -0.453674,
+    "ret_ytd": -0.485714,
+    "high_52w": 7.38,
+    "low_52w": 3.12,
+    "drawdown_5y": 0.784363,
+    "rv20_yz": 0.675249,
+    "vol_forecast_1m": 0.446587,
+    "beta_1y": 1.651877
+  },
+  "valuation_snapshot": {
+    "market_cap": 449789155.74,
+    "ev": 864089155.74,
+    "net_cash": -414300000.0,
+    "fcf": 114000000.0,
+    "fcf_prev": 133900000.0,
+    "fcf_yield": 0.253452,
+    "ev_ebit": 17.634473,
+    "earnings_yield": 0.119612,
+    "rev_growth": -0.08259,
+    "op_margin": 0.054712,
+    "op_margin_prev": 0.152106,
+    "interest_cover": null,
+    "ncav_ratio": -0.822608,
+    "p_tbv": null,
+    "debt": 514200000.0,
+    "shares": 131517297.0
+  },
+  "company": {
+    "cik": 1839839,
+    "sic": "3442",
+    "industry": "Metal Doors, Sash, Frames, Moldings & Trim",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "0101",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-06-07",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "cash": null,
+      "equity": null,
+      "shares": 138384250.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-01-01",
+      "revenue": 750100000.0,
+      "op_income": 92300000.0,
+      "net_income": 43800000.0,
+      "cfo": 74800000.0,
+      "capex": 19900000.0,
+      "interest": 32900000.0,
+      "cash": 13192000.0,
+      "equity": 268300000.0,
+      "shares": 146561717.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 1019500000.0,
+      "op_income": 187500000.0,
+      "net_income": 107700000.0,
+      "cfo": 88500000.0,
+      "capex": 8800000.0,
+      "interest": 42000000.0,
+      "cash": null,
+      "equity": 375300000.0,
+      "shares": 146703894.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2023-12-30",
+      "revenue": 1066400000.0,
+      "op_income": 245700000.0,
+      "net_income": 135700000.0,
+      "cfo": 215000000.0,
+      "capex": 19000000.0,
+      "interest": 60000000.0,
+      "cash": null,
+      "equity": 519600000.0,
+      "shares": 146861489.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2024-12-28",
+      "revenue": 963800000.0,
+      "op_income": 146600000.0,
+      "net_income": 70400000.0,
+      "cfo": 154000000.0,
+      "capex": 20100000.0,
+      "interest": null,
+      "cash": null,
+      "equity": 518800000.0,
+      "shares": null,
+      "buybacks": 78800000.0
+    },
+    {
+      "fiscal_year_end": "2026-01-03",
+      "revenue": 884200000.0,
+      "op_income": 111500000.0,
+      "net_income": 53800000.0,
+      "cfo": 139500000.0,
+      "capex": 25500000.0,
+      "interest": null,
+      "cash": null,
+      "equity": 572500000.0,
+      "shares": null,
+      "buybacks": 15900000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000025/jbi-20261003.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000023/jbi-20261110.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000110465926111032/tm2626113d1_8k.htm",
+      "items": "2.05,5.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000018/jbi-20260704.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000016/jbi-20260811.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000110465926074100/tm2617994d1_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000012/jbi-20260404.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000010/jbi-20260512.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000114036126016709/ny20065931x1_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000110465926023805/tm268034d1_8k.htm",
+      "items": "5.02,7.01,8.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000006/jbi-20260103.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000183983926000005/jbi-20260304.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000110465926009226/tm264605d1_8k.htm",
+      "items": "1.01,2.03,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000110465926002536/tm262791d1_8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839839/000110465926002199/tm262443d1_8k.htm",
+      "items": "1.01,7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 4559037,
+      "previousShortPositionQuantity": 4838782,
+      "averageDailyVolumeQuantity": 3343808,
+      "daysToCoverQuantity": 1.36,
+      "changePercent": -5.78
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 4838782,
+      "previousShortPositionQuantity": 4775571,
+      "averageDailyVolumeQuantity": 3446953,
+      "daysToCoverQuantity": 1.4,
+      "changePercent": 1.32
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 4775571,
+      "previousShortPositionQuantity": 5434875,
+      "averageDailyVolumeQuantity": 1931416,
+      "daysToCoverQuantity": 2.47,
+      "changePercent": -12.13
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 5434875,
+      "previousShortPositionQuantity": 5524298,
+      "averageDailyVolumeQuantity": 1666059,
+      "daysToCoverQuantity": 3.26,
+      "changePercent": -1.62
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5524298,
+      "previousShortPositionQuantity": 6596703,
+      "averageDailyVolumeQuantity": 2780817,
+      "daysToCoverQuantity": 1.99,
+      "changePercent": -16.26
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 6596703,
+      "previousShortPositionQuantity": 5912095,
+      "averageDailyVolumeQuantity": 2131728,
+      "daysToCoverQuantity": 3.09,
+      "changePercent": 11.58
+    }
+  ],
+  "options": {
+    "symbol": "JBI",
+    "spot": 3.27,
+    "source": "cboe",
+    "n_contracts": 26,
+    "total_volume": 26.0,
+    "total_oi": 1450.0,
+    "iv30": 2.027971,
+    "iv90": 1.100363,
+    "skew25_30d": -0.034496,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 8,
+        "atm_iv": 2.632
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 36,
+        "atm_iv": 1.9855
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 71,
+        "atm_iv": 1.1951
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 162,
+        "atm_iv": 0.9218
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

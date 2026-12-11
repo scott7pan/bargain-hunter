@@ -238,5 +238,53 @@
   "value:VISN": {
     "date": "2026-12-09",
     "score": 0.742942
+  },
+  "events:merger_agreement-BRZE": {
+    "date": "2026-12-10",
+    "score": 0.495
+  },
+  "forced_selling:drop-MEI-2026-12-10": {
+    "date": "2026-12-10",
+    "score": 0.986357
+  },
+  "forced_selling:drop-PRQR-2026-12-10": {
+    "date": "2026-12-10",
+    "score": 0.793182
+  },
+  "forced_selling:taxloss-JBI-2026": {
+    "date": "2026-12-10",
+    "score": 0.788571
+  },
+  "forced_selling:drop-ANNX-2026-12-08": {
+    "date": "2026-12-10",
+    "score": 0.733824
+  },
+  "growth:MRVL": {
+    "date": "2026-12-10",
+    "score": 1.0
+  },
+  "smart_money:13f-META-2026-09-30-Berkshire Hathaway": {
+    "date": "2026-12-10",
+    "score": 0.58315
+  },
+  "growth:VRT": {
+    "date": "2026-12-10",
+    "score": 0.998415
+  },
+  "value:GDRX": {
+    "date": "2026-12-10",
+    "score": 0.736912
+  },
+  "value:NATR": {
+    "date": "2026-12-10",
+    "score": 0.72307
+  },
+  "value:WOOF": {
+    "date": "2026-12-10",
+    "score": 0.727622
+  },
+  "value:KROS": {
+    "date": "2026-12-10",
+    "score": 0.724122
   }
 }

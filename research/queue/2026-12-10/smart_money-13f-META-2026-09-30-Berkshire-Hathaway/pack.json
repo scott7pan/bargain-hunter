@@ -1,0 +1,314 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13f-META-2026-09-30-Berkshire Hathaway",
+    "tickers": [
+      "META"
+    ],
+    "name": "META PLATFORMS INC",
+    "headline": "Berkshire Hathaway added 63% (7.8% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+    "score": 0.58315,
+    "subtype": "fund_new_position",
+    "metrics": {
+      "fund": "Berkshire Hathaway",
+      "issuer": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": "META",
+      "weight": 0.077717,
+      "new": false,
+      "change": 0.629167,
+      "period": "2026-09-30"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Why might the fund own it (fund letter, 13D/G, public comments)?",
+      "Approximate cost basis (quarter VWAP) vs. today's price; position size in the fund.",
+      "Does the fund typically hold for years or trade around positions?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps"
+    ],
+    "cik": 1326801,
+    "id": "smart_money:13f-META-2026-09-30-Berkshire Hathaway",
+    "slug": "smart_money-13f-META-2026-09-30-Berkshire-Hathaway"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [
+    {
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "headline": "Third Point new position (10.5% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "score": 0.65
+    }
+  ],
+  "price": {
+    "close": 649.34,
+    "as_of": "2026-12-10",
+    "ret_1m": 0.012395,
+    "ret_3m": 0.002812,
+    "ret_6m": 0.144301,
+    "ret_1y": -0.008246,
+    "ret_ytd": 0.000925,
+    "high_52w": 777.590027,
+    "low_52w": 524.81897,
+    "drawdown_5y": 0.181184,
+    "rv20_yz": 0.450364,
+    "vol_forecast_1m": 0.403151,
+    "beta_1y": 1.30973
+  },
+  "valuation_snapshot": {
+    "market_cap": 1670751820000.0,
+    "ev": 1671971820000.0,
+    "net_cash": -1220000000.0,
+    "fcf": 46109000000.0,
+    "fcf_prev": 54072000000.0,
+    "fcf_yield": 0.027598,
+    "ev_ebit": 21.062885,
+    "earnings_yield": 0.036186,
+    "rev_growth": 0.22167,
+    "op_margin": 0.32855,
+    "op_margin_prev": 0.42176,
+    "interest_cover": 72.825688,
+    "ncav_ratio": -0.051803,
+    "p_tbv": 6.71079,
+    "debt": 83669000000.0,
+    "shares": 2573000000.0
+  },
+  "company": {
+    "cik": 1326801,
+    "sic": "7370",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "exchanges": [
+      "Nasdaq",
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": 32671000000.0,
+      "net_income": 29146000000.0,
+      "cfo": 38747000000.0,
+      "capex": 15163000000.0,
+      "interest": null,
+      "cash": 17576000000,
+      "equity": 128290000000.0,
+      "buybacks": 6272000000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": 46753000000.0,
+      "net_income": 39370000000.0,
+      "cfo": 57683000000.0,
+      "capex": 18690000000.0,
+      "interest": 23000000.0,
+      "cash": 16601000000,
+      "equity": 124879000000.0,
+      "buybacks": 44537000000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": 28944000000.0,
+      "net_income": 23200000000.0,
+      "cfo": 50475000000.0,
+      "capex": 31186000000.0,
+      "interest": 185000000.0,
+      "cash": 14681000000,
+      "equity": 125713000000.0,
+      "buybacks": 27956000000.0,
+      "debt_total": 9923000000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": 46751000000.0,
+      "net_income": 39098000000.0,
+      "cfo": 71113000000.0,
+      "capex": 27045000000.0,
+      "interest": 446000000.0,
+      "cash": 41862000000,
+      "equity": 153168000000.0,
+      "buybacks": 19774000000.0,
+      "debt_total": 18385000000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": 69380000000.0,
+      "net_income": 62360000000.0,
+      "cfo": 91328000000.0,
+      "capex": 37256000000.0,
+      "interest": null,
+      "cash": 43889000000,
+      "equity": 182637000000.0,
+      "buybacks": 30125000000.0,
+      "debt_total": 28826000000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": 83276000000.0,
+      "net_income": 60458000000.0,
+      "cfo": 115800000000.0,
+      "capex": 69691000000.0,
+      "interest": null,
+      "cash": 35873000000,
+      "equity": 217243000000.0,
+      "buybacks": 26248000000.0,
+      "debt_total": 58744000000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450754/d44678dexfilingfees.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526448015/d135326dexfilingfees.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526446110/d44678d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526444440/d135326d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526438017/d183592d8k.htm",
+      "items": "1.01,3.03,5.03,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436410/d94886dexfilingfees.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436405/d133631dexfilingfees.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431043/d133631d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431040/d94886d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-20261019.htm",
+      "items": "1.01,2.02,8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 59306095,
+      "previousShortPositionQuantity": 59889736,
+      "averageDailyVolumeQuantity": 15409697,
+      "daysToCoverQuantity": 3.85,
+      "changePercent": -0.97
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 59889736,
+      "previousShortPositionQuantity": 75483549,
+      "averageDailyVolumeQuantity": 18038443,
+      "daysToCoverQuantity": 3.32,
+      "changePercent": -20.66
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 75483549,
+      "previousShortPositionQuantity": 28417942,
+      "averageDailyVolumeQuantity": 27812646,
+      "daysToCoverQuantity": 2.71,
+      "changePercent": 165.62
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 28417942,
+      "previousShortPositionQuantity": 33572792,
+      "averageDailyVolumeQuantity": 15787146,
+      "daysToCoverQuantity": 1.8,
+      "changePercent": -15.35
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 33572792,
+      "previousShortPositionQuantity": 30990107,
+      "averageDailyVolumeQuantity": 26851312,
+      "daysToCoverQuantity": 1.25,
+      "changePercent": 8.33
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 30990107,
+      "previousShortPositionQuantity": 28807174,
+      "averageDailyVolumeQuantity": 19680893,
+      "daysToCoverQuantity": 1.57,
+      "changePercent": 7.58
+    }
+  ]
+}

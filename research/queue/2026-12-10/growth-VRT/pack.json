@@ -1,0 +1,426 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "VRT",
+    "tickers": [
+      "VRT"
+    ],
+    "name": "Vertiv Holdings Co",
+    "headline": "P/E 49 trailing → 17 on FY2 (EPS CAGR 54%, PEG 0.34); FY2 EPS est. +9% in 90d vs price -33%; revenue y/y 30% → 24% → 61%; theme: AI compute and infrastructure / power_and_cooling",
+    "score": 0.998415,
+    "subtype": "forward_cheap+acceleration",
+    "metrics": {
+      "fwd_pe1": 23.704136,
+      "fwd_pe2": 17.195064,
+      "eps_cagr": 0.536331,
+      "peg2": 0.343901,
+      "eps_revision_90d": 0.086705,
+      "rev_cagr": 0.383943,
+      "trailing_pe": 49.243586,
+      "price_90d": -0.333542,
+      "revision_gap": 0.420246,
+      "consensus": {
+        "eps_fy0": 4.2,
+        "eps_fy1": 7.19115,
+        "eps_fy2": 9.91331,
+        "analysts": 31.0,
+        "rev_fy0": 10229900000.0,
+        "rev_fy1": 14719016280.0,
+        "rev_fy2": 19593314160.0,
+        "eps_fy1_90d_ago": 6.73489,
+        "rev90_fy1": 0.067746,
+        "eps_fy2_90d_ago": 9.12236,
+        "rev90_fy2": 0.086705
+      },
+      "theme": "AI compute and infrastructure / power_and_cooling",
+      "q_yoy0": 0.61178,
+      "q_yoy1": 0.241158,
+      "q_yoy2": 0.301326,
+      "accel": 0.310454,
+      "gm0": null,
+      "gm_change": null,
+      "rpo_growth": null,
+      "rev_growth": 0.276854,
+      "op_margin": 0.201401,
+      "fcf_yield": 0.028855,
+      "market_cap": 65631851231.58,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "acceleration"
+      ],
+      "peak_cycle": false,
+      "op_margin_q": 0.228112,
+      "op_margin_base": 0.167696,
+      "analysts": 31.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 1674101,
+    "id": "growth:VRT",
+    "slug": "growth-VRT"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [],
+  "price": {
+    "close": 170.46,
+    "as_of": "2026-12-10",
+    "ret_1m": -0.121864,
+    "ret_3m": -0.336368,
+    "ret_6m": -0.427189,
+    "ret_1y": -0.043226,
+    "ret_ytd": -0.028134,
+    "high_52w": 375.857727,
+    "low_52w": 149.646133,
+    "drawdown_5y": 0.5509,
+    "rv20_yz": 1.095383,
+    "vol_forecast_1m": 0.733588,
+    "beta_1y": 2.85941
+  },
+  "valuation_snapshot": {
+    "market_cap": 65631851231.58,
+    "ev": 65047451231.58,
+    "net_cash": 584400000.0,
+    "fcf": 1893800000.0,
+    "fcf_prev": 1152300000.0,
+    "fcf_yield": 0.028855,
+    "ev_ebit": 24.62333,
+    "earnings_yield": 0.020307,
+    "rev_growth": 0.276854,
+    "op_margin": 0.201401,
+    "op_margin_prev": 0.170673,
+    "interest_cover": 30.681765,
+    "ncav_ratio": -0.008368,
+    "p_tbv": 44.157876,
+    "debt": 2928500000.0,
+    "shares": 385027873.0
+  },
+  "company": {
+    "cik": 1674101,
+    "sic": "3679",
+    "industry": "Electronic Components, NEC",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "net_income": -327300000.0,
+      "equity": 512100000,
+      "cfo": 208900000.0,
+      "capex": 44400000.0,
+      "interest": 150400000.0,
+      "cash": 534600000.0,
+      "op_income": 213500000.0,
+      "debt_total": 2152500000.0,
+      "shares": 342024612.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "net_income": 119600000.0,
+      "equity": 1417700000,
+      "cfo": 210900000.0,
+      "capex": 73400000.0,
+      "interest": 90600000.0,
+      "cash": 439100000.0,
+      "op_income": 259900000.0,
+      "debt_total": 2972300000.0,
+      "shares": 375801857.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "net_income": 76600000.0,
+      "equity": 1441900000,
+      "cfo": -152800000.0,
+      "capex": 100000000.0,
+      "interest": 147300000.0,
+      "cash": 260600000.0,
+      "op_income": 223400000.0,
+      "debt_total": 3190900000.0,
+      "shares": 377368837.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "net_income": 460200000.0,
+      "equity": 2014900000,
+      "cfo": 900500000.0,
+      "capex": 127900000.0,
+      "interest": 180100000.0,
+      "cash": 780400000.0,
+      "op_income": 872200000.0,
+      "debt_total": 2940900000.0,
+      "shares": 381788876.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "net_income": 495800000.0,
+      "equity": 2434300000,
+      "cfo": 1319300000.0,
+      "capex": 167000000.0,
+      "interest": 150400000.0,
+      "cash": 1227600000.0,
+      "op_income": 1367400000.0,
+      "debt_total": 2928200000.0,
+      "shares": 380703974.0,
+      "buybacks": 599900000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "net_income": 1332800000.0,
+      "equity": 3941300000,
+      "cfo": 2113800000.0,
+      "capex": 220000000.0,
+      "interest": 86100000.0,
+      "cash": 1728400000.0,
+      "op_income": 1829700000.0,
+      "debt_total": 2913000000.0,
+      "shares": 382553680.0,
+      "buybacks": 0.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/vrt-20261028.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm",
+      "items": "2.01,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067127/vrt-20261026.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026063311/vrt-20260924.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312526379306/d472406d8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026059961/vrt-20260902.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026050609/vrt-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026050323/vrt-20260729.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026044317/vrt-20260617.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026042641/vrt-20260612.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026040031/vrt-20260603.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026027297/vrt-20260427.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312526174898/d18663ddef14a.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 14411390,
+      "previousShortPositionQuantity": 12303803,
+      "averageDailyVolumeQuantity": 7052484,
+      "daysToCoverQuantity": 2.04,
+      "changePercent": 17.13
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 12303803,
+      "previousShortPositionQuantity": 11071450,
+      "averageDailyVolumeQuantity": 8570497,
+      "daysToCoverQuantity": 1.44,
+      "changePercent": 11.13
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 11071450,
+      "previousShortPositionQuantity": 13957913,
+      "averageDailyVolumeQuantity": 8294462,
+      "daysToCoverQuantity": 1.33,
+      "changePercent": -20.68
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 13957913,
+      "previousShortPositionQuantity": 14384504,
+      "averageDailyVolumeQuantity": 5349196,
+      "daysToCoverQuantity": 2.61,
+      "changePercent": -2.97
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 14384504,
+      "previousShortPositionQuantity": 14150447,
+      "averageDailyVolumeQuantity": 4571874,
+      "daysToCoverQuantity": 3.15,
+      "changePercent": 1.65
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 14150447,
+      "previousShortPositionQuantity": 13764719,
+      "averageDailyVolumeQuantity": 6089282,
+      "daysToCoverQuantity": 2.32,
+      "changePercent": 2.8
+    }
+  ],
+  "options": {
+    "symbol": "VRT",
+    "spot": 188.7,
+    "source": "cboe",
+    "n_contracts": 1894,
+    "total_volume": 23048.0,
+    "total_oi": 512347.0,
+    "iv30": 0.892391,
+    "iv90": 0.782837,
+    "skew25_30d": 0.118609,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 8,
+        "atm_iv": 1.3833
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 14,
+        "atm_iv": 1.101
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 21,
+        "atm_iv": 0.9702
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 36,
+        "atm_iv": 0.8603
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 71,
+        "atm_iv": 0.7959
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 99,
+        "atm_iv": 0.7783
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 127,
+        "atm_iv": 0.7447
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 189,
+        "atm_iv": 0.7269
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 281,
+        "atm_iv": 0.7
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 372,
+        "atm_iv": 0.6906
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 407,
+        "atm_iv": 0.686
+      },
+      {
+        "expiry": "2028-06-16",
+        "days": 554,
+        "atm_iv": 0.6724
+      }
+    ],
+    "median_spread_pct_atm": 0.071156
+  }
+}

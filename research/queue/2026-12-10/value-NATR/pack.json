@@ -1,0 +1,368 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "NATR",
+    "tickers": [
+      "NATR"
+    ],
+    "name": "NATURES SUNSHINE PRODUCTS INC",
+    "headline": "cheap cash generator: FCF yield 16%, EV/EBIT 3.7",
+    "score": 0.72307,
+    "subtype": "cheap_cash_generator",
+    "metrics": {
+      "close": 10.62,
+      "market_cap": 184639320.0,
+      "ev": 95262320.0,
+      "net_cash": 89377000.0,
+      "fcf": 28841000.0,
+      "fcf_prev": 14327000.0,
+      "fcf_yield": 0.156202,
+      "ev_ebit": 3.716829,
+      "earnings_yield": 0.105725,
+      "rev_growth": 0.056739,
+      "op_margin": 0.053364,
+      "op_margin_prev": 0.044227,
+      "interest_cover": 99.0,
+      "ncav_ratio": 0.497375,
+      "p_tbv": 1.075473,
+      "drawdown_5y": 0.622601,
+      "dollar_vol_20d": 2021702.920276,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 275053,
+    "id": "value:NATR",
+    "slug": "value-NATR"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [
+    {
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "headline": "-49% YTD with positive FCF (yield 16%) - tax-loss candidate",
+      "score": 0.707253
+    }
+  ],
+  "price": {
+    "close": 10.62,
+    "as_of": "2026-12-10",
+    "ret_1m": -0.028362,
+    "ret_3m": -0.216236,
+    "ret_6m": -0.479412,
+    "ret_1y": -0.506276,
+    "ret_ytd": -0.493562,
+    "high_52w": 27.799999,
+    "low_52w": 9.67,
+    "drawdown_5y": 0.622601,
+    "rv20_yz": 0.494486,
+    "vol_forecast_1m": 0.462834,
+    "beta_1y": 0.65911
+  },
+  "valuation_snapshot": {
+    "market_cap": 184639320.0,
+    "ev": 95262320.0,
+    "net_cash": 89377000.0,
+    "fcf": 28841000.0,
+    "fcf_prev": 14327000.0,
+    "fcf_yield": 0.156202,
+    "ev_ebit": 3.716829,
+    "earnings_yield": 0.105725,
+    "rev_growth": 0.056739,
+    "op_margin": 0.053364,
+    "op_margin_prev": 0.044227,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.497375,
+    "p_tbv": 1.075473,
+    "debt": 0.0,
+    "shares": 17386000.0
+  },
+  "company": {
+    "cik": 275053,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "UT"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 385205000.0,
+      "op_income": 21482000.0,
+      "cfo": 37659000.0,
+      "capex": 4905000.0,
+      "interest": 102000.0,
+      "buybacks": 0.0,
+      "cash": 92069000,
+      "shares": 19697000.0,
+      "debt_total": 3724000.0,
+      "net_income": null,
+      "equity": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 444084000.0,
+      "op_income": 34670000.0,
+      "cfo": 34608000.0,
+      "capex": 6666000.0,
+      "interest": 250000.0,
+      "buybacks": 7425000.0,
+      "cash": 86184000,
+      "shares": 19724000.0,
+      "debt_total": 2418000.0,
+      "net_income": null,
+      "equity": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 421910000.0,
+      "op_income": 16258000.0,
+      "cfo": 710000.0,
+      "capex": 7628000.0,
+      "interest": 249000.0,
+      "buybacks": 13571000.0,
+      "cash": 60032000,
+      "shares": 19093000.0,
+      "debt_total": 1174000.0,
+      "net_income": -390000.0,
+      "equity": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 445320000.0,
+      "op_income": 18749000.0,
+      "cfo": 41226000.0,
+      "capex": 10478000.0,
+      "interest": 69000.0,
+      "buybacks": 6397000.0,
+      "cash": 82373000,
+      "shares": 18875000.0,
+      "debt_total": null,
+      "net_income": 15076000.0,
+      "equity": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 454364000.0,
+      "op_income": 20095000.0,
+      "cfo": 25298000.0,
+      "capex": 10971000.0,
+      "interest": null,
+      "buybacks": 8859000.0,
+      "cash": 84700000,
+      "shares": 18483000.0,
+      "debt_total": null,
+      "net_income": 7696000.0,
+      "equity": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 480144000.0,
+      "op_income": 24743000.0,
+      "cfo": 35321000.0,
+      "capex": 6480000.0,
+      "interest": null,
+      "buybacks": 16309000.0,
+      "cash": 93891000,
+      "shares": 17508000.0,
+      "debt_total": null,
+      "net_income": 19521000.0,
+      "equity": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026075198/natr-20261118.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026070297/natr-20261104.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026070270/natr-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026054468/natr-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026054387/natr-20260804.htm",
+      "items": "2.02,5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026033161/natr-20260511.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026032330/natr-20260507.htm",
+      "items": "2.02,5.02,5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026032316/natr-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-03-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026021776/natr-20260324.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026016540/natr-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828026016535/natr-20260310.htm",
+      "items": "2.02,5.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000027505325000004/natr-20250930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828025050268/natr-20251106.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828025045092/natr-20251010.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/275053/000162828025037065/natr-20250630.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 845703,
+      "previousShortPositionQuantity": 849658,
+      "averageDailyVolumeQuantity": 210330,
+      "daysToCoverQuantity": 4.02,
+      "changePercent": -0.47
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 849658,
+      "previousShortPositionQuantity": 1061335,
+      "averageDailyVolumeQuantity": 322907,
+      "daysToCoverQuantity": 2.63,
+      "changePercent": -19.94
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1061335,
+      "previousShortPositionQuantity": 918670,
+      "averageDailyVolumeQuantity": 91353,
+      "daysToCoverQuantity": 11.62,
+      "changePercent": 15.53
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 918670,
+      "previousShortPositionQuantity": 857271,
+      "averageDailyVolumeQuantity": 111742,
+      "daysToCoverQuantity": 8.22,
+      "changePercent": 7.16
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 857271,
+      "previousShortPositionQuantity": 828002,
+      "averageDailyVolumeQuantity": 113695,
+      "daysToCoverQuantity": 7.54,
+      "changePercent": 3.53
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 828002,
+      "previousShortPositionQuantity": 805368,
+      "averageDailyVolumeQuantity": 139141,
+      "daysToCoverQuantity": 5.95,
+      "changePercent": 2.81
+    }
+  ],
+  "options": {
+    "symbol": "NATR",
+    "spot": 10.1,
+    "source": "cboe",
+    "n_contracts": 78,
+    "total_volume": 1.0,
+    "total_oi": 538.0,
+    "iv30": 0.988654,
+    "iv90": 0.748252,
+    "skew25_30d": -0.392795,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 8,
+        "atm_iv": 1.9241
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 36,
+        "atm_iv": 0.9013
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 71,
+        "atm_iv": 0.8332
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 162,
+        "atm_iv": 0.5803
+      }
+    ],
+    "median_spread_pct_atm": 2.0
+  }
+}

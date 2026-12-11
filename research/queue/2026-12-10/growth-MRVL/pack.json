@@ -1,0 +1,353 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "MRVL",
+    "tickers": [
+      "MRVL"
+    ],
+    "name": "Marvell Technology, Inc.",
+    "headline": "P/E 48 trailing → 17 on FY2 (EPS CAGR 75%, PEG 0.34); FY2 EPS est. +29% in 90d vs price -31%; revenue y/y 28% → 37% → 52%; theme: AI compute and infrastructure / accelerators_and_semis",
+    "score": 1.0,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": 33.420201,
+      "fwd_pe2": 16.756604,
+      "eps_cagr": 0.746571,
+      "peg2": 0.335132,
+      "eps_revision_90d": 0.289233,
+      "rev_cagr": 0.637593,
+      "trailing_pe": 47.675957,
+      "price_90d": -0.309845,
+      "revision_gap": 0.599078,
+      "consensus": {
+        "eps_fy0": 2.84,
+        "eps_fy1": 4.34378,
+        "eps_fy2": 8.66345,
+        "analysts": 37.0,
+        "rev_fy0": 8194600000.0,
+        "rev_fy1": 12203452520.0,
+        "rev_fy2": 21975535440.0,
+        "eps_fy1_90d_ago": 4.20562,
+        "rev90_fy1": 0.032851,
+        "eps_fy2_90d_ago": 6.71985,
+        "rev90_fy2": 0.289233
+      },
+      "theme": "AI compute and infrastructure / accelerators_and_semis",
+      "q_yoy0": 0.520945,
+      "q_yoy1": 0.365485,
+      "q_yoy2": 0.275682,
+      "accel": 0.245263,
+      "gm0": 0.528429,
+      "gm_change": 0.012739,
+      "rpo_growth": null,
+      "rev_growth": 0.420873,
+      "op_margin": 0.175425,
+      "fcf_yield": 0.010969,
+      "market_cap": 127299572999.99998,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ],
+      "peak_cycle": false,
+      "op_margin_q": 0.204076,
+      "op_margin_base": 0.144609,
+      "analysts": 37.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 1835632,
+    "id": "growth:MRVL",
+    "slug": "growth-MRVL"
+  },
+  "asof": "2026-12-10",
+  "risk_free": 0.0424,
+  "also_flagged": [],
+  "price": {
+    "close": 145.17,
+    "as_of": "2026-12-10",
+    "ret_1m": -0.059719,
+    "ret_3m": -0.384999,
+    "ret_6m": -0.482606,
+    "ret_1y": 0.635712,
+    "ret_ytd": 0.626746,
+    "high_52w": 316.282837,
+    "low_52w": 73.658836,
+    "drawdown_5y": 0.559726,
+    "rv20_yz": 1.197205,
+    "vol_forecast_1m": 0.851655,
+    "beta_1y": 3.3941
+  },
+  "valuation_snapshot": {
+    "market_cap": 127299572999.99998,
+    "ev": 128342272999.99998,
+    "net_cash": -1042700000.0,
+    "fcf": 1396400000.0,
+    "fcf_prev": 1396600000.0,
+    "fcf_yield": 0.010969,
+    "ev_ebit": 69.471838,
+    "earnings_yield": 0.020975,
+    "rev_growth": 0.420873,
+    "op_margin": 0.175425,
+    "op_margin_prev": -0.124894,
+    "interest_cover": 9.863321,
+    "ncav_ratio": -0.00779,
+    "p_tbv": 43.399554,
+    "debt": 4964700000.0,
+    "shares": 876900000.0
+  },
+  "company": {
+    "cik": 1835632,
+    "sic": "3674",
+    "industry": "Semiconductors & Related Devices",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0130",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-01-30",
+      "revenue": 2968900000.0,
+      "op_income": -258400000.0,
+      "net_income": -277300000.0,
+      "cfo": 817300000.0,
+      "capex": 106800000.0,
+      "interest": 69300000.0,
+      "buybacks": 25200000.0,
+      "equity": 8435800000,
+      "cash": 748467000.0,
+      "debt_total": 1192811000.0,
+      "shares": 675402000.0
+    },
+    {
+      "fiscal_year_end": "2022-01-29",
+      "revenue": 4462400000.0,
+      "op_income": -347700000.0,
+      "net_income": -421000000.0,
+      "cfo": 819300000.0,
+      "capex": 169200000.0,
+      "interest": 139300000.0,
+      "buybacks": 0.0,
+      "equity": 15702100000,
+      "cash": 613500000.0,
+      "debt_total": 4548000000.0,
+      "shares": 846700000.0
+    },
+    {
+      "fiscal_year_end": "2023-01-28",
+      "revenue": 5919600000.0,
+      "op_income": 238000000.0,
+      "net_income": -163500000.0,
+      "cfo": 1288800000.0,
+      "capex": 206200000.0,
+      "interest": 170600000.0,
+      "buybacks": 115000000.0,
+      "equity": 15637200000,
+      "cash": 911000000.0,
+      "debt_total": 4492100000.0,
+      "shares": 856100000.0
+    },
+    {
+      "fiscal_year_end": "2024-02-03",
+      "revenue": 5507700000.0,
+      "op_income": -567700000.0,
+      "net_income": -933400000.0,
+      "cfo": 1370500000.0,
+      "capex": 336300000.0,
+      "interest": 211700000.0,
+      "buybacks": 150000000.0,
+      "equity": 14831400000,
+      "cash": 950800000.0,
+      "debt_total": 4165900000.0,
+      "shares": 865500000.0
+    },
+    {
+      "fiscal_year_end": "2025-02-01",
+      "revenue": 5767300000.0,
+      "op_income": -720300000.0,
+      "net_income": -885000000.0,
+      "cfo": 1681200000.0,
+      "capex": 284600000.0,
+      "interest": null,
+      "buybacks": 725000000.0,
+      "equity": 13427000000,
+      "cash": 948300000.0,
+      "debt_total": 4063800000.0,
+      "shares": 866000000.0
+    },
+    {
+      "fiscal_year_end": "2026-01-31",
+      "revenue": 8194600000.0,
+      "op_income": 1322900000.0,
+      "net_income": 2670100000.0,
+      "cfo": 1750500000.0,
+      "capex": 354100000.0,
+      "interest": null,
+      "buybacks": 2040100000.0,
+      "equity": 14308400000,
+      "cash": 2638800000.0,
+      "debt_total": 4470600000.0,
+      "shares": 847300000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/tm2630233d8_425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133817/tm2630233d7_425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/tm2630233d5_425.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133342/tm2630233d4_425.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000026/mrvl-20261111.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526455438/d172329d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526455426/d162070d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526455400/d180177d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443876/d178787d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443872/d165279d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443860/d30592d425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443852/d83846d425.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 35980548,
+      "previousShortPositionQuantity": 32730872,
+      "averageDailyVolumeQuantity": 28049393,
+      "daysToCoverQuantity": 1.28,
+      "changePercent": 9.93
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 32730872,
+      "previousShortPositionQuantity": 26088002,
+      "averageDailyVolumeQuantity": 37672509,
+      "daysToCoverQuantity": 1,
+      "changePercent": 25.46
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 26088002,
+      "previousShortPositionQuantity": 24588610,
+      "averageDailyVolumeQuantity": 21497539,
+      "daysToCoverQuantity": 1.21,
+      "changePercent": 6.1
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 24588610,
+      "previousShortPositionQuantity": 24051742,
+      "averageDailyVolumeQuantity": 22798561,
+      "daysToCoverQuantity": 1.08,
+      "changePercent": 2.23
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 24051742,
+      "previousShortPositionQuantity": 31342713,
+      "averageDailyVolumeQuantity": 16865037,
+      "daysToCoverQuantity": 1.43,
+      "changePercent": -23.26
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 31342713,
+      "previousShortPositionQuantity": 38175634,
+      "averageDailyVolumeQuantity": 18388631,
+      "daysToCoverQuantity": 1.7,
+      "changePercent": -17.9
+    }
+  ]
+}
