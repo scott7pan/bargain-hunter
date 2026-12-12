@@ -1,0 +1,393 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "short-SMCI-2026-12-10",
+    "tickers": [
+      "SMCI"
+    ],
+    "name": "Super Micro Computer, Inc.",
+    "headline": "Morpheus Research short report 2026-12-10: \"Super Micro: Management Claims Clean Hands In Chip Smuggling Scheme, But Fresh Evidence Su\"; stock -10% since",
+    "score": 0.543904,
+    "subtype": "short_report",
+    "metrics": {
+      "short_seller": "Morpheus Research",
+      "title": "Super Micro: Management Claims Clean Hands In Chip Smuggling Scheme, But Fresh Evidence Suggests Additional Senior Executives Were Raided By The FBI And Are Under Federal Investigation, Likely Including CEO Charles Liang",
+      "published": "2026-12-10",
+      "return_since": -0.095936
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.morpheus-research.com/supermicro/"
+    ],
+    "questions": [
+      "Classify the allegations: fraud/accounting (avoid unless clearly refuted) vs. valuation/competition (a sell-off may overshoot).",
+      "Company rebuttal, auditor, insiders buying or selling since the report.",
+      "Price reaction vs. the substance: is the downside now priced in?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1375365,
+    "id": "smart_money:short-SMCI-2026-12-10",
+    "slug": "smart_money-short-SMCI-2026-12-10"
+  },
+  "asof": "2026-12-11",
+  "risk_free": 0.04245,
+  "also_flagged": [
+    {
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "headline": "P/E 6 trailing → 3 on FY2 (EPS CAGR 38%, PEG 0.08); FY2 EPS est. +30% in 90d vs price -42%; revenue y/y 123% → 123% → 298%; backlog 451% y/y; theme: AI compute and infrastructure / servers_and_systems",
+      "score": 1.0
+    }
+  ],
+  "price": {
+    "close": 21.58,
+    "as_of": "2026-12-11",
+    "ret_1m": -0.290831,
+    "ret_3m": -0.412629,
+    "ret_6m": -0.29153,
+    "ret_1y": -0.381662,
+    "ret_ytd": -0.302972,
+    "high_52w": 50.169998,
+    "low_52w": 20.530001,
+    "drawdown_5y": 0.82441,
+    "rv20_yz": 1.087198,
+    "vol_forecast_1m": 0.993312,
+    "beta_1y": 3.436726
+  },
+  "valuation_snapshot": {
+    "market_cap": 14225449679.999998,
+    "ev": 7312853679.999998,
+    "net_cash": 6912596000.0,
+    "fcf": -6971885000.0,
+    "fcf_prev": 1532310000.0,
+    "fcf_yield": -0.490099,
+    "ev_ebit": 1.571736,
+    "earnings_yield": 0.156793,
+    "rev_growth": 0.777854,
+    "op_margin": 0.086176,
+    "op_margin_prev": 0.057027,
+    "interest_cover": 23.912357,
+    "ncav_ratio": 0.967039,
+    "p_tbv": 0.885293,
+    "debt": 0.0,
+    "shares": 659196000.0
+  },
+  "company": {
+    "cik": 1375365,
+    "sic": "3571",
+    "industry": "Electronic Computers",
+    "exchanges": [
+      "Nasdaq",
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0630",
+    "state": "CA"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-06-30",
+      "revenue": null,
+      "op_income": 123947000.0,
+      "net_income": 111865000.0,
+      "cfo": 122955000.0,
+      "capex": 58016000.0,
+      "interest": 2485000.0,
+      "buybacks": null,
+      "cash": 232266000,
+      "equity": 1096225000,
+      "debt_total": 34700000.0,
+      "shares": 50582000.0
+    },
+    {
+      "fiscal_year_end": "2022-06-30",
+      "revenue": null,
+      "op_income": 335167000.0,
+      "net_income": 285163000.0,
+      "cfo": -440801000.0,
+      "capex": 45182000.0,
+      "interest": 6413000.0,
+      "buybacks": null,
+      "cash": 267397000,
+      "equity": 1425575000,
+      "debt_total": 147618000.0,
+      "shares": 52311000.0
+    },
+    {
+      "fiscal_year_end": "2023-06-30",
+      "revenue": null,
+      "op_income": 761142000.0,
+      "net_income": 639998000.0,
+      "cfo": 663580000.0,
+      "capex": 36793000.0,
+      "interest": 10491000.0,
+      "buybacks": null,
+      "cash": 440459000,
+      "equity": 1972005000,
+      "debt_total": 120179000.0,
+      "shares": 529014000.0
+    },
+    {
+      "fiscal_year_end": "2024-06-30",
+      "revenue": null,
+      "op_income": 1210774000.0,
+      "net_income": 1152666000.0,
+      "cfo": -2485972000.0,
+      "capex": 124279000.0,
+      "interest": null,
+      "buybacks": null,
+      "cash": 1669766000,
+      "equity": 5417206000,
+      "debt_total": null,
+      "shares": 588087000.0
+    },
+    {
+      "fiscal_year_end": "2025-06-30",
+      "revenue": null,
+      "op_income": 1252994000.0,
+      "net_income": 1048854000.0,
+      "cfo": 1659524000.0,
+      "capex": 127214000.0,
+      "interest": null,
+      "buybacks": null,
+      "cash": 5169911000,
+      "equity": 6301693000,
+      "debt_total": null,
+      "shares": 594137000.0
+    },
+    {
+      "fiscal_year_end": "2026-06-30",
+      "revenue": null,
+      "op_income": 2770486000.0,
+      "net_income": 2230453000.0,
+      "cfo": -6809886000.0,
+      "capex": 161999000.0,
+      "interest": null,
+      "buybacks": null,
+      "cash": 7521474000,
+      "equity": 14479452000,
+      "debt_total": null,
+      "shares": 656882000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000026/smci-20261103.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000025/smci-20261020.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000024/smci-20261014.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000023/smci-20261007.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-08-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/smci-20260811.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000020/smci-20260805.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000019/smci-20260721.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312526270430/d151436d8k.htm",
+      "items": "1.01,3.03,5.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312526269703/d45696d8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312526268520/d44171d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312526268058/d38067d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312526267973/d41737d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000119312526265112/d44171d424b5.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 83844549,
+      "previousShortPositionQuantity": 83395149,
+      "averageDailyVolumeQuantity": 39117928,
+      "daysToCoverQuantity": 2.14,
+      "changePercent": 0.54
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 83395149,
+      "previousShortPositionQuantity": 75016977,
+      "averageDailyVolumeQuantity": 57377603,
+      "daysToCoverQuantity": 1.45,
+      "changePercent": 11.17
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 75016977,
+      "previousShortPositionQuantity": 80104936,
+      "averageDailyVolumeQuantity": 37715585,
+      "daysToCoverQuantity": 1.99,
+      "changePercent": -6.35
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 80104936,
+      "previousShortPositionQuantity": 87363140,
+      "averageDailyVolumeQuantity": 31309947,
+      "daysToCoverQuantity": 2.56,
+      "changePercent": -8.31
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 87363140,
+      "previousShortPositionQuantity": 95156102,
+      "averageDailyVolumeQuantity": 38793462,
+      "daysToCoverQuantity": 2.25,
+      "changePercent": -8.19
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 95156102,
+      "previousShortPositionQuantity": 93434920,
+      "averageDailyVolumeQuantity": 35717493,
+      "daysToCoverQuantity": 2.66,
+      "changePercent": 1.84
+    }
+  ],
+  "options": {
+    "symbol": "SMCI",
+    "spot": 21.696,
+    "source": "cboe",
+    "n_contracts": 1416,
+    "total_volume": 258350.0,
+    "total_oi": 2752083.0,
+    "iv30": 0.841564,
+    "iv90": 0.899319,
+    "skew25_30d": 0.10178,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 7,
+        "atm_iv": 0.9164
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 13,
+        "atm_iv": 0.8467
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 20,
+        "atm_iv": 0.842
+      },
+      {
+        "expiry": "2027-01-08",
+        "days": 28,
+        "atm_iv": 0.8385
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 35,
+        "atm_iv": 0.8476
+      },
+      {
+        "expiry": "2027-01-22",
+        "days": 42,
+        "atm_iv": 0.8492
+      },
+      {
+        "expiry": "2027-01-29",
+        "days": 49,
+        "atm_iv": 0.8675
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 70,
+        "atm_iv": 0.9103
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 98,
+        "atm_iv": 0.8962
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 161,
+        "atm_iv": 0.897
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 188,
+        "atm_iv": 0.8774
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 280,
+        "atm_iv": 0.8683
+      }
+    ],
+    "median_spread_pct_atm": 0.137705
+  }
+}

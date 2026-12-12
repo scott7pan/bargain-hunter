@@ -1,0 +1,342 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "dutch_tender-SEER",
+    "tickers": [
+      "SEER"
+    ],
+    "name": "Seer, Inc.",
+    "headline": "dutch tender: SC TO-I 2026-11-30 (in book since 2026-12-04); $2.05-2.35 range, odd-lot priority; vs $1.87; spread 9.6%; 330%/yr over 23d; odd lot: 99 shares accepted in full, about $18 per account at the low end; downside to pre-deal price -27%; market-implied completion 74%",
+    "score": 0.675,
+    "subtype": "dutch_tender",
+    "metrics": {
+      "close": 1.87,
+      "deal_value": 2.05,
+      "spread": 0.096257,
+      "days": 23,
+      "days_assumed": false,
+      "ann_return": 3.299225,
+      "excess_vs_tbill": 3.256775,
+      "spread_high": 0.256684,
+      "unaffected": 1.36,
+      "downside": -0.272727,
+      "implied_p_complete": 0.73913,
+      "terms": {
+        "kind": "tender",
+        "status": "announced",
+        "role": "issuer",
+        "price_low": 2.05,
+        "price_high": 2.35,
+        "odd_lot": true,
+        "tender_size_usd": 40000000.0,
+        "expires": "2026-12-29"
+      },
+      "first_seen": "2026-12-04",
+      "filings": [
+        {
+          "form": "SC TO-I",
+          "file_date": "2026-11-30",
+          "adsh": "0001193125-26-480850",
+          "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/d76776dex99a5.htm"
+        }
+      ],
+      "book_key": "tender-SEER",
+      "offer_price": 2.05
+    },
+    "hard_fv": true,
+    "quick_fv": 2.05,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/d76776dex99a5.htm"
+    ],
+    "questions": [
+      "Price range and size vs float; likely clearing price; proration risk."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1726445,
+    "id": "events:dutch_tender-SEER",
+    "slug": "events-dutch_tender-SEER"
+  },
+  "asof": "2026-12-11",
+  "risk_free": 0.04245,
+  "also_flagged": [],
+  "price": {
+    "close": 1.87,
+    "as_of": "2026-12-11",
+    "ret_1m": 0.176101,
+    "ret_3m": -0.020942,
+    "ret_6m": 0.087209,
+    "ret_1y": 0.021858,
+    "ret_ytd": 0.027472,
+    "high_52w": 2.33,
+    "low_52w": 1.36,
+    "drawdown_5y": 0.93283,
+    "rv20_yz": 1.08471,
+    "vol_forecast_1m": 0.535211,
+    "beta_1y": 0.975686
+  },
+  "valuation_snapshot": {
+    "market_cap": 104373614.29,
+    "ev": 75057614.29,
+    "net_cash": 29316000.0,
+    "fcf": -46245000.0,
+    "fcf_prev": -49693000.0,
+    "fcf_yield": -0.443072,
+    "ev_ebit": null,
+    "earnings_yield": -0.705159,
+    "rev_growth": 0.169936,
+    "op_margin": -4.699084,
+    "op_margin_prev": -7.064291,
+    "interest_cover": 99.0,
+    "ncav_ratio": 1.331649,
+    "p_tbv": 0.490268,
+    "debt": 0.0,
+    "shares": 55814767.0
+  },
+  "company": {
+    "cik": 1726445,
+    "sic": "3826",
+    "industry": "Laboratory Analytical Instruments",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 656000.0,
+      "op_income": -33649000.0,
+      "net_income": -32775000.0,
+      "cfo": -20828000.0,
+      "capex": 4534000.0,
+      "interest": 0.0,
+      "buybacks": 13000.0,
+      "cash": 333585000.0,
+      "equity": 431609000,
+      "shares": 59261051.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 6617000.0,
+      "op_income": -71473000.0,
+      "net_income": -71169000.0,
+      "cfo": -46347000.0,
+      "capex": 6922000.0,
+      "interest": 22000.0,
+      "buybacks": 35000.0,
+      "cash": 232813000.0,
+      "equity": 502916000,
+      "shares": 62015483.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 15493000.0,
+      "op_income": -97235000.0,
+      "net_income": -92966000.0,
+      "cfo": -60780000.0,
+      "capex": 10265000.0,
+      "interest": 0.0,
+      "buybacks": 20000.0,
+      "cash": 53208000.0,
+      "equity": 446993000,
+      "shares": 63411046.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 16661000.0,
+      "op_income": -103463000.0,
+      "net_income": -86277000.0,
+      "cfo": -59065000.0,
+      "capex": 7309000.0,
+      "interest": null,
+      "buybacks": 13000.0,
+      "cash": 32499000.0,
+      "equity": 396904000,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 14170000.0,
+      "op_income": -100101000.0,
+      "net_income": -86599000.0,
+      "cfo": -46109000.0,
+      "capex": 3584000.0,
+      "interest": null,
+      "buybacks": 0.0,
+      "cash": 40753000.0,
+      "equity": 327569000,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 16578000.0,
+      "op_income": -77992000.0,
+      "net_income": -73600000.0,
+      "cfo": -44448000.0,
+      "capex": 1797000.0,
+      "interest": null,
+      "buybacks": null,
+      "cash": 47285000.0,
+      "equity": 259307000,
+      "shares": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "SC TO-I",
+      "filingDate": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/d76776dsctoi.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526455566/ck0001726445-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526455529/ck0001726445-20261110.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000137360426000071/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526437906/d178905d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526395523/d110986d8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526344858/ck0001726445-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526344748/ck0001726445-20260811.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526328733/ck0001726445-20260728.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526326858/ck0001726445-20260728.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526308919/d105079d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526294994/ck0001726445-20260701.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526235517/ck0001726445-20260521.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526221724/ck0001726445-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726445/000119312526221696/ck0001726445-20260513.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 318688,
+      "previousShortPositionQuantity": 315578,
+      "averageDailyVolumeQuantity": 1393020,
+      "daysToCoverQuantity": 1,
+      "changePercent": 0.99
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 315578,
+      "previousShortPositionQuantity": 81102,
+      "averageDailyVolumeQuantity": 157625,
+      "daysToCoverQuantity": 2,
+      "changePercent": 289.11
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 81102,
+      "previousShortPositionQuantity": 94400,
+      "averageDailyVolumeQuantity": 186200,
+      "daysToCoverQuantity": 1,
+      "changePercent": -14.09
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 94400,
+      "previousShortPositionQuantity": 108598,
+      "averageDailyVolumeQuantity": 220068,
+      "daysToCoverQuantity": 1,
+      "changePercent": -13.07
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 108598,
+      "previousShortPositionQuantity": 87329,
+      "averageDailyVolumeQuantity": 385529,
+      "daysToCoverQuantity": 1,
+      "changePercent": 24.36
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 87329,
+      "previousShortPositionQuantity": 145773,
+      "averageDailyVolumeQuantity": 157532,
+      "daysToCoverQuantity": 1,
+      "changePercent": -40.09
+    }
+  ],
+  "options": {
+    "symbol": "SEER",
+    "spot": 1.38,
+    "source": "cboe",
+    "n_contracts": 24,
+    "total_volume": 2.0,
+    "total_oi": 1361.0,
+    "iv30": null,
+    "iv90": null,
+    "skew25_30d": null,
+    "term": [],
+    "median_spread_pct_atm": null
+  }
+}

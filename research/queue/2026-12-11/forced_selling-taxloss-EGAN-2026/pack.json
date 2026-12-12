@@ -1,0 +1,342 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-EGAN-2026",
+    "tickers": [
+      "EGAN"
+    ],
+    "name": "EGAIN Corp",
+    "headline": "-52% YTD with positive FCF (yield 16%) - tax-loss candidate",
+    "score": 0.742618,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.521318,
+      "fcf_yield": 0.162782,
+      "market_cap": 126137960.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1066194,
+    "id": "forced_selling:taxloss-EGAN-2026",
+    "slug": "forced_selling-taxloss-EGAN-2026"
+  },
+  "asof": "2026-12-11",
+  "risk_free": 0.04245,
+  "also_flagged": [
+    {
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "headline": "cheap cash generator: FCF yield 16%, EV/EBIT 8.0",
+      "score": 0.695386
+    }
+  ],
+  "price": {
+    "close": 4.94,
+    "as_of": "2026-12-11",
+    "ret_1m": -0.205788,
+    "ret_3m": -0.05,
+    "ret_6m": -0.334232,
+    "ret_1y": -0.506986,
+    "ret_ytd": -0.521318,
+    "high_52w": 11.38,
+    "low_52w": 4.94,
+    "drawdown_5y": 0.690282,
+    "rv20_yz": 0.695913,
+    "vol_forecast_1m": 0.566901,
+    "beta_1y": 1.217742
+  },
+  "valuation_snapshot": {
+    "market_cap": 126137960.0,
+    "ev": 54833960.0,
+    "net_cash": 71304000.0,
+    "fcf": 20533000.0,
+    "fcf_prev": 4698000.0,
+    "fcf_yield": 0.162782,
+    "ev_ebit": 8.03428,
+    "earnings_yield": 0.070367,
+    "rev_growth": 0.030589,
+    "op_margin": 0.07626,
+    "op_margin_prev": 0.050129,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.297991,
+    "p_tbv": 1.81191,
+    "debt": 0.0,
+    "shares": 25534000.0
+  },
+  "company": {
+    "cik": 1066194,
+    "sic": "7372",
+    "industry": "Services-Prepackaged Software",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0630",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-06-30",
+      "revenue": null,
+      "op_income": 7339000.0,
+      "net_income": 6959000.0,
+      "cfo": 13862000.0,
+      "capex": 402000.0,
+      "cash": 63231000,
+      "equity": 46061000,
+      "shares": 31231000.0,
+      "debt_total": null,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-06-30",
+      "revenue": null,
+      "op_income": -2138000.0,
+      "net_income": -2441000.0,
+      "cfo": 8121000.0,
+      "capex": 628000.0,
+      "cash": 72173000,
+      "equity": 56857000,
+      "shares": 31930000.0,
+      "debt_total": null,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2023-06-30",
+      "revenue": null,
+      "op_income": 1389000.0,
+      "net_income": 2109000.0,
+      "cfo": 4621000.0,
+      "capex": 288000.0,
+      "cash": 73201000,
+      "equity": 61696000,
+      "shares": 31482000.0,
+      "debt_total": null,
+      "buybacks": 5763000.0
+    },
+    {
+      "fiscal_year_end": "2024-06-30",
+      "revenue": null,
+      "op_income": 5971000.0,
+      "net_income": 7780000.0,
+      "cfo": 12454000.0,
+      "capex": 198000.0,
+      "cash": 70003000,
+      "equity": 58496000,
+      "shares": 29160000.0,
+      "debt_total": null,
+      "buybacks": 17268000.0
+    },
+    {
+      "fiscal_year_end": "2025-06-30",
+      "revenue": null,
+      "op_income": 4433000.0,
+      "net_income": 32254000.0,
+      "cfo": 5263000.0,
+      "capex": 565000.0,
+      "cash": 62909000,
+      "equity": 80731000,
+      "shares": 27083000.0,
+      "debt_total": null,
+      "buybacks": 15781000.0
+    },
+    {
+      "fiscal_year_end": "2026-06-30",
+      "revenue": null,
+      "op_income": 7965000.0,
+      "net_income": 8876000.0,
+      "cfo": 21150000.0,
+      "capex": 617000.0,
+      "cash": 73336000,
+      "equity": 84213000,
+      "shares": 26171000.0,
+      "debt_total": null,
+      "buybacks": 11510000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619426000023/egan-20261204x8k.htm",
+      "items": "5.02,5.07,8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000110465926127101/egan-20260930x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619426000017/egan-20261030x8k.htm",
+      "items": "2.02,5.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000110465926115474/egan-20261204xdef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000110465926106739/egan-20260630x10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619426000014/egan-20260903x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000110465926061184/egan-20260331x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619426000011/egan-20260514x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000110465926009755/egan-20251231x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619426000007/egan-20260203x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619425000030/egan-20251209x8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000110465925110385/egan-20250930x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619425000027/egan-20251112x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2025-10-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619425000019/egan-20251209xdef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-09-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1066194/000106619425000014/egan-20250922x8k.htm",
+      "items": "1.01,5.02,5.03,5.05,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 1252602,
+      "previousShortPositionQuantity": 1088226,
+      "averageDailyVolumeQuantity": 190921,
+      "daysToCoverQuantity": 6.56,
+      "changePercent": 15.1
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1088226,
+      "previousShortPositionQuantity": 1089272,
+      "averageDailyVolumeQuantity": 160260,
+      "daysToCoverQuantity": 6.79,
+      "changePercent": -0.1
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1089272,
+      "previousShortPositionQuantity": 1344614,
+      "averageDailyVolumeQuantity": 172908,
+      "daysToCoverQuantity": 6.3,
+      "changePercent": -18.99
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1344614,
+      "previousShortPositionQuantity": 1453326,
+      "averageDailyVolumeQuantity": 311062,
+      "daysToCoverQuantity": 4.32,
+      "changePercent": -7.48
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1453326,
+      "previousShortPositionQuantity": 1644537,
+      "averageDailyVolumeQuantity": 273339,
+      "daysToCoverQuantity": 5.32,
+      "changePercent": -11.63
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 1644537,
+      "previousShortPositionQuantity": 1528847,
+      "averageDailyVolumeQuantity": 419467,
+      "daysToCoverQuantity": 3.92,
+      "changePercent": 7.57
+    }
+  ],
+  "options": {
+    "symbol": "EGAN",
+    "spot": 5.62,
+    "source": "cboe",
+    "n_contracts": 36,
+    "total_volume": 0.0,
+    "total_oi": 481.0,
+    "iv30": 1.184235,
+    "iv90": 0.756189,
+    "skew25_30d": -0.195665,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 7,
+        "atm_iv": 2.3819
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 35,
+        "atm_iv": 1.1031
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 70,
+        "atm_iv": 0.7635
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 161,
+        "atm_iv": 0.7448
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-12T12:13:28.550412+00:00",
+  "risk_free": 0.04245,
+  "items": [
+    {
+      "id": "events:merger_agreement-ULBI",
+      "slug": "events-merger_agreement-ULBI",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "ULBI"
+      ],
+      "name": "ULTRALIFE CORP",
+      "score": 0.714465,
+      "headline": "merger agreement: 8-K 2026-10-28 (in book since 2026-12-04); $16 cash; vs $15.36; spread 4.2%; 9%/yr over 180d (timing assumed); downside to pre-deal price -60%; market-implied completion 93%",
+      "pack": "research/queue/2026-12-11/events-merger_agreement-ULBI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:dutch_tender-SEER",
+      "slug": "events-dutch_tender-SEER",
+      "module": "events",
+      "subtype": "dutch_tender",
+      "tickers": [
+        "SEER"
+      ],
+      "name": "Seer, Inc.",
+      "score": 0.675,
+      "headline": "dutch tender: SC TO-I 2026-11-30 (in book since 2026-12-04); $2.05-2.35 range, odd-lot priority; vs $1.87; spread 9.6%; 330%/yr over 23d; odd lot: 99 shares accepted in full, about $18 per account at the low end; downside to pre-deal price -27%; market-implied completion 74%",
+      "pack": "research/queue/2026-12-11/events-dutch_tender-SEER/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-BWIN",
+      "slug": "events-merger_agreement-BWIN",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "BWIN"
+      ],
+      "name": "Baldwin Insurance Group, Inc.",
+      "score": 0.55,
+      "headline": "merger agreement: 8-K 2026-12-11; $32.5 cash + CVR; vs $32.23; spread 0.8%; 2%/yr over 180d (timing assumed); downside to pre-deal price -4%; market-implied completion 83%",
+      "pack": "research/queue/2026-12-11/events-merger_agreement-BWIN/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-EGAN-2026",
+      "slug": "forced_selling-taxloss-EGAN-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "EGAN"
+      ],
+      "name": "EGAIN Corp",
+      "score": 0.742618,
+      "headline": "-52% YTD with positive FCF (yield 16%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-11/forced_selling-taxloss-EGAN-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-ROOT-2026",
+      "slug": "forced_selling-taxloss-ROOT-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "ROOT"
+      ],
+      "name": "Root, Inc.",
+      "score": 0.775176,
+      "headline": "-47% YTD with positive FCF (yield 33%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-11/forced_selling-taxloss-ROOT-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-WOOF-2026",
+      "slug": "forced_selling-taxloss-WOOF-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "WOOF"
+      ],
+      "name": "Petco Health & Wellness Company, Inc.",
+      "score": 0.736842,
+      "headline": "-42% YTD with positive FCF (yield 39%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-11/forced_selling-taxloss-WOOF-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-DBI-2026",
+      "slug": "forced_selling-taxloss-DBI-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "DBI"
+      ],
+      "name": "Designer Brands Inc.",
+      "score": 0.772501,
+      "headline": "-47% YTD with positive FCF (yield 36%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-11/forced_selling-taxloss-DBI-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "earnings_move:HUBG-2026-12-18",
+      "slug": "earnings_move-HUBG-2026-12-18",
+      "module": "earnings_move",
+      "subtype": "rich_event_move",
+      "tickers": [
+        "HUBG"
+      ],
+      "name": "Hub Group, Inc.",
+      "score": 0.835154,
+      "headline": "earnings ~2026-12-18 (est.): options imply 15.2% event move vs 6.9% avg of last 8 (x2.19)",
+      "pack": "research/queue/2026-12-11/earnings_move-HUBG-2026-12-18/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13f-SPCX-2026-09-30-Appaloosa",
+      "slug": "smart_money-13f-SPCX-2026-09-30-Appaloosa",
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "tickers": [
+        "SPCX"
+      ],
+      "name": "SPACE EXPLORATION TECHN CORP",
+      "score": 0.570863,
+      "headline": "Appaloosa added 1626% (7.4% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "pack": "research/queue/2026-12-11/smart_money-13f-SPCX-2026-09-30-Appaloosa/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:short-SMCI-2026-12-10",
+      "slug": "smart_money-short-SMCI-2026-12-10",
+      "module": "smart_money",
+      "subtype": "short_report",
+      "tickers": [
+        "SMCI"
+      ],
+      "name": "Super Micro Computer, Inc.",
+      "score": 0.543904,
+      "headline": "Morpheus Research short report 2026-12-10: \"Super Micro: Management Claims Clean Hands In Chip Smuggling Scheme, But Fresh Evidence Su\"; stock -10% since",
+      "pack": "research/queue/2026-12-11/smart_money-short-SMCI-2026-12-10/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:REPX",
+      "slug": "growth-REPX",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "REPX"
+      ],
+      "name": "Riley Exploration Permian, Inc.",
+      "score": 0.991143,
+      "headline": "P/E 5 trailing → 3 on FY2 (EPS CAGR 62%, PEG 0.06); FY2 EPS est. +51% in 90d vs price -14%; revenue y/y 11% → 94% → 88%",
+      "pack": "research/queue/2026-12-11/growth-REPX/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "dual_class:BATRA-BATRK",
+      "slug": "dual_class-BATRA-BATRK",
+      "module": "dual_class",
+      "subtype": "share_class_spread",
+      "tickers": [
+        "BATRA",
+        "BATRK"
+      ],
+      "name": "BATRA/BATRK",
+      "score": 0.716673,
+      "headline": "BATRA cheap vs BATRK: ratio -3.6% from 1y median (z=-2.7)",
+      "pack": "research/queue/2026-12-11/dual_class-BATRA-BATRK/pack.md",
+      "status": "pending"
+    }
+  ]
+}

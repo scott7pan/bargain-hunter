@@ -1,0 +1,358 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-BWIN",
+    "tickers": [
+      "BWIN"
+    ],
+    "name": "Baldwin Insurance Group, Inc.",
+    "headline": "merger agreement: 8-K 2026-12-11; $32.5 cash + CVR; vs $32.23; spread 0.8%; 2%/yr over 180d (timing assumed); downside to pre-deal price -4%; market-implied completion 83%",
+    "score": 0.55,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 32.23,
+      "deal_value": 32.5,
+      "spread": 0.008377,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.01706,
+      "excess_vs_tbill": -0.02539,
+      "unaffected": 30.879999,
+      "downside": -0.041886,
+      "implied_p_complete": 0.833333,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "unknown",
+        "cash": 32.5,
+        "cvr": true,
+        "trading_symbols": [
+          "BWIN"
+        ]
+      },
+      "first_seen": "2026-12-04",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-09-14",
+          "adsh": "0000950103-26-013874",
+          "url": "https://www.sec.gov/Archives/edgar/data/1781755/000095010326013874/dp253297_8k.htm"
+        },
+        {
+          "form": "8-K",
+          "file_date": "2026-12-11",
+          "adsh": "0001781755-26-000071",
+          "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000071/bwin-20261209.htm"
+        }
+      ],
+      "book_key": "merger-BWIN",
+      "offer_price": 32.5
+    },
+    "hard_fv": true,
+    "quick_fv": 32.5,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1781755/000095010326013874/dp253297_8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000071/bwin-20261209.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1781755,
+    "id": "events:merger_agreement-BWIN",
+    "slug": "events-merger_agreement-BWIN"
+  },
+  "asof": "2026-12-11",
+  "risk_free": 0.04245,
+  "also_flagged": [],
+  "price": {
+    "close": 32.23,
+    "as_of": "2026-12-11",
+    "ret_1m": 0.00593,
+    "ret_3m": 0.007187,
+    "ret_6m": 0.777717,
+    "ret_1y": 0.444644,
+    "ret_ytd": 0.355341,
+    "high_52w": 32.490002,
+    "low_52w": 16.5,
+    "drawdown_5y": 0.422608,
+    "rv20_yz": 0.039521,
+    "vol_forecast_1m": 0.505672,
+    "beta_1y": -0.024945
+  },
+  "valuation_snapshot": {
+    "market_cap": 2995101670.0,
+    "ev": 2826599670.0,
+    "net_cash": 168502000.0,
+    "fcf": -68945000.0,
+    "fcf_prev": 10404000.0,
+    "fcf_yield": -0.023019,
+    "ev_ebit": null,
+    "earnings_yield": -0.018081,
+    "rev_growth": 0.083401,
+    "op_margin": -0.089628,
+    "op_margin_prev": 0.043662,
+    "interest_cover": null,
+    "ncav_ratio": -0.984033,
+    "p_tbv": null,
+    "debt": 20114000.0,
+    "shares": 92929000.0
+  },
+  "company": {
+    "cik": 1781755,
+    "sic": "6411",
+    "industry": "Insurance Agents, Brokers & Service",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": -21938000,
+      "net_income": -15696000,
+      "cfo": 36817000,
+      "capex": 5469000.0,
+      "cash": 108462000,
+      "equity": 367783000,
+      "debt_total": 399000000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 567290000.0,
+      "op_income": -31626000,
+      "net_income": -30646000,
+      "cfo": 40129000,
+      "capex": 5321000.0,
+      "cash": 138292000,
+      "equity": 608383000,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 980720000.0,
+      "op_income": -31098000,
+      "net_income": -41772000,
+      "cfo": -2462000,
+      "capex": 21979000.0,
+      "cash": 118090000,
+      "equity": 608104000,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 1218555000.0,
+      "op_income": -42551000,
+      "net_income": -90141000,
+      "cfo": 46000,
+      "capex": 21376000.0,
+      "cash": 116209000,
+      "equity": 560412000,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 1389037000.0,
+      "op_income": 60648000,
+      "net_income": -24518000,
+      "cfo": 51453000,
+      "capex": null,
+      "cash": 90045000,
+      "equity": 583216000,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 1504884000.0,
+      "op_income": 73936000,
+      "net_income": -33813000,
+      "cfo": -29418000,
+      "capex": null,
+      "cash": 123669000,
+      "equity": 600215000,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "DEFM14A",
+      "filingDate": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126044248/ny20082659x6_defm14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000068/bwin-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000066/bwin-20261109.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000062/bwin-20261027.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000058/bwin-20261009.htm",
+      "items": "9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000053/bwin-20260921.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000095010326013874/dp253297_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000049/bwin-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000047/bwin-20260730.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000042/bwin-20260604.htm",
+      "items": "5.02,5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000034/bwin-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000032/bwin-20260504.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000027/bwin-20260422.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000018/bwin-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781755/000178175526000015/bwin-20260226.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 4515299,
+      "previousShortPositionQuantity": 5662921,
+      "averageDailyVolumeQuantity": 923714,
+      "daysToCoverQuantity": 4.89,
+      "changePercent": -20.27
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 5662921,
+      "previousShortPositionQuantity": 5917172,
+      "averageDailyVolumeQuantity": 1240470,
+      "daysToCoverQuantity": 4.57,
+      "changePercent": -4.3
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 5917172,
+      "previousShortPositionQuantity": 7072423,
+      "averageDailyVolumeQuantity": 1368515,
+      "daysToCoverQuantity": 4.32,
+      "changePercent": -16.33
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 7072423,
+      "previousShortPositionQuantity": 7503095,
+      "averageDailyVolumeQuantity": 2402119,
+      "daysToCoverQuantity": 2.94,
+      "changePercent": -5.74
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 7503095,
+      "previousShortPositionQuantity": 12717049,
+      "averageDailyVolumeQuantity": 5469805,
+      "daysToCoverQuantity": 1.37,
+      "changePercent": -41
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 12717049,
+      "previousShortPositionQuantity": 11483385,
+      "averageDailyVolumeQuantity": 4139388,
+      "daysToCoverQuantity": 3.07,
+      "changePercent": 10.74
+    }
+  ],
+  "options": {
+    "symbol": "BWIN",
+    "spot": 32.15,
+    "source": "cboe",
+    "n_contracts": 90,
+    "total_volume": 1.0,
+    "total_oi": 3481.0,
+    "iv30": 0.551629,
+    "iv90": 0.301201,
+    "skew25_30d": 0.536063,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 7,
+        "atm_iv": 1.4026
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 35,
+        "atm_iv": 0.4817
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 98,
+        "atm_iv": 0.2888
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 188,
+        "atm_iv": 0.2658
+      }
+    ],
+    "median_spread_pct_atm": 1.858586
+  }
+}

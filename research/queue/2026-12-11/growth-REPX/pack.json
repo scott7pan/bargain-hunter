@@ -1,0 +1,381 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "REPX",
+    "tickers": [
+      "REPX"
+    ],
+    "name": "Riley Exploration Permian, Inc.",
+    "headline": "P/E 5 trailing → 3 on FY2 (EPS CAGR 62%, PEG 0.06); FY2 EPS est. +51% in 90d vs price -14%; revenue y/y 11% → 94% → 88%",
+    "score": 0.991143,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": 4.562121,
+      "fwd_pe2": 2.952261,
+      "eps_cagr": 0.623503,
+      "peg2": 0.059045,
+      "eps_revision_90d": 0.512541,
+      "rev_cagr": 0.451256,
+      "trailing_pe": 4.848189,
+      "price_90d": -0.137924,
+      "revision_gap": 0.650465,
+      "consensus": {
+        "eps_fy0": 4.53,
+        "eps_fy1": 7.72667,
+        "eps_fy2": 11.94,
+        "analysts": 5.0,
+        "rev_fy0": 391980000.0,
+        "rev_fy1": 678433330.0,
+        "rev_fy2": 825566670.0,
+        "eps_fy1_90d_ago": 6.53,
+        "rev90_fy1": 0.183257,
+        "eps_fy2_90d_ago": 7.894,
+        "rev90_fy2": 0.512541
+      },
+      "theme": null,
+      "q_yoy0": 0.883006,
+      "q_yoy1": 0.942174,
+      "q_yoy2": 0.1115,
+      "accel": 0.771506,
+      "gm0": null,
+      "gm_change": null,
+      "rpo_growth": null,
+      "rev_growth": -0.044373,
+      "op_margin": 0.456214,
+      "fcf_yield": 0.272562,
+      "market_cap": 779782663.5,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ],
+      "peak_cycle": false,
+      "op_margin_q": 0.530434,
+      "op_margin_base": 0.336722,
+      "analysts": 5.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 1001614,
+    "id": "growth:REPX",
+    "slug": "growth-REPX"
+  },
+  "asof": "2026-12-11",
+  "risk_free": 0.04245,
+  "also_flagged": [],
+  "price": {
+    "close": 35.25,
+    "as_of": "2026-12-11",
+    "ret_1m": -0.176979,
+    "ret_3m": -0.177817,
+    "ret_6m": 0.020166,
+    "ret_1y": 0.335015,
+    "ret_ytd": 0.387713,
+    "high_52w": 53.745815,
+    "low_52w": 23.176485,
+    "drawdown_5y": 0.348822,
+    "rv20_yz": 0.41215,
+    "vol_forecast_1m": 0.480794,
+    "beta_1y": -0.452221
+  },
+  "valuation_snapshot": {
+    "market_cap": 779782663.5,
+    "ev": 993265663.5,
+    "net_cash": -213483000.0,
+    "fcf": 212539000.0,
+    "fcf_prev": 246274000.0,
+    "fcf_yield": 0.272562,
+    "ev_ebit": 3.765394,
+    "earnings_yield": 0.206263,
+    "rev_growth": -0.044373,
+    "op_margin": 0.456214,
+    "op_margin_prev": 0.3747,
+    "interest_cover": 9.318167,
+    "ncav_ratio": -0.72661,
+    "p_tbv": 1.245295,
+    "debt": 240316000.0,
+    "shares": 22121494.0
+  },
+  "company": {
+    "cik": 1001614,
+    "sic": "1311",
+    "industry": "Crude Petroleum & Natural Gas",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-09-30",
+      "revenue": null,
+      "op_income": 59876000.0,
+      "net_income": -65666000.0,
+      "cfo": null,
+      "interest": 4534000.0,
+      "cash": 17067000.0,
+      "debt_total": null,
+      "equity": 221690000.0,
+      "shares": 19672050.0,
+      "capex": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "interest": null,
+      "cash": 8317000.0,
+      "debt_total": null,
+      "equity": 237838000.0,
+      "shares": 19836885.0,
+      "capex": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": 203519000.0,
+      "net_income": 118011000.0,
+      "cfo": 170288000.0,
+      "interest": 1090000.0,
+      "cash": 13301000.0,
+      "debt_total": 56000000.0,
+      "equity": 333446000.0,
+      "shares": 20160980.0,
+      "capex": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": 171893000.0,
+      "net_income": 111591000.0,
+      "cfo": 207195000.0,
+      "interest": 31816000.0,
+      "cash": 15319000.0,
+      "debt_total": 355959000.0,
+      "equity": 421595000.0,
+      "shares": 20405093.0,
+      "capex": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": 153695000.0,
+      "net_income": 88897000.0,
+      "cfo": 246274000.0,
+      "interest": null,
+      "cash": null,
+      "debt_total": 269494000.0,
+      "equity": 510615000.0,
+      "shares": 21482555.0,
+      "capex": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": 133279000.0,
+      "net_income": 160840000.0,
+      "cfo": 212539000.0,
+      "interest": null,
+      "cash": null,
+      "debt_total": 247855000.0,
+      "equity": 634242000.0,
+      "shares": 21718800.0,
+      "capex": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000121390026122366/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000063/rep-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000061/repx-20261029.htm",
+      "items": "1.01,2.02,2.03,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000053/repx-20261005.htm",
+      "items": "1.02,2.03,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000051/rep-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000049/repx-20260805.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000028/repx-20260512.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000022/rep-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000021/repx-20260506.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000114036126014090/ef20069823_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000011/rep-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000010/repx-20260304.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161426000004/repx-20260204.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161425000069/repx-20251224.htm",
+      "items": "2.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001614/000100161425000066/repx-20251215.htm",
+      "items": "7.01,8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 1082136,
+      "previousShortPositionQuantity": 1102115,
+      "averageDailyVolumeQuantity": 183827,
+      "daysToCoverQuantity": 5.89,
+      "changePercent": -1.81
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1102115,
+      "previousShortPositionQuantity": 1166707,
+      "averageDailyVolumeQuantity": 285731,
+      "daysToCoverQuantity": 3.86,
+      "changePercent": -5.54
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1166707,
+      "previousShortPositionQuantity": 1195371,
+      "averageDailyVolumeQuantity": 284267,
+      "daysToCoverQuantity": 4.1,
+      "changePercent": -2.4
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1195371,
+      "previousShortPositionQuantity": 1192071,
+      "averageDailyVolumeQuantity": 190122,
+      "daysToCoverQuantity": 6.29,
+      "changePercent": 0.28
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1192071,
+      "previousShortPositionQuantity": 853579,
+      "averageDailyVolumeQuantity": 422871,
+      "daysToCoverQuantity": 2.82,
+      "changePercent": 39.66
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 853579,
+      "previousShortPositionQuantity": 861343,
+      "averageDailyVolumeQuantity": 373759,
+      "daysToCoverQuantity": 2.28,
+      "changePercent": -0.9
+    }
+  ],
+  "options": {
+    "symbol": "REPX",
+    "spot": 41.04,
+    "source": "cboe",
+    "n_contracts": 92,
+    "total_volume": 14.0,
+    "total_oi": 1155.0,
+    "iv30": 0.618276,
+    "iv90": 0.500986,
+    "skew25_30d": 0.016144,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 7,
+        "atm_iv": 0.9993
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 35,
+        "atm_iv": 0.5962
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 98,
+        "atm_iv": 0.4955
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 188,
+        "atm_iv": 0.4861
+      }
+    ],
+    "median_spread_pct_atm": 0.435899
+  }
+}

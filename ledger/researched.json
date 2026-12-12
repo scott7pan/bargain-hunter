@@ -286,5 +286,53 @@
   "value:KROS": {
     "date": "2026-12-10",
     "score": 0.724122
+  },
+  "events:merger_agreement-ULBI": {
+    "date": "2026-12-11",
+    "score": 0.714465
+  },
+  "events:dutch_tender-SEER": {
+    "date": "2026-12-11",
+    "score": 0.675
+  },
+  "events:merger_agreement-BWIN": {
+    "date": "2026-12-11",
+    "score": 0.55
+  },
+  "forced_selling:taxloss-EGAN-2026": {
+    "date": "2026-12-11",
+    "score": 0.742618
+  },
+  "forced_selling:taxloss-ROOT-2026": {
+    "date": "2026-12-11",
+    "score": 0.775176
+  },
+  "forced_selling:taxloss-WOOF-2026": {
+    "date": "2026-12-11",
+    "score": 0.736842
+  },
+  "forced_selling:taxloss-DBI-2026": {
+    "date": "2026-12-11",
+    "score": 0.772501
+  },
+  "earnings_move:HUBG-2026-12-18": {
+    "date": "2026-12-11",
+    "score": 0.835154
+  },
+  "smart_money:13f-SPCX-2026-09-30-Appaloosa": {
+    "date": "2026-12-11",
+    "score": 0.570863
+  },
+  "smart_money:short-SMCI-2026-12-10": {
+    "date": "2026-12-11",
+    "score": 0.543904
+  },
+  "growth:REPX": {
+    "date": "2026-12-11",
+    "score": 0.991143
+  },
+  "dual_class:BATRA-BATRK": {
+    "date": "2026-12-11",
+    "score": 0.716673
   }
 }

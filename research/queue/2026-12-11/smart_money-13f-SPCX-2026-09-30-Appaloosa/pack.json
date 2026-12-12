@@ -1,0 +1,308 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13f-SPCX-2026-09-30-Appaloosa",
+    "tickers": [
+      "SPCX"
+    ],
+    "name": "SPACE EXPLORATION TECHN CORP",
+    "headline": "Appaloosa added 1626% (7.4% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+    "score": 0.570863,
+    "subtype": "fund_new_position",
+    "metrics": {
+      "fund": "Appaloosa",
+      "issuer": "SPACE EXPLORATION TECHN CORP",
+      "cusip": "84615Q103",
+      "ticker": "SPCX",
+      "weight": 0.073621,
+      "new": false,
+      "change": 16.25924,
+      "period": "2026-09-30"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Why might the fund own it (fund letter, 13D/G, public comments)?",
+      "Approximate cost basis (quarter VWAP) vs. today's price; position size in the fund.",
+      "Does the fund typically hold for years or trade around positions?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps"
+    ],
+    "cik": 1181412,
+    "id": "smart_money:13f-SPCX-2026-09-30-Appaloosa",
+    "slug": "smart_money-13f-SPCX-2026-09-30-Appaloosa"
+  },
+  "asof": "2026-12-11",
+  "risk_free": 0.04245,
+  "also_flagged": [
+    {
+      "module": "vol",
+      "subtype": "cheap_optionality",
+      "headline": "IV30 3% vs forecast RV 62% (x0.06); IV30/IV90 0.06",
+      "score": 0.892382
+    }
+  ],
+  "price": {
+    "close": 144.76,
+    "as_of": "2026-12-11",
+    "ret_1m": 0.03585,
+    "ret_3m": -0.022882,
+    "ret_6m": -0.10059,
+    "ret_1y": null,
+    "ret_ytd": -0.10059,
+    "high_52w": 211.389999,
+    "low_52w": 108.269997,
+    "drawdown_5y": 0.358447,
+    "rv20_yz": 0.721064,
+    "vol_forecast_1m": 0.61875,
+    "beta_1y": 2.051195
+  },
+  "valuation_snapshot": {
+    "market_cap": 1805881000000.0,
+    "ev": 1753887000000.0,
+    "net_cash": 51994000000.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": 0.013123,
+    "p_tbv": 14.803395,
+    "debt": 37861000000.0,
+    "shares": 12475000000.0
+  },
+  "company": {
+    "cik": 1181412,
+    "sic": "7370",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "TX"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "items": "2.03"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
+      "items": "2.01,3.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/spcx-20260804.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026045763/spcx-closing8xkjune2026.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026044955/spcx-pricing8xk.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026044489/spcx8-kxlaunchseniornotes.htm",
+      "items": "7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026043865/spaceexplorationtechnologi.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026043411/spaceexplorationtechnologi.htm",
+      "items": "1.01,3.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026043288/spaceexplorationtechnologi.htm",
+      "items": "3.02,3.03,5.02,5.03,7.01,8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 157505217,
+      "previousShortPositionQuantity": 137068748,
+      "averageDailyVolumeQuantity": 99135526,
+      "daysToCoverQuantity": 1.59,
+      "changePercent": 14.91
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 137068748,
+      "previousShortPositionQuantity": 141051437,
+      "averageDailyVolumeQuantity": 103649454,
+      "daysToCoverQuantity": 1.32,
+      "changePercent": -2.82
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 141051437,
+      "previousShortPositionQuantity": 167294863,
+      "averageDailyVolumeQuantity": 115486750,
+      "daysToCoverQuantity": 1.22,
+      "changePercent": -15.69
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 167294863,
+      "previousShortPositionQuantity": 180996777,
+      "averageDailyVolumeQuantity": 87829960,
+      "daysToCoverQuantity": 1.9,
+      "changePercent": -7.57
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 180996777,
+      "previousShortPositionQuantity": 162252035,
+      "averageDailyVolumeQuantity": 98678582,
+      "daysToCoverQuantity": 1.83,
+      "changePercent": 11.55
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 162252035,
+      "previousShortPositionQuantity": 173619060,
+      "averageDailyVolumeQuantity": 80326153,
+      "daysToCoverQuantity": 2.02,
+      "changePercent": -6.55
+    }
+  ],
+  "options": {
+    "symbol": "SPCX",
+    "spot": 143.9601,
+    "source": "cboe",
+    "n_contracts": 4363,
+    "total_volume": 1412148.0,
+    "total_oi": 6685393.0,
+    "iv30": 0.03436,
+    "iv90": 0.559607,
+    "skew25_30d": -0.246158,
+    "term": [
+      {
+        "expiry": "2026-12-14",
+        "days": 3,
+        "atm_iv": 0.4493
+      },
+      {
+        "expiry": "2026-12-16",
+        "days": 5,
+        "atm_iv": 0.5362
+      },
+      {
+        "expiry": "2026-12-18",
+        "days": 7,
+        "atm_iv": 0.3192
+      },
+      {
+        "expiry": "2026-12-21",
+        "days": 10,
+        "atm_iv": 0.5907
+      },
+      {
+        "expiry": "2026-12-23",
+        "days": 12,
+        "atm_iv": 0.5947
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 13,
+        "atm_iv": 0.3009
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 20,
+        "atm_iv": 0.0375
+      },
+      {
+        "expiry": "2027-01-08",
+        "days": 28,
+        "atm_iv": 0.0303
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 35,
+        "atm_iv": 0.0413
+      },
+      {
+        "expiry": "2027-01-22",
+        "days": 42,
+        "atm_iv": 0.5223
+      },
+      {
+        "expiry": "2027-01-29",
+        "days": 49,
+        "atm_iv": 0.546
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 70,
+        "atm_iv": 0.5649
+      }
+    ],
+    "median_spread_pct_atm": 0.269044
+  }
+}
