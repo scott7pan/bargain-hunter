@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-14",
+  "generated": "2026-12-15T16:28:29.686544+00:00",
+  "risk_free": 0.04278,
+  "items": [
+    {
+      "id": "events:merger_agreement-SMHI",
+      "slug": "events-merger_agreement-SMHI",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "SMHI"
+      ],
+      "name": "SEACOR Marine Holdings Inc.",
+      "score": 1.0,
+      "headline": "merger agreement: 8-K 2026-12-14; $9.5 cash; vs $8.11; spread 17.1%; 34%/yr over 198d; downside to pre-deal price -0%; market-implied completion 3%",
+      "pack": "research/queue/2026-12-14/events-merger_agreement-SMHI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-BTQ-2026-12-14",
+      "slug": "forced_selling-drop-BTQ-2026-12-14",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "BTQ"
+      ],
+      "name": "BTQ Technologies Corp.",
+      "score": 0.704134,
+      "headline": "fell 29% on 2026-12-14 with no earnings release that day",
+      "pack": "research/queue/2026-12-14/forced_selling-drop-BTQ-2026-12-14/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-DMRC-2026-12-14",
+      "slug": "forced_selling-drop-DMRC-2026-12-14",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "DMRC"
+      ],
+      "name": "Digimarc Corp",
+      "score": 0.636224,
+      "headline": "fell 24% on 2026-12-14 with no earnings release that day",
+      "pack": "research/queue/2026-12-14/forced_selling-drop-DMRC-2026-12-14/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-RH-2026-12-11",
+      "slug": "forced_selling-drop-RH-2026-12-11",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "RH"
+      ],
+      "name": "RH",
+      "score": 0.614116,
+      "headline": "fell 23% on 2026-12-11 with no earnings release that day; FCF yield 23%",
+      "pack": "research/queue/2026-12-14/forced_selling-drop-RH-2026-12-11/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "earnings_move:FUL-2026-12-24",
+      "slug": "earnings_move-FUL-2026-12-24",
+      "module": "earnings_move",
+      "subtype": "rich_event_move",
+      "tickers": [
+        "FUL"
+      ],
+      "name": "FULLER H B CO",
+      "score": 0.896917,
+      "headline": "earnings ~2026-12-24 (est.): options imply 9.8% event move vs 3.6% avg of last 8 (x2.68)",
+      "pack": "research/queue/2026-12-14/earnings_move-FUL-2026-12-24/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-FISN-2026-12-14",
+      "slug": "forced_selling-drop-FISN-2026-12-14",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "FISN"
+      ],
+      "name": "DEEP FISSION, INC.",
+      "score": 0.598529,
+      "headline": "fell 22% on 2026-12-14 with no earnings release that day",
+      "pack": "research/queue/2026-12-14/forced_selling-drop-FISN-2026-12-14/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13f-NVDA-2026-09-30-Third Point",
+      "slug": "smart_money-13f-NVDA-2026-09-30-Third-Point",
+      "module": "smart_money",
+      "subtype": "fund_new_position",
+      "tickers": [
+        "NVDA"
+      ],
+      "name": "NVIDIA CORPORATION",
+      "score": 0.576239,
+      "headline": "Third Point new position (7.5% of 13F portfolio, period 2026-09-30, filed 2026-11-16)",
+      "pack": "research/queue/2026-12-14/smart_money-13f-NVDA-2026-09-30-Third-Point/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:LRCX",
+      "slug": "growth-LRCX",
+      "module": "growth",
+      "subtype": "forward_cheap+acceleration",
+      "tickers": [
+        "LRCX"
+      ],
+      "name": "LAM RESEARCH CORP",
+      "score": 0.986796,
+      "headline": "P/E 30 trailing → 14 on FY2 (EPS CAGR 45%, PEG 0.32); FY2 EPS est. +5% in 90d vs price -45%; revenue y/y 22% → 24% → 54%; backlog -4% y/y; theme: AI compute and infrastructure / semicap_and_packaging",
+      "pack": "research/queue/2026-12-14/growth-LRCX/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:IRWD",
+      "slug": "value-IRWD",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "IRWD"
+      ],
+      "name": "IRONWOOD PHARMACEUTICALS INC",
+      "score": 0.713931,
+      "headline": "cheap cash generator: FCF yield 13%, EV/EBIT 3.6",
+      "pack": "research/queue/2026-12-14/value-IRWD/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:ALAB",
+      "slug": "growth-ALAB",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum",
+      "tickers": [
+        "ALAB"
+      ],
+      "name": "Astera Labs, Inc.",
+      "score": 0.97374,
+      "headline": "P/E 147 trailing → 25 on FY2 (EPS CAGR 65%, PEG 0.51); FY2 EPS est. +13% in 90d vs price -36%; revenue y/y 93% → 104% → 154%; theme: AI compute and infrastructure / accelerators_and_semis",
+      "pack": "research/queue/2026-12-14/growth-ALAB/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:FIVN",
+      "slug": "value-FIVN",
+      "module": "value",
+      "subtype": "turnaround_inflection",
+      "tickers": [
+        "FIVN"
+      ],
+      "name": "Five9, Inc.",
+      "score": 0.705717,
+      "headline": "turnaround inflection: op margin -5% -> 4%, 83% below 5y high, insider-buy score 65",
+      "pack": "research/queue/2026-12-14/value-FIVN/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:MBLY",
+      "slug": "value-MBLY",
+      "module": "value",
+      "subtype": "net_cash_or_net_net",
+      "tickers": [
+        "MBLY"
+      ],
+      "name": "Mobileye Global Inc.",
+      "score": 0.701666,
+      "headline": "net cash or net net: net cash $1.3B vs mkt cap $1.2B, NCAV/mcap 1.22",
+      "pack": "research/queue/2026-12-14/value-MBLY/pack.md",
+      "status": "pending"
+    }
+  ]
+}

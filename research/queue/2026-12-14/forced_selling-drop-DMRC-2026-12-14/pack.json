@@ -1,0 +1,247 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-DMRC-2026-12-14",
+    "tickers": [
+      "DMRC"
+    ],
+    "name": "Digimarc Corp",
+    "headline": "fell 24% on 2026-12-14 with no earnings release that day",
+    "score": 0.636224,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.240816,
+      "date": "2026-12-14",
+      "earnings_day": false,
+      "fcf_yield": null,
+      "market_cap": 100633440.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 2119322,
+    "id": "forced_selling:drop-DMRC-2026-12-14",
+    "slug": "forced_selling-drop-DMRC-2026-12-14"
+  },
+  "asof": "2026-12-14",
+  "risk_free": 0.04278,
+  "also_flagged": [],
+  "price": {
+    "close": 3.72,
+    "as_of": "2026-12-14",
+    "ret_1m": -0.499327,
+    "ret_3m": -0.261905,
+    "ret_6m": -0.671668,
+    "ret_1y": -0.591658,
+    "ret_ytd": -0.411392,
+    "high_52w": 16.43,
+    "low_52w": 3.72,
+    "drawdown_5y": 0.923013,
+    "rv20_yz": 1.546125,
+    "vol_forecast_1m": 0.931022,
+    "beta_1y": 2.224425
+  },
+  "valuation_snapshot": {
+    "market_cap": 100633440.0,
+    "ev": 78580440.0,
+    "net_cash": 22053000.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.148788,
+    "p_tbv": 5.277055,
+    "debt": 0.0,
+    "shares": 27052000.0
+  },
+  "company": {
+    "cik": 2119322,
+    "sic": "7373",
+    "industry": "Services-Computer Integrated Systems Design",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "OR"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926037017/desp20261115_8k.htm",
+      "items": "1.01,5.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/desp20260930_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036556/desp20261103d_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926031541/desp20260924_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926031539/desp20260923_424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926028000/desp20260630d_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926027662/desp20260604_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926027384/desp20260812_8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "S-3",
+      "filingDate": "2026-07-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926022825/desp20260630_s3.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926022813/desp20260701_8k.htm",
+      "items": "5.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000119312526260883/d61331d8k.htm",
+      "items": "1.01,5.02,8.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000119312526260762/d326733d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926018033/desp20260518_8k.htm",
+      "items": "5.03,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 2457545,
+      "previousShortPositionQuantity": 2456064,
+      "averageDailyVolumeQuantity": 205376,
+      "daysToCoverQuantity": 11.97,
+      "changePercent": 0.06
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 2456064,
+      "previousShortPositionQuantity": 2489534,
+      "averageDailyVolumeQuantity": 157114,
+      "daysToCoverQuantity": 15.63,
+      "changePercent": -1.34
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 2489534,
+      "previousShortPositionQuantity": 2531762,
+      "averageDailyVolumeQuantity": 166810,
+      "daysToCoverQuantity": 14.92,
+      "changePercent": -1.67
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 2531762,
+      "previousShortPositionQuantity": 2550721,
+      "averageDailyVolumeQuantity": 163526,
+      "daysToCoverQuantity": 15.48,
+      "changePercent": -0.74
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2550721,
+      "previousShortPositionQuantity": 2483811,
+      "averageDailyVolumeQuantity": 180492,
+      "daysToCoverQuantity": 14.13,
+      "changePercent": 2.69
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 2483811,
+      "previousShortPositionQuantity": 2310874,
+      "averageDailyVolumeQuantity": 149538,
+      "daysToCoverQuantity": 16.61,
+      "changePercent": 7.48
+    }
+  ],
+  "options": {
+    "symbol": "DMRC",
+    "spot": 5.54,
+    "source": "cboe",
+    "n_contracts": 72,
+    "total_volume": 211.0,
+    "total_oi": 5829.0,
+    "iv30": 1.194845,
+    "iv90": 1.038562,
+    "skew25_30d": -0.18839,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 4,
+        "atm_iv": 2.6572
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 32,
+        "atm_iv": 1.172
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 95,
+        "atm_iv": 1.0344
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 185,
+        "atm_iv": 1.0816
+      }
+    ],
+    "median_spread_pct_atm": 0.736702
+  }
+}

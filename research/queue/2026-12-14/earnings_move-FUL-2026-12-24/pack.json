@@ -1,0 +1,354 @@
+{
+  "candidate": {
+    "module": "earnings_move",
+    "key": "FUL-2026-12-24",
+    "tickers": [
+      "FUL"
+    ],
+    "name": "FULLER H B CO",
+    "headline": "earnings ~2026-12-24 (est.): options imply 9.8% event move vs 3.6% avg of last 8 (x2.68)",
+    "score": 0.896917,
+    "subtype": "rich_event_move",
+    "metrics": {
+      "next_earnings_est": "2026-12-24",
+      "expiry": "2027-01-15",
+      "straddle_move": 0.137868,
+      "implied_event_move": 0.097678,
+      "hist_moves": [
+        0.032483,
+        0.00825,
+        0.098133,
+        0.019249,
+        0.066766,
+        0.042464,
+        0.021119,
+        0.002992
+      ],
+      "hist_mean": 0.036432,
+      "ratio": 2.6811,
+      "base_iv": 0.425344
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Confirm the earnings date and time (before open / after close) on the company IR site.",
+      "What is different this quarter (guidance change, new segment, macro shock) vs the historical reactions?",
+      "Pick a defined-risk structure: long straddle/strangle if cheap, iron fly/condor if rich."
+    ],
+    "instruments": [
+      "iron_fly"
+    ],
+    "cik": 39368,
+    "id": "earnings_move:FUL-2026-12-24",
+    "slug": "earnings_move-FUL-2026-12-24"
+  },
+  "asof": "2026-12-14",
+  "risk_free": 0.04278,
+  "also_flagged": [],
+  "price": {
+    "close": 47.37,
+    "as_of": "2026-12-14",
+    "ret_1m": -0.04245,
+    "ret_3m": -0.064625,
+    "ret_6m": -0.257819,
+    "ret_1y": -0.209553,
+    "ret_ytd": -0.201562,
+    "high_52w": 66.593246,
+    "low_52w": 45.78,
+    "drawdown_5y": 0.439995,
+    "rv20_yz": 0.373056,
+    "vol_forecast_1m": 0.337277,
+    "beta_1y": 0.922777
+  },
+  "valuation_snapshot": {
+    "market_cap": 2549359560.03,
+    "ev": 4506676560.03,
+    "net_cash": -1957317000.0,
+    "fcf": 121218000.0,
+    "fcf_prev": 163199000.0,
+    "fcf_yield": 0.047548,
+    "ev_ebit": 12.942038,
+    "earnings_yield": 0.05961,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 2.611402,
+    "ncav_ratio": -0.695531,
+    "p_tbv": null,
+    "debt": 2054547000.0,
+    "shares": 53818019.0
+  },
+  "company": {
+    "cik": 39368,
+    "sic": "2891",
+    "industry": "Adhesives & Sealants",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1128",
+    "state": "MN"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2023-12-02",
+      "revenue": null,
+      "op_income": 355137000.0,
+      "net_income": 144906000.0,
+      "cfo": 378398000.0,
+      "capex": 119137000.0,
+      "interest": 134602000.0,
+      "buybacks": 2567000.0,
+      "cash": 179453000.0,
+      "debt_total": 1836590000.0,
+      "equity": 1755205000.0,
+      "shares": 54092987.0
+    },
+    {
+      "fiscal_year_end": "2023-12-03",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": null,
+      "debt_total": null,
+      "equity": null,
+      "shares": 53676576.0
+    },
+    {
+      "fiscal_year_end": "2024-11-29",
+      "revenue": null,
+      "op_income": null,
+      "net_income": 130256000.0,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": null,
+      "debt_total": null,
+      "equity": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2024-11-30",
+      "revenue": null,
+      "op_income": 348220000.0,
+      "net_income": 130256000.0,
+      "cfo": 302437000.0,
+      "capex": 139238000.0,
+      "interest": 133124000.0,
+      "buybacks": 39558000.0,
+      "cash": 169352000.0,
+      "debt_total": 2010052000.0,
+      "equity": 1828659000.0,
+      "shares": 54657103.0
+    },
+    {
+      "fiscal_year_end": "2024-12-02",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "buybacks": null,
+      "cash": null,
+      "debt_total": null,
+      "equity": null,
+      "shares": 54092987.0
+    },
+    {
+      "fiscal_year_end": "2025-11-29",
+      "revenue": null,
+      "op_income": null,
+      "net_income": 151967000.0,
+      "cfo": 263493000.0,
+      "capex": 142275000.0,
+      "interest": 133346000.0,
+      "buybacks": 60713000.0,
+      "cash": 107213000.0,
+      "debt_total": 2016937000.0,
+      "equity": 2003218000.0,
+      "shares": 54174963.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926038626/ful20261202_8k.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926037194/ful20261113_8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926033155/ful20261020_8k.htm",
+      "items": "1.01,1.02,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926032883/ful20261016_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926032400/ful20261008_8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926032108/ful20261005d_8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926031283/ful20260925_8k.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926031145/ful20260831c_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926031113/ful20260923_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926023846/ful20260717_8k.htm",
+      "items": "1.01,1.02,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926021844/ful20260625_8k.htm",
+      "items": "1.01,2.03,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926021677/ful20260530_10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926021622/ful20260624_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926012689/ful20260416_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-03-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926009924/ful20260228_10q.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 2200205,
+      "previousShortPositionQuantity": 2214225,
+      "averageDailyVolumeQuantity": 450643,
+      "daysToCoverQuantity": 4.88,
+      "changePercent": -0.63
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 2214225,
+      "previousShortPositionQuantity": 2201091,
+      "averageDailyVolumeQuantity": 541210,
+      "daysToCoverQuantity": 4.09,
+      "changePercent": 0.6
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 2201091,
+      "previousShortPositionQuantity": 2365737,
+      "averageDailyVolumeQuantity": 648176,
+      "daysToCoverQuantity": 3.4,
+      "changePercent": -6.96
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 2365737,
+      "previousShortPositionQuantity": 2869611,
+      "averageDailyVolumeQuantity": 798232,
+      "daysToCoverQuantity": 2.96,
+      "changePercent": -17.56
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2869611,
+      "previousShortPositionQuantity": 2926989,
+      "averageDailyVolumeQuantity": 1241282,
+      "daysToCoverQuantity": 2.31,
+      "changePercent": -1.96
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 2926989,
+      "previousShortPositionQuantity": 3040474,
+      "averageDailyVolumeQuantity": 603975,
+      "daysToCoverQuantity": 4.85,
+      "changePercent": -3.73
+    }
+  ],
+  "options": {
+    "symbol": "FUL",
+    "spot": 46.24,
+    "source": "cboe",
+    "n_contracts": 88,
+    "total_volume": 0.0,
+    "total_oi": 807.0,
+    "iv30": 0.608271,
+    "iv90": 0.425344,
+    "skew25_30d": -0.002728,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 4,
+        "atm_iv": 1.3306
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 32,
+        "atm_iv": 0.5971
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 67,
+        "atm_iv": 0.4666
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 158,
+        "atm_iv": 0.3672
+      }
+    ],
+    "median_spread_pct_atm": 0.962025
+  }
+}

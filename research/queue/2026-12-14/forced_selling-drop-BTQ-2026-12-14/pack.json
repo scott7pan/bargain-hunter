@@ -1,0 +1,183 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-BTQ-2026-12-14",
+    "tickers": [
+      "BTQ"
+    ],
+    "name": "BTQ Technologies Corp.",
+    "headline": "fell 29% on 2026-12-14 with no earnings release that day",
+    "score": 0.704134,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.286089,
+      "date": "2026-12-14",
+      "earnings_day": false,
+      "fcf_yield": null,
+      "market_cap": 203994861.92
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1821866,
+    "id": "forced_selling:drop-BTQ-2026-12-14",
+    "slug": "forced_selling-drop-BTQ-2026-12-14"
+  },
+  "asof": "2026-12-14",
+  "risk_free": 0.04278,
+  "also_flagged": [],
+  "price": {
+    "close": 1.36,
+    "as_of": "2026-12-14",
+    "ret_1m": -0.10231,
+    "ret_3m": -0.484849,
+    "ret_6m": -0.745794,
+    "ret_1y": -0.786834,
+    "ret_ytd": -0.737452,
+    "high_52w": 6.61,
+    "low_52w": 1.03,
+    "drawdown_5y": 0.915,
+    "rv20_yz": 1.967571,
+    "vol_forecast_1m": 1.424247,
+    "beta_1y": 3.94815
+  },
+  "valuation_snapshot": {
+    "market_cap": 203994861.92,
+    "ev": 203994861.92,
+    "net_cash": 0.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": null,
+    "shares": 149996222.0
+  },
+  "company": {
+    "cik": 1821866,
+    "sic": "7370",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "A1"
+  },
+  "annual": [],
+  "filings": [],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 10828504,
+      "previousShortPositionQuantity": 9734568,
+      "averageDailyVolumeQuantity": 3005065,
+      "daysToCoverQuantity": 3.6,
+      "changePercent": 11.24
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 9734568,
+      "previousShortPositionQuantity": 11676731,
+      "averageDailyVolumeQuantity": 1761291,
+      "daysToCoverQuantity": 5.53,
+      "changePercent": -16.63
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 11676731,
+      "previousShortPositionQuantity": 11146481,
+      "averageDailyVolumeQuantity": 1616020,
+      "daysToCoverQuantity": 7.23,
+      "changePercent": 4.76
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 11146481,
+      "previousShortPositionQuantity": 10627173,
+      "averageDailyVolumeQuantity": 1868215,
+      "daysToCoverQuantity": 5.97,
+      "changePercent": 4.89
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 10627173,
+      "previousShortPositionQuantity": 11573834,
+      "averageDailyVolumeQuantity": 2236250,
+      "daysToCoverQuantity": 4.75,
+      "changePercent": -8.18
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 11573834,
+      "previousShortPositionQuantity": 12014080,
+      "averageDailyVolumeQuantity": 2592681,
+      "daysToCoverQuantity": 4.46,
+      "changePercent": -3.66
+    }
+  ],
+  "options": {
+    "symbol": "BTQ",
+    "spot": 1.05,
+    "source": "cboe",
+    "n_contracts": 116,
+    "total_volume": 172.0,
+    "total_oi": 21857.0,
+    "iv30": 3.527275,
+    "iv90": 2.499298,
+    "skew25_30d": -1.223607,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 32,
+        "atm_iv": 3.5273
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 123,
+        "atm_iv": 2.3086
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 214,
+        "atm_iv": 1.8968
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 403,
+        "atm_iv": 1.5728
+      },
+      {
+        "expiry": "2028-06-16",
+        "days": 550,
+        "atm_iv": 0.9703
+      },
+      {
+        "expiry": "2028-12-15",
+        "days": 732,
+        "atm_iv": 1.3896
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 767,
+        "atm_iv": 1.3654
+      }
+    ],
+    "median_spread_pct_atm": 1.708333
+  }
+}

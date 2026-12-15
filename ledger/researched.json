@@ -334,5 +334,53 @@
   "dual_class:BATRA-BATRK": {
     "date": "2026-12-11",
     "score": 0.716673
+  },
+  "events:merger_agreement-SMHI": {
+    "date": "2026-12-14",
+    "score": 1.0
+  },
+  "forced_selling:drop-BTQ-2026-12-14": {
+    "date": "2026-12-14",
+    "score": 0.704134
+  },
+  "forced_selling:drop-DMRC-2026-12-14": {
+    "date": "2026-12-14",
+    "score": 0.636224
+  },
+  "forced_selling:drop-RH-2026-12-11": {
+    "date": "2026-12-14",
+    "score": 0.614116
+  },
+  "earnings_move:FUL-2026-12-24": {
+    "date": "2026-12-14",
+    "score": 0.896917
+  },
+  "forced_selling:drop-FISN-2026-12-14": {
+    "date": "2026-12-14",
+    "score": 0.598529
+  },
+  "smart_money:13f-NVDA-2026-09-30-Third Point": {
+    "date": "2026-12-14",
+    "score": 0.576239
+  },
+  "growth:LRCX": {
+    "date": "2026-12-14",
+    "score": 0.986796
+  },
+  "value:IRWD": {
+    "date": "2026-12-14",
+    "score": 0.713931
+  },
+  "growth:ALAB": {
+    "date": "2026-12-14",
+    "score": 0.97374
+  },
+  "value:FIVN": {
+    "date": "2026-12-14",
+    "score": 0.705717
+  },
+  "value:MBLY": {
+    "date": "2026-12-14",
+    "score": 0.701666
   }
 }

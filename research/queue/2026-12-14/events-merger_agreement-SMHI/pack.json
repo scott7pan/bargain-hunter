@@ -1,0 +1,354 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-SMHI",
+    "tickers": [
+      "SMHI"
+    ],
+    "name": "SEACOR Marine Holdings Inc.",
+    "headline": "merger agreement: 8-K 2026-12-14; $9.5 cash; vs $8.11; spread 17.1%; 34%/yr over 198d; downside to pre-deal price -0%; market-implied completion 3%",
+    "score": 1.0,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 8.11,
+      "deal_value": 9.5,
+      "spread": 0.171393,
+      "days": 198,
+      "days_assumed": false,
+      "ann_return": 0.338594,
+      "excess_vs_tbill": 0.295814,
+      "unaffected": 8.07,
+      "downside": -0.004932,
+      "implied_p_complete": 0.027972,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "target",
+        "cash": 9.5,
+        "acquirer": "Singapore",
+        "expected_close": "2027-06-30",
+        "close_text": "expected to close in the first half of 2027",
+        "trading_symbols": [
+          "SMHI"
+        ]
+      },
+      "first_seen": "2026-12-14",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-12-14",
+          "adsh": "0001193125-26-496167",
+          "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/d184405d8k.htm"
+        }
+      ],
+      "book_key": "merger-SMHI",
+      "offer_price": 9.5
+    },
+    "hard_fv": true,
+    "quick_fv": 9.5,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/d184405d8k.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1690334,
+    "id": "events:merger_agreement-SMHI",
+    "slug": "events-merger_agreement-SMHI"
+  },
+  "asof": "2026-12-14",
+  "risk_free": 0.04278,
+  "also_flagged": [],
+  "price": {
+    "close": 8.11,
+    "as_of": "2026-12-14",
+    "ret_1m": -0.071019,
+    "ret_3m": -0.15256,
+    "ret_6m": 0.124827,
+    "ret_1y": 0.135854,
+    "ret_ytd": 0.356187,
+    "high_52w": 9.96,
+    "low_52w": 5.91,
+    "drawdown_5y": 0.472005,
+    "rv20_yz": 0.78931,
+    "vol_forecast_1m": 0.581825,
+    "beta_1y": 0.994187
+  },
+  "valuation_snapshot": {
+    "market_cap": 220195599.42,
+    "ev": 491254599.42,
+    "net_cash": -271059000.0,
+    "fcf": -85184000.0,
+    "fcf_prev": -17556000.0,
+    "fcf_yield": -0.386856,
+    "ev_ebit": 162.130231,
+    "earnings_yield": -0.126251,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": -0.978839,
+    "p_tbv": 0.903104,
+    "debt": 312983000.0,
+    "shares": 27151122.0
+  },
+  "company": {
+    "cik": 1690334,
+    "sic": "4412",
+    "industry": "Deep Sea Foreign Transportation of  Freight",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": -71639000.0,
+      "net_income": -78915000.0,
+      "cfo": null,
+      "capex": 20808000.0,
+      "interest": 30691000.0,
+      "cash": 32666000,
+      "equity": 401517000.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": -37148000.0,
+      "net_income": 33136000.0,
+      "cfo": null,
+      "capex": 7003000.0,
+      "interest": 28111000.0,
+      "cash": 37619000,
+      "equity": 446221000.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": -53999000.0,
+      "net_income": -71650000.0,
+      "cfo": -14616000.0,
+      "capex": 462000.0,
+      "interest": 29706000.0,
+      "cash": 39963000,
+      "equity": 378825000.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": 35518000.0,
+      "net_income": -9314000.0,
+      "cfo": 8947000.0,
+      "capex": 10604000.0,
+      "interest": 37504000.0,
+      "cash": 67455000,
+      "equity": 373903000.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": -10429000.0,
+      "net_income": -78124000.0,
+      "cfo": -10262000.0,
+      "capex": 7294000.0,
+      "interest": null,
+      "cash": 59491000,
+      "equity": 298001000.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": 13716000.0,
+      "net_income": null,
+      "cfo": -36401000.0,
+      "capex": 48783000.0,
+      "interest": null,
+      "cash": 68934000,
+      "equity": 264351000.0,
+      "buybacks": 7089000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/d184405d8k.htm",
+      "items": "7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000027/smhi-20261028.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000025/smhi-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000020/smhi-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000021/smhi-20260729.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-06-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000092189526001643/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000014/smhi-20260602.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000012/smhi-20260520.htm",
+      "items": "1.01,2.03,8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000008/smhi-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000169033426000009/smhi-20260429.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526159284/d891931ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526072102/smhi-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526072103/smhi-20260225.htm",
+      "items": "2.02,7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312525280517/smhi-20251113.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312525256420/smhi-20250930.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 952857,
+      "previousShortPositionQuantity": 979177,
+      "averageDailyVolumeQuantity": 474619,
+      "daysToCoverQuantity": 2.01,
+      "changePercent": -2.69
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 979177,
+      "previousShortPositionQuantity": 1011485,
+      "averageDailyVolumeQuantity": 283167,
+      "daysToCoverQuantity": 3.46,
+      "changePercent": -3.19
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1011485,
+      "previousShortPositionQuantity": 920309,
+      "averageDailyVolumeQuantity": 113023,
+      "daysToCoverQuantity": 8.95,
+      "changePercent": 9.91
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 920309,
+      "previousShortPositionQuantity": 896316,
+      "averageDailyVolumeQuantity": 91340,
+      "daysToCoverQuantity": 10.08,
+      "changePercent": 2.68
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 896316,
+      "previousShortPositionQuantity": 871174,
+      "averageDailyVolumeQuantity": 99787,
+      "daysToCoverQuantity": 8.98,
+      "changePercent": 2.89
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 871174,
+      "previousShortPositionQuantity": 837223,
+      "averageDailyVolumeQuantity": 83747,
+      "daysToCoverQuantity": 10.4,
+      "changePercent": 4.06
+    }
+  ],
+  "options": {
+    "symbol": "SMHI",
+    "spot": 7.06,
+    "source": "cboe",
+    "n_contracts": 50,
+    "total_volume": 0.0,
+    "total_oi": 1143.0,
+    "iv30": 1.362505,
+    "iv90": 0.97285,
+    "skew25_30d": 0.515636,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 32,
+        "atm_iv": 1.3625
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 123,
+        "atm_iv": 0.901
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 214,
+        "atm_iv": 0.7341
+      }
+    ],
+    "median_spread_pct_atm": 1.962264
+  }
+}

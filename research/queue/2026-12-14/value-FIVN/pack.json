@@ -1,0 +1,381 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "FIVN",
+    "tickers": [
+      "FIVN"
+    ],
+    "name": "Five9, Inc.",
+    "headline": "turnaround inflection: op margin -5% -> 4%, 83% below 5y high, insider-buy score 65",
+    "score": 0.705717,
+    "subtype": "turnaround_inflection",
+    "metrics": {
+      "close": 24.66,
+      "market_cap": 1856907272.16,
+      "ev": 2331307272.16,
+      "net_cash": -474400000.0,
+      "fcf": 201244000.0,
+      "fcf_prev": 100780000.0,
+      "fcf_yield": 0.108376,
+      "ev_ebit": 42.737072,
+      "earnings_yield": 0.021227,
+      "rev_growth": 0.102837,
+      "op_margin": 0.043944,
+      "op_margin_prev": -0.049238,
+      "interest_cover": null,
+      "ncav_ratio": -0.025398,
+      "p_tbv": 4.308699,
+      "drawdown_5y": 0.829496,
+      "dollar_vol_20d": 41243481.255341,
+      "insider": 64.7
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1288847,
+    "id": "value:FIVN",
+    "slug": "value-FIVN"
+  },
+  "asof": "2026-12-14",
+  "risk_free": 0.04278,
+  "also_flagged": [],
+  "price": {
+    "close": 24.66,
+    "as_of": "2026-12-14",
+    "ret_1m": -0.125222,
+    "ret_3m": -0.25318,
+    "ret_6m": 0.193611,
+    "ret_1y": 0.148579,
+    "ret_ytd": 0.311005,
+    "high_52w": 38.650002,
+    "low_52w": 13.61,
+    "drawdown_5y": 0.829496,
+    "rv20_yz": 0.702782,
+    "vol_forecast_1m": 0.650178,
+    "beta_1y": 1.259466
+  },
+  "valuation_snapshot": {
+    "market_cap": 1856907272.16,
+    "ev": 2331307272.16,
+    "net_cash": -474400000.0,
+    "fcf": 201244000.0,
+    "fcf_prev": 100780000.0,
+    "fcf_yield": 0.108376,
+    "ev_ebit": 42.737072,
+    "earnings_yield": 0.021227,
+    "rev_growth": 0.102837,
+    "op_margin": 0.043944,
+    "op_margin_prev": -0.049238,
+    "interest_cover": null,
+    "ncav_ratio": -0.025398,
+    "p_tbv": 4.308699,
+    "debt": 738230000.0,
+    "shares": 75300376.0
+  },
+  "company": {
+    "cik": 1288847,
+    "sic": "7374",
+    "industry": "Services-Computer Processing & Data Preparation",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 434908000.0,
+      "op_income": -12305000.0,
+      "net_income": -42130000.0,
+      "cfo": 67302000.0,
+      "capex": 30422000.0,
+      "interest": 28348000.0,
+      "cash": 220372000,
+      "debt_total": null,
+      "equity": 279164000.0,
+      "shares": 66496060.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 609591000.0,
+      "op_income": -56250000.0,
+      "net_income": -53000000.0,
+      "cfo": 28998000.0,
+      "capex": 42216000.0,
+      "interest": 8027000.0,
+      "cash": 90878000,
+      "debt_total": null,
+      "equity": 211132000.0,
+      "shares": 68488337.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 778846000.0,
+      "op_income": -87582000.0,
+      "net_income": -94650000.0,
+      "cfo": 88865000.0,
+      "capex": 52272000.0,
+      "interest": 7493000.0,
+      "cash": 180520000,
+      "debt_total": null,
+      "equity": 309965000.0,
+      "shares": 71047179.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 910488000.0,
+      "op_income": -98576000.0,
+      "net_income": -81764000.0,
+      "cfo": 128838000.0,
+      "capex": 31234000.0,
+      "interest": 7646000.0,
+      "cash": 143201000,
+      "debt_total": null,
+      "equity": 538085000.0,
+      "shares": 73316968.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 1041938000.0,
+      "op_income": -51303000.0,
+      "net_income": -12795000.0,
+      "cfo": 143168000.0,
+      "capex": 42388000.0,
+      "interest": null,
+      "cash": 362546000,
+      "debt_total": null,
+      "equity": 622192000.0,
+      "shares": 75807505.0,
+      "buybacks": 0.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 1149088000.0,
+      "op_income": 28850000.0,
+      "net_income": 39416000.0,
+      "cfo": 226207000.0,
+      "capex": 24963000.0,
+      "interest": null,
+      "cash": 232084000,
+      "debt_total": null,
+      "equity": 785817000.0,
+      "shares": 77194499.0,
+      "buybacks": 50000000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000119312526475778/d433495d8k.htm",
+      "items": "2.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000145/fivn-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000143/fivn-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000141/fivn-20261105.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000123/fivn-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000121/fivn-20260806.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000110/fivn-20260615.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000101/fivn-20260526.htm",
+      "items": "5.03"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000085/fivn-20260520.htm",
+      "items": "5.07,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000081/fivn-20260504.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000079/fivn-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000077/fivn-20260430.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000055/fivn-20260406.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-03-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000037/fivn-20260327.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000025/fivn-20260217.htm",
+      "items": "1.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 9853560,
+      "previousShortPositionQuantity": 9266075,
+      "averageDailyVolumeQuantity": 1730487,
+      "daysToCoverQuantity": 5.69,
+      "changePercent": 6.34
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 9266075,
+      "previousShortPositionQuantity": 9928694,
+      "averageDailyVolumeQuantity": 2281621,
+      "daysToCoverQuantity": 4.06,
+      "changePercent": -6.67
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 9928694,
+      "previousShortPositionQuantity": 10836335,
+      "averageDailyVolumeQuantity": 1433495,
+      "daysToCoverQuantity": 6.93,
+      "changePercent": -8.38
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 10836335,
+      "previousShortPositionQuantity": 10203638,
+      "averageDailyVolumeQuantity": 1870902,
+      "daysToCoverQuantity": 5.79,
+      "changePercent": 6.2
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 10203638,
+      "previousShortPositionQuantity": 8736863,
+      "averageDailyVolumeQuantity": 2884815,
+      "daysToCoverQuantity": 3.54,
+      "changePercent": 16.79
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 8736863,
+      "previousShortPositionQuantity": 8542903,
+      "averageDailyVolumeQuantity": 1569112,
+      "daysToCoverQuantity": 5.57,
+      "changePercent": 2.27
+    }
+  ],
+  "options": {
+    "symbol": "FIVN",
+    "spot": 22.54,
+    "source": "cboe",
+    "n_contracts": 284,
+    "total_volume": 2415.0,
+    "total_oi": 43420.0,
+    "iv30": 0.913866,
+    "iv90": 0.790984,
+    "skew25_30d": 0.057069,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 4,
+        "atm_iv": 1.9987
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 32,
+        "atm_iv": 0.8971
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 123,
+        "atm_iv": 0.774
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 214,
+        "atm_iv": 0.749
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 368,
+        "atm_iv": 0.7404
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 403,
+        "atm_iv": 0.7407
+      },
+      {
+        "expiry": "2028-12-15",
+        "days": 732,
+        "atm_iv": 0.7063
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 767,
+        "atm_iv": 0.7054
+      }
+    ],
+    "median_spread_pct_atm": 0.266001
+  }
+}

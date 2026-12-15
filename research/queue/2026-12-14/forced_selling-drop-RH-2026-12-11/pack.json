@@ -1,0 +1,378 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-RH-2026-12-11",
+    "tickers": [
+      "RH"
+    ],
+    "name": "RH",
+    "headline": "fell 23% on 2026-12-11 with no earnings release that day; FCF yield 23%",
+    "score": 0.614116,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.226078,
+      "date": "2026-12-11",
+      "earnings_day": false,
+      "fcf_yield": 0.22956,
+      "market_cap": 1099485243.37
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1528849,
+    "id": "forced_selling:drop-RH-2026-12-11",
+    "slug": "forced_selling-drop-RH-2026-12-11"
+  },
+  "asof": "2026-12-14",
+  "risk_free": 0.04278,
+  "also_flagged": [],
+  "price": {
+    "close": 58.07,
+    "as_of": "2026-12-14",
+    "ret_1m": -0.550437,
+    "ret_3m": -0.534807,
+    "ret_6m": -0.607953,
+    "ret_1y": -0.621225,
+    "ret_ytd": -0.699757,
+    "high_52w": 232.899994,
+    "low_52w": 58.07,
+    "drawdown_5y": 0.911816,
+    "rv20_yz": 0.764777,
+    "vol_forecast_1m": 0.763029,
+    "beta_1y": 1.637259
+  },
+  "valuation_snapshot": {
+    "market_cap": 1099485243.37,
+    "ev": 995619243.37,
+    "net_cash": 103866000.0,
+    "fcf": 252398000.0,
+    "fcf_prev": -213693000.0,
+    "fcf_yield": 0.22956,
+    "ev_ebit": 3.4285,
+    "earnings_yield": 0.113508,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": -3.526453,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 18933791.0
+  },
+  "company": {
+    "cik": 1528849,
+    "sic": "5712",
+    "industry": "Retail-Furniture Stores",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "0131",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-01-30",
+      "revenue": null,
+      "op_income": 466858000.0,
+      "net_income": 271815000.0,
+      "cfo": 500770000.0,
+      "capex": 111126000.0,
+      "interest": 69250000.0,
+      "cash": 100446000.0,
+      "equity": 447026000.0,
+      "shares": 20995387.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2022-01-29",
+      "revenue": null,
+      "op_income": 927181000.0,
+      "net_income": 688546000.0,
+      "cfo": 662114000.0,
+      "capex": 185383000.0,
+      "interest": 66883000.0,
+      "cash": 2177889000.0,
+      "equity": 1170277000.0,
+      "shares": 21506967.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2023-01-28",
+      "revenue": null,
+      "op_income": 722157000.0,
+      "net_income": 528642000.0,
+      "cfo": 403687000.0,
+      "capex": 173642000.0,
+      "interest": 151730000.0,
+      "cash": 1508101000.0,
+      "equity": 784661000.0,
+      "shares": 22045385.0,
+      "buybacks": 1000000000.0
+    },
+    {
+      "fiscal_year_end": "2024-02-03",
+      "revenue": null,
+      "op_income": 366071000.0,
+      "net_income": 127561000.0,
+      "cfo": 202214000.0,
+      "capex": 269356000.0,
+      "interest": 237899000.0,
+      "cash": 123688000.0,
+      "equity": -297394000.0,
+      "shares": 18315613.0,
+      "buybacks": 1252899000.0
+    },
+    {
+      "fiscal_year_end": "2025-02-01",
+      "revenue": null,
+      "op_income": 322587000.0,
+      "net_income": 72412000.0,
+      "cfo": 17095000.0,
+      "capex": 230788000.0,
+      "interest": null,
+      "cash": 30413000.0,
+      "equity": -163589000.0,
+      "shares": 18726116.0,
+      "buybacks": 11988000.0
+    },
+    {
+      "fiscal_year_end": "2026-01-31",
+      "revenue": null,
+      "op_income": 387268000.0,
+      "net_income": 124787000.0,
+      "cfo": 452241000.0,
+      "capex": 199843000.0,
+      "interest": null,
+      "cash": 41191000.0,
+      "equity": 60600000.0,
+      "shares": 18818976.0,
+      "buybacks": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926106764/rh-20260801x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926106743/rh-20260910x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926086220/rh-20260723x8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926081857/rh-20260708x8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926077404/rh-20260618x8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926073006/rh-20260502x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926072941/rh-20260611x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926054988/rh-20260618xdef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926037992/rh-20260131x10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926037775/rh-20260331x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926006620/rh-20260120x8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465925120354/rh-20251101x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465925120343/rh-20251211x8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000155837025012015/rh-20250802x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000155837025012006/rh-20250911x8k.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 4798753,
+      "previousShortPositionQuantity": 4454366,
+      "averageDailyVolumeQuantity": 808296,
+      "daysToCoverQuantity": 5.94,
+      "changePercent": 7.73
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 4454366,
+      "previousShortPositionQuantity": 4919672,
+      "averageDailyVolumeQuantity": 757096,
+      "daysToCoverQuantity": 5.88,
+      "changePercent": -9.46
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 4919672,
+      "previousShortPositionQuantity": 5446687,
+      "averageDailyVolumeQuantity": 820815,
+      "daysToCoverQuantity": 5.99,
+      "changePercent": -9.68
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 5446687,
+      "previousShortPositionQuantity": 5294580,
+      "averageDailyVolumeQuantity": 889626,
+      "daysToCoverQuantity": 6.12,
+      "changePercent": 2.87
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5294580,
+      "previousShortPositionQuantity": 5003985,
+      "averageDailyVolumeQuantity": 744178,
+      "daysToCoverQuantity": 7.11,
+      "changePercent": 5.81
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 5003985,
+      "previousShortPositionQuantity": 4879844,
+      "averageDailyVolumeQuantity": 974288,
+      "daysToCoverQuantity": 5.14,
+      "changePercent": 2.54
+    }
+  ],
+  "options": {
+    "symbol": "RH",
+    "spot": 109.79,
+    "source": "cboe",
+    "n_contracts": 1662,
+    "total_volume": 746.0,
+    "total_oi": 73402.0,
+    "iv30": 1.014213,
+    "iv90": 0.798538,
+    "skew25_30d": 0.011536,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 4,
+        "atm_iv": 2.1868
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 10,
+        "atm_iv": 1.4858
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 17,
+        "atm_iv": 1.2315
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 32,
+        "atm_iv": 0.9944
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 67,
+        "atm_iv": 0.8552
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 95,
+        "atm_iv": 0.7895
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 158,
+        "atm_iv": 0.7741
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 185,
+        "atm_iv": 0.7671
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 277,
+        "atm_iv": 0.7453
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 368,
+        "atm_iv": 0.7406
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 403,
+        "atm_iv": 0.7279
+      },
+      {
+        "expiry": "2028-12-15",
+        "days": 732,
+        "atm_iv": 0.7155
+      }
+    ],
+    "median_spread_pct_atm": 0.296325
+  }
+}

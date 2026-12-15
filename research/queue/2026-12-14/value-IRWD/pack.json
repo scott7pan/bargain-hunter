@@ -1,0 +1,361 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "IRWD",
+    "tickers": [
+      "IRWD"
+    ],
+    "name": "IRONWOOD PHARMACEUTICALS INC",
+    "headline": "cheap cash generator: FCF yield 13%, EV/EBIT 3.6",
+    "score": 0.713931,
+    "subtype": "cheap_cash_generator",
+    "metrics": {
+      "close": 5.93,
+      "market_cap": 981716006.8,
+      "ev": 895340006.8,
+      "net_cash": 86376000.0,
+      "fcf": 127010000.0,
+      "fcf_prev": 103407000.0,
+      "fcf_yield": 0.129376,
+      "ev_ebit": 3.55549,
+      "earnings_yield": 0.024467,
+      "rev_growth": -0.157249,
+      "op_margin": 0.629082,
+      "op_margin_prev": 0.265001,
+      "interest_cover": 99.0,
+      "ncav_ratio": -0.164805,
+      "p_tbv": null,
+      "drawdown_5y": 0.622293,
+      "dollar_vol_20d": 15292954.914522,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1446847,
+    "id": "value:IRWD",
+    "slug": "value-IRWD"
+  },
+  "asof": "2026-12-14",
+  "risk_free": 0.04278,
+  "also_flagged": [],
+  "price": {
+    "close": 5.93,
+    "as_of": "2026-12-14",
+    "ret_1m": 0.22268,
+    "ret_3m": 0.460591,
+    "ret_6m": 0.607046,
+    "ret_1y": 0.611413,
+    "ret_ytd": 0.388759,
+    "high_52w": 6.15,
+    "low_52w": 3.04,
+    "drawdown_5y": 0.622293,
+    "rv20_yz": 0.619878,
+    "vol_forecast_1m": 0.861563,
+    "beta_1y": 1.129234
+  },
+  "valuation_snapshot": {
+    "market_cap": 981716006.8,
+    "ev": 895340006.8,
+    "net_cash": 86376000.0,
+    "fcf": 127010000.0,
+    "fcf_prev": 103407000.0,
+    "fcf_yield": 0.129376,
+    "ev_ebit": 3.55549,
+    "earnings_yield": 0.024467,
+    "rev_growth": -0.157249,
+    "op_margin": 0.629082,
+    "op_margin_prev": 0.265001,
+    "interest_cover": 99.0,
+    "ncav_ratio": -0.164805,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 165550760.0
+  },
+  "company": {
+    "cik": 1446847,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "op_income": 142940000.0,
+      "cfo": 168836000.0,
+      "capex": 1842000.0,
+      "interest": 29478000.0,
+      "cash": 362564000,
+      "equity": 62640000.0,
+      "net_income": 106176000.0,
+      "debt_total": 430256000.0,
+      "shares": 160616675.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": 232259000.0,
+      "cfo": 261895000.0,
+      "capex": 265000.0,
+      "interest": 31150000.0,
+      "cash": 620129000,
+      "equity": 605911000.0,
+      "net_income": 528448000.0,
+      "debt_total": 454191000.0,
+      "shares": 162036461.0,
+      "buybacks": 24131000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "op_income": 250337000.0,
+      "cfo": 273763000.0,
+      "capex": 136000.0,
+      "interest": 7598000.0,
+      "cash": 656203000,
+      "equity": 652378000.0,
+      "net_income": 175065000.0,
+      "debt_total": 396251000.0,
+      "shares": 154026949.0,
+      "buybacks": 126394000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": -945430000.0,
+      "cfo": 183427000.0,
+      "capex": 273000.0,
+      "interest": 21629000.0,
+      "cash": 92154000,
+      "equity": -346295000.0,
+      "net_income": -1002239000.0,
+      "debt_total": null,
+      "shares": 156354238.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "op_income": 93124000.0,
+      "cfo": 103549000.0,
+      "capex": 142000.0,
+      "interest": null,
+      "cash": 88559000,
+      "equity": -301335000.0,
+      "net_income": 880000.0,
+      "debt_total": null,
+      "shares": 160205899.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": 98502000.0,
+      "cfo": 127044000.0,
+      "capex": 34000.0,
+      "interest": null,
+      "cash": 215456000,
+      "equity": -261835000.0,
+      "net_income": 24017000.0,
+      "debt_total": null,
+      "shares": 163058316.0,
+      "buybacks": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926123319/irwd-20260930x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926123029/tm2629044d1_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926116423/tm2627624d1_8k.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926091987/irwd-20260630x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926091625/tm2622244d1_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926075730/tm2618313d1_8k.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926074023/tm2617503d1_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926059814/tm2614428d1_8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926057110/irwd-20260331x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926056656/tm267094d1_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926050325/tm261380-1_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926026123/tm268434d1_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926020489/irwd-20251231x10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926019405/tm267094d1_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446847/000110465926000057/tm2534554d1_8k.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 17102997,
+      "previousShortPositionQuantity": 14394199,
+      "averageDailyVolumeQuantity": 3051690,
+      "daysToCoverQuantity": 5.6,
+      "changePercent": 18.82
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 14394199,
+      "previousShortPositionQuantity": 14860120,
+      "averageDailyVolumeQuantity": 3349184,
+      "daysToCoverQuantity": 4.3,
+      "changePercent": -3.14
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 14860120,
+      "previousShortPositionQuantity": 15887553,
+      "averageDailyVolumeQuantity": 1509777,
+      "daysToCoverQuantity": 9.84,
+      "changePercent": -6.47
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 15887553,
+      "previousShortPositionQuantity": 15567942,
+      "averageDailyVolumeQuantity": 1987411,
+      "daysToCoverQuantity": 7.99,
+      "changePercent": 2.05
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 15567942,
+      "previousShortPositionQuantity": 18728986,
+      "averageDailyVolumeQuantity": 2515801,
+      "daysToCoverQuantity": 6.19,
+      "changePercent": -16.88
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 18728986,
+      "previousShortPositionQuantity": 17654677,
+      "averageDailyVolumeQuantity": 1428561,
+      "daysToCoverQuantity": 13.11,
+      "changePercent": 6.09
+    }
+  ],
+  "options": {
+    "symbol": "IRWD",
+    "spot": 4.6,
+    "source": "cboe",
+    "n_contracts": 24,
+    "total_volume": 194.0,
+    "total_oi": 12314.0,
+    "iv30": 1.389253,
+    "iv90": 1.00215,
+    "skew25_30d": 0.984172,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 4,
+        "atm_iv": 2.2312
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 32,
+        "atm_iv": 1.3787
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 67,
+        "atm_iv": 0.992
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 158,
+        "atm_iv": 1.0147
+      }
+    ],
+    "median_spread_pct_atm": 0.866071
+  }
+}
