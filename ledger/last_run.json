@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "modules": {
     "dual_class": {
       "status": "ok",
@@ -8,18 +8,18 @@
     },
     "earnings_move": {
       "status": "ok",
-      "candidates": 4,
-      "seconds": 18
+      "candidates": 5,
+      "seconds": 8
     },
     "events": {
       "status": "ok",
       "candidates": 15,
-      "seconds": 26
+      "seconds": 108
     },
     "forced_selling": {
       "status": "ok",
-      "candidates": 12,
-      "seconds": 9
+      "candidates": 99,
+      "seconds": 4
     },
     "funds": {
       "status": "disabled"
@@ -27,17 +27,17 @@
     "futures": {
       "status": "ok",
       "candidates": 6,
-      "seconds": 8
+      "seconds": 7
     },
     "growth": {
       "status": "ok",
       "candidates": 15,
-      "seconds": 118
+      "seconds": 143
     },
     "smart_money": {
       "status": "ok",
       "candidates": 15,
-      "seconds": 29
+      "seconds": 12
     },
     "idea_flow": {
       "status": "ok",
@@ -46,8 +46,8 @@
     },
     "kalshi": {
       "status": "ok",
-      "candidates": 0,
-      "seconds": 25
+      "candidates": 1,
+      "seconds": 18
     },
     "value": {
       "status": "ok",
@@ -57,10 +57,10 @@
     "vol": {
       "status": "ok",
       "candidates": 10,
-      "seconds": 644
+      "seconds": 706
     }
   },
-  "n_candidates": 108,
+  "n_candidates": 197,
   "n_packs": 12,
-  "seconds": 950
+  "seconds": 1482
 }

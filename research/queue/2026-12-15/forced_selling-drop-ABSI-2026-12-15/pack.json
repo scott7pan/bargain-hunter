@@ -1,0 +1,343 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-ABSI-2026-12-15",
+    "tickers": [
+      "ABSI"
+    ],
+    "name": "Absci Corp",
+    "headline": "fell 33% on 2026-12-15 with no earnings release that day; FCF yield -8%",
+    "score": 0.774757,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.333171,
+      "date": "2026-12-15",
+      "earnings_day": false,
+      "fcf_yield": -0.079407,
+      "market_cap": 1184172530.844865
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1672688,
+    "id": "forced_selling:drop-ABSI-2026-12-15",
+    "slug": "forced_selling-drop-ABSI-2026-12-15"
+  },
+  "asof": "2026-12-15",
+  "risk_free": 0.04272,
+  "also_flagged": [],
+  "price": {
+    "close": 6.855,
+    "as_of": "2026-12-15",
+    "ret_1m": -0.188757,
+    "ret_3m": -0.147388,
+    "ret_6m": -0.020714,
+    "ret_1y": 0.883242,
+    "ret_ytd": 0.898892,
+    "high_52w": 12.1,
+    "low_52w": 2.3,
+    "drawdown_5y": 0.453567,
+    "rv20_yz": 2.226697,
+    "vol_forecast_1m": 1.187149,
+    "beta_1y": 3.137866
+  },
+  "valuation_snapshot": {
+    "market_cap": 1184172530.844865,
+    "ev": 1010504530.844865,
+    "net_cash": 173668000.0,
+    "fcf": -94032000.0,
+    "fcf_prev": -72806000.0,
+    "fcf_yield": -0.079407,
+    "ev_ebit": null,
+    "earnings_yield": -0.097269,
+    "rev_growth": null,
+    "op_margin": -28.901412,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": 0.135957,
+    "p_tbv": 6.602837,
+    "debt": 61000.0,
+    "shares": 172745810.0
+  },
+  "company": {
+    "cik": 1672688,
+    "sic": "8731",
+    "industry": "Services-Commercial Physical & Biological Research",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": ""
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 4780000.0,
+      "op_income": -13301000.0,
+      "net_income": -14353000.0,
+      "cfo": -10970000.0,
+      "capex": 2181000.0,
+      "interest": 634000.0,
+      "cash": 69867000.0,
+      "equity": -89428000,
+      "shares": 17887631.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 4782000.0,
+      "op_income": -75238000.0,
+      "net_income": -100960000.0,
+      "cfo": -60598000.0,
+      "capex": 38047000.0,
+      "interest": 3432000.0,
+      "cash": 252569000.0,
+      "equity": 366107000,
+      "shares": 92648036.0,
+      "debt_total": 3524000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 5747000.0,
+      "op_income": -106750000.0,
+      "net_income": -104904000.0,
+      "cfo": -81339000.0,
+      "capex": 16175000.0,
+      "interest": 972000.0,
+      "cash": 59955000.0,
+      "equity": 274414000,
+      "shares": 92411103.0,
+      "debt_total": 10930000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 5718000.0,
+      "op_income": -115515000.0,
+      "net_income": -110566000.0,
+      "cfo": -64636000.0,
+      "capex": 860000.0,
+      "interest": 1010000.0,
+      "cash": 72362000.0,
+      "equity": 176176000,
+      "shares": 93087675.0,
+      "debt_total": 7918000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 4534000.0,
+      "op_income": -108888000.0,
+      "net_income": -103106000.0,
+      "cfo": -72402000.0,
+      "capex": 404000.0,
+      "interest": null,
+      "cash": 41213000.0,
+      "equity": 179133000,
+      "shares": 115362265.0,
+      "debt_total": 3990000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "op_income": -120317000.0,
+      "net_income": -115183000.0,
+      "cfo": -92925000.0,
+      "capex": 1107000.0,
+      "interest": null,
+      "cash": 20025000.0,
+      "equity": 189449000,
+      "shares": null,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000152/absi-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/absc-20261112.htm",
+      "items": "2.02,8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000136/absi-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000134/absc-20260811.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000119312526281143/d139233d8k.htm",
+      "items": "1.01,8.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000119312526281131/d76291d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000118/absc-20260624.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000095/absc-20260604.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000088/absi-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000086/absc-20260507.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000078/absi-20260422.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000066/absc-20260324.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000047/absc-20260303.htm",
+      "items": "1.01,5.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000003/absc-20260114.htm",
+      "items": "8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 37329914,
+      "previousShortPositionQuantity": 35662173,
+      "averageDailyVolumeQuantity": 5004596,
+      "daysToCoverQuantity": 7.46,
+      "changePercent": 4.68
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 35662173,
+      "previousShortPositionQuantity": 35838218,
+      "averageDailyVolumeQuantity": 4298022,
+      "daysToCoverQuantity": 8.3,
+      "changePercent": -0.49
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 35838218,
+      "previousShortPositionQuantity": 37016055,
+      "averageDailyVolumeQuantity": 3955832,
+      "daysToCoverQuantity": 9.06,
+      "changePercent": -3.18
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 37016055,
+      "previousShortPositionQuantity": 37442385,
+      "averageDailyVolumeQuantity": 4117248,
+      "daysToCoverQuantity": 8.99,
+      "changePercent": -1.14
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 37442385,
+      "previousShortPositionQuantity": 37255325,
+      "averageDailyVolumeQuantity": 4977529,
+      "daysToCoverQuantity": 7.52,
+      "changePercent": 0.5
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 37255325,
+      "previousShortPositionQuantity": 36788063,
+      "averageDailyVolumeQuantity": 2580182,
+      "daysToCoverQuantity": 14.44,
+      "changePercent": 1.27
+    }
+  ],
+  "options": {
+    "symbol": "ABSI",
+    "spot": 8.51,
+    "source": "cboe",
+    "n_contracts": 222,
+    "total_volume": 687.0,
+    "total_oi": 75138.0,
+    "iv30": 2.019361,
+    "iv90": 1.49655,
+    "skew25_30d": 0.243659,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 31,
+        "atm_iv": 2.0194
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 66,
+        "atm_iv": 1.6072
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 157,
+        "atm_iv": 1.3552
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 402,
+        "atm_iv": 0.9807
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 766,
+        "atm_iv": 0.8767
+      }
+    ],
+    "median_spread_pct_atm": 0.613815
+  }
+}

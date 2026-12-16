@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-16T00:09:01.626468+00:00",
+  "risk_free": 0.04272,
+  "items": [
+    {
+      "id": "forced_selling:taxloss-NATR-2026",
+      "slug": "forced_selling-taxloss-NATR-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "NATR"
+      ],
+      "name": "NATURES SUNSHINE PRODUCTS INC",
+      "score": 0.73965,
+      "headline": "-52% YTD with positive FCF (yield 16%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-15/forced_selling-taxloss-NATR-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-ABSI-2026-12-15",
+      "slug": "forced_selling-drop-ABSI-2026-12-15",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "ABSI"
+      ],
+      "name": "Absci Corp",
+      "score": 0.774757,
+      "headline": "fell 33% on 2026-12-15 with no earnings release that day; FCF yield -8%",
+      "pack": "research/queue/2026-12-15/forced_selling-drop-ABSI-2026-12-15/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-YELP-2026",
+      "slug": "forced_selling-taxloss-YELP-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "YELP"
+      ],
+      "name": "YELP INC",
+      "score": 0.737483,
+      "headline": "-42% YTD with positive FCF (yield 34%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-15/forced_selling-taxloss-YELP-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-COLL-2026",
+      "slug": "forced_selling-taxloss-COLL-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "COLL"
+      ],
+      "name": "COLLEGIUM PHARMACEUTICAL, INC",
+      "score": 0.772677,
+      "headline": "-47% YTD with positive FCF (yield 43%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-15/forced_selling-taxloss-COLL-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "kalshi:KXINX-26DEC18H1600-T6675",
+      "slug": "kalshi-KXINX-26DEC18H1600-T6675",
+      "module": "kalshi",
+      "subtype": "prob_gap",
+      "tickers": [
+        "_SPX"
+      ],
+      "name": "Will the S&P 500 be below 6675 on Dec 18, 2026 at 4pm EST?",
+      "score": 0.628396,
+      "headline": "Kalshi 6% vs options 20% (-14pt): buy YES on Kalshi",
+      "pack": "research/queue/2026-12-15/kalshi-KXINX-26DEC18H1600-T6675/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:activist_13d-ITP",
+      "slug": "events-activist_13d-ITP",
+      "module": "events",
+      "subtype": "activist_13d",
+      "tickers": [
+        "ITP"
+      ],
+      "name": "IT TECH PACKAGING, INC.",
+      "score": 0.5,
+      "headline": "activist 13d: SCHEDULE 13D filed 2026-12-15",
+      "pack": "research/queue/2026-12-15/events-activist_13d-ITP/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "earnings_move:NAMS-2026-12-25",
+      "slug": "earnings_move-NAMS-2026-12-25",
+      "module": "earnings_move",
+      "subtype": "cheap_event_move",
+      "tickers": [
+        "NAMS"
+      ],
+      "name": "NewAmsterdam Pharma Co N.V.",
+      "score": 0.875554,
+      "headline": "earnings ~2026-12-25 (est.): options imply 0.1% event move vs 7.4% avg of last 8 (x0.01)",
+      "pack": "research/queue/2026-12-15/earnings_move-NAMS-2026-12-25/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:activist_13d-SYM",
+      "slug": "events-activist_13d-SYM",
+      "module": "events",
+      "subtype": "activist_13d",
+      "tickers": [
+        "SYM"
+      ],
+      "name": "Symbotic Inc.",
+      "score": 0.5,
+      "headline": "activist 13d: SCHEDULE 13D/A filed 2026-12-11",
+      "pack": "research/queue/2026-12-15/events-activist_13d-SYM/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:FUTU",
+      "slug": "value-FUTU",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "FUTU"
+      ],
+      "name": "Futu Holdings Ltd",
+      "score": 0.697584,
+      "headline": "cheap cash generator: FCF yield 43%, EV/EBIT 6.8",
+      "pack": "research/queue/2026-12-15/value-FUTU/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:activist_13d-NFE",
+      "slug": "events-activist_13d-NFE",
+      "module": "events",
+      "subtype": "activist_13d",
+      "tickers": [
+        "NFE"
+      ],
+      "name": "New Fortress Energy Inc.",
+      "score": 0.5,
+      "headline": "activist 13d: SCHEDULE 13D filed 2026-12-11",
+      "pack": "research/queue/2026-12-15/events-activist_13d-NFE/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:STRL",
+      "slug": "growth-STRL",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "STRL"
+      ],
+      "name": "STERLING INFRASTRUCTURE, INC.",
+      "score": 0.969428,
+      "headline": "P/E 30 trailing → 10 on FY2 (EPS CAGR 60%, PEG 0.20); FY2 EPS est. +10% in 90d vs price -43%; revenue y/y 92% → 90% → 127%; backlog 57% y/y",
+      "pack": "research/queue/2026-12-15/growth-STRL/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:EGAN",
+      "slug": "value-EGAN",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "EGAN"
+      ],
+      "name": "EGAIN Corp",
+      "score": 0.693051,
+      "headline": "cheap cash generator: FCF yield 16%, EV/EBIT 8.3",
+      "pack": "research/queue/2026-12-15/value-EGAN/pack.md",
+      "status": "pending"
+    }
+  ]
+}

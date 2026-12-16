@@ -39,14 +39,14 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 0.75,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 0.75,
       "spread": 0.0,
       "days": 30,
       "days_assumed": true,
       "ann_return": 0.0,
-      "excess_vs_tbill": -0.04278,
+      "excess_vs_tbill": -0.04272,
       "unaffected": 0.744,
       "downside": -0.008,
       "implied_p_complete": 1.0
@@ -171,17 +171,17 @@
     "unaffected": 117.269997,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 116.0,
-    "last_date": "2026-12-14",
+    "last_close": 116.57,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 123.0,
-      "spread": 0.060345,
-      "days": 229,
+      "spread": 0.05516,
+      "days": 228,
       "days_assumed": false,
-      "ann_return": 0.097893,
-      "excess_vs_tbill": 0.055113,
+      "ann_return": 0.089757,
+      "excess_vs_tbill": 0.047037,
       "unaffected": 117.269997,
-      "downside": 0.010948,
+      "downside": 0.006005,
       "implied_p_complete": 0.0
     },
     "entry_date": "2026-12-07",
@@ -240,18 +240,18 @@
     "unaffected": 3.76,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 4.4,
-    "last_date": "2026-12-14",
+    "last_close": 4.41,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 4.6,
-      "spread": 0.045455,
-      "days": 107,
+      "spread": 0.043084,
+      "days": 106,
       "days_assumed": false,
-      "ann_return": 0.163735,
-      "excess_vs_tbill": 0.120955,
+      "ann_return": 0.156326,
+      "excess_vs_tbill": 0.113606,
       "unaffected": 3.76,
-      "downside": -0.145455,
-      "implied_p_complete": 0.761905
+      "downside": -0.147392,
+      "implied_p_complete": 0.773809
     },
     "entry_date": "2026-12-07",
     "entry": 4.42,
@@ -304,7 +304,7 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 10.3,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 10.29,
@@ -350,22 +350,22 @@
     "unaffected": 0.612,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 0.4881,
-    "last_date": "2026-12-14",
+    "last_close": 0.4874,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 0.04,
-      "spread": -0.91805,
+      "spread": -0.917932,
       "days": 14,
       "days_assumed": false,
       "ann_return": -1.0,
-      "excess_vs_tbill": -1.04278,
-      "spread_high": -0.692686,
+      "excess_vs_tbill": -1.04272,
+      "spread_high": -0.692245,
       "unaffected": 0.612,
-      "downside": 0.253841
+      "downside": 0.255642
     },
     "entry_date": "2026-12-07",
     "entry": 0.592,
-    "low_since_entry": 0.4881
+    "low_since_entry": 0.4874
   },
   "merger-AIRI": {
     "ticker": "AIRI",
@@ -387,6 +387,12 @@
         "file_date": "2026-12-01",
         "adsh": "0001213900-26-125178",
         "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026125178/ea031395801ex99-2.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-15",
+        "adsh": "0001213900-26-129720",
+        "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026129720/ea0315610-8k_airindustries.htm"
       }
     ],
     "terms": {
@@ -401,12 +407,12 @@
     "unaffected": 2.15,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 2.54,
-    "last_date": "2026-12-14",
+    "last_close": 2.52,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 2.73,
-    "low_since_entry": 2.54
+    "low_since_entry": 2.52
   },
   "merger-DSGR": {
     "ticker": "DSGR",
@@ -444,14 +450,14 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 35.150002,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 35.0,
       "spread": -0.004267,
       "days": 180,
       "days_assumed": true,
       "ann_return": -0.008635,
-      "excess_vs_tbill": -0.051415
+      "excess_vs_tbill": -0.051355
     }
   },
   "merger-OGN": {
@@ -532,19 +538,19 @@
     "unaffected": 1.36,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 1.84,
-    "last_date": "2026-12-14",
+    "last_close": 1.92,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 2.05,
-      "spread": 0.11413,
-      "days": 20,
+      "spread": 0.067708,
+      "days": 19,
       "days_assumed": false,
-      "ann_return": 6.18758,
-      "excess_vs_tbill": 6.1448,
-      "spread_high": 0.277174,
+      "ann_return": 2.520386,
+      "excess_vs_tbill": 2.477666,
+      "spread_high": 0.223958,
       "unaffected": 1.36,
-      "downside": -0.26087,
-      "implied_p_complete": 0.695652
+      "downside": -0.291667,
+      "implied_p_complete": 0.811594
     },
     "entry_date": "2026-12-07",
     "entry": 1.84,
@@ -579,22 +585,22 @@
     "unaffected": 30.26,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 40.35,
-    "last_date": "2026-12-14",
+    "last_close": 40.330002,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 41.0,
-      "spread": 0.016109,
+      "spread": 0.016613,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.032936,
-      "excess_vs_tbill": -0.009844,
+      "ann_return": 0.033975,
+      "excess_vs_tbill": -0.008745,
       "unaffected": 30.26,
-      "downside": -0.250062,
-      "implied_p_complete": 0.939479
+      "downside": -0.24969,
+      "implied_p_complete": 0.937617
     },
     "entry_date": "2026-12-07",
     "entry": 40.47,
-    "low_since_entry": 40.35
+    "low_since_entry": 40.330002
   },
   "merger-BCPC": {
     "ticker": "BCPC",
@@ -626,8 +632,8 @@
     "unaffected": 163.539993,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 165.87,
-    "last_date": "2026-12-14",
+    "last_close": 163.630005,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 162.5,
@@ -676,14 +682,14 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 13.62,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 13.6,
       "spread": -0.001468,
       "days": 180,
       "days_assumed": true,
       "ann_return": -0.002975,
-      "excess_vs_tbill": -0.045755
+      "excess_vs_tbill": -0.045695
     }
   },
   "merger-HSCS": {
@@ -715,12 +721,12 @@
     "unaffected": 2.03,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 1.33,
-    "last_date": "2026-12-14",
+    "last_close": 1.17,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 1.85,
-    "low_since_entry": 1.33
+    "low_since_entry": 1.17
   },
   "tender-AYTU": {
     "ticker": "AYTU",
@@ -750,18 +756,18 @@
     "unaffected": 2.66,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 2.69,
-    "last_date": "2026-12-14",
+    "last_close": 2.7,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 2.7,
-      "spread": 0.003717,
+      "spread": -0.0,
       "days": 14,
       "days_assumed": false,
-      "ann_return": 0.101574,
-      "excess_vs_tbill": 0.058794,
+      "ann_return": -0.0,
+      "excess_vs_tbill": -0.04272,
       "unaffected": 2.66,
-      "downside": -0.011152,
-      "implied_p_complete": 0.75
+      "downside": -0.014815,
+      "implied_p_complete": 1.0
     },
     "entry_date": "2026-12-07",
     "entry": 2.68,
@@ -804,8 +810,8 @@
     "unaffected": 14.79,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 15.17,
-    "last_date": "2026-12-14",
+    "last_close": 15.22,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 15.18,
@@ -854,17 +860,17 @@
     "unaffected": 26.959999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 25.66,
-    "last_date": "2026-12-14",
+    "last_close": 25.68,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 25.0,
-      "spread": -0.025721,
-      "days": 107,
+      "spread": -0.02648,
+      "days": 106,
       "days_assumed": false,
-      "ann_return": -0.085052,
-      "excess_vs_tbill": -0.127832,
+      "ann_return": -0.088268,
+      "excess_vs_tbill": -0.130988,
       "unaffected": 26.959999,
-      "downside": 0.050662
+      "downside": 0.049844
     },
     "entry_date": "2026-12-07",
     "entry": 26.46,
@@ -949,17 +955,17 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 3.15,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 3.25,
       "spread": 0.031746,
       "days": 180,
       "days_assumed": true,
       "ann_return": 0.065424,
-      "excess_vs_tbill": 0.022644,
+      "excess_vs_tbill": 0.022704,
       "unaffected": 2.12,
       "downside": -0.326984,
-      "implied_p_complete": 0.911504
+      "implied_p_complete": 0.911505
     },
     "entry_date": "2026-12-07",
     "entry": 3.15,
@@ -997,18 +1003,18 @@
     "unaffected": 121.860001,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 170.47,
-    "last_date": "2026-12-14",
+    "last_close": 170.199997,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 175.0,
-      "spread": 0.026574,
-      "days": 198,
+      "spread": 0.028202,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": 0.049535,
-      "excess_vs_tbill": 0.006755,
+      "ann_return": 0.05288,
+      "excess_vs_tbill": 0.01016,
       "unaffected": 121.860001,
-      "downside": -0.285153,
-      "implied_p_complete": 0.914753
+      "downside": -0.284019,
+      "implied_p_complete": 0.909673
     },
     "entry_date": "2026-12-07",
     "entry": 170.56,
@@ -1053,14 +1059,14 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 20.25,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 20.35,
       "spread": 0.004938,
-      "days": 137,
+      "days": 136,
       "days_assumed": false,
-      "ann_return": 0.013211,
-      "excess_vs_tbill": -0.029569,
+      "ann_return": 0.013309,
+      "excess_vs_tbill": -0.029411,
       "unaffected": 20.190001,
       "downside": -0.002963,
       "implied_p_complete": 0.374996
@@ -1155,18 +1161,18 @@
     "unaffected": 190.839996,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 253.71,
-    "last_date": "2026-12-14",
+    "last_close": 258.480011,
+    "last_date": "2026-12-15",
     "econ": {
-      "deal_value": 258.0309,
-      "spread": 0.017031,
+      "deal_value": 263.03625,
+      "spread": 0.017627,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.034837,
-      "excess_vs_tbill": -0.007943,
+      "ann_return": 0.036068,
+      "excess_vs_tbill": -0.006652,
       "unaffected": 190.839996,
-      "downside": -0.247803,
-      "implied_p_complete": 0.935692
+      "downside": -0.261684,
+      "implied_p_complete": 0.936891
     },
     "entry_date": "2026-12-07",
     "entry": 298.26,
@@ -1202,8 +1208,8 @@
     "unaffected": 20.58,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 21.76,
-    "last_date": "2026-12-14",
+    "last_close": 21.299999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 23.2,
@@ -1235,21 +1241,21 @@
     "unaffected": 7.66,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 12.26,
-    "last_date": "2026-12-14",
+    "last_close": 11.88,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 0.2065,
-      "spread": -0.983157,
+      "spread": -0.982618,
       "days": 180,
       "days_assumed": true,
-      "ann_return": -0.999747,
-      "excess_vs_tbill": -1.042527,
+      "ann_return": -0.99973,
+      "excess_vs_tbill": -1.04245,
       "unaffected": 7.66,
-      "downside": -0.375204
+      "downside": -0.355219
     },
     "entry_date": "2026-12-07",
     "entry": 14.26,
-    "low_since_entry": 12.26
+    "low_since_entry": 11.88
   },
   "merger-BILL": {
     "ticker": "BILL",
@@ -1288,18 +1294,18 @@
     "unaffected": 54.48,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 61.66,
-    "last_date": "2026-12-14",
+    "last_close": 61.709999,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 63.25,
-      "spread": 0.025787,
-      "days": 198,
+      "spread": 0.024955,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": 0.048052,
-      "excess_vs_tbill": 0.005272,
+      "ann_return": 0.046729,
+      "excess_vs_tbill": 0.004009,
       "unaffected": 54.48,
-      "downside": -0.116445,
-      "implied_p_complete": 0.8187
+      "downside": -0.117161,
+      "implied_p_complete": 0.824401
     },
     "entry_date": "2026-12-07",
     "entry": 61.99,
@@ -1341,12 +1347,12 @@
     "unaffected": 23.07,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 20.3,
-    "last_date": "2026-12-14",
+    "last_close": 19.959999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 21.95,
-    "low_since_entry": 20.3
+    "low_since_entry": 19.959999
   },
   "merger-PATK": {
     "ticker": "PATK",
@@ -1384,12 +1390,12 @@
     "unaffected": 78.9571,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 81.43,
-    "last_date": "2026-12-14",
+    "last_close": 77.790001,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 86.5,
-    "low_since_entry": 81.43
+    "low_since_entry": 77.790001
   },
   "tender-VTRS": {
     "ticker": "VTRS",
@@ -1475,12 +1481,12 @@
     "unaffected": 17.292038,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 13.81,
-    "last_date": "2026-12-14",
+    "last_close": 13.49,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 16.95,
-    "low_since_entry": 13.81
+    "low_since_entry": 13.49
   },
   "merger-VCTR": {
     "ticker": "VCTR",
@@ -1510,12 +1516,12 @@
     "unaffected": 126.379997,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 112.46,
-    "last_date": "2026-12-14",
+    "last_close": 107.449997,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 123.7,
-    "low_since_entry": 112.46
+    "low_since_entry": 107.449997
   },
   "merger-HBT": {
     "ticker": "HBT",
@@ -1551,12 +1557,12 @@
     "unaffected": 37.529999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 32.11,
-    "last_date": "2026-12-14",
+    "last_close": 31.59,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 34.8,
-    "low_since_entry": 32.11
+    "low_since_entry": 31.59
   },
   "merger-AYTU": {
     "ticker": "AYTU",
@@ -1587,18 +1593,18 @@
     "unaffected": 1.79,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 2.69,
-    "last_date": "2026-12-14",
+    "last_close": 2.7,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 2.7,
-      "spread": 0.003717,
+      "spread": -0.0,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.007553,
-      "excess_vs_tbill": -0.035227,
+      "ann_return": -0.0,
+      "excess_vs_tbill": -0.04272,
       "unaffected": 1.79,
-      "downside": -0.334572,
-      "implied_p_complete": 0.989011
+      "downside": -0.337037,
+      "implied_p_complete": 1.0
     },
     "entry_date": "2026-12-07",
     "entry": 2.68,
@@ -1638,8 +1644,8 @@
     "unaffected": 508.579987,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 408.5,
-    "last_date": "2026-12-14",
+    "last_close": 415.790009,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 425.52,
@@ -1673,12 +1679,12 @@
     "unaffected": 45.213108,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 38.04,
-    "last_date": "2026-12-14",
+    "last_close": 37.23,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 42.41,
-    "low_since_entry": 38.04
+    "low_since_entry": 37.23
   },
   "merger-HWC": {
     "ticker": "HWC",
@@ -1709,12 +1715,12 @@
     "unaffected": 73.279999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 51.16,
-    "last_date": "2026-12-14",
+    "last_close": 50.349998,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 57.23,
-    "low_since_entry": 51.16
+    "low_since_entry": 50.349998
   },
   "tender-MYPS": {
     "ticker": "MYPS",
@@ -1758,18 +1764,18 @@
     "unaffected": 4.68,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 5.75,
-    "last_date": "2026-12-14",
+    "last_close": 5.82,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 4.3,
-      "spread": -0.252174,
+      "spread": -0.261168,
       "days": 14,
       "days_assumed": false,
-      "ann_return": -0.999487,
-      "excess_vs_tbill": -1.042267,
-      "spread_high": -0.043478,
+      "ann_return": -0.999626,
+      "excess_vs_tbill": -1.042346,
+      "spread_high": -0.054983,
       "unaffected": 4.68,
-      "downside": -0.186087
+      "downside": -0.195876
     },
     "entry_date": "2026-12-07",
     "entry": 5.23,
@@ -1819,8 +1825,8 @@
     "unaffected": 13.63,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 16.17,
-    "last_date": "2026-12-14",
+    "last_close": 16.18,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 15.59,
@@ -1855,12 +1861,12 @@
     "unaffected": 0.86,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 0.4652,
-    "last_date": "2026-12-14",
+    "last_close": 0.46,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 0.5536,
-    "low_since_entry": 0.4652
+    "low_since_entry": 0.46
   },
   "merger-CDNL": {
     "ticker": "CDNL",
@@ -1898,12 +1904,12 @@
     "unaffected": 12.585,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 5.08,
-    "last_date": "2026-12-14",
+    "last_close": 4.8,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 5.28,
-    "low_since_entry": 4.95
+    "low_since_entry": 4.8
   },
   "merger-ICMB": {
     "ticker": "ICMB",
@@ -1940,12 +1946,12 @@
     "unaffected": 0.61,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 0.99,
-    "last_date": "2026-12-14",
+    "last_close": 0.94,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 1.0,
-    "low_since_entry": 0.98
+    "low_since_entry": 0.94
   },
   "merger-BCIC": {
     "ticker": "BCIC",
@@ -1982,12 +1988,12 @@
     "unaffected": 5.886724,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 5.35,
-    "last_date": "2026-12-14",
+    "last_close": 4.91,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 5.63,
-    "low_since_entry": 5.35
+    "low_since_entry": 4.91
   },
   "merger-IMXI": {
     "ticker": "IMXI",
@@ -2017,8 +2023,8 @@
     "unaffected": 7.3,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 4.86,
-    "last_date": "2026-12-14",
+    "last_close": 5.19,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 5.58,
@@ -2059,18 +2065,18 @@
     "unaffected": 57.259998,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 57.52,
-    "last_date": "2026-12-14",
+    "last_close": 57.73,
+    "last_date": "2026-12-15",
     "econ": {
-      "deal_value": 57.646,
-      "spread": 0.002191,
+      "deal_value": 57.836001,
+      "spread": 0.001836,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.004447,
-      "excess_vs_tbill": -0.038333,
+      "ann_return": 0.003727,
+      "excess_vs_tbill": -0.038993,
       "unaffected": 57.259998,
-      "downside": -0.00452,
-      "implied_p_complete": 0.673577
+      "downside": -0.008141,
+      "implied_p_complete": 0.815971
     },
     "entry_date": "2026-12-07",
     "entry": 57.63,
@@ -2117,12 +2123,12 @@
     "unaffected": 52.029999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 55.4,
-    "last_date": "2026-12-14",
+    "last_close": 54.299999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 59.69,
-    "low_since_entry": 55.4
+    "low_since_entry": 54.299999
   },
   "merger-WAFD": {
     "ticker": "WAFD",
@@ -2159,12 +2165,12 @@
     "unaffected": 30.052992,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 24.01,
-    "last_date": "2026-12-14",
+    "last_close": 23.799999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 25.45,
-    "low_since_entry": 24.01
+    "low_since_entry": 23.799999
   },
   "merger-RLYB": {
     "ticker": "RLYB",
@@ -2195,7 +2201,7 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 6.04,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {}
   },
   "merger-FCAP": {
@@ -2229,12 +2235,12 @@
     "unaffected": 63.799999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 62.12,
-    "last_date": "2026-12-14",
+    "last_close": 61.040001,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 65.14,
-    "low_since_entry": 62.12
+    "low_since_entry": 61.040001
   },
   "merger-SGI": {
     "ticker": "SGI",
@@ -2265,12 +2271,12 @@
     "unaffected": 64.250534,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 60.98,
-    "last_date": "2026-12-14",
+    "last_close": 59.439999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 64.74,
-    "low_since_entry": 60.98
+    "low_since_entry": 59.439999
   },
   "merger-SHLS": {
     "ticker": "SHLS",
@@ -2315,21 +2321,21 @@
     "unaffected": 7.56,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 6.6,
-    "last_date": "2026-12-14",
+    "last_close": 6.57,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 6.484573,
-      "spread": -0.017489,
+      "spread": -0.013003,
       "days": 180,
       "days_assumed": true,
-      "ann_return": -0.035145,
-      "excess_vs_tbill": -0.077925,
+      "ann_return": -0.02619,
+      "excess_vs_tbill": -0.06891,
       "unaffected": 7.56,
-      "downside": 0.145455
+      "downside": 0.150685
     },
     "entry_date": "2026-12-07",
     "entry": 6.9,
-    "low_since_entry": 6.6
+    "low_since_entry": 6.57
   },
   "merger-OPFI": {
     "ticker": "OPFI",
@@ -2365,8 +2371,8 @@
     "unaffected": 5.45,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 6.17,
-    "last_date": "2026-12-14",
+    "last_close": 6.21,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 6.0,
@@ -2397,8 +2403,8 @@
     "unaffected": 103.342552,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 103.94,
-    "last_date": "2026-12-14",
+    "last_close": 103.940002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 103.95,
@@ -2437,8 +2443,8 @@
     "unaffected": 17.144609,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 18.01,
-    "last_date": "2026-12-14",
+    "last_close": 18.030001,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 18.9,
@@ -2480,12 +2486,12 @@
     "unaffected": 25.074339,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 21.26,
-    "last_date": "2026-12-14",
+    "last_close": 20.879999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 22.63,
-    "low_since_entry": 21.26
+    "low_since_entry": 20.879999
   },
   "merger-FMBH": {
     "ticker": "FMBH",
@@ -2525,21 +2531,21 @@
     "unaffected": 50.363544,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 43.33,
-    "last_date": "2026-12-14",
+    "last_close": 42.299999,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 5.2,
-      "spread": -0.879991,
-      "days": 107,
+      "spread": -0.877069,
+      "days": 106,
       "days_assumed": false,
-      "ann_return": -0.999277,
-      "excess_vs_tbill": -1.042057,
+      "ann_return": -0.999267,
+      "excess_vs_tbill": -1.041987,
       "unaffected": 50.363544,
-      "downside": 0.162325
+      "downside": 0.190628
     },
     "entry_date": "2026-12-07",
     "entry": 46.86,
-    "low_since_entry": 43.33
+    "low_since_entry": 42.299999
   },
   "merger-ARXS": {
     "ticker": "ARXS",
@@ -2569,8 +2575,8 @@
     "unaffected": 49.68,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 54.37,
-    "last_date": "2026-12-14",
+    "last_close": 53.529999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 53.2,
@@ -2613,14 +2619,14 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 9.94,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 10.0,
       "spread": 0.006036,
       "days": 180,
       "days_assumed": true,
       "ann_return": 0.012278,
-      "excess_vs_tbill": -0.030502,
+      "excess_vs_tbill": -0.030442,
       "unaffected": 6.99,
       "downside": -0.296781,
       "implied_p_complete": 0.980066
@@ -2714,18 +2720,18 @@
     "unaffected": 6.21,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 15.5,
-    "last_date": "2026-12-14",
+    "last_close": 15.53,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 16.0,
-      "spread": 0.032258,
+      "spread": 0.030264,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.066497,
-      "excess_vs_tbill": 0.023717,
+      "ann_return": 0.062323,
+      "excess_vs_tbill": 0.019603,
       "unaffected": 6.21,
-      "downside": -0.599355,
-      "implied_p_complete": 0.948927
+      "downside": -0.600129,
+      "implied_p_complete": 0.951992
     },
     "entry_date": "2026-12-07",
     "entry": 15.68,
@@ -2759,12 +2765,12 @@
     "unaffected": 58.068729,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 59.11,
-    "last_date": "2026-12-14",
+    "last_close": 58.939999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 59.2,
-    "low_since_entry": 59.11
+    "low_since_entry": 58.939999
   },
   "merger-CSGP": {
     "ticker": "CSGP",
@@ -2794,12 +2800,12 @@
     "unaffected": 33.049999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 31.14,
-    "last_date": "2026-12-14",
+    "last_close": 30.09,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 34.13,
-    "low_since_entry": 31.14
+    "low_since_entry": 30.09
   },
   "merger-RNST": {
     "ticker": "RNST",
@@ -2833,12 +2839,12 @@
     "unaffected": 40.34,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 33.61,
-    "last_date": "2026-12-14",
+    "last_close": 32.580002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 38.21,
-    "low_since_entry": 33.61
+    "low_since_entry": 32.580002
   },
   "merger-MFIC": {
     "ticker": "MFIC",
@@ -2880,21 +2886,21 @@
     "unaffected": 8.26,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 9.66,
-    "last_date": "2026-12-14",
+    "last_close": 9.49,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 1.21,
-      "spread": -0.874741,
-      "days": 198,
+      "spread": -0.872497,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": -0.97828,
-      "excess_vs_tbill": -1.02106,
+      "ann_return": -0.977985,
+      "excess_vs_tbill": -1.020705,
       "unaffected": 8.26,
-      "downside": -0.144928
+      "downside": -0.12961
     },
     "entry_date": "2026-12-07",
     "entry": 10.24,
-    "low_since_entry": 9.58
+    "low_since_entry": 9.49
   },
   "merger-ARCC": {
     "ticker": "ARCC",
@@ -2935,21 +2941,21 @@
     "unaffected": 18.51,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 18.54,
-    "last_date": "2026-12-14",
+    "last_close": 17.6,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 1.21,
-      "spread": -0.934736,
-      "days": 198,
+      "spread": -0.93125,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": -0.99347,
-      "excess_vs_tbill": -1.03625,
+      "ann_return": -0.99299,
+      "excess_vs_tbill": -1.03571,
       "unaffected": 18.51,
-      "downside": -0.001618
+      "downside": 0.051705
     },
     "entry_date": "2026-12-07",
     "entry": 19.18,
-    "low_since_entry": 18.29
+    "low_since_entry": 17.6
   },
   "merger-RDNT": {
     "ticker": "RDNT",
@@ -2981,12 +2987,12 @@
     "unaffected": 69.269997,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 67.54,
-    "last_date": "2026-12-14",
+    "last_close": 64.440002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 73.59,
-    "low_since_entry": 67.54
+    "low_since_entry": 64.440002
   },
   "merger-BOLT": {
     "ticker": "BOLT",
@@ -3016,8 +3022,8 @@
     "unaffected": 4.0,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 5.22,
-    "last_date": "2026-12-14",
+    "last_close": 5.46,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 5.39,
@@ -3057,12 +3063,12 @@
     "unaffected": 6.307371,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 6.54,
-    "last_date": "2026-12-14",
+    "last_close": 6.45,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 6.69,
-    "low_since_entry": 6.54
+    "low_since_entry": 6.45
   },
   "tender-CDLR": {
     "ticker": "CDLR",
@@ -3146,8 +3152,8 @@
     "unaffected": 14.225352,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 1.27,
-    "last_date": "2026-12-14",
+    "last_close": 1.92,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 2.41,
@@ -3189,8 +3195,8 @@
     "unaffected": 99.989998,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 102.0,
-    "last_date": "2026-12-14",
+    "last_close": 102.080002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 102.32,
@@ -3293,8 +3299,8 @@
     "unaffected": 25.51,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 25.41,
-    "last_date": "2026-12-14",
+    "last_close": 25.77,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 25.89,
@@ -3335,18 +3341,18 @@
     "unaffected": 28.93,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 46.66,
-    "last_date": "2026-12-14",
+    "last_close": 46.650002,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 47.5,
-      "spread": 0.018003,
+      "spread": 0.018221,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.036843,
-      "excess_vs_tbill": -0.005937,
+      "ann_return": 0.037294,
+      "excess_vs_tbill": -0.005426,
       "unaffected": 28.93,
-      "downside": -0.379983,
-      "implied_p_complete": 0.954766
+      "downside": -0.37985,
+      "implied_p_complete": 0.954227
     },
     "entry_date": "2026-12-07",
     "entry": 46.61,
@@ -3381,7 +3387,7 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 6.45,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 6.47,
@@ -3416,8 +3422,8 @@
     "unaffected": 5.46,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 1.27,
-    "last_date": "2026-12-14",
+    "last_close": 1.3,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 1.13,
@@ -3515,22 +3521,22 @@
     "unaffected": 196.694061,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 212.95,
-    "last_date": "2026-12-14",
+    "last_close": 212.369995,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 212.0,
-      "spread": -0.004461,
-      "days": 107,
+      "spread": -0.001742,
+      "days": 106,
       "days_assumed": false,
-      "ann_return": -0.015136,
-      "excess_vs_tbill": -0.057916,
+      "ann_return": -0.005986,
+      "excess_vs_tbill": -0.048706,
       "unaffected": 196.694061,
-      "downside": -0.076337,
+      "downside": -0.073814,
       "implied_p_complete": 1.0
     },
     "entry_date": "2026-12-07",
     "entry": 213.87,
-    "low_since_entry": 212.95
+    "low_since_entry": 212.369995
   },
   "merger-CCC": {
     "ticker": "CCC",
@@ -3565,14 +3571,14 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 7.71,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 7.75,
       "spread": 0.005188,
-      "days": 107,
+      "days": 106,
       "days_assumed": false,
-      "ann_return": 0.017809,
-      "excess_vs_tbill": -0.024971,
+      "ann_return": 0.017978,
+      "excess_vs_tbill": -0.024742,
       "unaffected": 6.57,
       "downside": -0.14786,
       "implied_p_complete": 0.966102
@@ -3610,12 +3616,12 @@
     "unaffected": 117.880699,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 116.1,
-    "last_date": "2026-12-14",
+    "last_close": 114.440002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 130.64,
-    "low_since_entry": 115.18
+    "low_since_entry": 114.440002
   },
   "merger-VRNS": {
     "ticker": "VRNS",
@@ -3631,12 +3637,18 @@
         "file_date": "2026-10-15",
         "adsh": "0001213900-26-109901",
         "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026109901/ea0308610-8k_varonis.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-15",
+        "adsh": "0001213900-26-129730",
+        "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026129730/ea031560501-8k_varonis.htm"
       }
     ],
     "terms": {
       "kind": "merger",
       "status": "announced",
-      "role": "target",
+      "role": "unknown",
       "cash": 49.75,
       "expected_close": "2027-06-30",
       "close_text": "expected to close in the first half of 2027",
@@ -3648,18 +3660,18 @@
     "unaffected": 48.880001,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 49.7,
-    "last_date": "2026-12-14",
+    "last_close": 49.619999,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 49.75,
-      "spread": 0.001006,
-      "days": 198,
+      "spread": 0.00262,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": 0.001855,
-      "excess_vs_tbill": -0.040925,
+      "ann_return": 0.00486,
+      "excess_vs_tbill": -0.03786,
       "unaffected": 48.880001,
-      "downside": -0.016499,
-      "implied_p_complete": 0.942529
+      "downside": -0.014913,
+      "implied_p_complete": 0.850573
     },
     "entry_date": "2026-12-07",
     "entry": 49.8,
@@ -3734,8 +3746,8 @@
     "unaffected": 4.2,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 0.7597,
-    "last_date": "2026-12-14",
+    "last_close": 0.843,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 1.24,
@@ -3773,14 +3785,14 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 6.0,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 6.05,
       "spread": 0.008333,
       "days": 180,
       "days_assumed": true,
       "ann_return": 0.016971,
-      "excess_vs_tbill": -0.025809,
+      "excess_vs_tbill": -0.025749,
       "unaffected": 2.51,
       "downside": -0.581667,
       "implied_p_complete": 0.985876
@@ -3823,8 +3835,8 @@
     "unaffected": 0.74,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 2.3,
-    "last_date": "2026-12-14",
+    "last_close": 2.34,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 2.46,
@@ -3912,8 +3924,8 @@
     "unaffected": 11.26,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 5.76,
-    "last_date": "2026-12-14",
+    "last_close": 5.825,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 6.83,
@@ -3960,7 +3972,7 @@
     "r": 0.04218,
     "missing_runs": 0,
     "last_close": 7.19,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 7.2,
@@ -4002,18 +4014,18 @@
     "unaffected": 139.690002,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 196.45,
-    "last_date": "2026-12-14",
+    "last_close": 196.300003,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 205.0,
-      "spread": 0.043523,
+      "spread": 0.04432,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.090229,
-      "excess_vs_tbill": 0.047449,
+      "ann_return": 0.091919,
+      "excess_vs_tbill": 0.049199,
       "unaffected": 139.690002,
-      "downside": -0.288928,
-      "implied_p_complete": 0.869086
+      "downside": -0.288385,
+      "implied_p_complete": 0.866789
     },
     "entry_date": "2026-12-07",
     "entry": 196.78,
@@ -4102,8 +4114,8 @@
     "unaffected": 4.8,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 4.65,
-    "last_date": "2026-12-14",
+    "last_close": 4.63,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 4.4,
@@ -4189,8 +4201,8 @@
     "unaffected": 35.099998,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 33.08,
-    "last_date": "2026-12-14",
+    "last_close": 32.904999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 32.94,
@@ -4240,22 +4252,22 @@
     "unaffected": 35.502357,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 36.09,
-    "last_date": "2026-12-14",
+    "last_close": 35.220001,
+    "last_date": "2026-12-15",
     "econ": {
-      "deal_value": 36.6966,
-      "spread": 0.016808,
-      "days": 198,
+      "deal_value": 35.730898,
+      "spread": 0.014506,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": 0.031204,
-      "excess_vs_tbill": -0.011576,
+      "ann_return": 0.027043,
+      "excess_vs_tbill": -0.015677,
       "unaffected": 35.502357,
-      "downside": -0.016283,
-      "implied_p_complete": 0.492063
+      "downside": 0.008017,
+      "implied_p_complete": 0.0
     },
     "entry_date": "2026-12-07",
     "entry": 39.02,
-    "low_since_entry": 36.09
+    "low_since_entry": 35.220001
   },
   "merger-GNL": {
     "ticker": "GNL",
@@ -4301,8 +4313,8 @@
     "unaffected": 8.463053,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 6.04,
-    "last_date": "2026-12-14",
+    "last_close": 5.99,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 6.3,
@@ -4442,12 +4454,12 @@
     "unaffected": 38.614883,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 33.06,
-    "last_date": "2026-12-14",
+    "last_close": 32.189999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 35.83,
-    "low_since_entry": 33.06
+    "low_since_entry": 32.189999
   },
   "merger-MGLD": {
     "ticker": "MGLD",
@@ -4481,18 +4493,18 @@
     "unaffected": 0.985,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 1.97,
-    "last_date": "2026-12-14",
+    "last_close": 1.98,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 2.0,
-      "spread": 0.015228,
-      "days": 198,
+      "spread": 0.010101,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": 0.028253,
-      "excess_vs_tbill": -0.014527,
+      "ann_return": 0.018796,
+      "excess_vs_tbill": -0.023924,
       "unaffected": 0.985,
-      "downside": -0.5,
-      "implied_p_complete": 0.970443
+      "downside": -0.502525,
+      "implied_p_complete": 0.980296
     },
     "entry_date": "2026-12-07",
     "entry": 1.9608,
@@ -4526,8 +4538,8 @@
     "unaffected": 1.41,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 0.2262,
-    "last_date": "2026-12-14",
+    "last_close": 0.227,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 0.44,
@@ -4568,17 +4580,17 @@
     "unaffected": 29.67,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 29.41,
-    "last_date": "2026-12-14",
+    "last_close": 29.379999,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 31.0,
-      "spread": 0.054063,
+      "spread": 0.05514,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.112675,
-      "excess_vs_tbill": 0.069895,
+      "ann_return": 0.114981,
+      "excess_vs_tbill": 0.072261,
       "unaffected": 29.67,
-      "downside": 0.008841,
+      "downside": 0.009871,
       "implied_p_complete": 0.0
     },
     "entry_date": "2026-12-07",
@@ -4613,8 +4625,8 @@
     "unaffected": 111.879997,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 112.43,
-    "last_date": "2026-12-14",
+    "last_close": 113.900002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 101.05,
@@ -4649,8 +4661,8 @@
     "unaffected": 4.02,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 1.89,
-    "last_date": "2026-12-14",
+    "last_close": 1.88,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 2.07,
@@ -4688,18 +4700,18 @@
     "unaffected": 6.005,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 7.93,
-    "last_date": "2026-12-14",
+    "last_close": 7.94,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 8.05,
-      "spread": 0.015132,
-      "days": 198,
+      "spread": 0.013854,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": 0.028073,
-      "excess_vs_tbill": -0.014707,
+      "ann_return": 0.02582,
+      "excess_vs_tbill": -0.0169,
       "unaffected": 6.005,
-      "downside": -0.242749,
-      "implied_p_complete": 0.94132
+      "downside": -0.243703,
+      "implied_p_complete": 0.94621
     },
     "entry_date": "2026-12-07",
     "entry": 7.92,
@@ -4733,12 +4745,12 @@
     "unaffected": 1.24,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 0.2854,
-    "last_date": "2026-12-14",
+    "last_close": 0.27,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 0.3717,
-    "low_since_entry": 0.2854
+    "low_since_entry": 0.27
   },
   "merger-BWIN": {
     "ticker": "BWIN",
@@ -4776,18 +4788,18 @@
     "unaffected": 30.879999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 32.24,
-    "last_date": "2026-12-14",
+    "last_close": 32.200001,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 32.5,
-      "spread": 0.008065,
+      "spread": 0.009317,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.016421,
-      "excess_vs_tbill": -0.026359,
+      "ann_return": 0.018983,
+      "excess_vs_tbill": -0.023737,
       "unaffected": 30.879999,
-      "downside": -0.042184,
-      "implied_p_complete": 0.839506
+      "downside": -0.040994,
+      "implied_p_complete": 0.814815
     },
     "entry_date": "2026-12-07",
     "entry": 32.29,
@@ -4830,12 +4842,12 @@
     "unaffected": 82.821442,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 80.28,
-    "last_date": "2026-12-14",
+    "last_close": 79.199997,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 87.47,
-    "low_since_entry": 80.04
+    "low_since_entry": 79.199997
   },
   "merger-AROW": {
     "ticker": "AROW",
@@ -4866,12 +4878,12 @@
     "unaffected": 39.266472,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 34.19,
-    "last_date": "2026-12-14",
+    "last_close": 33.02,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 36.0,
-    "low_since_entry": 34.19
+    "low_since_entry": 33.02
   },
   "merger-SYY": {
     "ticker": "SYY",
@@ -4901,12 +4913,12 @@
     "unaffected": 79.483879,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 77.85,
-    "last_date": "2026-12-14",
+    "last_close": 76.330002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 84.23,
-    "low_since_entry": 77.85
+    "low_since_entry": 76.330002
   },
   "merger-KPLT": {
     "ticker": "KPLT",
@@ -4936,8 +4948,8 @@
     "unaffected": 6.8,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 9.28,
-    "last_date": "2026-12-14",
+    "last_close": 9.21,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 8.295,
@@ -4971,8 +4983,8 @@
     "unaffected": 48.299999,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 62.82,
-    "last_date": "2026-12-14",
+    "last_close": 63.950001,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 62.72,
@@ -5013,17 +5025,17 @@
     "unaffected": 32.16,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 32.72,
-    "last_date": "2026-12-14",
+    "last_close": 32.73,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 10.5,
-      "spread": -0.679095,
+      "spread": -0.679193,
       "days": 180,
       "days_assumed": true,
-      "ann_return": -0.900221,
-      "excess_vs_tbill": -0.943001,
+      "ann_return": -0.900283,
+      "excess_vs_tbill": -0.943003,
       "unaffected": 32.16,
-      "downside": -0.017115
+      "downside": -0.017415
     },
     "entry_date": "2026-12-07",
     "entry": 28.61,
@@ -5058,12 +5070,12 @@
     "unaffected": 3.93,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 1.11,
-    "last_date": "2026-12-14",
+    "last_close": 1.08,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 1.29,
-    "low_since_entry": 1.11
+    "low_since_entry": 1.08
   },
   "merger-EFSI": {
     "ticker": "EFSI",
@@ -5109,12 +5121,12 @@
     "unaffected": 41.029228,
     "r": 0.04218,
     "missing_runs": 0,
-    "last_close": 40.39,
-    "last_date": "2026-12-14",
+    "last_close": 39.75,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-07",
     "entry": 43.7,
-    "low_since_entry": 40.39
+    "low_since_entry": 39.75
   },
   "merger-CHRW": {
     "ticker": "CHRW",
@@ -5144,12 +5156,12 @@
     "unaffected": 143.679993,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 143.02,
-    "last_date": "2026-12-14",
+    "last_close": 136.330002,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 146.19,
-    "low_since_entry": 139.93
+    "low_since_entry": 136.330002
   },
   "merger-DAN": {
     "ticker": "DAN",
@@ -5185,12 +5197,16 @@
     "unaffected": 22.790001,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 18.7,
-    "last_date": "2026-12-14",
+    "last_close": 18.219999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 19.97,
-    "low_since_entry": 18.7
+    "low_since_entry": 18.219999,
+    "signal": {
+      "status": "terminated",
+      "file_date": "2026-12-15"
+    }
   },
   "merger-LIEN": {
     "ticker": "LIEN",
@@ -5226,8 +5242,8 @@
     "unaffected": 8.56,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 8.53,
-    "last_date": "2026-12-14",
+    "last_close": 8.51,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 8.55,
@@ -5261,8 +5277,8 @@
     "unaffected": 2.5,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 2.62,
-    "last_date": "2026-12-14",
+    "last_close": 2.63,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 2.72,
@@ -5282,12 +5298,18 @@
         "file_date": "2026-12-07",
         "adsh": "0001104659-26-135252",
         "url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926135252/tm2631356d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "file_date": "2026-12-15",
+        "adsh": "0001104659-26-137338",
+        "url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926137338/tm2631885d1_8k.htm"
       }
     ],
     "terms": {
       "kind": "merger",
       "status": "announced",
-      "role": "target",
+      "role": "unknown",
       "acquirer": "Onyx Bidco LLC",
       "trading_symbols": [
         "OPCH"
@@ -5297,12 +5319,12 @@
     "unaffected": 31.629999,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 31.53,
-    "last_date": "2026-12-14",
+    "last_close": 31.469999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 31.43,
-    "low_since_entry": 31.51
+    "low_since_entry": 31.469999
   },
   "merger-FULC": {
     "ticker": "FULC",
@@ -5339,7 +5361,7 @@
     "r": 0.04232,
     "missing_runs": 0,
     "last_close": 3.87,
-    "last_date": "2026-12-14",
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 3.86,
@@ -5379,12 +5401,12 @@
     "unaffected": 232.800003,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 189.65,
-    "last_date": "2026-12-14",
+    "last_close": 187.789993,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 198.0,
-    "low_since_entry": 189.65
+    "low_since_entry": 187.789993
   },
   "merger-BCO": {
     "ticker": "BCO",
@@ -5414,12 +5436,12 @@
     "unaffected": 123.209999,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 125.74,
-    "last_date": "2026-12-14",
+    "last_close": 123.199997,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 127.18,
-    "low_since_entry": 123.91
+    "low_since_entry": 123.199997
   },
   "merger-CTAS": {
     "ticker": "CTAS",
@@ -5455,12 +5477,12 @@
     "unaffected": 227.649994,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 220.56,
-    "last_date": "2026-12-14",
+    "last_close": 216.529999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 220.13,
-    "low_since_entry": 220.3
+    "low_since_entry": 216.529999
   },
   "merger-DXLG": {
     "ticker": "DXLG",
@@ -5490,8 +5512,8 @@
     "unaffected": 0.4,
     "r": 0.04232,
     "missing_runs": 0,
-    "last_close": 0.3902,
-    "last_date": "2026-12-14",
+    "last_close": 0.4086,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-08",
     "entry": 0.3512,
@@ -5525,8 +5547,8 @@
     "unaffected": 41.240002,
     "r": 0.04247,
     "missing_runs": 0,
-    "last_close": 37.97,
-    "last_date": "2026-12-14",
+    "last_close": 36.689999,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-09",
     "entry": 38.31,
@@ -5562,18 +5584,18 @@
     "unaffected": 3.91,
     "r": 0.04243,
     "missing_runs": 0,
-    "last_close": 5.19,
-    "last_date": "2026-12-14",
+    "last_close": 5.2,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 5.3,
-      "spread": 0.021195,
+      "spread": 0.019231,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.043446,
-      "excess_vs_tbill": 0.000666,
+      "ann_return": 0.039381,
+      "excess_vs_tbill": -0.003339,
       "unaffected": 3.91,
-      "downside": -0.246628,
-      "implied_p_complete": 0.920863
+      "downside": -0.248077,
+      "implied_p_complete": 0.928057
     },
     "entry_date": "2026-12-10",
     "entry": 5.12,
@@ -5608,18 +5630,18 @@
     "unaffected": 143.070007,
     "r": 0.04243,
     "missing_runs": 0,
-    "last_close": 252.95,
-    "last_date": "2026-12-14",
+    "last_close": 253.199997,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 267.35,
-      "spread": 0.056928,
+      "spread": 0.055885,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 0.118817,
-      "excess_vs_tbill": 0.076037,
+      "ann_return": 0.116578,
+      "excess_vs_tbill": 0.073858,
       "unaffected": 143.070007,
-      "downside": -0.434394,
-      "implied_p_complete": 0.884133
+      "downside": -0.434953,
+      "implied_p_complete": 0.886144
     },
     "entry_date": "2026-12-10",
     "entry": 251.34,
@@ -5656,12 +5678,12 @@
     "unaffected": 4.11,
     "r": 0.0424,
     "missing_runs": 0,
-    "last_close": 4.56,
-    "last_date": "2026-12-14",
+    "last_close": 4.53,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-11",
     "entry": 4.69,
-    "low_since_entry": 4.56
+    "low_since_entry": 4.53
   },
   "merger-FSCO": {
     "ticker": "FSCO",
@@ -5699,8 +5721,8 @@
     "unaffected": 5.16,
     "r": 0.0424,
     "missing_runs": 0,
-    "last_close": 4.63,
-    "last_date": "2026-12-14",
+    "last_close": 4.62,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-11",
     "entry": 4.92,
@@ -5742,8 +5764,8 @@
     "unaffected": 11.8,
     "r": 0.0424,
     "missing_runs": 0,
-    "last_close": 11.4,
-    "last_date": "2026-12-14",
+    "last_close": 11.45,
+    "last_date": "2026-12-15",
     "econ": {},
     "entry_date": "2026-12-11",
     "entry": 11.83,
@@ -5783,22 +5805,22 @@
     "unaffected": 17.639999,
     "r": 0.0424,
     "missing_runs": 0,
-    "last_close": 17.22,
-    "last_date": "2026-12-14",
+    "last_close": 17.08,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 2623.25,
-      "spread": 151.337398,
-      "days": 382,
+      "spread": 152.586066,
+      "days": 381,
       "days_assumed": false,
-      "ann_return": 120.805228,
-      "excess_vs_tbill": 120.762448,
+      "ann_return": 123.318717,
+      "excess_vs_tbill": 123.275996,
       "unaffected": 17.639999,
-      "downside": 0.02439,
+      "downside": 0.032787,
       "implied_p_complete": 0.0
     },
     "entry_date": "2026-12-11",
     "entry": 17.51,
-    "low_since_entry": 17.22
+    "low_since_entry": 17.08
   },
   "merger-RYTM": {
     "ticker": "RYTM",
@@ -5839,18 +5861,21 @@
     "unaffected": 121.72,
     "r": 0.04278,
     "missing_runs": 0,
-    "last_close": 127.75,
-    "last_date": "2026-12-14",
+    "last_close": 127.580002,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 14.0,
-      "spread": -0.890411,
-      "days": 198,
+      "spread": -0.890265,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": -0.983022,
-      "excess_vs_tbill": -1.025802,
+      "ann_return": -0.983329,
+      "excess_vs_tbill": -1.026049,
       "unaffected": 121.72,
-      "downside": -0.047202
-    }
+      "downside": -0.045932
+    },
+    "entry_date": "2026-12-15",
+    "entry": 127.309998,
+    "low_since_entry": 127.580002
   },
   "tender-BARK": {
     "ticker": "BARK",
@@ -5881,20 +5906,23 @@
     "unaffected": 8.61,
     "r": 0.04278,
     "missing_runs": 0,
-    "last_close": 9.5,
-    "last_date": "2026-12-14",
+    "last_close": 9.57,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 9.5,
-      "spread": 0.0,
-      "days": 71,
+      "spread": -0.007314,
+      "days": 70,
       "days_assumed": false,
-      "ann_return": 0.0,
-      "excess_vs_tbill": -0.04278,
-      "spread_high": 0.105263,
+      "ann_return": -0.037557,
+      "excess_vs_tbill": -0.080277,
+      "spread_high": 0.097179,
       "unaffected": 8.61,
-      "downside": -0.093684,
+      "downside": -0.100313,
       "implied_p_complete": 1.0
-    }
+    },
+    "entry_date": "2026-12-15",
+    "entry": 9.56,
+    "low_since_entry": 9.57
   },
   "merger-SMHI": {
     "ticker": "SMHI",
@@ -5928,19 +5956,22 @@
     "unaffected": 8.07,
     "r": 0.04278,
     "missing_runs": 0,
-    "last_close": 8.11,
-    "last_date": "2026-12-14",
+    "last_close": 9.25,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 9.5,
-      "spread": 0.171393,
-      "days": 198,
+      "spread": 0.027027,
+      "days": 197,
       "days_assumed": false,
-      "ann_return": 0.338594,
-      "excess_vs_tbill": 0.295814,
+      "ann_return": 0.050652,
+      "excess_vs_tbill": 0.007932,
       "unaffected": 8.07,
-      "downside": -0.004932,
-      "implied_p_complete": 0.027972
-    }
+      "downside": -0.127568,
+      "implied_p_complete": 0.825175
+    },
+    "entry_date": "2026-12-15",
+    "entry": 9.22,
+    "low_since_entry": 9.25
   },
   "merger-SPWH": {
     "ticker": "SPWH",
@@ -5972,19 +6003,22 @@
     "unaffected": 1.59,
     "r": 0.04278,
     "missing_runs": 0,
-    "last_close": 1.39,
-    "last_date": "2026-12-14",
+    "last_close": 2.68,
+    "last_date": "2026-12-15",
     "econ": {
       "deal_value": 3.05,
-      "spread": 1.194245,
+      "spread": 0.13806,
       "days": 180,
       "days_assumed": true,
-      "ann_return": 3.920964,
-      "excess_vs_tbill": 3.878184,
+      "ann_return": 0.299841,
+      "excess_vs_tbill": 0.257121,
       "unaffected": 1.59,
-      "downside": 0.143885,
-      "implied_p_complete": 0.0
-    }
+      "downside": -0.406716,
+      "implied_p_complete": 0.746575
+    },
+    "entry_date": "2026-12-15",
+    "entry": 2.82,
+    "low_since_entry": 2.68
   },
   "merger-HOWL": {
     "ticker": "HOWL",
@@ -6015,9 +6049,12 @@
     "unaffected": 1.01,
     "r": 0.04278,
     "missing_runs": 0,
-    "last_close": 0.9851,
-    "last_date": "2026-12-14",
-    "econ": {}
+    "last_close": 0.9991,
+    "last_date": "2026-12-15",
+    "econ": {},
+    "entry_date": "2026-12-15",
+    "entry": 0.98,
+    "low_since_entry": 0.9991
   },
   "merger-SEI": {
     "ticker": "SEI",
@@ -6044,8 +6081,166 @@
     "unaffected": 65.47,
     "r": 0.04278,
     "missing_runs": 0,
-    "last_close": 59.85,
-    "last_date": "2026-12-14",
+    "last_close": 59.98,
+    "last_date": "2026-12-15",
+    "econ": {},
+    "entry_date": "2026-12-15",
+    "entry": 59.110001,
+    "low_since_entry": 59.98
+  },
+  "merger-BRBS": {
+    "ticker": "BRBS",
+    "cik": 842717,
+    "name": "BLUE RIDGE BANKSHARES, INC.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-15",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-12-15",
+        "adsh": "0001193125-26-497623",
+        "url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526497623/brbs-20261215.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "BRBS"
+      ],
+      "counter_tickers": [
+        "HTB"
+      ],
+      "notes": [
+        "other tickers mentioned: HTB"
+      ]
+    },
+    "acq_ticker": "HTB",
+    "unaffected": 3.66,
+    "r": 0.04272,
+    "missing_runs": 0,
+    "last_close": 3.39,
+    "last_date": "2026-12-15",
     "econ": {}
+  },
+  "merger-HTB": {
+    "ticker": "HTB",
+    "cik": 1538263,
+    "name": "HomeTrust Bancshares, Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-15",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-12-15",
+        "adsh": "0001538263-26-000128",
+        "url": "https://www.sec.gov/Archives/edgar/data/1538263/000153826326000128/htbi-20261214.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "unknown",
+      "trading_symbols": [
+        "HTB"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 42.58,
+    "r": 0.04272,
+    "missing_runs": 0,
+    "last_close": 39.73,
+    "last_date": "2026-12-15",
+    "econ": {}
+  },
+  "merger-BSVN": {
+    "ticker": "BSVN",
+    "cik": 1746129,
+    "name": "Bank7 Corp.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-15",
+    "status": "open",
+    "filings": [
+      {
+        "form": "8-K/A",
+        "file_date": "2026-12-15",
+        "adsh": "0001140361-26-048179",
+        "url": "https://www.sec.gov/Archives/edgar/data/1746129/000114036126048179/ef20087583_8ka.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "cash": 210.41,
+      "trading_symbols": [
+        "BSVN"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 54.05,
+    "r": 0.04272,
+    "missing_runs": 0,
+    "last_close": 50.759998,
+    "last_date": "2026-12-15",
+    "econ": {
+      "deal_value": 210.41,
+      "spread": 3.145193,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 16.874898,
+      "excess_vs_tbill": 16.832178,
+      "unaffected": 54.05,
+      "downside": 0.064815,
+      "implied_p_complete": 0.0
+    }
+  },
+  "merger-IRDM": {
+    "ticker": "IRDM",
+    "cik": 1418819,
+    "name": "Iridium Communications Inc.",
+    "kind": "merger",
+    "sub": "merger_agreement",
+    "first_seen": "2026-12-15",
+    "status": "resolved",
+    "filings": [
+      {
+        "form": "8-K",
+        "file_date": "2026-12-15",
+        "adsh": "0000950103-26-019310",
+        "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/dp258595_8k.htm"
+      }
+    ],
+    "terms": {
+      "kind": "merger",
+      "status": "announced",
+      "role": "target",
+      "trading_symbols": [
+        "IRDM"
+      ]
+    },
+    "acq_ticker": null,
+    "unaffected": 46.06,
+    "r": 0.04272,
+    "missing_runs": 0,
+    "signal": {
+      "status": "completed",
+      "file_date": "2026-12-15"
+    },
+    "last_close": 48.09,
+    "last_date": "2026-12-15",
+    "econ": {},
+    "resolved": {
+      "date": "2026-12-15",
+      "exit": 48.09,
+      "outcome": "completed",
+      "note": "exit at the last close"
+    }
   }
 }

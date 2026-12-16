@@ -1,0 +1,352 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "activist_13d-SYM",
+    "tickers": [
+      "SYM"
+    ],
+    "name": "Symbotic Inc.",
+    "headline": "activist 13d: SCHEDULE 13D/A filed 2026-12-11",
+    "score": 0.5,
+    "subtype": "activist_13d",
+    "metrics": {
+      "form": "SCHEDULE 13D/A",
+      "file_date": "2026-12-11",
+      "close": 31.940001,
+      "filing": "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/ex99-4.htm"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/ex99-4.htm"
+    ],
+    "questions": [
+      "Who is the activist, track record, stake size, demands; likelihood of a sale or breakup."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put"
+    ],
+    "cik": 1837240,
+    "id": "events:activist_13d-SYM",
+    "slug": "events-activist_13d-SYM"
+  },
+  "asof": "2026-12-15",
+  "risk_free": 0.04272,
+  "also_flagged": [
+    {
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "headline": "-51% YTD with positive FCF (yield 3%) - tax-loss candidate",
+      "score": 0.47213
+    }
+  ],
+  "price": {
+    "close": 31.940001,
+    "as_of": "2026-12-15",
+    "ret_1m": -0.082974,
+    "ret_3m": -0.259105,
+    "ret_6m": -0.217349,
+    "ret_1y": -0.480059,
+    "ret_ytd": -0.507631,
+    "high_52w": 73.230003,
+    "low_52w": 30.73,
+    "drawdown_5y": 0.63655,
+    "rv20_yz": 0.887401,
+    "vol_forecast_1m": 0.744265,
+    "beta_1y": 2.306097
+  },
+  "valuation_snapshot": {
+    "market_cap": 19323688345.60466,
+    "ev": 17298555345.60466,
+    "net_cash": 2025133000.0,
+    "fcf": 637929000.0,
+    "fcf_prev": 866939000.0,
+    "fcf_yield": 0.033013,
+    "ev_ebit": 172.595488,
+    "earnings_yield": 0.001427,
+    "rev_growth": 0.248334,
+    "op_margin": 0.035732,
+    "op_margin_prev": -0.035973,
+    "interest_cover": 99.0,
+    "ncav_ratio": 0.027819,
+    "p_tbv": 33.824835,
+    "debt": 0.0,
+    "shares": 604999625.0
+  },
+  "company": {
+    "cik": 1837240,
+    "sic": "3569",
+    "industry": "General Industrial Machinery & Equipment, NEC",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0926",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2022-06-07",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "cash": null,
+      "equity": null,
+      "shares": 528441744.0
+    },
+    {
+      "fiscal_year_end": "2022-09-24",
+      "revenue": 593312000.0,
+      "op_income": -140375000.0,
+      "net_income": -6863000.0,
+      "cfo": -148247000.0,
+      "capex": 17950000.0,
+      "cash": 353457000.0,
+      "equity": 7184000.0,
+      "shares": 553889249.0
+    },
+    {
+      "fiscal_year_end": "2023-09-30",
+      "revenue": 1176891000.0,
+      "op_income": -223230000.0,
+      "net_income": -23866000.0,
+      "cfo": 230794000.0,
+      "capex": 15688000.0,
+      "cash": 258770000.0,
+      "equity": 82000.0,
+      "shares": 556572919.0
+    },
+    {
+      "fiscal_year_end": "2024-09-28",
+      "revenue": 1788179000.0,
+      "op_income": -112256000.0,
+      "net_income": -12749000.0,
+      "cfo": -58077000.0,
+      "capex": 42237000.0,
+      "cash": 727310000.0,
+      "equity": 197233000.0,
+      "shares": 585963959.0
+    },
+    {
+      "fiscal_year_end": "2025-09-27",
+      "revenue": 2246922000.0,
+      "op_income": -80828000.0,
+      "net_income": -10599000.0,
+      "cfo": 866939000.0,
+      "capex": null,
+      "cash": 1244993000.0,
+      "equity": 220193000.0,
+      "shares": 590888439.0
+    },
+    {
+      "fiscal_year_end": "2026-09-26",
+      "revenue": 2804909000.0,
+      "op_income": 100226000.0,
+      "net_income": 27572000.0,
+      "cfo": 680166000.0,
+      "capex": null,
+      "cash": 2025133000.0,
+      "equity": 733081000.0,
+      "shares": 604999625.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000053/sym-20261203.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000047/sym-20261123.htm",
+      "items": "2.02,7.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312526437874/d182210d8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000043/sym-20260627.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000042/sym-20260803.htm",
+      "items": "2.02,5.02,7.01,9.01"
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-05-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312526231436/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000024/sym-20260328.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000023/sym-20260506.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000015/sym-20260305.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000009/sym-20251227.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000008/sym-20260204.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312526015381/sym-20260116.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312526015367/sym-20260116.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000119312525311363/d69186d8k.htm",
+      "items": "8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 15907555,
+      "previousShortPositionQuantity": 17341109,
+      "averageDailyVolumeQuantity": 2592607,
+      "daysToCoverQuantity": 6.14,
+      "changePercent": -8.27
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 17341109,
+      "previousShortPositionQuantity": 17535719,
+      "averageDailyVolumeQuantity": 1511983,
+      "daysToCoverQuantity": 11.47,
+      "changePercent": -1.11
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 17535719,
+      "previousShortPositionQuantity": 17694942,
+      "averageDailyVolumeQuantity": 1718958,
+      "daysToCoverQuantity": 10.2,
+      "changePercent": -0.9
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 17694942,
+      "previousShortPositionQuantity": 17693063,
+      "averageDailyVolumeQuantity": 1515058,
+      "daysToCoverQuantity": 11.68,
+      "changePercent": 0.01
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 17693063,
+      "previousShortPositionQuantity": 17611003,
+      "averageDailyVolumeQuantity": 1744834,
+      "daysToCoverQuantity": 10.14,
+      "changePercent": 0.47
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 17611003,
+      "previousShortPositionQuantity": 16838635,
+      "averageDailyVolumeQuantity": 1544292,
+      "daysToCoverQuantity": 11.4,
+      "changePercent": 4.59
+    }
+  ],
+  "options": {
+    "symbol": "SYM",
+    "spot": 36.065,
+    "source": "cboe",
+    "n_contracts": 736,
+    "total_volume": 8795.0,
+    "total_oi": 62469.0,
+    "iv30": 1.019663,
+    "iv90": 0.853778,
+    "skew25_30d": 0.023648,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 3,
+        "atm_iv": 2.7167
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 9,
+        "atm_iv": 1.755
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 16,
+        "atm_iv": 1.2418
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 31,
+        "atm_iv": 1.0105
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 66,
+        "atm_iv": 0.9059
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 157,
+        "atm_iv": 0.7883
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 402,
+        "atm_iv": 0.7464
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 766,
+        "atm_iv": 0.7085
+      }
+    ],
+    "median_spread_pct_atm": 0.303618
+  }
+}

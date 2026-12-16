@@ -1,0 +1,304 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "activist_13d-NFE",
+    "tickers": [
+      "NFE"
+    ],
+    "name": "New Fortress Energy Inc.",
+    "headline": "activist 13d: SCHEDULE 13D filed 2026-12-11",
+    "score": 0.5,
+    "subtype": "activist_13d",
+    "metrics": {
+      "form": "SCHEDULE 13D",
+      "file_date": "2026-12-11",
+      "close": 4.35,
+      "filing": "https://www.sec.gov/Archives/edgar/data/1749723/000089534526000519/primary_doc.xml"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1749723/000089534526000519/primary_doc.xml"
+    ],
+    "questions": [
+      "Who is the activist, track record, stake size, demands; likelihood of a sale or breakup."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put"
+    ],
+    "cik": 1749723,
+    "id": "events:activist_13d-NFE",
+    "slug": "events-activist_13d-NFE"
+  },
+  "asof": "2026-12-15",
+  "risk_free": 0.04272,
+  "also_flagged": [],
+  "price": {
+    "close": 4.35,
+    "as_of": "2026-12-15",
+    "ret_1m": 0.175676,
+    "ret_3m": -0.652278,
+    "ret_6m": -0.835539,
+    "ret_1y": 2.452381,
+    "ret_ytd": -0.921622,
+    "high_52w": 87.0,
+    "low_52w": 1.1,
+    "drawdown_5y": 0.956061,
+    "rv20_yz": 1.587034,
+    "vol_forecast_1m": 3.416231,
+    "beta_1y": 1.627097
+  },
+  "valuation_snapshot": {
+    "market_cap": 70904998.445511,
+    "ev": 8658712998.44551,
+    "net_cash": -8587808000.0,
+    "fcf": -1234193000.0,
+    "fcf_prev": -1528435000.0,
+    "fcf_yield": -17.40629,
+    "ev_ebit": null,
+    "earnings_yield": -25.836726,
+    "rev_growth": -0.362411,
+    "op_margin": -1.091051,
+    "op_margin_prev": 0.224032,
+    "interest_cover": -1.914605,
+    "ncav_ratio": -27.251238,
+    "p_tbv": 0.057303,
+    "debt": 8858351000.0,
+    "shares": 16300000.0
+  },
+  "company": {
+    "cik": 1749723,
+    "sic": "4924",
+    "industry": "Natural Gas Distribution",
+    "exchanges": [
+      "Nasdaq",
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2024-09-30",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "cash": 90842000.0,
+      "debt_total": null,
+      "equity": 1562330000.0,
+      "shares": 205100000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 2358944000.0,
+      "op_income": 528479000.0,
+      "net_income": null,
+      "cfo": 602206000.0,
+      "capex": 2130641000.0,
+      "interest": null,
+      "cash": 492881000.0,
+      "debt_total": 8900908000.0,
+      "equity": 1878041000.0,
+      "shares": 266500000.0
+    },
+    {
+      "fiscal_year_end": "2025-03-31",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "cash": 447862000.0,
+      "debt_total": null,
+      "equity": 1772032000.0,
+      "shares": 273800000.0
+    },
+    {
+      "fiscal_year_end": "2025-06-30",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "cash": 551109000.0,
+      "debt_total": null,
+      "equity": 1259266000.0,
+      "shares": 274200000.0
+    },
+    {
+      "fiscal_year_end": "2025-09-30",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "interest": null,
+      "cash": 145237000.0,
+      "debt_total": null,
+      "equity": 1055259000.0,
+      "shares": 284600000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 1504037000.0,
+      "op_income": -1120414000.0,
+      "net_income": null,
+      "cfo": -583382000.0,
+      "capex": 650811000.0,
+      "interest": null,
+      "cash": 226453000.0,
+      "debt_total": 8178919000.0,
+      "equity": 182647000.0,
+      "shares": 284600000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000189/nfe-20261123.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000183/nfe-20261116.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000172/nfe-20261029.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000166/nfe-20261005.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-09-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000119312526395888/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000118/nfe-20260911.htm",
+      "items": "1.01,1.02,2.01,2.03,3.02,3.03,5.02,5.03,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000114/nfe-20260903.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000110/nfe-20260817.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000106/nfe-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000101/nfe-20260619.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000094/nfe-20260617.htm",
+      "items": "5.02,5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000088/nfe-20260601.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000067/nfe-20260518.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000062/nfe-20260331.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 1308816,
+      "previousShortPositionQuantity": 1036636,
+      "averageDailyVolumeQuantity": 408725,
+      "daysToCoverQuantity": 3.2,
+      "changePercent": 26.26
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1036636,
+      "previousShortPositionQuantity": 684334,
+      "averageDailyVolumeQuantity": 394757,
+      "daysToCoverQuantity": 2.63,
+      "changePercent": 51.48
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 684334,
+      "previousShortPositionQuantity": 700484,
+      "averageDailyVolumeQuantity": 440402,
+      "daysToCoverQuantity": 1.55,
+      "changePercent": -2.31
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 700484,
+      "previousShortPositionQuantity": 632434,
+      "averageDailyVolumeQuantity": 503474,
+      "daysToCoverQuantity": 1.39,
+      "changePercent": 10.76
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 632434,
+      "previousShortPositionQuantity": 770814,
+      "averageDailyVolumeQuantity": 785663,
+      "daysToCoverQuantity": 1,
+      "changePercent": -17.95
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 770814,
+      "previousShortPositionQuantity": 29344221,
+      "averageDailyVolumeQuantity": 188590,
+      "daysToCoverQuantity": 4.09,
+      "changePercent": -97.37
+    }
+  ]
+}

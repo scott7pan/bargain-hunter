@@ -1,0 +1,341 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-COLL-2026",
+    "tickers": [
+      "COLL"
+    ],
+    "name": "COLLEGIUM PHARMACEUTICAL, INC",
+    "headline": "-47% YTD with positive FCF (yield 43%) - tax-loss candidate",
+    "score": 0.772677,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.465847,
+      "fcf_yield": 0.433504,
+      "market_cap": 755662883.31768
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1267565,
+    "id": "forced_selling:taxloss-COLL-2026",
+    "slug": "forced_selling-taxloss-COLL-2026"
+  },
+  "asof": "2026-12-15",
+  "risk_free": 0.04272,
+  "also_flagged": [],
+  "price": {
+    "close": 24.32,
+    "as_of": "2026-12-15",
+    "ret_1m": -0.039494,
+    "ret_3m": 0.095989,
+    "ret_6m": -0.298124,
+    "ret_1y": -0.499897,
+    "ret_ytd": -0.465847,
+    "high_52w": 49.84,
+    "low_52w": 21.530001,
+    "drawdown_5y": 0.521137,
+    "rv20_yz": 0.463681,
+    "vol_forecast_1m": 0.435135,
+    "beta_1y": 0.159721
+  },
+  "valuation_snapshot": {
+    "market_cap": 755662883.31768,
+    "ev": 610865883.31768,
+    "net_cash": 144797000.0,
+    "fcf": 327583000.0,
+    "fcf_prev": 203328000.0,
+    "fcf_yield": 0.433504,
+    "ev_ebit": 4.923439,
+    "earnings_yield": 0.083371,
+    "rev_growth": 0.236152,
+    "op_margin": 0.152202,
+    "op_margin_prev": 0.269056,
+    "interest_cover": 99.0,
+    "ncav_ratio": -1.571796,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 31071665.0
+  },
+  "company": {
+    "cik": 1267565,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "VA"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 310016000.0,
+      "op_income": 56232000.0,
+      "net_income": 26752000.0,
+      "cfo": 93942000.0,
+      "capex": 5546000.0,
+      "interest": 28882000.0,
+      "cash": 174116000,
+      "debt_total": null,
+      "equity": 186031000,
+      "shares": 34612054.0,
+      "buybacks": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 276868000.0,
+      "op_income": 17628000.0,
+      "net_income": 71517000.0,
+      "cfo": 103557000.0,
+      "capex": 1944000.0,
+      "interest": 21014000.0,
+      "cash": 186426000,
+      "debt_total": null,
+      "equity": 202928000,
+      "shares": 33655402.0,
+      "buybacks": 47861000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 463933000.0,
+      "op_income": 33319000.0,
+      "net_income": -25002000.0,
+      "cfo": 124230000.0,
+      "capex": 1622000.0,
+      "interest": 63213000.0,
+      "cash": 173688000,
+      "debt_total": null,
+      "equity": 194842000,
+      "shares": 33848936.0,
+      "buybacks": 14063000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 566767000.0,
+      "op_income": 166961000.0,
+      "net_income": 48155000.0,
+      "cfo": 274749000.0,
+      "capex": 461000.0,
+      "interest": 83339000.0,
+      "cash": 238947000,
+      "debt_total": null,
+      "equity": 195431000,
+      "shares": 31868549.0,
+      "buybacks": 75000000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 631449000.0,
+      "op_income": 169895000.0,
+      "net_income": 69190000.0,
+      "cfo": 204980000.0,
+      "capex": 1652000.0,
+      "interest": null,
+      "cash": 70565000,
+      "debt_total": null,
+      "equity": 228842000,
+      "shares": 31440155.0,
+      "buybacks": 60025000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 780567000.0,
+      "op_income": 179636000.0,
+      "net_income": 62870000.0,
+      "cfo": 329323000.0,
+      "capex": 1740000.0,
+      "interest": null,
+      "cash": 231252000,
+      "debt_total": null,
+      "equity": 301675000,
+      "shares": 31707608.0,
+      "buybacks": 25104000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926135409/tm2631400d1_8k.htm",
+      "items": "1.01,2.03,3.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070589/coll-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026070585/coll-20261105.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926116876/tm2627827d1_8k.htm",
+      "items": "1.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926095464/tm2623090d1_8k.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026053851/coll-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026053849/coll-20260806.htm",
+      "items": "2.02,7.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926062536/tm2614189d1_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926059018/tm2614189d1_8k.htm",
+      "items": "2.01,5.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026031697/coll-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026031694/coll-20260507.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026024063/coll-20260407.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026024061/coll-20260402.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000110465926032166/tm269336d1_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1267565/000162828026011992/coll-20251231.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 5249054,
+      "previousShortPositionQuantity": 5218393,
+      "averageDailyVolumeQuantity": 466564,
+      "daysToCoverQuantity": 11.25,
+      "changePercent": 0.59
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 5218393,
+      "previousShortPositionQuantity": 5194875,
+      "averageDailyVolumeQuantity": 704421,
+      "daysToCoverQuantity": 7.41,
+      "changePercent": 0.45
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 5194875,
+      "previousShortPositionQuantity": 5375283,
+      "averageDailyVolumeQuantity": 552891,
+      "daysToCoverQuantity": 9.4,
+      "changePercent": -3.36
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 5375283,
+      "previousShortPositionQuantity": 5516880,
+      "averageDailyVolumeQuantity": 749870,
+      "daysToCoverQuantity": 7.17,
+      "changePercent": -2.57
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5516880,
+      "previousShortPositionQuantity": 5675115,
+      "averageDailyVolumeQuantity": 910922,
+      "daysToCoverQuantity": 6.06,
+      "changePercent": -2.79
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 5675115,
+      "previousShortPositionQuantity": 6063781,
+      "averageDailyVolumeQuantity": 941430,
+      "daysToCoverQuantity": 6.03,
+      "changePercent": -6.41
+    }
+  ],
+  "options": {
+    "symbol": "COLL",
+    "spot": 24.72,
+    "source": "cboe",
+    "n_contracts": 78,
+    "total_volume": 2.0,
+    "total_oi": 527.0,
+    "iv30": 0.833895,
+    "iv90": 0.581692,
+    "skew25_30d": -0.011077,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 3,
+        "atm_iv": 2.1802
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 31,
+        "atm_iv": 0.8251
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 94,
+        "atm_iv": 0.5751
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 184,
+        "atm_iv": 0.5419
+      }
+    ],
+    "median_spread_pct_atm": 1.607061
+  }
+}

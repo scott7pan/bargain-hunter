@@ -382,5 +382,53 @@
   "value:MBLY": {
     "date": "2026-12-14",
     "score": 0.701666
+  },
+  "forced_selling:taxloss-NATR-2026": {
+    "date": "2026-12-15",
+    "score": 0.73965
+  },
+  "forced_selling:drop-ABSI-2026-12-15": {
+    "date": "2026-12-15",
+    "score": 0.774757
+  },
+  "forced_selling:taxloss-YELP-2026": {
+    "date": "2026-12-15",
+    "score": 0.737483
+  },
+  "forced_selling:taxloss-COLL-2026": {
+    "date": "2026-12-15",
+    "score": 0.772677
+  },
+  "kalshi:KXINX-26DEC18H1600-T6675": {
+    "date": "2026-12-15",
+    "score": 0.628396
+  },
+  "events:activist_13d-ITP": {
+    "date": "2026-12-15",
+    "score": 0.5
+  },
+  "earnings_move:NAMS-2026-12-25": {
+    "date": "2026-12-15",
+    "score": 0.875554
+  },
+  "events:activist_13d-SYM": {
+    "date": "2026-12-15",
+    "score": 0.5
+  },
+  "value:FUTU": {
+    "date": "2026-12-15",
+    "score": 0.697584
+  },
+  "events:activist_13d-NFE": {
+    "date": "2026-12-15",
+    "score": 0.5
+  },
+  "growth:STRL": {
+    "date": "2026-12-15",
+    "score": 0.969428
+  },
+  "value:EGAN": {
+    "date": "2026-12-15",
+    "score": 0.693051
   }
 }

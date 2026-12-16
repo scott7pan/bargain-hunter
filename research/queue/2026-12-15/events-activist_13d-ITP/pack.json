@@ -1,0 +1,303 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "activist_13d-ITP",
+    "tickers": [
+      "ITP"
+    ],
+    "name": "IT TECH PACKAGING, INC.",
+    "headline": "activist 13d: SCHEDULE 13D filed 2026-12-15",
+    "score": 0.5,
+    "subtype": "activist_13d",
+    "metrics": {
+      "form": "SCHEDULE 13D",
+      "file_date": "2026-12-15",
+      "close": 2.72,
+      "filing": "https://www.sec.gov/Archives/edgar/data/1358190/000217018026000001/primary_doc.xml"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1358190/000217018026000001/primary_doc.xml"
+    ],
+    "questions": [
+      "Who is the activist, track record, stake size, demands; likelihood of a sale or breakup."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put"
+    ],
+    "cik": 1358190,
+    "id": "events:activist_13d-ITP",
+    "slug": "events-activist_13d-ITP"
+  },
+  "asof": "2026-12-15",
+  "risk_free": 0.04272,
+  "also_flagged": [],
+  "price": {
+    "close": 2.72,
+    "as_of": "2026-12-15",
+    "ret_1m": 0.133333,
+    "ret_3m": -0.575,
+    "ret_6m": -0.642105,
+    "ret_1y": -0.704348,
+    "ret_ytd": -0.716667,
+    "high_52w": 10.4,
+    "low_52w": 2.3,
+    "drawdown_5y": 0.986667,
+    "rv20_yz": 2.759927,
+    "vol_forecast_1m": 1.113169,
+    "beta_1y": 1.789764
+  },
+  "valuation_snapshot": {
+    "market_cap": 1153649.932135,
+    "ev": 10481288.932135,
+    "net_cash": -9327639.0,
+    "fcf": -5402915.0,
+    "fcf_prev": 5969858.0,
+    "fcf_yield": -4.683323,
+    "ev_ebit": null,
+    "earnings_yield": -21.057446,
+    "rev_growth": 0.128027,
+    "op_margin": -0.296064,
+    "op_margin_prev": -0.108267,
+    "interest_cover": -42.595771,
+    "ncav_ratio": 1.060412,
+    "p_tbv": 0.019368,
+    "debt": 13447697.0,
+    "shares": 424136.0
+  },
+  "company": {
+    "cik": 1358190,
+    "sic": "2670",
+    "industry": "Converted Paper & Paperboard Prods (No Contaners/Boxes)",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "NV"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 100943269.0,
+      "op_income": -5455804.0,
+      "net_income": -5554002.0,
+      "cfo": 16143526.0,
+      "capex": 21106210.0,
+      "interest": 1026512.0,
+      "cash": null,
+      "equity": 175080174,
+      "shares": 28535816.0,
+      "debt_total": 9594017.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 160881720.0,
+      "op_income": 1459369.0,
+      "net_income": 905535.0,
+      "cfo": -2436071.0,
+      "capex": 25071372.0,
+      "interest": 1124702.0,
+      "cash": null,
+      "equity": 215749908,
+      "shares": 9915920.0,
+      "debt_total": 9818530.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 100352434.0,
+      "op_income": -5304527.0,
+      "net_income": -16571308.0,
+      "cfo": 10719388.0,
+      "capex": 4534092.0,
+      "interest": 1027951.0,
+      "cash": null,
+      "equity": 181323892,
+      "shares": 10065920.0,
+      "debt_total": 9040002.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 86546950.0,
+      "op_income": -9575888.0,
+      "net_income": -9946035.0,
+      "cfo": 12871086.0,
+      "capex": 22292870.0,
+      "interest": 984518.0,
+      "cash": null,
+      "equity": 168336863,
+      "shares": 10065920.0,
+      "debt_total": 11378429.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 75837943.0,
+      "op_income": -8210719.0,
+      "net_income": -9843094.0,
+      "cfo": 6299469.0,
+      "capex": 329611.0,
+      "interest": null,
+      "cash": null,
+      "equity": 156050317,
+      "shares": 10065920.0,
+      "debt_total": 4672806.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 85547262.0,
+      "op_income": -23689640.0,
+      "net_income": -24292921.0,
+      "cfo": -5350692.0,
+      "capex": 52223.0,
+      "interest": null,
+      "cash": null,
+      "equity": 136129404,
+      "shares": 16965420.0,
+      "debt_total": 4778910.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000217018026000001/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026128929/ea0315234-pre14a_ittech.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/ea0314420-10q_ittech.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026123183/ea0313148-8k_ittech.htm",
+      "items": "3.03,5.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122369/ea0313053-8k_ittech.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea0312401-10k_ittech.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026118269/ea0311855-8k_ittech.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026108255/ea0308205-8k_ittech.htm",
+      "items": "3.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026107056/ea0307827-8k_ittech.htm",
+      "items": "4.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026101474/ea0305978-8k_ittech.htm",
+      "items": "4.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026096111/ea0304219-8k_ittech.htm",
+      "items": "4.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026046612/ea0287355-8k_ittech.htm",
+      "items": "4.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026045628/ea0286958-8k_ittech.htm",
+      "items": "3.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390025110001/ea0264536-10q_ittech.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390025104520/ea0263423-8k_ittech.htm",
+      "items": "5.07,8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 7265,
+      "previousShortPositionQuantity": 145561,
+      "averageDailyVolumeQuantity": 51139,
+      "daysToCoverQuantity": 1,
+      "changePercent": -95.01
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 145561,
+      "previousShortPositionQuantity": 374181,
+      "averageDailyVolumeQuantity": 234555,
+      "daysToCoverQuantity": 1,
+      "changePercent": -61.1
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 374181,
+      "previousShortPositionQuantity": 374073,
+      "averageDailyVolumeQuantity": 79547,
+      "daysToCoverQuantity": 4.7,
+      "changePercent": 0.03
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 374073,
+      "previousShortPositionQuantity": 397950,
+      "averageDailyVolumeQuantity": 487525,
+      "daysToCoverQuantity": 1,
+      "changePercent": -6
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 397950,
+      "previousShortPositionQuantity": 379351,
+      "averageDailyVolumeQuantity": 235097,
+      "daysToCoverQuantity": 1.69,
+      "changePercent": 4.9
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 379351,
+      "previousShortPositionQuantity": 315623,
+      "averageDailyVolumeQuantity": 367924,
+      "daysToCoverQuantity": 1.03,
+      "changePercent": 20.19
+    }
+  ]
+}

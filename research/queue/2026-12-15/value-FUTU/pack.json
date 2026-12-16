@@ -1,0 +1,258 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "FUTU",
+    "tickers": [
+      "FUTU"
+    ],
+    "name": "Futu Holdings Ltd",
+    "headline": "cheap cash generator: FCF yield 43%, EV/EBIT 6.8",
+    "score": 0.697584,
+    "subtype": "cheap_cash_generator",
+    "metrics": {
+      "close": 87.330002,
+      "market_cap": 12243184893.743774,
+      "ev": 12243184893.743774,
+      "net_cash": 0.0,
+      "fcf": 5233435000.0,
+      "fcf_prev": 3968844000.0,
+      "fcf_yield": 0.427457,
+      "ev_ebit": 6.767638,
+      "earnings_yield": 0.118978,
+      "rev_growth": 0.677771,
+      "op_margin": 0.616302,
+      "op_margin_prev": 0.487244,
+      "interest_cover": 99.0,
+      "ncav_ratio": null,
+      "p_tbv": null,
+      "drawdown_5y": 0.561889,
+      "dollar_vol_20d": 115755572.806168,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1754581,
+    "id": "value:FUTU",
+    "slug": "value-FUTU"
+  },
+  "asof": "2026-12-15",
+  "risk_free": 0.04272,
+  "also_flagged": [
+    {
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "headline": "-50% YTD with positive FCF (yield 43%) - tax-loss candidate",
+      "score": 0.802239
+    }
+  ],
+  "price": {
+    "close": 87.330002,
+    "as_of": "2026-12-15",
+    "ret_1m": -0.087937,
+    "ret_3m": -0.20479,
+    "ret_6m": -0.090407,
+    "ret_1y": -0.48247,
+    "ret_ytd": -0.502799,
+    "high_52w": 185.140793,
+    "low_52w": 83.019997,
+    "drawdown_5y": 0.561889,
+    "rv20_yz": 0.658041,
+    "vol_forecast_1m": 0.618669,
+    "beta_1y": 1.597806
+  },
+  "valuation_snapshot": {
+    "market_cap": 12243184893.743774,
+    "ev": 12243184893.743774,
+    "net_cash": 0.0,
+    "fcf": 5233435000.0,
+    "fcf_prev": 3968844000.0,
+    "fcf_yield": 0.427457,
+    "ev_ebit": 6.767638,
+    "earnings_yield": 0.118978,
+    "rev_growth": 0.677771,
+    "op_margin": 0.616302,
+    "op_margin_prev": 0.487244,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 140194488.0
+  },
+  "company": {
+    "cik": 1754581,
+    "sic": "6211",
+    "industry": "Security Brokers, Dealers & Flotation Companies",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "E9"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "424B5",
+      "filingDate": "2021-04-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746921000984/a2243219z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2021-04-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746921000971/a2243094z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2020-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746920004661/a2242293z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2020-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000104746920004643/a2242284z424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2019-03-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000095014219000563/eh1900404_13d-futu.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 4529494,
+      "previousShortPositionQuantity": 4218614,
+      "averageDailyVolumeQuantity": 1704403,
+      "daysToCoverQuantity": 2.66,
+      "changePercent": 7.37
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 4218614,
+      "previousShortPositionQuantity": 4359576,
+      "averageDailyVolumeQuantity": 1206089,
+      "daysToCoverQuantity": 3.5,
+      "changePercent": -3.23
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 4359576,
+      "previousShortPositionQuantity": 4625385,
+      "averageDailyVolumeQuantity": 879007,
+      "daysToCoverQuantity": 4.96,
+      "changePercent": -5.75
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 4625385,
+      "previousShortPositionQuantity": 5052178,
+      "averageDailyVolumeQuantity": 1308765,
+      "daysToCoverQuantity": 3.53,
+      "changePercent": -8.45
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5052178,
+      "previousShortPositionQuantity": 4574882,
+      "averageDailyVolumeQuantity": 945937,
+      "daysToCoverQuantity": 5.34,
+      "changePercent": 10.43
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 4574882,
+      "previousShortPositionQuantity": 5084017,
+      "averageDailyVolumeQuantity": 798592,
+      "daysToCoverQuantity": 5.73,
+      "changePercent": -10.01
+    }
+  ],
+  "options": {
+    "symbol": "FUTU",
+    "spot": 89.75,
+    "source": "cboe",
+    "n_contracts": 1112,
+    "total_volume": 1977.0,
+    "total_oi": 75988.0,
+    "iv30": 0.699323,
+    "iv90": 0.618909,
+    "skew25_30d": 0.087372,
+    "term": [
+      {
+        "expiry": "2026-12-18",
+        "days": 3,
+        "atm_iv": 1.8494
+      },
+      {
+        "expiry": "2026-12-24",
+        "days": 9,
+        "atm_iv": 1.0408
+      },
+      {
+        "expiry": "2026-12-31",
+        "days": 16,
+        "atm_iv": 0.8063
+      },
+      {
+        "expiry": "2027-01-15",
+        "days": 31,
+        "atm_iv": 0.6951
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 66,
+        "atm_iv": 0.6311
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 157,
+        "atm_iv": 0.6043
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 184,
+        "atm_iv": 0.6267
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 276,
+        "atm_iv": 0.6068
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 367,
+        "atm_iv": 0.5863
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 402,
+        "atm_iv": 0.5936
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 766,
+        "atm_iv": 0.5467
+      }
+    ],
+    "median_spread_pct_atm": 0.529744
+  }
+}
