@@ -1,0 +1,353 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-SPWH",
+    "tickers": [
+      "SPWH"
+    ],
+    "name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+    "headline": "merger agreement: 8-K 2026-12-14; $3.05 cash + CVR; vs $2.62; spread 16.4%; 36%/yr over 180d (timing assumed); downside to pre-deal price -39%; market-implied completion 71%",
+    "score": 1.0,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 2.62,
+      "deal_value": 3.05,
+      "spread": 0.164122,
+      "days": 180,
+      "days_assumed": true,
+      "ann_return": 0.360913,
+      "excess_vs_tbill": 0.318163,
+      "unaffected": 1.59,
+      "downside": -0.39313,
+      "implied_p_complete": 0.705479,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "target",
+        "cash": 3.05,
+        "cvr": true,
+        "trading_symbols": [
+          "SPWH"
+        ]
+      },
+      "first_seen": "2026-12-14",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-12-14",
+          "adsh": "0001193125-26-496229",
+          "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+        }
+      ],
+      "book_key": "merger-SPWH",
+      "offer_price": 3.05
+    },
+    "hard_fv": true,
+    "quick_fv": 3.05,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1132105,
+    "id": "events:merger_agreement-SPWH",
+    "slug": "events-merger_agreement-SPWH"
+  },
+  "asof": "2026-12-16",
+  "risk_free": 0.04275,
+  "also_flagged": [],
+  "price": {
+    "close": 2.62,
+    "as_of": "2026-12-16",
+    "ret_1m": 1.298246,
+    "ret_3m": 1.201681,
+    "ret_6m": 1.038911,
+    "ret_1y": 0.746667,
+    "ret_ytd": 0.794521,
+    "high_52w": 2.68,
+    "low_52w": 1.04,
+    "drawdown_5y": 0.786645,
+    "rv20_yz": 2.802257,
+    "vol_forecast_1m": 0.924912,
+    "beta_1y": 0.769594
+  },
+  "valuation_snapshot": {
+    "market_cap": 102599200.0,
+    "ev": 224057200.0,
+    "net_cash": -121458000.0,
+    "fcf": 8884000.0,
+    "fcf_prev": 19593000.0,
+    "fcf_yield": 0.086589,
+    "ev_ebit": null,
+    "earnings_yield": -0.487928,
+    "rev_growth": 0.009643,
+    "op_margin": -0.023385,
+    "op_margin_prev": -0.015229,
+    "interest_cover": -2.069944,
+    "ncav_ratio": -2.237084,
+    "p_tbv": 0.605055,
+    "debt": 123715000.0,
+    "shares": 39160000.0
+  },
+  "company": {
+    "cik": 1132105,
+    "sic": "5940",
+    "industry": "Retail-Miscellaneous Shopping Goods Stores",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0201",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-01-30",
+      "revenue": 34555000.0,
+      "op_income": 122748000.0,
+      "net_income": 4659000.0,
+      "cfo": 238816000.0,
+      "capex": 19754000.0,
+      "interest": 3506000.0,
+      "cash": 65525000,
+      "debt_total": null,
+      "equity": 204660000,
+      "shares": 43623000.0
+    },
+    {
+      "fiscal_year_end": "2022-01-29",
+      "revenue": 1506072000.0,
+      "op_income": 90619000.0,
+      "net_income": 108470000.0,
+      "cfo": -21626000.0,
+      "capex": 53452000.0,
+      "interest": 1380000.0,
+      "cash": 57018000,
+      "debt_total": null,
+      "equity": 314169000,
+      "shares": 43880000.0
+    },
+    {
+      "fiscal_year_end": "2023-01-28",
+      "revenue": 1399515000.0,
+      "op_income": 58063000.0,
+      "net_income": 40518000.0,
+      "cfo": 46794000.0,
+      "capex": 63511000.0,
+      "interest": 4195000.0,
+      "cash": 2389000,
+      "debt_total": null,
+      "equity": 293113000,
+      "shares": 37541000.0
+    },
+    {
+      "fiscal_year_end": "2024-02-03",
+      "revenue": 1287987000.0,
+      "op_income": -25337000.0,
+      "net_income": -28997000.0,
+      "cfo": 52266000.0,
+      "capex": 79895000.0,
+      "interest": 12869000.0,
+      "cash": 3141000,
+      "debt_total": null,
+      "equity": 264556000,
+      "shares": 37529000.0
+    },
+    {
+      "fiscal_year_end": "2025-02-01",
+      "revenue": 1197633000.0,
+      "op_income": -18239000.0,
+      "net_income": -33059000.0,
+      "cfo": 34149000.0,
+      "capex": 14556000.0,
+      "interest": 12278000.0,
+      "cash": 2832000,
+      "debt_total": 24067000.0,
+      "equity": 235704000,
+      "shares": 38103000.0
+    },
+    {
+      "fiscal_year_end": "2026-01-31",
+      "revenue": 1209182000.0,
+      "op_income": -37360000.0,
+      "net_income": -50061000.0,
+      "cfo": 31326000.0,
+      "capex": 22442000.0,
+      "interest": 13711000.0,
+      "cash": 1659000,
+      "debt_total": 44165000.0,
+      "equity": 188560000,
+      "shares": 37529000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526492085/spwh-20261031.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526492051/spwh-20261209.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526378442/spwh-20260801.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526378410/spwh-20260901.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526281135/spwh-20260618.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526253546/spwh-20260502.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526253505/spwh-20260602.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526245199/spwh-20260527.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526154919/spwh-20260414.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526134702/spwh-20260131.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526134574/spwh-20260331.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526086811/spwh-20260303.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312525308111/spwh-20251101.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312525308089/spwh-20251204.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 297163,
+      "previousShortPositionQuantity": 382385,
+      "averageDailyVolumeQuantity": 276462,
+      "daysToCoverQuantity": 1.07,
+      "changePercent": -22.29
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 382385,
+      "previousShortPositionQuantity": 464890,
+      "averageDailyVolumeQuantity": 282515,
+      "daysToCoverQuantity": 1.35,
+      "changePercent": -17.75
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 464890,
+      "previousShortPositionQuantity": 403370,
+      "averageDailyVolumeQuantity": 223400,
+      "daysToCoverQuantity": 2.08,
+      "changePercent": 15.25
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 403370,
+      "previousShortPositionQuantity": 348696,
+      "averageDailyVolumeQuantity": 237118,
+      "daysToCoverQuantity": 1.7,
+      "changePercent": 15.68
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 348696,
+      "previousShortPositionQuantity": 351823,
+      "averageDailyVolumeQuantity": 294434,
+      "daysToCoverQuantity": 1.18,
+      "changePercent": -0.89
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 351823,
+      "previousShortPositionQuantity": 679124,
+      "averageDailyVolumeQuantity": 1013618,
+      "daysToCoverQuantity": 1,
+      "changePercent": -48.19
+    }
+  ],
+  "options": {
+    "symbol": "SPWH",
+    "spot": 2.62,
+    "source": "yfinance",
+    "n_contracts": 12,
+    "total_volume": 4192.0,
+    "total_oi": 9172.0,
+    "iv30": 1.604773,
+    "iv90": 1.101605,
+    "skew25_30d": -0.145084,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 30,
+        "atm_iv": 1.6048
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 121,
+        "atm_iv": 1.0194
+      }
+    ],
+    "median_spread_pct_atm": 1.289474
+  }
+}

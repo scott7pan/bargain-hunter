@@ -430,5 +430,53 @@
   "value:EGAN": {
     "date": "2026-12-15",
     "score": 0.693051
+  },
+  "events:merger_agreement-SPWH": {
+    "date": "2026-12-16",
+    "score": 1.0
+  },
+  "events:merger_agreement-RSVR": {
+    "date": "2026-12-16",
+    "score": 0.55
+  },
+  "events:merger_agreement-CRTO": {
+    "date": "2026-12-16",
+    "score": 0.55
+  },
+  "forced_selling:drop-ANNX-2026-12-16": {
+    "date": "2026-12-16",
+    "score": 0.941065
+  },
+  "dual_class:GEF-GEF-B": {
+    "date": "2026-12-16",
+    "score": 1.0
+  },
+  "forced_selling:taxloss-STUB-2026": {
+    "date": "2026-12-16",
+    "score": 0.783887
+  },
+  "forced_selling:taxloss-BLDR-2026": {
+    "date": "2026-12-16",
+    "score": 0.782842
+  },
+  "forced_selling:taxloss-UNIT-2026": {
+    "date": "2026-12-16",
+    "score": 0.776574
+  },
+  "value:DSP": {
+    "date": "2026-12-16",
+    "score": 0.746746
+  },
+  "futures:CL": {
+    "date": "2026-12-16",
+    "score": 0.9
+  },
+  "value:YELP": {
+    "date": "2026-12-16",
+    "score": 0.700334
+  },
+  "growth:MKSI": {
+    "date": "2026-12-16",
+    "score": 0.96891
   }
 }

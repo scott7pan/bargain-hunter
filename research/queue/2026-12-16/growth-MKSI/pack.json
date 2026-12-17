@@ -1,0 +1,407 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "MKSI",
+    "tickers": [
+      "MKSI"
+    ],
+    "name": "MKS INC",
+    "headline": "P/E 47 trailing → 10 on FY2 (EPS CAGR 59%, PEG 0.21); FY2 EPS est. +13% in 90d vs price -23%; revenue y/y 15% → 28% → 43%",
+    "score": 0.96891,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": 13.844836,
+      "fwd_pe2": 10.363481,
+      "eps_cagr": 0.585661,
+      "peg2": 0.20727,
+      "eps_revision_90d": 0.13193,
+      "rev_cagr": 0.280786,
+      "trailing_pe": 47.051892,
+      "price_90d": -0.225617,
+      "revision_gap": 0.357547,
+      "consensus": {
+        "eps_fy0": 7.88,
+        "eps_fy1": 14.8308,
+        "eps_fy2": 19.81284,
+        "analysts": 13.0,
+        "rev_fy0": 3931000000.0,
+        "rev_fy1": 5234725190.0,
+        "rev_fy2": 6448464880.0,
+        "eps_fy1_90d_ago": 13.13414,
+        "rev90_fy1": 0.129179,
+        "eps_fy2_90d_ago": 17.50359,
+        "rev90_fy2": 0.13193
+      },
+      "theme": null,
+      "q_yoy0": 0.430162,
+      "q_yoy1": 0.282631,
+      "q_yoy2": 0.151709,
+      "accel": 0.278453,
+      "gm0": 0.476999,
+      "gm_change": 0.0104,
+      "rpo_growth": null,
+      "rev_growth": 0.096207,
+      "op_margin": 0.182275,
+      "fcf_yield": 0.035806,
+      "market_cap": 13880308000.0,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ],
+      "peak_cycle": false,
+      "op_margin_q": 0.230715,
+      "op_margin_base": 0.138746,
+      "analysts": 13.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 1049502,
+    "id": "growth:MKSI",
+    "slug": "growth-MKSI"
+  },
+  "asof": "2026-12-16",
+  "risk_free": 0.04275,
+  "also_flagged": [],
+  "price": {
+    "close": 205.33,
+    "as_of": "2026-12-16",
+    "ret_1m": 0.005963,
+    "ret_3m": -0.144159,
+    "ret_6m": -0.445699,
+    "ret_1y": 0.29398,
+    "ret_ytd": 0.224424,
+    "high_52w": 443.806,
+    "low_52w": 148.112808,
+    "drawdown_5y": 0.540258,
+    "rv20_yz": 0.923028,
+    "vol_forecast_1m": 0.653206,
+    "beta_1y": 2.759194
+  },
+  "valuation_snapshot": {
+    "market_cap": 13880308000.0,
+    "ev": 15746308000.0,
+    "net_cash": -1866000000.0,
+    "fcf": 497000000.0,
+    "fcf_prev": 410000000.0,
+    "fcf_yield": 0.035806,
+    "ev_ebit": 18.099205,
+    "earnings_yield": 0.021253,
+    "rev_growth": 0.096207,
+    "op_margin": 0.182275,
+    "op_margin_prev": 0.138873,
+    "interest_cover": 4.103774,
+    "ncav_ratio": -0.208065,
+    "p_tbv": 20.233685,
+    "debt": 2377000000.0,
+    "shares": 67600000.0
+  },
+  "company": {
+    "cik": 1049502,
+    "sic": "3823",
+    "industry": "Industrial Instruments For Measurement, Display, and Control",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "MA"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 2330000000.0,
+      "op_income": 454000000.0,
+      "net_income": 350000000.0,
+      "cfo": 513000000.0,
+      "capex": 85000000.0,
+      "interest": 29000000.0,
+      "buybacks": null,
+      "cash": null,
+      "debt_total": 815000000.0,
+      "equity": 2360000000,
+      "shares": 55200000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 2950000000.0,
+      "op_income": 699000000.0,
+      "net_income": 551000000.0,
+      "cfo": 640000000.0,
+      "capex": 87000000.0,
+      "interest": 25000000.0,
+      "buybacks": null,
+      "cash": null,
+      "debt_total": 808000000.0,
+      "equity": 2887000000,
+      "shares": 55500000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 3547000000.0,
+      "op_income": 617000000.0,
+      "net_income": 333000000.0,
+      "cfo": 529000000.0,
+      "capex": 164000000.0,
+      "interest": 177000000.0,
+      "buybacks": null,
+      "cash": null,
+      "debt_total": 4834000000.0,
+      "equity": 4483000000,
+      "shares": 66600000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 3622000000.0,
+      "op_income": -1554000000.0,
+      "net_income": -1841000000.0,
+      "cfo": 319000000.0,
+      "capex": 87000000.0,
+      "interest": 356000000.0,
+      "buybacks": 0.0,
+      "cash": 507000000.0,
+      "debt_total": 4696000000.0,
+      "equity": 2472000000,
+      "shares": 66900000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 3586000000.0,
+      "op_income": 498000000.0,
+      "net_income": 190000000.0,
+      "cfo": 528000000.0,
+      "capex": 118000000.0,
+      "interest": 284000000.0,
+      "buybacks": 0.0,
+      "cash": 420000000.0,
+      "debt_total": 4488000000.0,
+      "equity": 2322000000,
+      "shares": 67400000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 3931000000.0,
+      "op_income": 528000000.0,
+      "net_income": 295000000.0,
+      "cfo": 645000000.0,
+      "capex": 148000000.0,
+      "interest": 212000000.0,
+      "buybacks": 45000000.0,
+      "cash": 418000000.0,
+      "debt_total": 4150000000.0,
+      "equity": 2719000000,
+      "shares": 67200000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526449631/mksi-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm",
+      "items": "2.02,5.03,7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526424709/mksi-20261019.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526337821/mksi-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526335274/mksi-20260805.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526219474/d22582d8k.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000104950226000062/mksi-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526209140/mksi-20260506.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526142945/mksi-20260331.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526133378/mksi-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-03-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526117622/mksi-20260320.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526054841/mksi-20260217.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526038565/d39268d8k.htm",
+      "items": "1.01,2.03,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526027243/d85940d8k.htm",
+      "items": "8.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 4877022,
+      "previousShortPositionQuantity": 5172873,
+      "averageDailyVolumeQuantity": 1600556,
+      "daysToCoverQuantity": 3.05,
+      "changePercent": -5.72
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 5172873,
+      "previousShortPositionQuantity": 4820004,
+      "averageDailyVolumeQuantity": 1885663,
+      "daysToCoverQuantity": 2.74,
+      "changePercent": 7.32
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 4820004,
+      "previousShortPositionQuantity": 4910795,
+      "averageDailyVolumeQuantity": 1278628,
+      "daysToCoverQuantity": 3.77,
+      "changePercent": -1.85
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 4910795,
+      "previousShortPositionQuantity": 5086476,
+      "averageDailyVolumeQuantity": 1343207,
+      "daysToCoverQuantity": 3.66,
+      "changePercent": -3.45
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5086476,
+      "previousShortPositionQuantity": 6074579,
+      "averageDailyVolumeQuantity": 1205856,
+      "daysToCoverQuantity": 4.22,
+      "changePercent": -16.27
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 6074579,
+      "previousShortPositionQuantity": 6252633,
+      "averageDailyVolumeQuantity": 1329377,
+      "daysToCoverQuantity": 4.57,
+      "changePercent": -2.85
+    }
+  ],
+  "options": {
+    "symbol": "MKSI",
+    "spot": 204.31,
+    "source": "cboe",
+    "n_contracts": 900,
+    "total_volume": 224.0,
+    "total_oi": 15932.0,
+    "iv30": 0.847515,
+    "iv90": 0.7421,
+    "skew25_30d": 0.032382,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 30,
+        "atm_iv": 0.8475
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 65,
+        "atm_iv": 0.781
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 121,
+        "atm_iv": 0.715
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 156,
+        "atm_iv": 0.6847
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 212,
+        "atm_iv": 0.6523
+      },
+      {
+        "expiry": "2027-08-20",
+        "days": 247,
+        "atm_iv": 0.6474
+      },
+      {
+        "expiry": "2027-11-19",
+        "days": 338,
+        "atm_iv": 0.6251
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 366,
+        "atm_iv": 0.6173
+      }
+    ],
+    "median_spread_pct_atm": 0.117168
+  }
+}

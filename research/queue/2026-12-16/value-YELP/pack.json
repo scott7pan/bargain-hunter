@@ -1,0 +1,356 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "YELP",
+    "tickers": [
+      "YELP"
+    ],
+    "name": "YELP INC",
+    "headline": "cheap cash generator: FCF yield 34%, EV/EBIT 4.9",
+    "score": 0.700334,
+    "subtype": "cheap_cash_generator",
+    "metrics": {
+      "close": 17.49,
+      "market_cap": 952715280.0,
+      "ev": 832875280.0,
+      "net_cash": 119840000.0,
+      "fcf": 323676000.0,
+      "fcf_prev": 248468000.0,
+      "fcf_yield": 0.339741,
+      "ev_ebit": 4.933891,
+      "earnings_yield": 0.152826,
+      "rev_growth": 0.037457,
+      "op_margin": 0.115,
+      "op_margin_prev": 0.106968,
+      "interest_cover": 99.0,
+      "ncav_ratio": -0.017848,
+      "p_tbv": 4.103737,
+      "drawdown_5y": 0.642988,
+      "dollar_vol_20d": 20686553.945732,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1345016,
+    "id": "value:YELP",
+    "slug": "value-YELP"
+  },
+  "asof": "2026-12-16",
+  "risk_free": 0.04275,
+  "also_flagged": [
+    {
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "headline": "-42% YTD with positive FCF (yield 34%) - tax-loss candidate",
+      "score": 0.736689
+    }
+  ],
+  "price": {
+    "close": 17.49,
+    "as_of": "2026-12-16",
+    "ret_1m": -0.149319,
+    "ret_3m": -0.137149,
+    "ret_6m": -0.223702,
+    "ret_1y": -0.429178,
+    "ret_ytd": -0.420861,
+    "high_52w": 31.299999,
+    "low_52w": 17.459999,
+    "drawdown_5y": 0.642988,
+    "rv20_yz": 0.527699,
+    "vol_forecast_1m": 0.434173,
+    "beta_1y": 0.427862
+  },
+  "valuation_snapshot": {
+    "market_cap": 952715280.0,
+    "ev": 832875280.0,
+    "net_cash": 119840000.0,
+    "fcf": 323676000.0,
+    "fcf_prev": 248468000.0,
+    "fcf_yield": 0.339741,
+    "ev_ebit": 4.933891,
+    "earnings_yield": 0.152826,
+    "rev_growth": 0.037457,
+    "op_margin": 0.115,
+    "op_margin_prev": 0.106968,
+    "interest_cover": 99.0,
+    "ncav_ratio": -0.017848,
+    "p_tbv": 4.103737,
+    "debt": 0.0,
+    "shares": 54472000.0
+  },
+  "company": {
+    "cik": 1345016,
+    "sic": "7200",
+    "industry": "Services-Personal Services",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 872933000.0,
+      "op_income": -38795000.0,
+      "net_income": -19424000.0,
+      "cfo": 176701000.0,
+      "capex": 32002000.0,
+      "buybacks": 24396000.0,
+      "cash": 595875000,
+      "equity": 854534000,
+      "shares": 75272000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 1031839000.0,
+      "op_income": 31514000.0,
+      "net_income": 39671000.0,
+      "cfo": 212655000.0,
+      "capex": 28282000.0,
+      "buybacks": 262928000.0,
+      "cash": 479783000,
+      "equity": 751318000,
+      "shares": 72171000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 1193506000.0,
+      "op_income": 58353000.0,
+      "net_income": 36347000.0,
+      "cfo": 192309000.0,
+      "capex": 31979000.0,
+      "buybacks": 200006000.0,
+      "cash": 306379000,
+      "equity": 710324000,
+      "shares": 69797000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 1337062000.0,
+      "op_income": 79043000.0,
+      "net_income": 99173000.0,
+      "cfo": 306280000.0,
+      "capex": 26847000.0,
+      "buybacks": 199999000.0,
+      "cash": 313911000,
+      "equity": 749534000,
+      "shares": 68864000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 1412064000.0,
+      "op_income": 151045000.0,
+      "net_income": 132850000.0,
+      "cfo": 285815000.0,
+      "capex": 37347000.0,
+      "buybacks": 250899000.0,
+      "cash": 217325000,
+      "equity": 743969000,
+      "shares": 65691000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 1464955000.0,
+      "op_income": 184521000.0,
+      "net_income": 145600000.0,
+      "cfo": 372029000.0,
+      "capex": 48353000.0,
+      "buybacks": 290949000.0,
+      "cash": 216062000,
+      "equity": 710852000,
+      "shares": 59954000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000075/yelp-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000072/yelp-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000066/yelp-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000059/yelp-20260806.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000051/yelp-20260605.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000040/yelp-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000037/yelp-20260507.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000033/yelp-20260423.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000027/yelp-20260417.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000019/yelp-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000011/yelp-20260212.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000007/yelp-20260202.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501625000086/yelp-20251218.htm",
+      "items": "1.01,2.03"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000134501625000071/yelp-20250930.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 10926137,
+      "previousShortPositionQuantity": 11822936,
+      "averageDailyVolumeQuantity": 1152868,
+      "daysToCoverQuantity": 9.48,
+      "changePercent": -7.59
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 11822936,
+      "previousShortPositionQuantity": 11643387,
+      "averageDailyVolumeQuantity": 1553484,
+      "daysToCoverQuantity": 7.61,
+      "changePercent": 1.54
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 11643387,
+      "previousShortPositionQuantity": 11409512,
+      "averageDailyVolumeQuantity": 1151853,
+      "daysToCoverQuantity": 10.11,
+      "changePercent": 2.05
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 11409512,
+      "previousShortPositionQuantity": 11150845,
+      "averageDailyVolumeQuantity": 1337715,
+      "daysToCoverQuantity": 8.53,
+      "changePercent": 2.32
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 11150845,
+      "previousShortPositionQuantity": 10372166,
+      "averageDailyVolumeQuantity": 1586321,
+      "daysToCoverQuantity": 7.03,
+      "changePercent": 7.51
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 10372166,
+      "previousShortPositionQuantity": 9183427,
+      "averageDailyVolumeQuantity": 1284587,
+      "daysToCoverQuantity": 8.07,
+      "changePercent": 12.94
+    }
+  ],
+  "options": {
+    "symbol": "YELP",
+    "spot": 17.8,
+    "source": "cboe",
+    "n_contracts": 196,
+    "total_volume": 22.0,
+    "total_oi": 5914.0,
+    "iv30": 0.7172,
+    "iv90": 0.646214,
+    "skew25_30d": -0.121937,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 30,
+        "atm_iv": 0.7172
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 65,
+        "atm_iv": 0.6873
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 156,
+        "atm_iv": 0.5977
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 366,
+        "atm_iv": 0.5462
+      }
+    ],
+    "median_spread_pct_atm": 0.736842
+  }
+}

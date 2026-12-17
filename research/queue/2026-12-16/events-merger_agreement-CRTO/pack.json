@@ -1,0 +1,380 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-CRTO",
+    "tickers": [
+      "CRTO"
+    ],
+    "name": "AppLovin Corp",
+    "headline": "merger agreement: 8-K 2026-12-16; $27.5 cash; vs $26.52; spread 3.7%; 6%/yr over 227d; downside to pre-deal price -6%; market-implied completion 60%",
+    "score": 0.55,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 26.52,
+      "deal_value": 27.5,
+      "spread": 0.036953,
+      "days": 227,
+      "days_assumed": false,
+      "ann_return": 0.060082,
+      "excess_vs_tbill": 0.017332,
+      "unaffected": 25.02,
+      "downside": -0.056561,
+      "implied_p_complete": 0.604839,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "target",
+        "cash": 27.5,
+        "acquirer": "AppLovin Corporation",
+        "target": "U",
+        "expected_close": "2027-07-31",
+        "close_text": "expected to close in mid-2027",
+        "trading_symbols": [
+          "CRTO"
+        ],
+        "counter_tickers": [
+          "APP"
+        ],
+        "notes": [
+          "other tickers mentioned: APP"
+        ]
+      },
+      "first_seen": "2026-12-16",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-12-16",
+          "adsh": "0001193125-26-498548",
+          "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm"
+        },
+        {
+          "form": "8-K",
+          "file_date": "2026-12-16",
+          "adsh": "0001193125-26-498526",
+          "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/d169843d8k.htm"
+        }
+      ],
+      "book_key": "merger-CRTO",
+      "offer_price": 27.5
+    },
+    "hard_fv": true,
+    "quick_fv": 27.5,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/d169843d8k.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1751008,
+    "id": "events:merger_agreement-CRTO",
+    "slug": "events-merger_agreement-CRTO"
+  },
+  "asof": "2026-12-16",
+  "risk_free": 0.04275,
+  "also_flagged": [],
+  "price": {
+    "close": 26.52,
+    "as_of": "2026-12-16",
+    "ret_1m": 0.355135,
+    "ret_3m": 0.569231,
+    "ret_6m": 0.516295,
+    "ret_1y": 0.306404,
+    "ret_ytd": 0.323353,
+    "high_52w": 26.52,
+    "low_52w": 14.17,
+    "drawdown_5y": 0.468856,
+    "rv20_yz": 0.66596,
+    "vol_forecast_1m": 0.589505,
+    "beta_1y": 0.477439
+  },
+  "valuation_snapshot": {
+    "market_cap": 1301198018.64,
+    "ev": 1006181018.64,
+    "net_cash": 295017000.0,
+    "fcf": 208498000.0,
+    "fcf_prev": 180049000.0,
+    "fcf_yield": 0.160235,
+    "ev_ebit": 8.464194,
+    "earnings_yield": 0.11451,
+    "rev_growth": 0.006006,
+    "op_margin": 0.065667,
+    "op_margin_prev": 0.078313,
+    "interest_cover": null,
+    "ncav_ratio": 0.0252,
+    "p_tbv": 2.74409,
+    "debt": 7800000.0,
+    "shares": 49064782.0
+  },
+  "company": {
+    "cik": 1751008,
+    "sic": "7370",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 1451086000.0,
+      "op_income": -62042000.0,
+      "net_income": -125187000.0,
+      "cfo": 222883000.0,
+      "capex": 3241000.0,
+      "buybacks": 1766000.0,
+      "equity": -158545000,
+      "cash": 317235000.0,
+      "shares": 226364401.0,
+      "debt_total": null,
+      "interest": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 2793104000.0,
+      "op_income": 150016000.0,
+      "net_income": 35446000.0,
+      "cfo": 361851000.0,
+      "capex": 1390000.0,
+      "buybacks": 0.0,
+      "equity": 2138090000,
+      "cash": 1520504000.0,
+      "shares": 375089360.0,
+      "debt_total": 3227644000.0,
+      "interest": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 2817058000.0,
+      "op_income": -47791000.0,
+      "net_income": -192746000.0,
+      "cfo": 412773000.0,
+      "capex": 662000.0,
+      "buybacks": 338880000.0,
+      "equity": 1902677000,
+      "cash": 1080484000.0,
+      "shares": 373873683.0,
+      "debt_total": 3211722000.0,
+      "interest": 172181000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 1841762000.0,
+      "op_income": 772411000.0,
+      "net_income": 356711000.0,
+      "cfo": 1061510000.0,
+      "capex": 4246000.0,
+      "buybacks": 1153593000.0,
+      "equity": 1256329000,
+      "cash": 502152000.0,
+      "shares": 339886712.0,
+      "debt_total": 3120906000.0,
+      "interest": 281712000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 3224058000.0,
+      "op_income": 1910956000.0,
+      "net_income": 1579776000.0,
+      "cfo": 2099011000.0,
+      "capex": 4776000.0,
+      "buybacks": 981297000.0,
+      "equity": 1089818000,
+      "cash": 697030000.0,
+      "shares": 340042000.0,
+      "debt_total": 3508983000.0,
+      "interest": 307976000.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 5480717000.0,
+      "op_income": 4151914000.0,
+      "net_income": 3333751000.0,
+      "cfo": 3971094000.0,
+      "capex": null,
+      "buybacks": 2191944000.0,
+      "equity": 2134671000,
+      "cash": 2487096000.0,
+      "shares": 338313000.0,
+      "debt_total": 3512987000.0,
+      "interest": 200615000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/app-20261029.htm",
+      "items": "2.02,5.07,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000059/app-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000057/app-20260805.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000050/app-20260603.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000044/app-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000042/app-20260506.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000028/app-20260420.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-04-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000019/app-20260410.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000014/app-20260402.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/app-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000005/app-20260211.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000081/app-20250930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100825000079/app-20251105.htm",
+      "items": "2.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 1219860,
+      "previousShortPositionQuantity": 1186297,
+      "averageDailyVolumeQuantity": 1336654,
+      "daysToCoverQuantity": 1,
+      "changePercent": 2.83
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1186297,
+      "previousShortPositionQuantity": 1241516,
+      "averageDailyVolumeQuantity": 561877,
+      "daysToCoverQuantity": 2.11,
+      "changePercent": -4.45
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 1241516,
+      "previousShortPositionQuantity": 1351360,
+      "averageDailyVolumeQuantity": 325737,
+      "daysToCoverQuantity": 3.81,
+      "changePercent": -8.13
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1351360,
+      "previousShortPositionQuantity": 1135229,
+      "averageDailyVolumeQuantity": 326814,
+      "daysToCoverQuantity": 4.13,
+      "changePercent": 19.04
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1135229,
+      "previousShortPositionQuantity": 1211576,
+      "averageDailyVolumeQuantity": 250674,
+      "daysToCoverQuantity": 4.53,
+      "changePercent": -6.3
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 1211576,
+      "previousShortPositionQuantity": 1172290,
+      "averageDailyVolumeQuantity": 219735,
+      "daysToCoverQuantity": 5.51,
+      "changePercent": 3.35
+    }
+  ],
+  "options": {
+    "symbol": "CRTO",
+    "spot": 17.22,
+    "source": "cboe",
+    "n_contracts": 118,
+    "total_volume": 63.0,
+    "total_oi": 7233.0,
+    "iv30": 0.93346,
+    "iv90": 0.71812,
+    "skew25_30d": -0.246447,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 30,
+        "atm_iv": 0.9335
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 121,
+        "atm_iv": 0.6857
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 212,
+        "atm_iv": 0.6335
+      }
+    ],
+    "median_spread_pct_atm": 0.441659
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-17T03:03:29.612444+00:00",
+  "risk_free": 0.04275,
+  "items": [
+    {
+      "id": "events:merger_agreement-SPWH",
+      "slug": "events-merger_agreement-SPWH",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "SPWH"
+      ],
+      "name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+      "score": 1.0,
+      "headline": "merger agreement: 8-K 2026-12-14; $3.05 cash + CVR; vs $2.62; spread 16.4%; 36%/yr over 180d (timing assumed); downside to pre-deal price -39%; market-implied completion 71%",
+      "pack": "research/queue/2026-12-16/events-merger_agreement-SPWH/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-RSVR",
+      "slug": "events-merger_agreement-RSVR",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "RSVR"
+      ],
+      "name": "Reservoir Media, Inc.",
+      "score": 0.55,
+      "headline": "merger agreement: 8-K 2026-12-16; $11.75 cash; vs $11.68; spread 0.6%; 1%/yr over 196d; downside to pre-deal price -10%; market-implied completion 94%",
+      "pack": "research/queue/2026-12-16/events-merger_agreement-RSVR/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-CRTO",
+      "slug": "events-merger_agreement-CRTO",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "CRTO"
+      ],
+      "name": "AppLovin Corp",
+      "score": 0.55,
+      "headline": "merger agreement: 8-K 2026-12-16; $27.5 cash; vs $26.52; spread 3.7%; 6%/yr over 227d; downside to pre-deal price -6%; market-implied completion 60%",
+      "pack": "research/queue/2026-12-16/events-merger_agreement-CRTO/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-ANNX-2026-12-16",
+      "slug": "forced_selling-drop-ANNX-2026-12-16",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "ANNX"
+      ],
+      "name": "Annexon, Inc.",
+      "score": 0.941065,
+      "headline": "fell 44% on 2026-12-16 with no earnings release that day; FCF yield -59%",
+      "pack": "research/queue/2026-12-16/forced_selling-drop-ANNX-2026-12-16/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "dual_class:GEF-GEF-B",
+      "slug": "dual_class-GEF-GEF-B",
+      "module": "dual_class",
+      "subtype": "share_class_spread",
+      "tickers": [
+        "GEF",
+        "GEF-B"
+      ],
+      "name": "GEF/GEF-B",
+      "score": 1.0,
+      "headline": "GEF cheap vs GEF-B: ratio -17.1% from 1y median (z=-2.5)",
+      "pack": "research/queue/2026-12-16/dual_class-GEF-GEF-B/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-STUB-2026",
+      "slug": "forced_selling-taxloss-STUB-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "STUB"
+      ],
+      "name": "StubHub Holdings, Inc.",
+      "score": 0.783887,
+      "headline": "-70% YTD with positive FCF (yield 11%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-16/forced_selling-taxloss-STUB-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-BLDR-2026",
+      "slug": "forced_selling-taxloss-BLDR-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "BLDR"
+      ],
+      "name": "Builders FirstSource, Inc.",
+      "score": 0.782842,
+      "headline": "-55% YTD with positive FCF (yield 17%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-16/forced_selling-taxloss-BLDR-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-UNIT-2026",
+      "slug": "forced_selling-taxloss-UNIT-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "UNIT"
+      ],
+      "name": "Uniti Group Inc.",
+      "score": 0.776574,
+      "headline": "-47% YTD with positive FCF (yield 41%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-16/forced_selling-taxloss-UNIT-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:DSP",
+      "slug": "value-DSP",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "DSP"
+      ],
+      "name": "Viant Technology Inc.",
+      "score": 0.746746,
+      "headline": "cheap cash generator: FCF yield 25%, EV/EBIT 3.7",
+      "pack": "research/queue/2026-12-16/value-DSP/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "futures:CL",
+      "slug": "futures-CL",
+      "module": "futures",
+      "subtype": "commercials_max_long",
+      "tickers": [
+        "CL=F"
+      ],
+      "name": "WTI crude oil",
+      "score": 0.9,
+      "headline": "bullish: commercial net -2.2% of OI (100% percentile of 156w); roll yield 7%/yr (backwardation)",
+      "pack": "research/queue/2026-12-16/futures-CL/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:YELP",
+      "slug": "value-YELP",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "YELP"
+      ],
+      "name": "YELP INC",
+      "score": 0.700334,
+      "headline": "cheap cash generator: FCF yield 34%, EV/EBIT 4.9",
+      "pack": "research/queue/2026-12-16/value-YELP/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:MKSI",
+      "slug": "growth-MKSI",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "MKSI"
+      ],
+      "name": "MKS INC",
+      "score": 0.96891,
+      "headline": "P/E 47 trailing → 10 on FY2 (EPS CAGR 59%, PEG 0.21); FY2 EPS est. +13% in 90d vs price -23%; revenue y/y 15% → 28% → 43%",
+      "pack": "research/queue/2026-12-16/growth-MKSI/pack.md",
+      "status": "pending"
+    }
+  ]
+}

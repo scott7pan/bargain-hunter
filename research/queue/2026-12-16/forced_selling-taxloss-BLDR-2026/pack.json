@@ -1,0 +1,366 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-BLDR-2026",
+    "tickers": [
+      "BLDR"
+    ],
+    "name": "Builders FirstSource, Inc.",
+    "headline": "-55% YTD with positive FCF (yield 17%) - tax-loss candidate",
+    "score": 0.782842,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.553856,
+      "fcf_yield": 0.169878,
+      "market_cap": 5022908040.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1316835,
+    "id": "forced_selling:taxloss-BLDR-2026",
+    "slug": "forced_selling-taxloss-BLDR-2026"
+  },
+  "asof": "2026-12-16",
+  "risk_free": 0.04275,
+  "also_flagged": [],
+  "price": {
+    "close": 46.68,
+    "as_of": "2026-12-16",
+    "ret_1m": -0.22394,
+    "ret_3m": -0.190707,
+    "ret_6m": -0.386919,
+    "ret_1y": -0.553984,
+    "ret_ytd": -0.553856,
+    "high_52w": 128.960007,
+    "low_52w": 46.68,
+    "drawdown_5y": 0.78258,
+    "rv20_yz": 0.558725,
+    "vol_forecast_1m": 0.509263,
+    "beta_1y": 1.354644
+  },
+  "valuation_snapshot": {
+    "market_cap": 5022908040.0,
+    "ev": 4967896040.0,
+    "net_cash": 55012000.0,
+    "fcf": 853284000.0,
+    "fcf_prev": 1492123000.0,
+    "fcf_yield": 0.169878,
+    "ev_ebit": 16.24058,
+    "earnings_yield": 0.086643,
+    "rev_growth": -0.073769,
+    "op_margin": 0.021299,
+    "op_margin_prev": 0.097268,
+    "interest_cover": 99.0,
+    "ncav_ratio": -0.801773,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 107603000.0
+  },
+  "company": {
+    "cik": 1316835,
+    "sic": "5211",
+    "industry": "Retail-Lumber & Other Building Materials Dealers",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 8558874000.0,
+      "op_income": 543854000.0,
+      "net_income": 313537000.0,
+      "cfo": 260067000.0,
+      "capex": 112082000.0,
+      "interest": null,
+      "buybacks": 4153000.0,
+      "cash": 423806000,
+      "equity": 1152783000,
+      "shares": 116829000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 19893856000.0,
+      "op_income": 2387424000.0,
+      "net_income": 1725416000.0,
+      "cfo": 1743549000.0,
+      "capex": 227891000.0,
+      "interest": null,
+      "buybacks": 1714761000.0,
+      "cash": 42603000,
+      "equity": 4802481000,
+      "shares": 179820000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 22726418000.0,
+      "op_income": 3770206000.0,
+      "net_income": 2749369000.0,
+      "cfo": 3599231000.0,
+      "capex": 340152000.0,
+      "interest": null,
+      "buybacks": 2593389000.0,
+      "cash": 80445000,
+      "equity": 4962566000,
+      "shares": 138864000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 17097330000.0,
+      "op_income": 2176319000.0,
+      "net_income": 1540555000.0,
+      "cfo": 2306872000.0,
+      "capex": 476335000.0,
+      "interest": null,
+      "buybacks": 1811517000.0,
+      "cash": 66156000,
+      "equity": 4732351000,
+      "shares": 121857000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 16400492000.0,
+      "op_income": 1595249000.0,
+      "net_income": 1077898000.0,
+      "cfo": 1872692000.0,
+      "capex": 380569000.0,
+      "interest": null,
+      "buybacks": 1517131000.0,
+      "cash": 153624000,
+      "equity": 4296470000,
+      "shares": 113578000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 15190638000.0,
+      "op_income": 786276000.0,
+      "net_income": 435199000.0,
+      "cfo": 1215886000.0,
+      "capex": 362602000.0,
+      "interest": null,
+      "buybacks": 413958000.0,
+      "cash": 181753000,
+      "equity": 4352251000,
+      "shares": 110585000.0,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526437728/bldr-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526436795/bldr-20261029.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526340381/d109986d8k.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526325451/bldr-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526324859/bldr-20260730.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526259521/bldr-20260603.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000131683526000004/bldr-20260514.htm",
+      "items": "5.02,5.07,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526195140/bldr-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526193923/bldr-20260430.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526140509/bldr-20260402.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526054643/bldr-20251231.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526053039/bldr-20260217.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312525257970/bldr-20250930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312525257380/bldr-20251030.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000095017025100705/bldr-20250630.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 8398889,
+      "previousShortPositionQuantity": 8546203,
+      "averageDailyVolumeQuantity": 1763326,
+      "daysToCoverQuantity": 4.76,
+      "changePercent": -1.72
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 8546203,
+      "previousShortPositionQuantity": 8846154,
+      "averageDailyVolumeQuantity": 2536907,
+      "daysToCoverQuantity": 3.37,
+      "changePercent": -3.39
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 8846154,
+      "previousShortPositionQuantity": 9939716,
+      "averageDailyVolumeQuantity": 2842581,
+      "daysToCoverQuantity": 3.11,
+      "changePercent": -11
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 9939716,
+      "previousShortPositionQuantity": 9165569,
+      "averageDailyVolumeQuantity": 2554156,
+      "daysToCoverQuantity": 3.89,
+      "changePercent": 8.45
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 9165569,
+      "previousShortPositionQuantity": 8907075,
+      "averageDailyVolumeQuantity": 4723820,
+      "daysToCoverQuantity": 1.94,
+      "changePercent": 2.9
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 8907075,
+      "previousShortPositionQuantity": 7829223,
+      "averageDailyVolumeQuantity": 2642881,
+      "daysToCoverQuantity": 3.37,
+      "changePercent": 13.77
+    }
+  ],
+  "options": {
+    "symbol": "BLDR",
+    "spot": 55.03,
+    "source": "cboe",
+    "n_contracts": 682,
+    "total_volume": 2648.0,
+    "total_oi": 46015.0,
+    "iv30": 0.784798,
+    "iv90": 0.666006,
+    "skew25_30d": 0.130753,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 30,
+        "atm_iv": 0.7848
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 65,
+        "atm_iv": 0.6766
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 93,
+        "atm_iv": 0.6651
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 156,
+        "atm_iv": 0.6264
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 183,
+        "atm_iv": 0.6239
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 275,
+        "atm_iv": 0.591
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 366,
+        "atm_iv": 0.5819
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 401,
+        "atm_iv": 0.5861
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 765,
+        "atm_iv": 0.5648
+      }
+    ],
+    "median_spread_pct_atm": 0.24
+  }
+}

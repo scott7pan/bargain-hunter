@@ -1,0 +1,362 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-RSVR",
+    "tickers": [
+      "RSVR"
+    ],
+    "name": "Reservoir Media, Inc.",
+    "headline": "merger agreement: 8-K 2026-12-16; $11.75 cash; vs $11.68; spread 0.6%; 1%/yr over 196d; downside to pre-deal price -10%; market-implied completion 94%",
+    "score": 0.55,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 11.68,
+      "deal_value": 11.75,
+      "spread": 0.005993,
+      "days": 196,
+      "days_assumed": false,
+      "ann_return": 0.01119,
+      "excess_vs_tbill": -0.03156,
+      "unaffected": 10.52,
+      "downside": -0.099315,
+      "implied_p_complete": 0.943089,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "target",
+        "cash": 11.75,
+        "acquirer": "Soul Parent LLC",
+        "expected_close": "2027-06-30",
+        "close_text": "expected to close in the first half of 2027",
+        "trading_symbols": [
+          "RSVR"
+        ]
+      },
+      "first_seen": "2026-12-16",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-12-16",
+          "adsh": "0001104659-26-137629",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_8k.htm"
+        }
+      ],
+      "book_key": "merger-RSVR",
+      "offer_price": 11.75
+    },
+    "hard_fv": true,
+    "quick_fv": 11.75,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_8k.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1824403,
+    "id": "events:merger_agreement-RSVR",
+    "slug": "events-merger_agreement-RSVR"
+  },
+  "asof": "2026-12-16",
+  "risk_free": 0.04275,
+  "also_flagged": [
+    {
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "headline": "Irenic Capital filed a 13D amendment on 2026-12-16; close $11.68",
+      "score": 0.45
+    }
+  ],
+  "price": {
+    "close": 11.68,
+    "as_of": "2026-12-16",
+    "ret_1m": 0.145098,
+    "ret_3m": 0.250535,
+    "ret_6m": 0.145098,
+    "ret_1y": 0.561497,
+    "ret_ytd": 0.561497,
+    "high_52w": 11.68,
+    "low_52w": 7.22,
+    "drawdown_5y": 0.127707,
+    "rv20_yz": 0.53698,
+    "vol_forecast_1m": 0.319959,
+    "beta_1y": 0.311222
+  },
+  "valuation_snapshot": {
+    "market_cap": 771012299.36,
+    "ev": 1204832369.36,
+    "net_cash": -433820070.0,
+    "fcf": 49657990.0,
+    "fcf_prev": 45197951.0,
+    "fcf_yield": 0.064406,
+    "ev_ebit": 30.319108,
+    "earnings_yield": 0.010151,
+    "rev_growth": 0.106857,
+    "op_margin": 0.215435,
+    "op_margin_prev": 0.220919,
+    "interest_cover": 1.502303,
+    "ncav_ratio": -0.632774,
+    "p_tbv": null,
+    "debt": 458597737.0,
+    "shares": 66011327.0
+  },
+  "company": {
+    "cik": 1824403,
+    "sic": "7900",
+    "industry": "Services-Amusement & Recreation Services",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "0331",
+    "state": ""
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "cash": null,
+      "debt_total": null,
+      "equity": 338707793,
+      "shares": null,
+      "interest": null
+    },
+    {
+      "fiscal_year_end": "2022-03-31",
+      "revenue": 107840245.0,
+      "op_income": 19353021.0,
+      "net_income": 13076627.0,
+      "cfo": 12478566.0,
+      "capex": 202774.0,
+      "cash": 17814292.0,
+      "debt_total": 269856169.0,
+      "equity": 346394857,
+      "shares": 64150186.0,
+      "interest": null
+    },
+    {
+      "fiscal_year_end": "2023-03-31",
+      "revenue": 122286530.0,
+      "op_income": 21057717.0,
+      "net_income": 2539201.0,
+      "cfo": 31203724.0,
+      "capex": 406402.0,
+      "cash": 14902076.0,
+      "debt_total": null,
+      "equity": 348364624,
+      "shares": 64441244.0,
+      "interest": null
+    },
+    {
+      "fiscal_year_end": "2024-03-31",
+      "revenue": 144855690.0,
+      "op_income": 24575824.0,
+      "net_income": 644937.0,
+      "cfo": 36192550.0,
+      "capex": 225677.0,
+      "cash": 18132015.0,
+      "debt_total": null,
+      "equity": 352994758,
+      "shares": 64826864.0,
+      "interest": null
+    },
+    {
+      "fiscal_year_end": "2025-03-31",
+      "revenue": 158705736.0,
+      "op_income": 35061034.0,
+      "net_income": 7749913.0,
+      "cfo": 45279489.0,
+      "capex": 81538.0,
+      "cash": 21386140.0,
+      "debt_total": null,
+      "equity": 364877776,
+      "shares": 65239735.0,
+      "interest": 21883321.0
+    },
+    {
+      "fiscal_year_end": "2026-03-31",
+      "revenue": 175664491.0,
+      "op_income": 38230815.0,
+      "net_income": 8302664.0,
+      "cfo": 50139990.0,
+      "capex": 482000.0,
+      "cash": 25927462.0,
+      "debt_total": null,
+      "equity": 377719212,
+      "shares": 65602509.0,
+      "interest": 26451641.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/tm2631928d1_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926127060/tm2629732d1_8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926122663/rsvr-20260930x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926122378/tm2628904d1_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926098354/tm2623312d1_8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926094094/tm2622776d1_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926090356/rsvr-20260630x10q.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926090084/tm2621844d1_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926078330/tm265566-1_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926074884/tm2618101d1_8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926071932/tm2617374d1_8k.htm",
+      "items": "5.02,8.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926067615/rsvr-20260331x10k.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926067248/tm2615781d1_8k.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926024798/tm268253d1_8k.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926017080/tm266587d1_8k.htm",
+      "items": "7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 291942,
+      "previousShortPositionQuantity": 271072,
+      "averageDailyVolumeQuantity": 84948,
+      "daysToCoverQuantity": 3.44,
+      "changePercent": 7.7
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 271072,
+      "previousShortPositionQuantity": 288310,
+      "averageDailyVolumeQuantity": 79818,
+      "daysToCoverQuantity": 3.4,
+      "changePercent": -5.98
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 288310,
+      "previousShortPositionQuantity": 339763,
+      "averageDailyVolumeQuantity": 34765,
+      "daysToCoverQuantity": 8.29,
+      "changePercent": -15.14
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 339763,
+      "previousShortPositionQuantity": 420253,
+      "averageDailyVolumeQuantity": 45034,
+      "daysToCoverQuantity": 7.54,
+      "changePercent": -19.15
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 420253,
+      "previousShortPositionQuantity": 606314,
+      "averageDailyVolumeQuantity": 114486,
+      "daysToCoverQuantity": 3.67,
+      "changePercent": -30.69
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 606314,
+      "previousShortPositionQuantity": 516770,
+      "averageDailyVolumeQuantity": 82750,
+      "daysToCoverQuantity": 7.33,
+      "changePercent": 17.33
+    }
+  ],
+  "options": {
+    "symbol": "RSVR",
+    "spot": 11.68,
+    "source": "yfinance",
+    "n_contracts": 16,
+    "total_volume": 339.0,
+    "total_oi": 713.0,
+    "iv30": 0.647599,
+    "iv90": 0.493615,
+    "skew25_30d": -0.536501,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 30,
+        "atm_iv": 0.6476
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 212,
+        "atm_iv": 0.4394
+      }
+    ],
+    "median_spread_pct_atm": 1.433962
+  }
+}

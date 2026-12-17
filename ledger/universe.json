@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "counts": {
-    "listed_common": 6011,
-    "no_recent_price": 1,
-    "no_share_count": 943,
-    "below_market_cap": 1244,
-    "below_dollar_volume": 162,
-    "in_universe": 3661,
-    "no_revenue_tag_in_universe": 1092
+    "listed_common": 6013,
+    "no_recent_price": 3,
+    "no_share_count": 950,
+    "below_market_cap": 1245,
+    "below_dollar_volume": 155,
+    "in_universe": 3660,
+    "no_revenue_tag_in_universe": 1091
   },
   "liquid_without_share_count": [
     {
@@ -18,7 +18,7 @@
     {
       "ticker": "DIA",
       "cik": 1041130,
-      "dollar_vol_20d": 1604550770.490997
+      "dollar_vol_20d": 1513320071.478271
     },
     {
       "ticker": "MDY",
@@ -28,7 +28,7 @@
     {
       "ticker": "VXX",
       "cik": 312070,
-      "dollar_vol_20d": 336778766.660881
+      "dollar_vol_20d": 323100584.81387
     },
     {
       "ticker": "GDXU",
@@ -43,12 +43,12 @@
     {
       "ticker": "PHYS",
       "cik": 1477049,
-      "dollar_vol_20d": 97868578.416782
+      "dollar_vol_20d": 96585927.28334
     },
     {
       "ticker": "PDI",
       "cik": 1510599,
-      "dollar_vol_20d": 46496932.498264
+      "dollar_vol_20d": 46687768.119144
     },
     {
       "ticker": "BWET",
@@ -58,42 +58,47 @@
     {
       "ticker": "NEA",
       "cik": 1195737,
-      "dollar_vol_20d": 24804989.367104
-    },
-    {
-      "ticker": "CEF",
-      "cik": 1726122,
-      "dollar_vol_20d": 21831323.015785
+      "dollar_vol_20d": 25720602.057838
     },
     {
       "ticker": "NAD",
       "cik": 1083839,
-      "dollar_vol_20d": 21809590.17868
-    },
-    {
-      "ticker": "NVG",
-      "cik": 1090116,
-      "dollar_vol_20d": 18252584.234905
+      "dollar_vol_20d": 22121278.171539
     },
     {
       "ticker": "NMZ",
       "cik": 1266585,
-      "dollar_vol_20d": 17288750.617621
+      "dollar_vol_20d": 18719270.643594
+    },
+    {
+      "ticker": "NVG",
+      "cik": 1090116,
+      "dollar_vol_20d": 18424150.674248
+    },
+    {
+      "ticker": "CEF",
+      "cik": 1726122,
+      "dollar_vol_20d": 17399913.581657
     },
     {
       "ticker": "NAC",
       "cik": 1074952,
-      "dollar_vol_20d": 16425854.35009
-    },
-    {
-      "ticker": "PDO",
-      "cik": 1798618,
-      "dollar_vol_20d": 15406729.455334
+      "dollar_vol_20d": 17285022.972163
     },
     {
       "ticker": "NZF",
       "cik": 1137887,
-      "dollar_vol_20d": 15338207.848441
+      "dollar_vol_20d": 16201649.941349
+    },
+    {
+      "ticker": "PDO",
+      "cik": 1798618,
+      "dollar_vol_20d": 16168387.446404
+    },
+    {
+      "ticker": "NUV",
+      "cik": 812801,
+      "dollar_vol_20d": 14028722.864771
     },
     {
       "ticker": "PTY",
@@ -106,19 +111,14 @@
       "dollar_vol_20d": 12856525.817955
     },
     {
-      "ticker": "NUV",
-      "cik": 812801,
-      "dollar_vol_20d": 12638774.659443
-    },
-    {
       "ticker": "MQY",
       "cik": 890196,
-      "dollar_vol_20d": 12359760.603905
+      "dollar_vol_20d": 12714026.759434
     },
     {
-      "ticker": "CPER",
-      "cik": 1479247,
-      "dollar_vol_20d": 12280665.629666
+      "ticker": "JPC",
+      "cik": 1216583,
+      "dollar_vol_20d": 11958047.92721
     },
     {
       "ticker": "CLM",
@@ -126,14 +126,14 @@
       "dollar_vol_20d": 11947791.03179
     },
     {
-      "ticker": "JPC",
-      "cik": 1216583,
-      "dollar_vol_20d": 11681148.311851
-    },
-    {
       "ticker": "GOF",
       "cik": 1380936,
       "dollar_vol_20d": 11555977.888767
+    },
+    {
+      "ticker": "CPER",
+      "cik": 1479247,
+      "dollar_vol_20d": 11483701.804676
     }
   ]
 }
