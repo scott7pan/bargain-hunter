@@ -1,0 +1,336 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-WGO-2026",
+    "tickers": [
+      "WGO"
+    ],
+    "name": "WINNEBAGO INDUSTRIES INC",
+    "headline": "-41% YTD with positive FCF (yield 22%) - tax-loss candidate",
+    "score": 0.730064,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.412581,
+      "fcf_yield": 0.221124,
+      "market_cap": 653930824.58
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 107687,
+    "id": "forced_selling:taxloss-WGO-2026",
+    "slug": "forced_selling-taxloss-WGO-2026"
+  },
+  "asof": "2026-12-17",
+  "risk_free": 0.0428,
+  "also_flagged": [],
+  "price": {
+    "close": 22.99,
+    "as_of": "2026-12-17",
+    "ret_1m": -0.242754,
+    "ret_3m": -0.130155,
+    "ret_6m": -0.188287,
+    "ret_1y": -0.400844,
+    "ret_ytd": -0.412581,
+    "high_52w": 48.137337,
+    "low_52w": 22.67,
+    "drawdown_5y": 0.666855,
+    "rv20_yz": 0.508722,
+    "vol_forecast_1m": 0.477842,
+    "beta_1y": 0.692129
+  },
+  "valuation_snapshot": {
+    "market_cap": 653930824.58,
+    "ev": 915830824.58,
+    "net_cash": -261900000.0,
+    "fcf": 144600000.0,
+    "fcf_prev": 89500000.0,
+    "fcf_yield": 0.221124,
+    "ev_ebit": 13.834302,
+    "earnings_yield": 0.052758,
+    "rev_growth": -0.0337,
+    "op_margin": 0.024483,
+    "op_margin_prev": 0.020442,
+    "interest_cover": 3.167464,
+    "ncav_ratio": -0.13243,
+    "p_tbv": 2.062223,
+    "debt": 443300000.0,
+    "shares": 28444142.0
+  },
+  "company": {
+    "cik": 107687,
+    "sic": "3716",
+    "industry": "Motor Homes",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "0830",
+    "state": "MN"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2021-08-28",
+      "revenue": null,
+      "op_income": 407400000.0,
+      "net_income": 281900000.0,
+      "cfo": 237300000.0,
+      "capex": 44900000.0,
+      "interest": 40400000.0,
+      "buybacks": 47600000.0,
+      "cash": 434563000,
+      "debt_total": 528559000.0,
+      "equity": 1056900000.0,
+      "shares": 51776000.0
+    },
+    {
+      "fiscal_year_end": "2022-08-27",
+      "revenue": null,
+      "op_income": 583500000.0,
+      "net_income": 390600000.0,
+      "cfo": 400600000.0,
+      "capex": 88000000.0,
+      "interest": 41300000.0,
+      "buybacks": 214300000.0,
+      "cash": 282200000,
+      "debt_total": 545900000.0,
+      "equity": 1263000000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2023-08-26",
+      "revenue": null,
+      "op_income": 300700000.0,
+      "net_income": 215900000.0,
+      "cfo": 294500000.0,
+      "capex": 83200000.0,
+      "interest": 20500000.0,
+      "buybacks": 55100000.0,
+      "cash": 309900000,
+      "debt_total": 592400000.0,
+      "equity": 1368100000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2024-08-31",
+      "revenue": null,
+      "op_income": 100200000.0,
+      "net_income": 13000000.0,
+      "cfo": 143900000.0,
+      "capex": 45000000.0,
+      "interest": null,
+      "buybacks": 74500000.0,
+      "cash": 330900000,
+      "debt_total": 637100000.0,
+      "equity": 1273300000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2025-08-30",
+      "revenue": null,
+      "op_income": 57200000.0,
+      "net_income": 25700000.0,
+      "cfo": 128900000.0,
+      "capex": 39400000.0,
+      "interest": null,
+      "buybacks": 53700000.0,
+      "cash": 174000000,
+      "debt_total": 540500000.0,
+      "equity": 1224700000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2026-08-29",
+      "revenue": null,
+      "op_income": 66200000.0,
+      "net_income": 34500000.0,
+      "cfo": 168700000.0,
+      "capex": 24100000.0,
+      "interest": null,
+      "buybacks": 1700000.0,
+      "cash": 181400000,
+      "debt_total": 443300000.0,
+      "equity": 1236600000.0,
+      "shares": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026080048/wgo-20261215.htm",
+      "items": "5.02,5.07,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026071013/wgo-20261031.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000114036126041701/ny20077222x2_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000114036126040682/ny20077222x1_pre14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000110465926118302/tm2628163d1_8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026066701/wgo-20260829.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026066605/wgo-20261021.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000110465926099676/tm2621191d1_8k.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026045496/wgo-20260530.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026045356/wgo-20260625.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026029117/wgo-20260501.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-03-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026021020/wgo-20260228.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026020907/wgo-20260325.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000010768726000006/wgo-20260205.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2025-12-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000010768725000047/wgo-20251129.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 3107944,
+      "previousShortPositionQuantity": 3164300,
+      "averageDailyVolumeQuantity": 614520,
+      "daysToCoverQuantity": 5.06,
+      "changePercent": -1.78
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 3164300,
+      "previousShortPositionQuantity": 3539028,
+      "averageDailyVolumeQuantity": 615508,
+      "daysToCoverQuantity": 5.14,
+      "changePercent": -10.59
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 3539028,
+      "previousShortPositionQuantity": 3082000,
+      "averageDailyVolumeQuantity": 1112969,
+      "daysToCoverQuantity": 3.18,
+      "changePercent": 14.83
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 3082000,
+      "previousShortPositionQuantity": 2686960,
+      "averageDailyVolumeQuantity": 754885,
+      "daysToCoverQuantity": 4.08,
+      "changePercent": 14.7
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2686960,
+      "previousShortPositionQuantity": 2546427,
+      "averageDailyVolumeQuantity": 637761,
+      "daysToCoverQuantity": 4.21,
+      "changePercent": 5.52
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 2546427,
+      "previousShortPositionQuantity": 2491676,
+      "averageDailyVolumeQuantity": 504882,
+      "daysToCoverQuantity": 5.04,
+      "changePercent": 2.2
+    }
+  ],
+  "options": {
+    "symbol": "WGO",
+    "spot": 30.36,
+    "source": "cboe",
+    "n_contracts": 128,
+    "total_volume": 145.0,
+    "total_oi": 13877.0,
+    "iv30": 0.722448,
+    "iv90": 0.594808,
+    "skew25_30d": -0.003753,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 29,
+        "atm_iv": 0.7284
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 120,
+        "atm_iv": 0.5769
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 211,
+        "atm_iv": 0.5335
+      }
+    ],
+    "median_spread_pct_atm": 0.234764
+  }
+}

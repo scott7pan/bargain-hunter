@@ -1,0 +1,374 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "merger_agreement-CBNK",
+    "tickers": [
+      "CBNK"
+    ],
+    "name": "Capital Bancorp Inc",
+    "headline": "merger agreement: 8-K 2026-12-17; 1.11x PEBO; vs $35.40; spread 1.5%; 3%/yr over 195d; downside to pre-deal price 0%; market-implied completion 0%",
+    "score": 0.55,
+    "subtype": "merger_agreement",
+    "metrics": {
+      "close": 35.4,
+      "deal_value": 35.9196,
+      "spread": 0.014678,
+      "days": 195,
+      "days_assumed": false,
+      "ann_return": 0.02765,
+      "excess_vs_tbill": -0.01515,
+      "unaffected": 35.502357,
+      "downside": 0.002891,
+      "implied_p_complete": 0.0,
+      "terms": {
+        "kind": "merger",
+        "status": "announced",
+        "role": "target",
+        "ratio": 1.11,
+        "acquirer": "Peoples Bancorp Inc.",
+        "expected_close": "2027-06-30",
+        "close_text": "expected to close during the first half of 2027",
+        "trading_symbols": [
+          "CBNK"
+        ],
+        "counter_tickers": [
+          "PEBO"
+        ],
+        "notes": [
+          "other tickers mentioned: PEBO"
+        ]
+      },
+      "first_seen": "2026-12-04",
+      "filings": [
+        {
+          "form": "8-K",
+          "file_date": "2026-09-30",
+          "adsh": "0001419536-26-000145",
+          "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000145/cbnk-20260929.htm"
+        },
+        {
+          "form": "8-K",
+          "file_date": "2026-09-30",
+          "adsh": "0000318300-26-000205",
+          "url": "https://www.sec.gov/Archives/edgar/data/318300/000031830026000205/pebo-20260930.htm"
+        },
+        {
+          "form": "8-K",
+          "file_date": "2026-12-17",
+          "adsh": "0001193125-26-499618",
+          "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/d128753dex991.htm"
+        }
+      ],
+      "book_key": "merger-CBNK",
+      "offer_price": 35.9196
+    },
+    "hard_fv": true,
+    "quick_fv": 35.9196,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000145/cbnk-20260929.htm",
+      "https://www.sec.gov/Archives/edgar/data/318300/000031830026000205/pebo-20260930.htm",
+      "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/d128753dex991.htm"
+    ],
+    "questions": [
+      "Consideration (cash/stock/CVR), expected close, approvals (HSR, CFIUS, EU), termination fees, financing.",
+      "Spread, annualised return and downside if it breaks."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1419536,
+    "id": "events:merger_agreement-CBNK",
+    "slug": "events-merger_agreement-CBNK"
+  },
+  "asof": "2026-12-17",
+  "risk_free": 0.0428,
+  "also_flagged": [],
+  "price": {
+    "close": 35.4,
+    "as_of": "2026-12-17",
+    "ret_1m": -0.142026,
+    "ret_3m": -0.009833,
+    "ret_6m": 0.071518,
+    "ret_1y": 0.198428,
+    "ret_ytd": 0.280916,
+    "high_52w": 43.635406,
+    "low_52w": 27.636477,
+    "drawdown_5y": 0.206495,
+    "rv20_yz": 0.233434,
+    "vol_forecast_1m": 0.263593,
+    "beta_1y": 0.399741
+  },
+  "valuation_snapshot": {
+    "market_cap": 578034139.2,
+    "ev": 316002139.2,
+    "net_cash": 262032000.0,
+    "fcf": 69721000.0,
+    "fcf_prev": 34926000.0,
+    "fcf_yield": 0.120617,
+    "ev_ebit": null,
+    "earnings_yield": 0.098904,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": 1.425552,
+    "debt": 0.0,
+    "shares": 16328648.0
+  },
+  "company": {
+    "cik": 1419536,
+    "sic": "6021",
+    "industry": "National Commercial Banks",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "MD"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "op_income": null,
+      "net_income": 25823000.0,
+      "cfo": 5457000.0,
+      "interest": 13182000.0,
+      "buybacks": 3720000.0,
+      "equity": 159311000,
+      "shares": 13753529.0,
+      "capex": null,
+      "cash": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "op_income": null,
+      "net_income": 39978000.0,
+      "cfo": 132076000.0,
+      "interest": 6550000.0,
+      "buybacks": 0.0,
+      "equity": 197903000,
+      "shares": 13962334.0,
+      "capex": null,
+      "cash": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "op_income": -4469000.0,
+      "net_income": 41804000.0,
+      "cfo": 51390000.0,
+      "interest": 10039000.0,
+      "buybacks": 0.0,
+      "equity": 224015000,
+      "shares": 14138829.0,
+      "capex": null,
+      "cash": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "op_income": -4613000.0,
+      "net_income": 35871000.0,
+      "cfo": 47418000.0,
+      "interest": 41680000.0,
+      "buybacks": 8826000.0,
+      "equity": 254860000,
+      "shares": 13922532.0,
+      "capex": null,
+      "cash": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "op_income": -3714000.0,
+      "net_income": 30972000.0,
+      "cfo": 34926000.0,
+      "interest": null,
+      "buybacks": 1399000.0,
+      "equity": 355139000,
+      "shares": 16662626.0,
+      "capex": null,
+      "cash": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "op_income": null,
+      "net_income": 57170000.0,
+      "cfo": 69721000.0,
+      "interest": null,
+      "buybacks": 11731000.0,
+      "equity": 401757000,
+      "shares": 16373288.0,
+      "capex": null,
+      "cash": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/d128753d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753d425.htm",
+      "items": ""
+    },
+    {
+      "form": "DEFM14A",
+      "filingDate": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/d157344ddefm14a.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000186/cbnk-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000166/cbnk-20261026.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000151/ebarryemltoemployees.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000148/cbnk-20260929.htm",
+      "items": "8.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000146/amergeragreementseptember29.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000145/cbnk-20260929.htm",
+      "items": "1.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000114/cbnk-20260814.htm",
+      "items": "4.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000112/cbnk-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000109/cbnk-20260727.htm",
+      "items": "2.02,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000105/cbnk-20260617.htm",
+      "items": "7.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000103/cbnk-20260528.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1419536/000141953626000100/cbnk-20260331.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 541689,
+      "previousShortPositionQuantity": 544050,
+      "averageDailyVolumeQuantity": 69503,
+      "daysToCoverQuantity": 7.79,
+      "changePercent": -0.43
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 544050,
+      "previousShortPositionQuantity": 540582,
+      "averageDailyVolumeQuantity": 103878,
+      "daysToCoverQuantity": 5.24,
+      "changePercent": 0.64
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 540582,
+      "previousShortPositionQuantity": 622239,
+      "averageDailyVolumeQuantity": 156502,
+      "daysToCoverQuantity": 3.45,
+      "changePercent": -13.12
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 622239,
+      "previousShortPositionQuantity": 665061,
+      "averageDailyVolumeQuantity": 218397,
+      "daysToCoverQuantity": 2.85,
+      "changePercent": -6.44
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 665061,
+      "previousShortPositionQuantity": 698642,
+      "averageDailyVolumeQuantity": 114744,
+      "daysToCoverQuantity": 5.8,
+      "changePercent": -4.81
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 698642,
+      "previousShortPositionQuantity": 682039,
+      "averageDailyVolumeQuantity": 41387,
+      "daysToCoverQuantity": 16.88,
+      "changePercent": 2.43
+    }
+  ],
+  "options": {
+    "symbol": "CBNK",
+    "spot": 40.4,
+    "source": "cboe",
+    "n_contracts": 86,
+    "total_volume": 0.0,
+    "total_oi": 133.0,
+    "iv30": 0.482811,
+    "iv90": 0.339297,
+    "skew25_30d": -0.037315,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 29,
+        "atm_iv": 0.4891
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 120,
+        "atm_iv": 0.3168
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 211,
+        "atm_iv": 0.266
+      }
+    ],
+    "median_spread_pct_atm": 2.0
+  }
+}

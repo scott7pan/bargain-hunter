@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "module": "dual_class",
+    "key": "CRD-A-CRD-B",
+    "tickers": [
+      "CRD-A",
+      "CRD-B"
+    ],
+    "name": "CRD-A/CRD-B",
+    "headline": "CRD-B cheap vs CRD-A: ratio 11.6% from 1y median (z=3.8)",
+    "score": 1.0,
+    "subtype": "share_class_spread",
+    "metrics": {
+      "z": 3.761539,
+      "gap_vs_median": 0.115708,
+      "ratio_now": 1.178607,
+      "ratio_median_1y": 1.056376,
+      "economic_ratio": 1.0,
+      "cheap": "CRD-B",
+      "rich": "CRD-A"
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Differences in votes, dividends, conversion rights and index membership between the classes.",
+      "Is there a corporate action (collapse of classes, buyback of one class) that would close the gap?",
+      "Can the cheap class simply replace the rich one in an existing position?"
+    ],
+    "instruments": [
+      "stock",
+      "pair"
+    ],
+    "cik": null,
+    "id": "dual_class:CRD-A-CRD-B",
+    "slug": "dual_class-CRD-A-CRD-B"
+  },
+  "asof": "2026-12-17",
+  "risk_free": 0.0428,
+  "also_flagged": []
+}

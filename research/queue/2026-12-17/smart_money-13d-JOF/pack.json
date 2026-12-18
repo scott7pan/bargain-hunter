@@ -1,0 +1,228 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13d-JOF",
+    "tickers": [
+      "JOF"
+    ],
+    "name": "JAPAN SMALLER CAPITALIZATION FUND INC",
+    "headline": "Saba Capital (closed-end funds) filed a 13D amendment on 2026-12-15; close $10.24",
+    "score": 0.45,
+    "subtype": "activist_13d_amendment",
+    "metrics": {
+      "activists": [
+        "Saba Capital (closed-end funds)"
+      ],
+      "form": "SCHEDULE 13D/A",
+      "file_date": "2026-12-15",
+      "close": 10.24
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/859796/000106299326006555/primary_doc.xml"
+    ],
+    "questions": [
+      "Read Item 4 (purpose) of the 13D: demands, board seats, sale/breakup, capital return?",
+      "Activist's track record at similar campaigns; stake size and cost basis; standstill or settlement?",
+      "Is the stock still cheap after the 13D pop; what is it worth if the activist wins vs. walks away?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical"
+    ],
+    "cik": 859796,
+    "id": "smart_money:13d-JOF",
+    "slug": "smart_money-13d-JOF"
+  },
+  "asof": "2026-12-17",
+  "risk_free": 0.0428,
+  "also_flagged": [],
+  "price": {
+    "close": 10.24,
+    "as_of": "2026-12-17",
+    "ret_1m": -0.026616,
+    "ret_3m": -0.156848,
+    "ret_6m": -0.100203,
+    "ret_1y": 0.051448,
+    "ret_ytd": 0.007836,
+    "high_52w": 12.509653,
+    "low_52w": 9.647328,
+    "drawdown_5y": 0.185854,
+    "rv20_yz": 0.360829,
+    "vol_forecast_1m": 0.20733,
+    "beta_1y": 0.86481
+  },
+  "valuation_snapshot": {
+    "market_cap": null,
+    "ev": null,
+    "net_cash": 0.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": null
+  },
+  "company": {
+    "cik": 859796,
+    "sic": "0000",
+    "industry": "",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "0228",
+    "state": "MD"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "N-CSRS",
+      "filingDate": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322826013900/jscfi-efp27951_ncsrs.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322826013230/jscfi-efp28070_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "SC TO-I",
+      "filingDate": "2026-06-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000114036126023437/ny20074859x2_sctoi.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322826007999/njscf-efp24220_ncsr.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322825011531/jscf-efp18421_ncsrs.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2025-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322825010842/jscf-efp18429_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2025-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322825005352/jscfi-efp15452_ncsr.htm",
+      "items": ""
+    },
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2025-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000106299325005057/xslSCHEDULE_13D_X01/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2024-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322824009737/jsci-efp10225_ncsrs.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2024-10-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322824009616/jscfi-efp10448_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2024-08-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000114036124039769/ef20035310_8k.htm",
+      "items": "5.03,9.01"
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2024-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000113322824005290/jscfi-html7737_ncsr.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2023-10-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000114036123049282/ef20012029x1_ncsrs.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2023-10-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000114036123047517/hc20058686x1_def14a.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2023-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/859796/000114036123023071/hc10050871x1_ncsr.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 19615,
+      "previousShortPositionQuantity": 3940,
+      "averageDailyVolumeQuantity": 50176,
+      "daysToCoverQuantity": 1,
+      "changePercent": 397.84
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 3940,
+      "previousShortPositionQuantity": 10951,
+      "averageDailyVolumeQuantity": 95761,
+      "daysToCoverQuantity": 1,
+      "changePercent": -64.02
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 10951,
+      "previousShortPositionQuantity": 12352,
+      "averageDailyVolumeQuantity": 145874,
+      "daysToCoverQuantity": 1,
+      "changePercent": -11.34
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 12352,
+      "previousShortPositionQuantity": 10102,
+      "averageDailyVolumeQuantity": 41506,
+      "daysToCoverQuantity": 1,
+      "changePercent": 22.27
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 10102,
+      "previousShortPositionQuantity": 7839,
+      "averageDailyVolumeQuantity": 57364,
+      "daysToCoverQuantity": 1,
+      "changePercent": 28.87
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 7839,
+      "previousShortPositionQuantity": 11137,
+      "averageDailyVolumeQuantity": 71784,
+      "daysToCoverQuantity": 1,
+      "changePercent": -29.61
+    }
+  ]
+}

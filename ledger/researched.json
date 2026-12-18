@@ -440,8 +440,8 @@
     "score": 0.55
   },
   "events:merger_agreement-CRTO": {
-    "date": "2026-12-16",
-    "score": 0.55
+    "date": "2026-12-17",
+    "score": 0.770793
   },
   "forced_selling:drop-ANNX-2026-12-16": {
     "date": "2026-12-16",
@@ -478,5 +478,49 @@
   "growth:MKSI": {
     "date": "2026-12-16",
     "score": 0.96891
+  },
+  "events:merger_agreement-CBNK": {
+    "date": "2026-12-17",
+    "score": 0.55
+  },
+  "dual_class:CRD-A-CRD-B": {
+    "date": "2026-12-17",
+    "score": 1.0
+  },
+  "smart_money:13d-CVI": {
+    "date": "2026-12-17",
+    "score": 0.45
+  },
+  "smart_money:13d-RSVR": {
+    "date": "2026-12-17",
+    "score": 0.45
+  },
+  "forced_selling:taxloss-IMXI-2026": {
+    "date": "2026-12-17",
+    "score": 0.759028
+  },
+  "forced_selling:taxloss-NAGE-2026": {
+    "date": "2026-12-17",
+    "score": 0.732231
+  },
+  "forced_selling:taxloss-WGO-2026": {
+    "date": "2026-12-17",
+    "score": 0.730064
+  },
+  "forced_selling:taxloss-TTD-2026": {
+    "date": "2026-12-17",
+    "score": 0.71925
+  },
+  "smart_money:13d-BGX": {
+    "date": "2026-12-17",
+    "score": 0.45
+  },
+  "vol:UWMC": {
+    "date": "2026-12-17",
+    "score": 0.927609
+  },
+  "smart_money:13d-JOF": {
+    "date": "2026-12-17",
+    "score": 0.45
   }
 }

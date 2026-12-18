@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-18T01:58:45.332969+00:00",
+  "risk_free": 0.0428,
+  "items": [
+    {
+      "id": "events:merger_agreement-CRTO",
+      "slug": "events-merger_agreement-CRTO",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "CRTO"
+      ],
+      "name": "AppLovin Corp",
+      "score": 0.770793,
+      "headline": "merger agreement: 8-K 2026-12-16; $27.5 cash; vs $26.47; spread 3.9%; 6%/yr over 226d; downside to pre-deal price -5%; market-implied completion 58%",
+      "pack": "research/queue/2026-12-17/events-merger_agreement-CRTO/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "events:merger_agreement-CBNK",
+      "slug": "events-merger_agreement-CBNK",
+      "module": "events",
+      "subtype": "merger_agreement",
+      "tickers": [
+        "CBNK"
+      ],
+      "name": "Capital Bancorp Inc",
+      "score": 0.55,
+      "headline": "merger agreement: 8-K 2026-12-17; 1.11x PEBO; vs $35.40; spread 1.5%; 3%/yr over 195d; downside to pre-deal price 0%; market-implied completion 0%",
+      "pack": "research/queue/2026-12-17/events-merger_agreement-CBNK/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "dual_class:CRD-A-CRD-B",
+      "slug": "dual_class-CRD-A-CRD-B",
+      "module": "dual_class",
+      "subtype": "share_class_spread",
+      "tickers": [
+        "CRD-A",
+        "CRD-B"
+      ],
+      "name": "CRD-A/CRD-B",
+      "score": 1.0,
+      "headline": "CRD-B cheap vs CRD-A: ratio 11.6% from 1y median (z=3.8)",
+      "pack": "research/queue/2026-12-17/dual_class-CRD-A-CRD-B/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13d-CVI",
+      "slug": "smart_money-13d-CVI",
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "tickers": [
+        "CVI"
+      ],
+      "name": "CVR ENERGY INC",
+      "score": 0.45,
+      "headline": "Icahn filed a 13D amendment on 2026-12-15; close $24.77",
+      "pack": "research/queue/2026-12-17/smart_money-13d-CVI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13d-RSVR",
+      "slug": "smart_money-13d-RSVR",
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "tickers": [
+        "RSVR"
+      ],
+      "name": "Reservoir Media, Inc.",
+      "score": 0.45,
+      "headline": "Irenic Capital filed a 13D amendment on 2026-12-17; close $11.65",
+      "pack": "research/queue/2026-12-17/smart_money-13d-RSVR/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-IMXI-2026",
+      "slug": "forced_selling-taxloss-IMXI-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "IMXI"
+      ],
+      "name": "International Money Express, Inc.",
+      "score": 0.759028,
+      "headline": "-68% YTD with positive FCF (yield 11%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-17/forced_selling-taxloss-IMXI-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-NAGE-2026",
+      "slug": "forced_selling-taxloss-NAGE-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "NAGE"
+      ],
+      "name": "Niagen Bioscience, Inc.",
+      "score": 0.732231,
+      "headline": "-69% YTD with positive FCF (yield 9%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-17/forced_selling-taxloss-NAGE-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-WGO-2026",
+      "slug": "forced_selling-taxloss-WGO-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "WGO"
+      ],
+      "name": "WINNEBAGO INDUSTRIES INC",
+      "score": 0.730064,
+      "headline": "-41% YTD with positive FCF (yield 22%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-17/forced_selling-taxloss-WGO-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-TTD-2026",
+      "slug": "forced_selling-taxloss-TTD-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "TTD"
+      ],
+      "name": "Trade Desk, Inc.",
+      "score": 0.71925,
+      "headline": "-61% YTD with positive FCF (yield 12%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-17/forced_selling-taxloss-TTD-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13d-BGX",
+      "slug": "smart_money-13d-BGX",
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "tickers": [
+        "BGX"
+      ],
+      "name": "Blackstone Long-Short Credit Income Fund",
+      "score": 0.45,
+      "headline": "Saba Capital (closed-end funds) filed a 13D amendment on 2026-12-10; close $11.28",
+      "pack": "research/queue/2026-12-17/smart_money-13d-BGX/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "vol:UWMC",
+      "slug": "vol-UWMC",
+      "module": "vol",
+      "subtype": "rich_premium",
+      "tickers": [
+        "UWMC"
+      ],
+      "name": "UWM Holdings Corp",
+      "score": 0.927609,
+      "headline": "IV30 283% vs forecast RV 72% (x3.94); IV30/IV90 1.79",
+      "pack": "research/queue/2026-12-17/vol-UWMC/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13d-JOF",
+      "slug": "smart_money-13d-JOF",
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "tickers": [
+        "JOF"
+      ],
+      "name": "JAPAN SMALLER CAPITALIZATION FUND INC",
+      "score": 0.45,
+      "headline": "Saba Capital (closed-end funds) filed a 13D amendment on 2026-12-15; close $10.24",
+      "pack": "research/queue/2026-12-17/smart_money-13d-JOF/pack.md",
+      "status": "pending"
+    }
+  ]
+}

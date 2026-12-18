@@ -1,0 +1,347 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13d-CVI",
+    "tickers": [
+      "CVI"
+    ],
+    "name": "CVR ENERGY INC",
+    "headline": "Icahn filed a 13D amendment on 2026-12-15; close $24.77",
+    "score": 0.45,
+    "subtype": "activist_13d_amendment",
+    "metrics": {
+      "activists": [
+        "Icahn"
+      ],
+      "form": "SCHEDULE 13D/A",
+      "file_date": "2026-12-15",
+      "close": 24.77
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1376139/000119312526498040/primary_doc.xml"
+    ],
+    "questions": [
+      "Read Item 4 (purpose) of the 13D: demands, board seats, sale/breakup, capital return?",
+      "Activist's track record at similar campaigns; stake size and cost basis; standstill or settlement?",
+      "Is the stock still cheap after the 13D pop; what is it worth if the activist wins vs. walks away?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical"
+    ],
+    "cik": 1376139,
+    "id": "smart_money:13d-CVI",
+    "slug": "smart_money-13d-CVI"
+  },
+  "asof": "2026-12-17",
+  "risk_free": 0.0428,
+  "also_flagged": [],
+  "price": {
+    "close": 24.77,
+    "as_of": "2026-12-17",
+    "ret_1m": -0.348329,
+    "ret_3m": -0.537518,
+    "ret_6m": -0.090853,
+    "ret_1y": -0.162978,
+    "ret_ytd": -0.008134,
+    "high_52w": 62.965786,
+    "low_52w": 20.541611,
+    "drawdown_5y": 0.609027,
+    "rv20_yz": 0.624603,
+    "vol_forecast_1m": 0.56724,
+    "beta_1y": -0.024452
+  },
+  "valuation_snapshot": {
+    "market_cap": 2490142937.23,
+    "ev": 2912142937.23,
+    "net_cash": -422000000.0,
+    "fcf": -41000000.0,
+    "fcf_prev": 225000000.0,
+    "fcf_yield": -0.016465,
+    "ev_ebit": 5.190986,
+    "earnings_yield": 0.010843,
+    "rev_growth": -0.05887,
+    "op_margin": 0.057187,
+    "op_margin_prev": 0.007622,
+    "interest_cover": null,
+    "ncav_ratio": -0.506397,
+    "p_tbv": 2.295063,
+    "debt": 1700000000.0,
+    "shares": 100530599.0
+  },
+  "company": {
+    "cik": 1376139,
+    "sic": "2911",
+    "industry": "Petroleum Refining",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 3930000000.0,
+      "op_income": -333000000.0,
+      "net_income": -256000000.0,
+      "cfo": 90000000.0,
+      "capex": 124000000.0,
+      "interest": null,
+      "cash": 667000000.0,
+      "equity": 1019000000.0,
+      "buybacks": 7000000.0,
+      "debt_total": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 7242000000.0,
+      "op_income": 87000000.0,
+      "net_income": 25000000.0,
+      "cfo": 396000000.0,
+      "capex": 224000000.0,
+      "interest": null,
+      "cash": 510000000.0,
+      "equity": 553000000.0,
+      "buybacks": 1000000.0,
+      "debt_total": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 10896000000.0,
+      "op_income": 963000000.0,
+      "net_income": 463000000.0,
+      "cfo": 967000000.0,
+      "capex": 191000000.0,
+      "interest": null,
+      "cash": 510000000.0,
+      "equity": 531000000.0,
+      "buybacks": 12000000.0,
+      "debt_total": 1500000000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 9247000000.0,
+      "op_income": 1123000000.0,
+      "net_income": 769000000.0,
+      "cfo": 948000000.0,
+      "capex": 205000000.0,
+      "interest": null,
+      "cash": 581000000.0,
+      "equity": 847000000.0,
+      "buybacks": 0.0,
+      "debt_total": 2100000000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 7610000000.0,
+      "op_income": 58000000.0,
+      "net_income": 7000000.0,
+      "cfo": 404000000.0,
+      "capex": 179000000.0,
+      "interest": null,
+      "cash": 987000000.0,
+      "equity": 703000000.0,
+      "buybacks": 0.0,
+      "debt_total": 1900000000.0,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 7162000000.0,
+      "op_income": 182000000.0,
+      "net_income": 27000000.0,
+      "cfo": 144000000.0,
+      "capex": 185000000.0,
+      "interest": null,
+      "cash": 511000000.0,
+      "equity": 730000000.0,
+      "buybacks": null,
+      "debt_total": 1700000000.0,
+      "shares": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm",
+      "items": "1.01,2.01,2.03,3.02,3.03,5.03,7.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000049/cvi-20261125.htm",
+      "items": "1.01,2.03,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000047/cvi-20261119.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000045/cvi-20261118.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526452694/d170039d8k.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526450036/d169461d8k.htm",
+      "items": "1.01,7.01,9.01"
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526448369/d162994dexfilingfees.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526444475/d162994d424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526444445/d399885d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526444434/d897437d8k.htm",
+      "items": "2.02,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000119312526444428/d87305d8k.htm",
+      "items": "1.01,3.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000041/cvi-20260908.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000039/cvi-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000038/cvi-20260729.htm",
+      "items": "2.02,7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 8164097,
+      "previousShortPositionQuantity": 6679806,
+      "averageDailyVolumeQuantity": 1808617,
+      "daysToCoverQuantity": 4.51,
+      "changePercent": 22.22
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 6679806,
+      "previousShortPositionQuantity": 5478764,
+      "averageDailyVolumeQuantity": 3716927,
+      "daysToCoverQuantity": 1.8,
+      "changePercent": 21.92
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 5478764,
+      "previousShortPositionQuantity": 5970482,
+      "averageDailyVolumeQuantity": 729586,
+      "daysToCoverQuantity": 7.51,
+      "changePercent": -8.24
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 5970482,
+      "previousShortPositionQuantity": 5607178,
+      "averageDailyVolumeQuantity": 780723,
+      "daysToCoverQuantity": 7.65,
+      "changePercent": 6.48
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5607178,
+      "previousShortPositionQuantity": 5804898,
+      "averageDailyVolumeQuantity": 1193570,
+      "daysToCoverQuantity": 4.7,
+      "changePercent": -3.41
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 5804898,
+      "previousShortPositionQuantity": 5353732,
+      "averageDailyVolumeQuantity": 1230445,
+      "daysToCoverQuantity": 4.72,
+      "changePercent": 8.43
+    }
+  ],
+  "options": {
+    "symbol": "CVI",
+    "spot": 32.935,
+    "source": "cboe",
+    "n_contracts": 264,
+    "total_volume": 66.0,
+    "total_oi": 19783.0,
+    "iv30": 0.895358,
+    "iv90": 0.763404,
+    "skew25_30d": -0.015161,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 29,
+        "atm_iv": 0.9017
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 92,
+        "atm_iv": 0.7618
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 182,
+        "atm_iv": 0.6969
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 365,
+        "atm_iv": 0.6595
+      }
+    ],
+    "median_spread_pct_atm": 0.474333
+  }
+}
