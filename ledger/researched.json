@@ -522,5 +522,53 @@
   "smart_money:13d-JOF": {
     "date": "2026-12-17",
     "score": 0.45
+  },
+  "events:dutch_tender-GTE": {
+    "date": "2026-12-18",
+    "score": 1.0
+  },
+  "smart_money:13d-MNRO": {
+    "date": "2026-12-18",
+    "score": 0.45
+  },
+  "forced_selling:drop-TPC-2026-12-18": {
+    "date": "2026-12-18",
+    "score": 1.0
+  },
+  "forced_selling:drop-NBTX-2026-12-18": {
+    "date": "2026-12-18",
+    "score": 0.861836
+  },
+  "smart_money:13d-CTRI": {
+    "date": "2026-12-18",
+    "score": 0.45
+  },
+  "forced_selling:taxloss-WIX-2026": {
+    "date": "2026-12-18",
+    "score": 0.716039
+  },
+  "forced_selling:taxloss-PZZA-2026": {
+    "date": "2026-12-18",
+    "score": 0.703576
+  },
+  "vol:CCOI": {
+    "date": "2026-12-18",
+    "score": 0.894854
+  },
+  "value:CGEN": {
+    "date": "2026-12-18",
+    "score": 0.705341
+  },
+  "dual_class:UAA-UA": {
+    "date": "2026-12-18",
+    "score": 0.604428
+  },
+  "smart_money:13d-GF": {
+    "date": "2026-12-18",
+    "score": 0.45
+  },
+  "growth:CECO": {
+    "date": "2026-12-18",
+    "score": 0.954777
   }
 }

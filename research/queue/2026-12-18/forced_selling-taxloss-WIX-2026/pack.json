@@ -1,0 +1,205 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-WIX-2026",
+    "tickers": [
+      "WIX"
+    ],
+    "name": "Wix.com Ltd.",
+    "headline": "-43% YTD with positive FCF (yield 18%) - tax-loss candidate",
+    "score": 0.716039,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.432554,
+      "fcf_yield": 0.184998,
+      "market_cap": 3150624720.285
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 1576789,
+    "id": "forced_selling:taxloss-WIX-2026",
+    "slug": "forced_selling-taxloss-WIX-2026"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 57.295,
+    "as_of": "2026-12-18",
+    "ret_1m": -0.098285,
+    "ret_3m": -0.314079,
+    "ret_6m": 0.368729,
+    "ret_1y": -0.449298,
+    "ret_ytd": -0.432554,
+    "high_52w": 106.449997,
+    "low_52w": 40.43,
+    "drawdown_5y": 0.76814,
+    "rv20_yz": 0.630024,
+    "vol_forecast_1m": 0.669191,
+    "beta_1y": 0.6421
+  },
+  "valuation_snapshot": {
+    "market_cap": 3150624720.285,
+    "ev": 3150624720.285,
+    "net_cash": 0.0,
+    "fcf": 582858000.0,
+    "fcf_prev": 497415000.0,
+    "fcf_yield": 0.184998,
+    "ev_ebit": 1798.301781,
+    "earnings_yield": 0.016075,
+    "rev_growth": 0.131993,
+    "op_margin": 0.000879,
+    "op_margin_prev": 0.056877,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 54989523.0
+  },
+  "company": {
+    "cik": 1576789,
+    "sic": "7370",
+    "industry": "Services-Computer Programming, Data Processing, Etc.",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "L3"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "SCHEDULE 13D",
+      "filingDate": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576789/000141881226000003/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "items": ""
+    },
+    {
+      "form": "SC TO-I",
+      "filingDate": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576789/000117891326000759/exhibit_107.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2022-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576789/000092189522002658/sc13d06297326_09162022.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2014-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1576789/000089843214000293/sc13d.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 6760771,
+      "previousShortPositionQuantity": 6354279,
+      "averageDailyVolumeQuantity": 1142064,
+      "daysToCoverQuantity": 5.92,
+      "changePercent": 6.4
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 6354279,
+      "previousShortPositionQuantity": 6535396,
+      "averageDailyVolumeQuantity": 918616,
+      "daysToCoverQuantity": 6.92,
+      "changePercent": -2.77
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 6535396,
+      "previousShortPositionQuantity": 6167947,
+      "averageDailyVolumeQuantity": 751444,
+      "daysToCoverQuantity": 8.7,
+      "changePercent": 5.96
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 6167947,
+      "previousShortPositionQuantity": 6372361,
+      "averageDailyVolumeQuantity": 839608,
+      "daysToCoverQuantity": 7.35,
+      "changePercent": -3.21
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 6372361,
+      "previousShortPositionQuantity": 6397083,
+      "averageDailyVolumeQuantity": 1102999,
+      "daysToCoverQuantity": 5.78,
+      "changePercent": -0.39
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 6397083,
+      "previousShortPositionQuantity": 5937799,
+      "averageDailyVolumeQuantity": 1546067,
+      "daysToCoverQuantity": 4.14,
+      "changePercent": 7.73
+    }
+  ],
+  "options": {
+    "symbol": "WIX",
+    "spot": 59.05,
+    "source": "cboe",
+    "n_contracts": 656,
+    "total_volume": 2144.0,
+    "total_oi": 48612.0,
+    "iv30": 0.957257,
+    "iv90": 0.816434,
+    "skew25_30d": -0.027144,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 28,
+        "atm_iv": 0.9711
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 119,
+        "atm_iv": 0.7976
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 210,
+        "atm_iv": 0.7649
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 399,
+        "atm_iv": 0.7542
+      },
+      {
+        "expiry": "2028-03-17",
+        "days": 455,
+        "atm_iv": 0.763
+      },
+      {
+        "expiry": "2028-06-16",
+        "days": 546,
+        "atm_iv": 0.7528
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 763,
+        "atm_iv": 0.7548
+      }
+    ],
+    "median_spread_pct_atm": 0.261748
+  }
+}

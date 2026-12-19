@@ -1,0 +1,231 @@
+{
+  "candidate": {
+    "module": "value",
+    "key": "CGEN",
+    "tickers": [
+      "CGEN"
+    ],
+    "name": "COMPUGEN LTD",
+    "headline": "cheap cash generator: FCF yield 17%, EV/EBIT 5.9",
+    "score": 0.705341,
+    "subtype": "cheap_cash_generator",
+    "metrics": {
+      "close": 1.97,
+      "market_cap": 186269786.27,
+      "ev": 186269786.27,
+      "net_cash": 0.0,
+      "fcf": 31328000.0,
+      "fcf_prev": 49486000.0,
+      "fcf_yield": 0.168186,
+      "ev_ebit": 5.946172,
+      "earnings_yield": 0.189741,
+      "rev_growth": 1.611398,
+      "op_margin": 0.430515,
+      "op_margin_prev": -0.534417,
+      "interest_cover": 99.0,
+      "ncav_ratio": null,
+      "p_tbv": null,
+      "drawdown_5y": 0.596311,
+      "dollar_vol_20d": 566452.746791,
+      "insider": 0.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the cheapness explained by a one-off (write-down, litigation, lost customer) or by structural decline?",
+      "Normalised owner earnings / FCF: what does a mid-cycle year look like, and how much is maintenance capex?",
+      "Balance sheet: maturities in the next 24 months, covenants, off-balance-sheet obligations, dilution risk.",
+      "Catalyst within 6-18 months that makes the market re-rate it (buyback, asset sale, margin inflection, activist, spin)?",
+      "Insider behaviour: open-market buys or sells by CEO/CFO in the past year?",
+      "Build bear/base/bull values with probabilities; what is the downside if the thesis is wrong?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "cash_secured_put",
+      "call_vertical"
+    ],
+    "cik": 1119774,
+    "id": "value:CGEN",
+    "slug": "value-CGEN"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 1.97,
+    "as_of": "2026-12-18",
+    "ret_1m": 0.005102,
+    "ret_3m": -0.192623,
+    "ret_6m": -0.048309,
+    "ret_1y": 0.296053,
+    "ret_ytd": 0.270968,
+    "high_52w": 3.1,
+    "low_52w": 1.47,
+    "drawdown_5y": 0.596311,
+    "rv20_yz": 0.64327,
+    "vol_forecast_1m": 0.764476,
+    "beta_1y": 1.330414
+  },
+  "valuation_snapshot": {
+    "market_cap": 186269786.27,
+    "ev": 186269786.27,
+    "net_cash": 0.0,
+    "fcf": 31328000.0,
+    "fcf_prev": 49486000.0,
+    "fcf_yield": 0.168186,
+    "ev_ebit": 5.946172,
+    "earnings_yield": 0.189741,
+    "rev_growth": 1.611398,
+    "op_margin": 0.430515,
+    "op_margin_prev": -0.534417,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": 0.0,
+    "shares": 94553191.0
+  },
+  "company": {
+    "cik": 1119774,
+    "sic": "2836",
+    "industry": "Biological Products, (No Diagnostic Substances)",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "L3"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "424B5",
+      "filingDate": "2023-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891323000334/zk2329099.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2020-03-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891320000804/zk2024152.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2020-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891320000777/zk2024143.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2018-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891318001921/zk1821810.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2018-05-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891318001757/zk1821725.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2014-02-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891314000772/zk1414514.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2014-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891314000764/zk1414498.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2011-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891311002470/zk1110370.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2010-05-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891310001440/zk1008364.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2009-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891309002587/zk97422.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2003-07-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119774/000110465903014121/j2837_sc13d.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 1814799,
+      "previousShortPositionQuantity": 2110126,
+      "averageDailyVolumeQuantity": 230750,
+      "daysToCoverQuantity": 7.86,
+      "changePercent": -14
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 2110126,
+      "previousShortPositionQuantity": 2528041,
+      "averageDailyVolumeQuantity": 214410,
+      "daysToCoverQuantity": 9.84,
+      "changePercent": -16.53
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 2528041,
+      "previousShortPositionQuantity": 2515022,
+      "averageDailyVolumeQuantity": 260671,
+      "daysToCoverQuantity": 9.7,
+      "changePercent": 0.52
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 2515022,
+      "previousShortPositionQuantity": 2354274,
+      "averageDailyVolumeQuantity": 198701,
+      "daysToCoverQuantity": 12.66,
+      "changePercent": 6.83
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2354274,
+      "previousShortPositionQuantity": 2366980,
+      "averageDailyVolumeQuantity": 146212,
+      "daysToCoverQuantity": 16.1,
+      "changePercent": -0.54
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 2366980,
+      "previousShortPositionQuantity": 2349292,
+      "averageDailyVolumeQuantity": 197031,
+      "daysToCoverQuantity": 12.01,
+      "changePercent": 0.75
+    }
+  ],
+  "options": {
+    "symbol": "CGEN",
+    "spot": 1.84,
+    "source": "cboe",
+    "n_contracts": 24,
+    "total_volume": 3.0,
+    "total_oi": 4332.0,
+    "iv30": null,
+    "iv90": null,
+    "skew25_30d": null,
+    "term": [],
+    "median_spread_pct_atm": null
+  }
+}

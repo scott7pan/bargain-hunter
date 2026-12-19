@@ -1,0 +1,392 @@
+{
+  "candidate": {
+    "module": "growth",
+    "key": "CECO",
+    "tickers": [
+      "CECO"
+    ],
+    "name": "CECO ENVIRONMENTAL CORP",
+    "headline": "P/E 81 trailing → 15 on FY2 (EPS CAGR 128%, PEG 0.30); FY2 EPS est. +46% in 90d vs price -11%; revenue y/y 17% → 54% → 105%",
+    "score": 0.954777,
+    "subtype": "forward_cheap+revision_momentum+acceleration",
+    "metrics": {
+      "fwd_pe1": 31.316143,
+      "fwd_pe2": 15.0742,
+      "eps_cagr": 1.27593,
+      "peg2": 0.301484,
+      "eps_revision_90d": 0.463781,
+      "rev_cagr": 0.672913,
+      "trailing_pe": 81.436835,
+      "price_90d": -0.111877,
+      "revision_gap": 0.575659,
+      "consensus": {
+        "eps_fy0": 0.8906,
+        "eps_fy1": 2.22058,
+        "eps_fy2": 4.61318,
+        "analysts": 7.0,
+        "rev_fy0": 774381000.0,
+        "rev_fy1": 1346554430.0,
+        "rev_fy2": 2167211110.0,
+        "eps_fy1_90d_ago": 2.29805,
+        "rev90_fy1": -0.033711,
+        "eps_fy2_90d_ago": 3.15155,
+        "rev90_fy2": 0.463781
+      },
+      "theme": null,
+      "q_yoy0": 1.046711,
+      "q_yoy1": 0.537081,
+      "q_yoy2": 0.165379,
+      "accel": 0.881332,
+      "gm0": 0.321689,
+      "gm_change": -0.00513,
+      "rpo_growth": null,
+      "rev_growth": 0.387946,
+      "op_margin": -0.003837,
+      "fcf_yield": -0.001345,
+      "market_cap": 4075995029.04,
+      "q_period": "CY2026Q3",
+      "flags": [
+        "forward_cheap",
+        "revision_momentum",
+        "acceleration"
+      ],
+      "peak_cycle": false,
+      "op_margin_q": 0.026002,
+      "op_margin_base": 0.097421,
+      "analysts": 7.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Variant perception: what does consensus assume for revenue/EPS over 2-3 years, and why will it be too low?",
+      "Durability: moat, capacity constraints, pricing power, customer concentration; position in the value chain (chokepoint vs commodity supplier).",
+      "Peak-cycle trap: are margins far above the company's history? Where are we in the capex/inventory cycle? A low forward P/E at a cyclical peak is not cheap.",
+      "Quality of EPS: stock-based compensation, dilution, one-offs; cash conversion of earnings.",
+      "Reverse DCF: what growth does today's price imply (python -m bargain_hunter rdcf ...)?",
+      "Value at a 2-3 year horizon: earnings power by scenario x exit multiple; bear = estimate cuts + de-rating."
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical",
+      "cash_secured_put"
+    ],
+    "cik": 3197,
+    "id": "growth:CECO",
+    "slug": "growth-CECO"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 69.54,
+    "as_of": "2026-12-18",
+    "ret_1m": 0.306652,
+    "ret_3m": -0.02782,
+    "ret_6m": -0.302298,
+    "ret_1y": 0.229273,
+    "ret_ytd": 0.163071,
+    "high_52w": 99.669998,
+    "low_52w": 37.66,
+    "drawdown_5y": 0.313117,
+    "rv20_yz": 0.867239,
+    "vol_forecast_1m": 0.712081,
+    "beta_1y": 2.291504
+  },
+  "valuation_snapshot": {
+    "market_cap": 4075995029.04,
+    "ev": 4603249029.040001,
+    "net_cash": -527254000.0,
+    "fcf": -5482000.0,
+    "fcf_prev": 7460000.0,
+    "fcf_yield": -0.001345,
+    "ev_ebit": null,
+    "earnings_yield": 0.012279,
+    "rev_growth": 0.387946,
+    "op_margin": -0.003837,
+    "op_margin_prev": 0.063454,
+    "interest_cover": -0.203653,
+    "ncav_ratio": -0.160497,
+    "p_tbv": 7.052078,
+    "debt": 599320000.0,
+    "shares": 58613676.0
+  },
+  "company": {
+    "cik": 3197,
+    "sic": "3564",
+    "industry": "Industrial & Commercial Fans & Blowers & Air Purifing Equip",
+    "exchanges": [
+      "TXSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": 316011000.0,
+      "op_income": 13346000.0,
+      "net_income": 8211000.0,
+      "cfo": 4421000.0,
+      "capex": 3945000.0,
+      "interest": 3535000.0,
+      "buybacks": 0.0,
+      "cash": 35992000,
+      "debt_total": 72616000.0,
+      "equity": 202658000,
+      "shares": 35504757.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": 324140000.0,
+      "op_income": 9857000.0,
+      "net_income": 1426000.0,
+      "cfo": 13298000.0,
+      "capex": 2616000.0,
+      "interest": 2952000.0,
+      "buybacks": 5014000.0,
+      "cash": 29902000,
+      "debt_total": 63780000.0,
+      "equity": 204554000,
+      "shares": 35028197.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": 422627000.0,
+      "op_income": 22161000.0,
+      "net_income": 17417000.0,
+      "cfo": 29649000.0,
+      "capex": 3376000.0,
+      "interest": 5419000.0,
+      "buybacks": 7020000.0,
+      "cash": 45522000,
+      "debt_total": 111204000.0,
+      "equity": 213224000,
+      "shares": 34381668.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 544845000.0,
+      "op_income": 34569000.0,
+      "net_income": 12911000.0,
+      "cfo": 44647000.0,
+      "capex": 8384000.0,
+      "interest": 13416000.0,
+      "buybacks": 0.0,
+      "cash": 54779000,
+      "debt_total": 137283000.0,
+      "equity": 232643000,
+      "shares": 34835293.0
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": 557933000.0,
+      "op_income": 35403000.0,
+      "net_income": 12957000.0,
+      "cfo": 24828000.0,
+      "capex": 17368000.0,
+      "interest": 13020000.0,
+      "buybacks": 5000000.0,
+      "cash": 37832000,
+      "debt_total": 218880000.0,
+      "equity": 247689000,
+      "shares": 34978009.0
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": 774381000.0,
+      "op_income": 105859000.0,
+      "net_income": 50051000.0,
+      "cfo": 5861000.0,
+      "capex": 11343000.0,
+      "interest": 20913000.0,
+      "buybacks": 0.0,
+      "cash": 33144000,
+      "debt_total": 212438000.0,
+      "equity": 317528000,
+      "shares": 35644537.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526453470/ceco-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526452685/ceco-20261109.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526413794/ceco-20261002.htm",
+      "items": "3.01,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526342536/ceco-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526341191/ceco-20260810.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526263664/ceco-20260609.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926068661/tm2616015d2_8k.htm",
+      "items": "2.01,2.03,5.02,5.03,7.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926067250/tm2615816d1_8k.htm",
+      "items": "5.02,5.07,7.01,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-05-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926063866/tm2615122d1_425.htm",
+      "items": ""
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526197428/ceco-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526183496/ceco-20260428.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-04-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000119312526139875/ceco-20260330.htm",
+      "items": "1.01,9.01"
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-03-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926033841/tm269572d2_425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-03-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926032902/tm269572d1_425.htm",
+      "items": ""
+    },
+    {
+      "form": "425",
+      "filingDate": "2026-03-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/3197/000110465926027041/tm267108d6_425.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 3002790,
+      "previousShortPositionQuantity": 2578563,
+      "averageDailyVolumeQuantity": 935223,
+      "daysToCoverQuantity": 3.21,
+      "changePercent": 16.45
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 2578563,
+      "previousShortPositionQuantity": 1541145,
+      "averageDailyVolumeQuantity": 1987011,
+      "daysToCoverQuantity": 1.3,
+      "changePercent": 67.31
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 736263,
+      "previousShortPositionQuantity": 1749975,
+      "averageDailyVolumeQuantity": 1310008,
+      "daysToCoverQuantity": 1,
+      "changePercent": -57.93
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 1749975,
+      "previousShortPositionQuantity": 1909836,
+      "averageDailyVolumeQuantity": 921107,
+      "daysToCoverQuantity": 1.9,
+      "changePercent": -8.37
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 1909836,
+      "previousShortPositionQuantity": 1967749,
+      "averageDailyVolumeQuantity": 687273,
+      "daysToCoverQuantity": 2.78,
+      "changePercent": -2.94
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 1967749,
+      "previousShortPositionQuantity": 1737388,
+      "averageDailyVolumeQuantity": 724311,
+      "daysToCoverQuantity": 2.72,
+      "changePercent": 13.26
+    }
+  ],
+  "options": {
+    "symbol": "CECO",
+    "spot": 48.01,
+    "source": "cboe",
+    "n_contracts": 290,
+    "total_volume": 373.0,
+    "total_oi": 4391.0,
+    "iv30": 1.259731,
+    "iv90": 1.021313,
+    "skew25_30d": 0.076448,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 28,
+        "atm_iv": 1.2796
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 63,
+        "atm_iv": 1.103
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 91,
+        "atm_iv": 1.0191
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 154,
+        "atm_iv": 0.9898
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 181,
+        "atm_iv": 0.9656
+      }
+    ],
+    "median_spread_pct_atm": 0.337639
+  }
+}

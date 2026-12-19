@@ -1,0 +1,352 @@
+{
+  "candidate": {
+    "module": "events",
+    "key": "dutch_tender-GTE",
+    "tickers": [
+      "GTE"
+    ],
+    "name": "GRAN TIERRA ENERGY INC.",
+    "headline": "dutch tender: SC TO-I 2026-12-18; $9.95-10.95 range, odd-lot priority; vs $9.73; spread 2.3%; 25%/yr over 37d; odd lot: 99 shares accepted in full, about $22 per account at the low end; downside to pre-deal price -2%; market-implied completion 41%",
+    "score": 1.0,
+    "subtype": "dutch_tender",
+    "metrics": {
+      "close": 9.73,
+      "deal_value": 9.95,
+      "spread": 0.02261,
+      "days": 37,
+      "days_assumed": false,
+      "ann_return": 0.246781,
+      "excess_vs_tbill": 0.203881,
+      "spread_high": 0.125385,
+      "unaffected": 9.58,
+      "downside": -0.015416,
+      "implied_p_complete": 0.405406,
+      "terms": {
+        "kind": "tender",
+        "status": "announced",
+        "role": "issuer",
+        "price_low": 9.95,
+        "price_high": 10.95,
+        "odd_lot": true,
+        "tender_size_usd": 80000000.0,
+        "expires": "2027-01-19"
+      },
+      "first_seen": "2026-12-18",
+      "filings": [
+        {
+          "form": "SC TO-I",
+          "file_date": "2026-12-18",
+          "adsh": "0001193125-26-503422",
+          "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/d210275dex99a5b.htm"
+        }
+      ],
+      "book_key": "tender-GTE",
+      "offer_price": 9.95
+    },
+    "hard_fv": true,
+    "quick_fv": 9.95,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/d210275dex99a5b.htm"
+    ],
+    "questions": [
+      "Price range and size vs float; likely clearing price; proration risk."
+    ],
+    "instruments": [
+      "stock"
+    ],
+    "cik": 1273441,
+    "id": "events:dutch_tender-GTE",
+    "slug": "events-dutch_tender-GTE"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 9.73,
+    "as_of": "2026-12-18",
+    "ret_1m": 0.084727,
+    "ret_3m": -0.018163,
+    "ret_6m": 0.349515,
+    "ret_1y": 1.390663,
+    "ret_ytd": 1.300236,
+    "high_52w": 11.73,
+    "low_52w": 3.85,
+    "drawdown_5y": 0.547442,
+    "rv20_yz": 0.598886,
+    "vol_forecast_1m": 0.667772,
+    "beta_1y": -0.385014
+  },
+  "valuation_snapshot": {
+    "market_cap": 344265021.03,
+    "ev": 719986021.03,
+    "net_cash": -375721000.0,
+    "fcf": 313249000.0,
+    "fcf_prev": 239321000.0,
+    "fcf_yield": 0.909907,
+    "ev_ebit": null,
+    "earnings_yield": -0.56096,
+    "rev_growth": -0.040421,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": null,
+    "ncav_ratio": -3.568588,
+    "p_tbv": 3.816516,
+    "debt": 516798000.0,
+    "shares": 35381811.0
+  },
+  "company": {
+    "cik": 1273441,
+    "sic": "1311",
+    "industry": "Crude Petroleum & Natural Gas",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-31",
+      "revenue": null,
+      "net_income": -777967000.0,
+      "cash": 13687000,
+      "equity": 257034000.0,
+      "shares": 366981556.0,
+      "cfo": 81074000.0,
+      "interest": null,
+      "buybacks": 0.0,
+      "debt_total": 774770000.0
+    },
+    {
+      "fiscal_year_end": "2021-12-31",
+      "revenue": null,
+      "net_income": 42482000.0,
+      "cash": 26109000,
+      "equity": 302080000.0,
+      "shares": 367144500.0,
+      "cfo": 244834000.0,
+      "interest": null,
+      "buybacks": 0.0,
+      "debt_total": 654391000.0
+    },
+    {
+      "fiscal_year_end": "2022-12-31",
+      "revenue": null,
+      "net_income": 139029000.0,
+      "cash": 126873000,
+      "equity": 417566000.0,
+      "shares": 34615116.0,
+      "cfo": 427711000.0,
+      "interest": null,
+      "buybacks": 27317000.0,
+      "debt_total": 589593000.0
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "net_income": -6287000.0,
+      "cash": 62146000,
+      "equity": 396394000.0,
+      "shares": 32246501.0,
+      "cfo": 227992000.0,
+      "interest": null,
+      "buybacks": 17300000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-12-31",
+      "revenue": null,
+      "net_income": 3216000.0,
+      "cash": 103379000,
+      "equity": 413568000.0,
+      "shares": 35972193.0,
+      "cfo": 239321000.0,
+      "interest": null,
+      "buybacks": 15309000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-12-31",
+      "revenue": null,
+      "net_income": -193119000.0,
+      "cash": 82931000,
+      "equity": 228744000.0,
+      "shares": null,
+      "cfo": 313249000.0,
+      "interest": null,
+      "buybacks": 3466000.0,
+      "debt_total": null
+    }
+  ],
+  "filings": [
+    {
+      "form": "SC TO-I",
+      "filingDate": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/d210275dsctoi.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501669/d210338d8k.htm",
+      "items": "8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526499979/d175333d8k.htm",
+      "items": "5.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526499775/d189479d8k.htm",
+      "items": "2.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000041/gte-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000039/gte-20260930.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526419229/d26546d8k.htm",
+      "items": "5.07,8.01,9.01"
+    },
+    {
+      "form": "DEFM14A",
+      "filingDate": "2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526391062/d146918ddefm14a.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000110465926090711/tm2622187d1_8k.htm",
+      "items": "1.01,8.01,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000029/gte-20260804.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000028/gte-20260630.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000110465926059507/tm2614398d1_8k.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000017/gte-20260507.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000015/gte-20260331.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1273441/000110465926029614/tm269094d1_8k.htm",
+      "items": "7.01,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 1003072,
+      "previousShortPositionQuantity": 789089,
+      "averageDailyVolumeQuantity": 529343,
+      "daysToCoverQuantity": 1.89,
+      "changePercent": 27.12
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 789089,
+      "previousShortPositionQuantity": 901330,
+      "averageDailyVolumeQuantity": 699083,
+      "daysToCoverQuantity": 1.13,
+      "changePercent": -12.45
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 901330,
+      "previousShortPositionQuantity": 704182,
+      "averageDailyVolumeQuantity": 525893,
+      "daysToCoverQuantity": 1.71,
+      "changePercent": 28
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 704182,
+      "previousShortPositionQuantity": 716058,
+      "averageDailyVolumeQuantity": 444522,
+      "daysToCoverQuantity": 1.58,
+      "changePercent": -1.66
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 716058,
+      "previousShortPositionQuantity": 752249,
+      "averageDailyVolumeQuantity": 563390,
+      "daysToCoverQuantity": 1.27,
+      "changePercent": -4.81
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 752249,
+      "previousShortPositionQuantity": 989590,
+      "averageDailyVolumeQuantity": 619352,
+      "daysToCoverQuantity": 1.21,
+      "changePercent": -23.98
+    }
+  ],
+  "options": {
+    "symbol": "GTE",
+    "spot": 8.91,
+    "source": "cboe",
+    "n_contracts": 64,
+    "total_volume": 63.0,
+    "total_oi": 4816.0,
+    "iv30": 0.921056,
+    "iv90": 0.753858,
+    "skew25_30d": -0.006678,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 28,
+        "atm_iv": 0.9375
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 63,
+        "atm_iv": 0.7905
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 154,
+        "atm_iv": 0.7166
+      }
+    ],
+    "median_spread_pct_atm": null
+  }
+}

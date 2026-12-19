@@ -1,0 +1,228 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13d-GF",
+    "tickers": [
+      "GF"
+    ],
+    "name": "NEW GERMANY FUND INC",
+    "headline": "Saba Capital (closed-end funds) filed a 13D amendment on 2026-12-16; close $9.76",
+    "score": 0.45,
+    "subtype": "activist_13d_amendment",
+    "metrics": {
+      "activists": [
+        "Saba Capital (closed-end funds)"
+      ],
+      "form": "SCHEDULE 13D/A",
+      "file_date": "2026-12-16",
+      "close": 9.76
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/858706/000106299326006584/primary_doc.xml"
+    ],
+    "questions": [
+      "Read Item 4 (purpose) of the 13D: demands, board seats, sale/breakup, capital return?",
+      "Activist's track record at similar campaigns; stake size and cost basis; standstill or settlement?",
+      "Is the stock still cheap after the 13D pop; what is it worth if the activist wins vs. walks away?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical"
+    ],
+    "cik": 858706,
+    "id": "smart_money:13d-GF",
+    "slug": "smart_money-13d-GF"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 9.76,
+    "as_of": "2026-12-18",
+    "ret_1m": -0.015136,
+    "ret_3m": -0.112727,
+    "ret_6m": -0.172881,
+    "ret_1y": -0.110066,
+    "ret_ytd": -0.138564,
+    "high_52w": 12.21,
+    "low_52w": 9.44,
+    "drawdown_5y": 0.287246,
+    "rv20_yz": 0.3978,
+    "vol_forecast_1m": 0.204116,
+    "beta_1y": 0.718157
+  },
+  "valuation_snapshot": {
+    "market_cap": null,
+    "ev": null,
+    "net_cash": 0.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": null,
+    "shares": null
+  },
+  "company": {
+    "cik": 858706,
+    "sic": "0000",
+    "industry": "",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "MD"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "N-CSRS",
+      "filingDate": "2026-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805326000721/sr063026ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-05-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000119312526231886/d89907ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805326000215/ar123125ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2025-09-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805325000790/sr63025ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2025-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000119312525124000/d105734ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2025-03-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805325000201/ar123124ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "SC 13D",
+      "filingDate": "2024-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000106299324016317/formsc13d.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2024-09-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805324000903/sr63024ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2024-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000119312524143715/d788680ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2024-03-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805324000167/ar123123ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2023-09-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805323000560/sr63023ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2023-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000119312523143209/d472750ddef14a.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSR",
+      "filingDate": "2023-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805323000134/ar123122ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "N-CSRS",
+      "filingDate": "2022-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000008805322000979/sr63022ngf.htm",
+      "items": ""
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2022-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/858706/000119312522149600/d338699ddef14a.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 19247,
+      "previousShortPositionQuantity": 1714,
+      "averageDailyVolumeQuantity": 31248,
+      "daysToCoverQuantity": 1,
+      "changePercent": 1022.93
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 1714,
+      "previousShortPositionQuantity": 3829,
+      "averageDailyVolumeQuantity": 19784,
+      "daysToCoverQuantity": 1,
+      "changePercent": -55.24
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 3829,
+      "previousShortPositionQuantity": 6032,
+      "averageDailyVolumeQuantity": 25269,
+      "daysToCoverQuantity": 1,
+      "changePercent": -36.52
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 6032,
+      "previousShortPositionQuantity": 2732,
+      "averageDailyVolumeQuantity": 19348,
+      "daysToCoverQuantity": 1,
+      "changePercent": 120.79
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 2732,
+      "previousShortPositionQuantity": 501,
+      "averageDailyVolumeQuantity": 25893,
+      "daysToCoverQuantity": 1,
+      "changePercent": 445.31
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 501,
+      "previousShortPositionQuantity": 4083,
+      "averageDailyVolumeQuantity": 26758,
+      "daysToCoverQuantity": 1,
+      "changePercent": -87.73
+    }
+  ]
+}

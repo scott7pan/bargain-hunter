@@ -1,0 +1,371 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "taxloss-PZZA-2026",
+    "tickers": [
+      "PZZA"
+    ],
+    "name": "PAPA JOHNS INTERNATIONAL INC",
+    "headline": "-59% YTD with positive FCF (yield 12%) - tax-loss candidate",
+    "score": 0.703576,
+    "subtype": "tax_loss",
+    "metrics": {
+      "ytd": -0.589946,
+      "fcf_yield": 0.115809,
+      "market_cap": 529361000.0
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "Is the decline driven by fundamentals or by tax-loss / window-dressing selling?",
+      "Does FCF cover debt service comfortably; what would a January rebound to the 200-day average imply?"
+    ],
+    "instruments": [
+      "stock",
+      "call_vertical",
+      "long_call"
+    ],
+    "cik": 901491,
+    "id": "forced_selling:taxloss-PZZA-2026",
+    "slug": "forced_selling-taxloss-PZZA-2026"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 16.09,
+    "as_of": "2026-12-18",
+    "ret_1m": -0.154493,
+    "ret_3m": -0.206999,
+    "ret_6m": -0.531587,
+    "ret_1y": -0.596652,
+    "ret_ytd": -0.589946,
+    "high_52w": 39.784016,
+    "low_52w": 15.75,
+    "drawdown_5y": 0.865596,
+    "rv20_yz": 0.496541,
+    "vol_forecast_1m": 0.508225,
+    "beta_1y": 0.495902
+  },
+  "valuation_snapshot": {
+    "market_cap": 529361000.0,
+    "ev": 1213986000.0,
+    "net_cash": -684625000.0,
+    "fcf": 61305000.0,
+    "fcf_prev": 34148000.0,
+    "fcf_yield": 0.115809,
+    "ev_ebit": 14.679573,
+    "earnings_yield": 0.057675,
+    "rev_growth": -0.002709,
+    "op_margin": 0.043207,
+    "op_margin_prev": 0.076093,
+    "interest_cover": null,
+    "ncav_ratio": -1.894548,
+    "p_tbv": null,
+    "debt": 711385000.0,
+    "shares": 32900000.0
+  },
+  "company": {
+    "cik": 901491,
+    "sic": "5812",
+    "industry": "Retail-Eating  Places",
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "fiscal_year_end": "1227",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2020-12-27",
+      "revenue": 1813234000.0,
+      "op_income": 90253000.0,
+      "net_income": 57932000.0,
+      "cfo": 186439000.0,
+      "capex": 35652000.0,
+      "interest": 17022000.0,
+      "buybacks": 2701000.0,
+      "cash": 130204000,
+      "equity": -282178000.0,
+      "shares": 32500000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2021-12-26",
+      "revenue": 2068421000.0,
+      "op_income": 168241000.0,
+      "net_income": 120016000.0,
+      "cfo": 184675000.0,
+      "capex": 68559000.0,
+      "interest": 19205000.0,
+      "buybacks": 72499000.0,
+      "cash": 70610000,
+      "equity": -187670000.0,
+      "shares": 35800000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2022-12-25",
+      "revenue": null,
+      "op_income": 109030000.0,
+      "net_income": 67772000.0,
+      "cfo": 117808000.0,
+      "capex": 78391000.0,
+      "interest": 26653000.0,
+      "buybacks": 125000000.0,
+      "cash": 47373000,
+      "equity": -286393000.0,
+      "shares": 34700000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": null,
+      "op_income": 147142000.0,
+      "net_income": 82098000.0,
+      "cfo": 193055000.0,
+      "capex": 76620000.0,
+      "interest": null,
+      "buybacks": 210348000.0,
+      "cash": 40587000,
+      "equity": -459092000.0,
+      "shares": 32500000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2024-12-29",
+      "revenue": null,
+      "op_income": 156704000.0,
+      "net_income": 83486000.0,
+      "cfo": 106632000.0,
+      "capex": 72484000.0,
+      "interest": null,
+      "buybacks": 2080000.0,
+      "cash": 37955000,
+      "equity": -429526000.0,
+      "shares": 32600000.0,
+      "debt_total": null
+    },
+    {
+      "fiscal_year_end": "2025-12-28",
+      "revenue": null,
+      "op_income": 89147000.0,
+      "net_income": 30531000.0,
+      "cfo": 126000000.0,
+      "capex": 64695000.0,
+      "interest": null,
+      "buybacks": 0.0,
+      "cash": 34591000,
+      "equity": -444750000.0,
+      "shares": 32800000.0,
+      "debt_total": 722257000.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026078924/pzza-20261210.htm",
+      "items": "5.04,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026070540/pzza-20260927.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026070538/pzza-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026058907/pzza-20260825.htm",
+      "items": "7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026053823/pzza-20260628.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026053810/pzza-20260806.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026046242/pzza-20260626.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026031668/pzza-20260329.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026031666/pzza-20260507.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026030804/pzza-20260430.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-03-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026021204/pzza-20260325.htm",
+      "items": ""
+    },
+    {
+      "form": "PRE 14A",
+      "filingDate": "2026-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026016533/pzza-20260310.htm",
+      "items": ""
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011965/pzza-20251228.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026011964/pzza-20260226.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026004194/pzza-20260129.htm",
+      "items": "8.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 6193718,
+      "previousShortPositionQuantity": 6436559,
+      "averageDailyVolumeQuantity": 1131763,
+      "daysToCoverQuantity": 5.47,
+      "changePercent": -3.77
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 6436559,
+      "previousShortPositionQuantity": 6811571,
+      "averageDailyVolumeQuantity": 1518522,
+      "daysToCoverQuantity": 4.24,
+      "changePercent": -5.51
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 6811571,
+      "previousShortPositionQuantity": 6784772,
+      "averageDailyVolumeQuantity": 1435883,
+      "daysToCoverQuantity": 4.74,
+      "changePercent": 0.39
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 6784772,
+      "previousShortPositionQuantity": 6676926,
+      "averageDailyVolumeQuantity": 1338382,
+      "daysToCoverQuantity": 5.07,
+      "changePercent": 1.62
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 6676926,
+      "previousShortPositionQuantity": 6959501,
+      "averageDailyVolumeQuantity": 1556351,
+      "daysToCoverQuantity": 4.29,
+      "changePercent": -4.06
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 6959501,
+      "previousShortPositionQuantity": 6047013,
+      "averageDailyVolumeQuantity": 1441419,
+      "daysToCoverQuantity": 4.83,
+      "changePercent": 15.09
+    }
+  ],
+  "options": {
+    "symbol": "PZZA",
+    "spot": 18.4329,
+    "source": "cboe",
+    "n_contracts": 384,
+    "total_volume": 2055.0,
+    "total_oi": 46950.0,
+    "iv30": 0.762468,
+    "iv90": 0.642932,
+    "skew25_30d": 0.136333,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 28,
+        "atm_iv": 0.7742
+      },
+      {
+        "expiry": "2027-03-19",
+        "days": 91,
+        "atm_iv": 0.6422
+      },
+      {
+        "expiry": "2027-04-16",
+        "days": 119,
+        "atm_iv": 0.6323
+      },
+      {
+        "expiry": "2027-06-17",
+        "days": 181,
+        "atm_iv": 0.681
+      },
+      {
+        "expiry": "2027-07-16",
+        "days": 210,
+        "atm_iv": 0.5899
+      },
+      {
+        "expiry": "2027-09-17",
+        "days": 273,
+        "atm_iv": 0.5325
+      },
+      {
+        "expiry": "2027-12-17",
+        "days": 364,
+        "atm_iv": 0.5373
+      },
+      {
+        "expiry": "2028-01-21",
+        "days": 399,
+        "atm_iv": 0.5857
+      },
+      {
+        "expiry": "2028-12-15",
+        "days": 728,
+        "atm_iv": 0.5339
+      },
+      {
+        "expiry": "2029-01-19",
+        "days": 763,
+        "atm_iv": 0.5645
+      }
+    ],
+    "median_spread_pct_atm": 0.581279
+  }
+}

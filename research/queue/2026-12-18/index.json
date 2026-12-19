@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-18",
+  "generated": "2026-12-19T01:52:13.000478+00:00",
+  "risk_free": 0.0429,
+  "items": [
+    {
+      "id": "events:dutch_tender-GTE",
+      "slug": "events-dutch_tender-GTE",
+      "module": "events",
+      "subtype": "dutch_tender",
+      "tickers": [
+        "GTE"
+      ],
+      "name": "GRAN TIERRA ENERGY INC.",
+      "score": 1.0,
+      "headline": "dutch tender: SC TO-I 2026-12-18; $9.95-10.95 range, odd-lot priority; vs $9.73; spread 2.3%; 25%/yr over 37d; odd lot: 99 shares accepted in full, about $22 per account at the low end; downside to pre-deal price -2%; market-implied completion 41%",
+      "pack": "research/queue/2026-12-18/events-dutch_tender-GTE/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13d-MNRO",
+      "slug": "smart_money-13d-MNRO",
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "tickers": [
+        "MNRO"
+      ],
+      "name": "MONRO, INC.",
+      "score": 0.45,
+      "headline": "Icahn filed a 13D amendment on 2026-12-17; close $7.56",
+      "pack": "research/queue/2026-12-18/smart_money-13d-MNRO/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-TPC-2026-12-18",
+      "slug": "forced_selling-drop-TPC-2026-12-18",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "TPC"
+      ],
+      "name": "TUTOR PERINI CORP",
+      "score": 1.0,
+      "headline": "fell 84% on 2026-12-18 with no earnings release that day; FCF yield 71%",
+      "pack": "research/queue/2026-12-18/forced_selling-drop-TPC-2026-12-18/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:drop-NBTX-2026-12-18",
+      "slug": "forced_selling-drop-NBTX-2026-12-18",
+      "module": "forced_selling",
+      "subtype": "sharp_drop",
+      "tickers": [
+        "NBTX"
+      ],
+      "name": "Nanobiotix S.A.",
+      "score": 0.861836,
+      "headline": "fell 39% on 2026-12-18 with no earnings release that day",
+      "pack": "research/queue/2026-12-18/forced_selling-drop-NBTX-2026-12-18/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13d-CTRI",
+      "slug": "smart_money-13d-CTRI",
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "tickers": [
+        "CTRI"
+      ],
+      "name": "Centuri Holdings, Inc.",
+      "score": 0.45,
+      "headline": "Icahn filed a 13D amendment on 2026-12-17; close $25.01",
+      "pack": "research/queue/2026-12-18/smart_money-13d-CTRI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-WIX-2026",
+      "slug": "forced_selling-taxloss-WIX-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "WIX"
+      ],
+      "name": "Wix.com Ltd.",
+      "score": 0.716039,
+      "headline": "-43% YTD with positive FCF (yield 18%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-18/forced_selling-taxloss-WIX-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "forced_selling:taxloss-PZZA-2026",
+      "slug": "forced_selling-taxloss-PZZA-2026",
+      "module": "forced_selling",
+      "subtype": "tax_loss",
+      "tickers": [
+        "PZZA"
+      ],
+      "name": "PAPA JOHNS INTERNATIONAL INC",
+      "score": 0.703576,
+      "headline": "-59% YTD with positive FCF (yield 12%) - tax-loss candidate",
+      "pack": "research/queue/2026-12-18/forced_selling-taxloss-PZZA-2026/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "vol:CCOI",
+      "slug": "vol-CCOI",
+      "module": "vol",
+      "subtype": "rich_premium",
+      "tickers": [
+        "CCOI"
+      ],
+      "name": "COGENT COMMUNICATIONS HOLDINGS, INC.",
+      "score": 0.894854,
+      "headline": "IV30 421% vs forecast RV 107% (x3.93); IV30/IV90 1.97",
+      "pack": "research/queue/2026-12-18/vol-CCOI/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "value:CGEN",
+      "slug": "value-CGEN",
+      "module": "value",
+      "subtype": "cheap_cash_generator",
+      "tickers": [
+        "CGEN"
+      ],
+      "name": "COMPUGEN LTD",
+      "score": 0.705341,
+      "headline": "cheap cash generator: FCF yield 17%, EV/EBIT 5.9",
+      "pack": "research/queue/2026-12-18/value-CGEN/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "dual_class:UAA-UA",
+      "slug": "dual_class-UAA-UA",
+      "module": "dual_class",
+      "subtype": "share_class_spread",
+      "tickers": [
+        "UAA",
+        "UA"
+      ],
+      "name": "UAA/UA",
+      "score": 0.604428,
+      "headline": "UA cheap vs UAA: ratio 2.1% from 1y median (z=2.5)",
+      "pack": "research/queue/2026-12-18/dual_class-UAA-UA/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "smart_money:13d-GF",
+      "slug": "smart_money-13d-GF",
+      "module": "smart_money",
+      "subtype": "activist_13d_amendment",
+      "tickers": [
+        "GF"
+      ],
+      "name": "NEW GERMANY FUND INC",
+      "score": 0.45,
+      "headline": "Saba Capital (closed-end funds) filed a 13D amendment on 2026-12-16; close $9.76",
+      "pack": "research/queue/2026-12-18/smart_money-13d-GF/pack.md",
+      "status": "pending"
+    },
+    {
+      "id": "growth:CECO",
+      "slug": "growth-CECO",
+      "module": "growth",
+      "subtype": "forward_cheap+revision_momentum+acceleration",
+      "tickers": [
+        "CECO"
+      ],
+      "name": "CECO ENVIRONMENTAL CORP",
+      "score": 0.954777,
+      "headline": "P/E 81 trailing → 15 on FY2 (EPS CAGR 128%, PEG 0.30); FY2 EPS est. +46% in 90d vs price -11%; revenue y/y 17% → 54% → 105%",
+      "pack": "research/queue/2026-12-18/growth-CECO/pack.md",
+      "status": "pending"
+    }
+  ]
+}

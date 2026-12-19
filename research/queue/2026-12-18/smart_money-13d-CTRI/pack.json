@@ -1,0 +1,313 @@
+{
+  "candidate": {
+    "module": "smart_money",
+    "key": "13d-CTRI",
+    "tickers": [
+      "CTRI"
+    ],
+    "name": "Centuri Holdings, Inc.",
+    "headline": "Icahn filed a 13D amendment on 2026-12-17; close $25.01",
+    "score": 0.45,
+    "subtype": "activist_13d_amendment",
+    "metrics": {
+      "activists": [
+        "Icahn"
+      ],
+      "form": "SCHEDULE 13D/A",
+      "file_date": "2026-12-17",
+      "close": 25.01
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [
+      "https://www.sec.gov/Archives/edgar/data/1981599/000153949726003365/primary_doc.xml"
+    ],
+    "questions": [
+      "Read Item 4 (purpose) of the 13D: demands, board seats, sale/breakup, capital return?",
+      "Activist's track record at similar campaigns; stake size and cost basis; standstill or settlement?",
+      "Is the stock still cheap after the 13D pop; what is it worth if the activist wins vs. walks away?"
+    ],
+    "instruments": [
+      "stock",
+      "leaps",
+      "call_vertical"
+    ],
+    "cik": 1981599,
+    "id": "smart_money:13d-CTRI",
+    "slug": "smart_money-13d-CTRI"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 25.01,
+    "as_of": "2026-12-18",
+    "ret_1m": 0.148829,
+    "ret_3m": 0.229597,
+    "ret_6m": -0.189303,
+    "ret_1y": -0.004775,
+    "ret_ytd": -0.031371,
+    "high_52w": 41.799999,
+    "low_52w": 18.65,
+    "drawdown_5y": 0.418169,
+    "rv20_yz": 0.701372,
+    "vol_forecast_1m": 0.570107,
+    "beta_1y": 1.543525
+  },
+  "valuation_snapshot": {
+    "market_cap": 2525096084.58,
+    "ev": 3287136084.58,
+    "net_cash": -762040000.0,
+    "fcf": -8204000.0,
+    "fcf_prev": 58897000.0,
+    "fcf_yield": -0.003249,
+    "ev_ebit": 27.976102,
+    "earnings_yield": 0.008869,
+    "rev_growth": 0.131028,
+    "op_margin": 0.031452,
+    "op_margin_prev": 0.032907,
+    "interest_cover": null,
+    "ncav_ratio": -0.253453,
+    "p_tbv": 17.555871,
+    "debt": 804085000.0,
+    "shares": 100963458.0
+  },
+  "company": {
+    "cik": 1981599,
+    "sic": "4923",
+    "industry": "Natural Gas Transmisison & Distribution",
+    "exchanges": [
+      "NYSE"
+    ],
+    "fiscal_year_end": "0103",
+    "state": "DE"
+  },
+  "annual": [
+    {
+      "fiscal_year_end": "2022-01-02",
+      "revenue": null,
+      "op_income": null,
+      "net_income": null,
+      "cfo": null,
+      "capex": null,
+      "equity": 479611000,
+      "cash": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2023-01-01",
+      "revenue": 2760327000.0,
+      "op_income": -101430000.0,
+      "net_income": -168145000.0,
+      "cfo": 94626000.0,
+      "capex": 129587000.0,
+      "equity": 386753000,
+      "cash": null,
+      "shares": null
+    },
+    {
+      "fiscal_year_end": "2023-12-31",
+      "revenue": 2899276000.0,
+      "op_income": -77564000.0,
+      "net_income": -186176000.0,
+      "cfo": 167465000.0,
+      "capex": 106650000.0,
+      "equity": 225991000,
+      "cash": 33407000.0,
+      "shares": 1000.0
+    },
+    {
+      "fiscal_year_end": "2024-12-29",
+      "revenue": 2637229000.0,
+      "op_income": 86783000.0,
+      "net_income": -6724000.0,
+      "cfo": 158230000.0,
+      "capex": 99333000.0,
+      "equity": 555552000,
+      "cash": 49019000.0,
+      "shares": 88517521.0
+    },
+    {
+      "fiscal_year_end": "2025-12-28",
+      "revenue": 2982781000.0,
+      "op_income": 92821000.0,
+      "net_income": 22395000.0,
+      "cfo": 78121000.0,
+      "capex": 86325000.0,
+      "equity": 872969000,
+      "cash": 126630000.0,
+      "shares": 100724862.0
+    }
+  ],
+  "filings": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000143/ctri-20261127.htm",
+      "items": "1.02,5.02"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000137/ctri-20260927.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000135/ctri-20261105.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000108/ctri-20260812.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000089/ctri-20260628.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000088/ctri-20260804.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000077/ctri-20260519.htm",
+      "items": "5.07"
+    },
+    {
+      "form": "10-Q",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000056/ctri-20260329.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000055/ctri-20260506.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "DEF 14A",
+      "filingDate": "2026-04-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000046/ctri-20260406.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000035/ctri-20260320.htm",
+      "items": "5.02,7.01,9.01"
+    },
+    {
+      "form": "10-K",
+      "filingDate": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000020/ctri-20251228.htm",
+      "items": ""
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000017/ctri-20260225.htm",
+      "items": "2.02,9.01"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000198159925000102/ctri-20251218.htm",
+      "items": "5.02"
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2025-11-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1981599/000162828025052178/ctri-20251111.htm",
+      "items": "1.01,3.02,9.01"
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 8437619,
+      "previousShortPositionQuantity": 6933277,
+      "averageDailyVolumeQuantity": 3314120,
+      "daysToCoverQuantity": 2.55,
+      "changePercent": 21.7
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 6933277,
+      "previousShortPositionQuantity": 7800596,
+      "averageDailyVolumeQuantity": 2315685,
+      "daysToCoverQuantity": 2.99,
+      "changePercent": -11.12
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 7800596,
+      "previousShortPositionQuantity": 7705850,
+      "averageDailyVolumeQuantity": 1893612,
+      "daysToCoverQuantity": 4.12,
+      "changePercent": 1.23
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 7705850,
+      "previousShortPositionQuantity": 5929923,
+      "averageDailyVolumeQuantity": 2575176,
+      "daysToCoverQuantity": 2.99,
+      "changePercent": 29.95
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 5929923,
+      "previousShortPositionQuantity": 4835934,
+      "averageDailyVolumeQuantity": 2078074,
+      "daysToCoverQuantity": 2.85,
+      "changePercent": 22.62
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 4835934,
+      "previousShortPositionQuantity": 3909593,
+      "averageDailyVolumeQuantity": 1407611,
+      "daysToCoverQuantity": 3.44,
+      "changePercent": 23.69
+    }
+  ],
+  "options": {
+    "symbol": "CTRI",
+    "spot": 19.72,
+    "source": "cboe",
+    "n_contracts": 110,
+    "total_volume": 106.0,
+    "total_oi": 7556.0,
+    "iv30": 0.821225,
+    "iv90": 0.640909,
+    "skew25_30d": -0.036292,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 28,
+        "atm_iv": 0.8378
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 63,
+        "atm_iv": 0.6874
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 154,
+        "atm_iv": 0.5923
+      }
+    ],
+    "median_spread_pct_atm": 0.447665
+  }
+}

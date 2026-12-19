@@ -1,0 +1,189 @@
+{
+  "candidate": {
+    "module": "forced_selling",
+    "key": "drop-NBTX-2026-12-18",
+    "tickers": [
+      "NBTX"
+    ],
+    "name": "Nanobiotix S.A.",
+    "headline": "fell 39% on 2026-12-18 with no earnings release that day",
+    "score": 0.861836,
+    "subtype": "sharp_drop",
+    "metrics": {
+      "drop": -0.391224,
+      "date": "2026-12-18",
+      "earnings_day": false,
+      "fcf_yield": null,
+      "market_cap": 1003651467.5
+    },
+    "hard_fv": false,
+    "quick_fv": null,
+    "links": [],
+    "questions": [
+      "What caused the drop (short report, guidance cut, lost contract, dilution, index deletion, fraud)?",
+      "Is the damage to intrinsic value smaller than the fall in price? Quantify both.",
+      "Who is selling (forced/mechanical vs informed) and is the selling done?"
+    ],
+    "instruments": [
+      "stock",
+      "cash_secured_put",
+      "leaps"
+    ],
+    "cik": 1760854,
+    "id": "forced_selling:drop-NBTX-2026-12-18",
+    "slug": "forced_selling-drop-NBTX-2026-12-18"
+  },
+  "asof": "2026-12-18",
+  "risk_free": 0.0429,
+  "also_flagged": [],
+  "price": {
+    "close": 19.7,
+    "as_of": "2026-12-18",
+    "ret_1m": -0.267658,
+    "ret_3m": -0.428986,
+    "ret_6m": -0.440817,
+    "ret_1y": -0.081157,
+    "ret_ytd": -0.109806,
+    "high_52w": 55.07,
+    "low_52w": 19.7,
+    "drawdown_5y": 0.655233,
+    "rv20_yz": 1.761281,
+    "vol_forecast_1m": 1.741293,
+    "beta_1y": 1.197617
+  },
+  "valuation_snapshot": {
+    "market_cap": 1003651467.5,
+    "ev": 1003651467.5,
+    "net_cash": 0.0,
+    "fcf": null,
+    "fcf_prev": null,
+    "fcf_yield": null,
+    "ev_ebit": null,
+    "earnings_yield": null,
+    "rev_growth": null,
+    "op_margin": null,
+    "op_margin_prev": null,
+    "interest_cover": 99.0,
+    "ncav_ratio": null,
+    "p_tbv": null,
+    "debt": null,
+    "shares": 50946775.0
+  },
+  "company": {
+    "cik": 1760854,
+    "sic": "2834",
+    "industry": "Pharmaceutical Preparations",
+    "exchanges": [
+      "Nasdaq",
+      "OTC"
+    ],
+    "fiscal_year_end": "1231",
+    "state": "I0"
+  },
+  "annual": [],
+  "filings": [
+    {
+      "form": "424B5",
+      "filingDate": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036126022604/ny20063216x3_ex107.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2026-05-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036126022247/ny20063216x1_424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2023-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036123051573/ny20013501x4_424b5.htm",
+      "items": ""
+    },
+    {
+      "form": "424B5",
+      "filingDate": "2023-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1760854/000114036123050907/ny20013501x1_424b5.htm",
+      "items": ""
+    }
+  ],
+  "short_interest": [
+    {
+      "settlementDate": "2026-11-30",
+      "currentShortPositionQuantity": 149583,
+      "previousShortPositionQuantity": 170446,
+      "averageDailyVolumeQuantity": 107506,
+      "daysToCoverQuantity": 1.39,
+      "changePercent": -12.24
+    },
+    {
+      "settlementDate": "2026-11-13",
+      "currentShortPositionQuantity": 170446,
+      "previousShortPositionQuantity": 170082,
+      "averageDailyVolumeQuantity": 175481,
+      "daysToCoverQuantity": 1,
+      "changePercent": 0.21
+    },
+    {
+      "settlementDate": "2026-10-30",
+      "currentShortPositionQuantity": 170082,
+      "previousShortPositionQuantity": 196508,
+      "averageDailyVolumeQuantity": 122271,
+      "daysToCoverQuantity": 1.39,
+      "changePercent": -13.45
+    },
+    {
+      "settlementDate": "2026-10-15",
+      "currentShortPositionQuantity": 196508,
+      "previousShortPositionQuantity": 146868,
+      "averageDailyVolumeQuantity": 158051,
+      "daysToCoverQuantity": 1.24,
+      "changePercent": 33.8
+    },
+    {
+      "settlementDate": "2026-09-30",
+      "currentShortPositionQuantity": 146868,
+      "previousShortPositionQuantity": 175987,
+      "averageDailyVolumeQuantity": 141322,
+      "daysToCoverQuantity": 1.04,
+      "changePercent": -16.55
+    },
+    {
+      "settlementDate": "2026-09-15",
+      "currentShortPositionQuantity": 175987,
+      "previousShortPositionQuantity": 149217,
+      "averageDailyVolumeQuantity": 125309,
+      "daysToCoverQuantity": 1.4,
+      "changePercent": 17.94
+    }
+  ],
+  "options": {
+    "symbol": "NBTX",
+    "spot": 26.5,
+    "source": "cboe",
+    "n_contracts": 100,
+    "total_volume": 1.0,
+    "total_oi": 30.0,
+    "iv30": 1.226517,
+    "iv90": 0.99777,
+    "skew25_30d": -0.159846,
+    "term": [
+      {
+        "expiry": "2027-01-15",
+        "days": 28,
+        "atm_iv": 1.253
+      },
+      {
+        "expiry": "2027-02-19",
+        "days": 63,
+        "atm_iv": 1.0117
+      },
+      {
+        "expiry": "2027-05-21",
+        "days": 154,
+        "atm_iv": 0.9841
+      }
+    ],
+    "median_spread_pct_atm": 1.171429
+  }
+}
